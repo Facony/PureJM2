@@ -48,7 +48,30 @@ var v = l.memo(function (n) {
         resizeMode: p
       })), b);
     }
+
+    var PH = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+    var _safeUri = function (src) {
+      if (src == null) return PH;
+      if (typeof src === 'number') return src;
+      if (typeof src === 'string') return /^([a-zA-Z][a-zA-Z0-9+.-]*:)/.test(src) ? src : PH;
+      if (Array.isArray(src)) {
+        var out = [];
+        for (var _i = 0; _i < src.length; _i++) out.push(_safeUri(src[_i]));
+        return out;
+      }
+      if (typeof src === 'object') {
+        if (src.uri == null || src.uri === '') return { uri: PH };
+        if (typeof src.uri === 'string' && !/^([a-zA-Z][a-zA-Z0-9+.-]*:)/.test(src.uri)) return { uri: PH };
+        return src;
+      }
+      return PH;
+    };
+    l = _safeUri(l);;
+
     var V = u.Image.resolveAssetSource(l);
+    if (V == null || V.uri == null || V.uri === '') {
+      V = { uri: 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7' };
+    }
     return c.createElement(u.View, {
       style: [y.imageContainer, w],
       ref: M

@@ -9,6 +9,27 @@
 
 _暂无。_
 
+## [1.8.2-r6] - 2026-12-20
+
+### 修复
+
+- **间歇性启动崩溃**（`FastImageView` native 崩溃，`IllegalArgumentException: Must not be
+  null or empty`）：当上游服务不稳定时，部分接口返回的数据中图片字段缺失或为空，
+  拼接出的图片 URI（如 `img_host + image`）可能为空串或不含有效 scheme。
+  该 URI 传入 native 的 `FastImageView` 后，Glide 的 `GlideUrl` 构造函数
+  对空 URL 直接抛异常，且发生在主线程 `createView` 阶段，无法捕获，直接崩溃。
+  - 根因链路：JS `source.uri` 非空但无 scheme（如 `undefined/album.jpg`）→
+    native `ImageSource.computeUri()` 将无 scheme 的字符串当作 drawable 资源名解析 →
+    找不到资源时返回 `Uri.EMPTY`（空 URI）→ `FastImageSource` 构造函数只拦截
+    `android.resource://` scheme 的空 URI，`res://` / `Uri.EMPTY` 场景漏过 →
+    `GlideUrl("")` 抛出异常。
+  - 修复：在 FastImage JS 包装层（模块 730，src2/src3 同步）增加
+    `_safeUri` 防护——空 URI、无有效 scheme 的 URI、非对象/字符串的非法 source
+    一律替换为 1×1 透明 GIF data-URI；`resolveAssetSource` 后仍为空的也做同样兜底。
+    保证传入 native 的 URI 永远非空且带合法 scheme，从源头消除此类崩溃。
+  - 修复过程含一次自伤回归（残留旧函数调用导致 `ReferenceError`，表现为
+    选线路后进入错误弹窗），已一并修正。
+
 ## [1.8.2-r5] - 2026-12-20
 
 ### 变更
