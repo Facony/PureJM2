@@ -1,0 +1,71 @@
+/*!
+ * module 348
+ * deps: [12,65,301,69,212]
+ */
+export default function __module_348__(g,r,i,a,m,e,d) {
+var n = r(d[0]),
+  o = r(d[1]),
+  t = r(d[2]),
+  l = r(d[3]),
+  s = r(d[4]),
+  u = ['phoneNumber', 'link', 'address', 'calendarEvent', 'none', 'all'];
+m.exports = n({}, t, {
+  autoCapitalize: l.oneOf(['none', 'sentences', 'words', 'characters']),
+  autoCompleteType: l.oneOf(['cc-csc', 'cc-exp', 'cc-exp-month', 'cc-exp-year', 'cc-number', 'email', 'name', 'password', 'postal-code', 'street-address', 'tel', 'username', 'off']),
+  autoCorrect: l.bool,
+  spellCheck: l.bool,
+  autoFocus: l.bool,
+  allowFontScaling: l.bool,
+  maxFontSizeMultiplier: l.number,
+  editable: l.bool,
+  keyboardType: l.oneOf(['default', 'email-address', 'numeric', 'phone-pad', 'number-pad', 'ascii-capable', 'numbers-and-punctuation', 'url', 'name-phone-pad', 'decimal-pad', 'twitter', 'web-search', 'ascii-capable-number-pad', 'visible-password']),
+  keyboardAppearance: l.oneOf(['default', 'light', 'dark']),
+  returnKeyType: l.oneOf(['done', 'go', 'next', 'search', 'send', 'none', 'previous', 'default', 'emergency-call', 'google', 'join', 'route', 'yahoo']),
+  returnKeyLabel: l.string,
+  maxLength: l.number,
+  numberOfLines: l.number,
+  disableFullscreenUI: l.bool,
+  enablesReturnKeyAutomatically: l.bool,
+  multiline: l.bool,
+  textBreakStrategy: l.oneOf(['simple', 'highQuality', 'balanced']),
+  onBlur: l.func,
+  onFocus: l.func,
+  onChange: l.func,
+  onChangeText: l.func,
+  onContentSizeChange: l.func,
+  onTextInput: l.func,
+  onEndEditing: l.func,
+  onSelectionChange: l.func,
+  onSubmitEditing: l.func,
+  onKeyPress: l.func,
+  onLayout: l.func,
+  onScroll: l.func,
+  placeholder: l.string,
+  placeholderTextColor: o,
+  scrollEnabled: l.bool,
+  secureTextEntry: l.bool,
+  selectionColor: o,
+  selection: l.shape({
+    start: l.number.isRequired,
+    end: l.number
+  }),
+  value: l.string,
+  defaultValue: l.string,
+  clearButtonMode: l.oneOf(['never', 'while-editing', 'unless-editing', 'always']),
+  clearTextOnFocus: l.bool,
+  selectTextOnFocus: l.bool,
+  blurOnSubmit: l.bool,
+  style: s.propTypes.style,
+  underlineColorAndroid: o,
+  inlineImageLeft: l.string,
+  inlineImagePadding: l.number,
+  rejectResponderTermination: l.bool,
+  dataDetectorTypes: l.oneOfType([l.oneOf(u), l.arrayOf(l.oneOf(u))]),
+  caretHidden: l.bool,
+  contextMenuHidden: l.bool,
+  inputAccessoryViewID: l.string,
+  textContentType: l.oneOf(['none', 'URL', 'addressCity', 'addressCityAndState', 'addressState', 'countryName', 'creditCardNumber', 'emailAddress', 'familyName', 'fullStreetAddress', 'givenName', 'jobTitle', 'location', 'middleName', 'name', 'namePrefix', 'nameSuffix', 'nickname', 'organizationName', 'postalCode', 'streetAddressLine1', 'streetAddressLine2', 'sublocality', 'telephoneNumber', 'username', 'password', 'newPassword', 'oneTimeCode']),
+  showSoftInputOnFocus: l.bool
+});
+
+}

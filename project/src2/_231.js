@@ -1,0 +1,23 @@
+/*!
+ * module 231
+ * deps: [8,49]
+ */
+export default function __module_231__(g,r,i,a,m,e,d) {
+var n = r(d[0]);
+Object.defineProperty(e, "__esModule", {
+  value: !0
+}), e.isHoverEnabled = function () {
+  return t;
+};
+var t = !1;
+if ('web' === n(r(d[1])).default.OS && Boolean('undefined' != typeof window && window.document && window.document.createElement)) {
+  var o = 0,
+    u = function () {
+      o = Date.now(), t && (t = !1);
+    };
+  document.addEventListener('touchstart', u, !0), document.addEventListener('touchmove', u, !0), document.addEventListener('mousemove', function () {
+    t || Date.now() - o < 1e3 || (t = !0);
+  }, !0);
+}
+
+}

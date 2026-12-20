@@ -1,0 +1,7 @@
+node_modules/
+tools/
+*.apk
+*.idsig
+bundle.new.js
+app-unsigned.apk
+app-aligned.apk

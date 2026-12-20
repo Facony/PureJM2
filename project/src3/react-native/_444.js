@@ -1,0 +1,39 @@
+/*!
+ * module 444
+ * deps: []
+ */
+export default function __module_444__(g,r,i,a,m,e,d) {
+Object.defineProperty(e, "__esModule", {
+  value: !0
+}), e.goBack = function () {
+  return {
+    type: 'GO_BACK'
+  };
+}, e.navigate = function () {
+  if ('string' == typeof (arguments.length <= 0 ? void 0 : arguments[0])) return {
+    type: 'NAVIGATE',
+    payload: {
+      name: arguments.length <= 0 ? void 0 : arguments[0],
+      params: arguments.length <= 1 ? void 0 : arguments[1]
+    }
+  };
+  var t = (arguments.length <= 0 ? void 0 : arguments[0]) || {};
+  if (!t.hasOwnProperty('key') && !t.hasOwnProperty('name')) throw new Error('You need to specify name or key when calling navigate with an object as the argument. See https://reactnavigation.org/docs/5.x/navigation-actions#navigate for usage.');
+  return {
+    type: 'NAVIGATE',
+    payload: t
+  };
+}, e.reset = function (t) {
+  return {
+    type: 'RESET',
+    payload: t
+  };
+}, e.setParams = function (t) {
+  return {
+    type: 'SET_PARAMS',
+    payload: {
+      params: t
+    }
+  };
+};
+}

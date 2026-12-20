@@ -1,0 +1,16 @@
+/*!
+ * module 1933
+ * deps: [1,58,55]
+ */
+export default function __module_1933__(g,r,i,a,m,e,d) {
+var t = r(d[0]);
+Object.defineProperty(e, "__esModule", {
+  value: !0
+}), e.default = void 0;
+var l = t(r(d[1])),
+  n = t(r(d[2])),
+  u = function (t, u, f) {
+    return null == u || !1 === u ? null : n.default.isValidElement(u) ? u : 'function' == typeof u ? u() : !0 === u ? n.default.createElement(t, f) : 'string' == typeof u ? 0 === u.length ? null : n.default.createElement(t, f, u) : 'number' == typeof u ? n.default.createElement(t, f, u) : n.default.createElement(t, (0, l.default)({}, f, u));
+  };
+e.default = u;
+}

@@ -1,0 +1,12 @@
+/*!
+ * module 1686
+ * deps: []
+ */
+export default function __module_1686__(g,r,i,a,m,e,d) {
+Object.defineProperty(e, "__esModule", {
+  value: !0
+}), e.default = function (n) {
+  return (Array.isArray(n) ? n.join(',') : n).replace(/[^e]-/, ' -').split(/(?:\s+|\s*,\s*)/g).join(' ');
+};
+
+}

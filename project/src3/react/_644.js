@@ -1,0 +1,39 @@
+/*!
+ * module 644
+ * deps: [1,55,633]
+ */
+export default function __module_644__(g,r,i,a,m,e,d) {
+var t = r(d[0]);
+Object.defineProperty(e, "__esModule", {
+  value: !0
+}), e.default = function () {
+  var t = n.useContext(o.default);
+  if (void 0 === t) throw new Error("Couldn't find values for card animation. Are you inside a screen in Stack?");
+  return t;
+};
+var n = function (t, n) {
+    if (!n && t && t.__esModule) return t;
+    if (null === t || "object" != typeof t && "function" != typeof t) return {
+      default: t
+    };
+    var o = u(n);
+    if (o && o.has(t)) return o.get(t);
+    var f = {},
+      c = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var l in t) if ("default" !== l && Object.prototype.hasOwnProperty.call(t, l)) {
+      var p = c ? Object.getOwnPropertyDescriptor(t, l) : null;
+      p && (p.get || p.set) ? Object.defineProperty(f, l, p) : f[l] = t[l];
+    }
+    f.default = t, o && o.set(t, f);
+    return f;
+  }(r(d[1])),
+  o = t(r(d[2]));
+function u(t) {
+  if ("function" != typeof WeakMap) return null;
+  var n = new WeakMap(),
+    o = new WeakMap();
+  return (u = function (t) {
+    return t ? o : n;
+  })(t);
+}
+}

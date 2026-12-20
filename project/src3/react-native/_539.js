@@ -1,0 +1,26 @@
+/*!
+ * module 539
+ * deps: [540]
+ */
+export default function __module_539__(g,r,i,a,m,e,d) {
+Object.defineProperty(e, "__esModule", {
+  value: !0
+}), e.promiseDefer = function () {
+  var n = {
+    resolve: null,
+    reject: null
+  };
+  return n.promise = new Promise(function (t, u) {
+    n.resolve = t, n.reject = u;
+  }), n;
+}, e.promiseWithOptionalCallback = function (t, u) {
+  if (!(0, n.isFunction)(u)) return t;
+  return t.then(function (n) {
+    return u && 1 === u.length ? u(null) : u && u(null, n), n;
+  }).catch(function (n) {
+    return u && u(n), Promise.reject(n);
+  });
+};
+var n = r(d[0]);
+
+}

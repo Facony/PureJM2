@@ -1,0 +1,21 @@
+/*!
+ * module 3
+ * deps: []
+ */
+export default function __module_3__(g,r,i,a,m,e,d) {
+'use strict';
+
+m.exports = function (n, o, t, f, s, u, c, l) {
+  if (!n) {
+    var v;
+    if (void 0 === o) v = new Error("Minified exception occurred; use the non-minified dev environment for the full error message and additional helpful warnings.");else {
+      var p = [t, f, s, u, c, l],
+        h = 0;
+      (v = new Error(o.replace(/%s/g, function () {
+        return p[h++];
+      }))).name = 'Invariant Violation';
+    }
+    throw v.framesToPop = 1, v;
+  }
+};
+}
