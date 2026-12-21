@@ -3,113 +3,93 @@
  * deps: [1,648,662]
  */
 export default function __module_647__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.setDark = e.setLang = e.setting = void 0);
-  var n = t(r(d[1])),
-    u = (function (b, h) {
-      if (!h && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
-        return {
-          default: b,
-        };
-      var j = o(h);
-      if (j && j.has(b)) return j.get(b);
-      var k = {},
-        l = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var p in b)
-        if ("default" !== p && Object.prototype.hasOwnProperty.call(b, p)) {
-          var q = l ? Object.getOwnPropertyDescriptor(b, p) : null;
-          q && (q.get || q.set) ? Object.defineProperty(k, p, q) : (k[p] = b[p]);
-        }
-      (k.default = b), j && j.set(b, k);
-      return k;
-    })(r(d[2]));
-  function o(b) {
-    if ("function" != typeof WeakMap) return null;
-    var h = new WeakMap(),
-      j = new WeakMap();
-    return (o = function (k) {
-      return k ? j : h;
-    })(b);
-  }
-  (e.setting = function (b, h, j) {
-    return function (k) {
-      return (
-        k(f(j)),
-        n.default.fetchGet(
-          b,
-          h,
-          function (l) {
-            return k(c(l.data));
-          },
-          function (l) {
-            return k(c(l));
-          }
-        )
-      );
-    };
-  }),
-    (e.setLang = function (b, h, j) {
-      return function (k) {
-        return n.default.fetchPost(
-          b,
-          h,
-          function (l) {
-            return k(function () {
-              return {
-                type: u.SET_SETTING_LANG,
-                lang: j,
-              };
-            });
-          },
-          function (l) {
-            return function () {
-              return {
-                type: u.SET_SETTING_LANG,
-                lang: j,
-              };
-            };
-          }
-        );
-      };
-    }),
-    (e.setDark = function (b, h, j) {
-      return function (k) {
-        return n.default.fetchPost(
-          b,
-          h,
-          function (l) {
-            return k(function () {
-              return {
-                type: u.SET_SETTING_DARK,
-                darkMode: j,
-              };
-            });
-          },
-          function (l) {
-            return function () {
-              return {
-                type: u.SET_SETTING_DARK,
-                darkMode: j,
-              };
-            };
-          }
-        );
-      };
-    });
-  var f = function (b) {
+  });
+  var interopDefault = r(d[0]),
+    apiClient = interopDefault(r(d[1])),
+    actionTypes = r(d[2]);
+
+  // 设置加载状态 / 设置内容。
+  var loadSettingInfo = function (isLoading) {
       return {
-        type: u.LOAD_SETTING_INFO,
-        isLoading: b,
+        type: actionTypes.LOAD_SETTING_INFO,
+        isLoading: isLoading,
       };
     },
-    c = function (b) {
+    getSettingInfo = function (info) {
       return {
-        type: u.GET_SETTING_INFO,
-        info: b,
+        type: actionTypes.GET_SETTING_INFO,
+        info: info,
       };
     };
+
+  // 拉取远程配置：先切加载态，再按 GET 结果更新；失败时把错误对象当作 info 传入（保持上游行为）。
+  e.setting = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadSettingInfo(isLoading));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        function (response) {
+          return dispatch(getSettingInfo(response.data));
+        },
+        function (error) {
+          return dispatch(getSettingInfo(error));
+        }
+      );
+    };
+  };
+
+  // 切换语言：POST 请求无论成功失败都派发 SET_SETTING_LANG。
+  e.setLang = function (url, params, lang) {
+    return function (dispatch) {
+      return apiClient.default.fetchPost(
+        url,
+        params,
+        function () {
+          return dispatch(function () {
+            return {
+              type: actionTypes.SET_SETTING_LANG,
+              lang: lang,
+            };
+          });
+        },
+        function () {
+          return dispatch(function () {
+            return {
+              type: actionTypes.SET_SETTING_LANG,
+              lang: lang,
+            };
+          });
+        }
+      );
+    };
+  };
+
+  // 切换深色模式：POST 请求无论成功失败都派发 SET_SETTING_DARK。
+  e.setDark = function (url, params, darkMode) {
+    return function (dispatch) {
+      return apiClient.default.fetchPost(
+        url,
+        params,
+        function () {
+          return dispatch(function () {
+            return {
+              type: actionTypes.SET_SETTING_DARK,
+              darkMode: darkMode,
+            };
+          });
+        },
+        function () {
+          return dispatch(function () {
+            return {
+              type: actionTypes.SET_SETTING_DARK,
+              darkMode: darkMode,
+            };
+          });
+        }
+      );
+    };
+  };
 }

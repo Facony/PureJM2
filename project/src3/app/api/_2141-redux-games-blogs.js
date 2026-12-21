@@ -3,131 +3,100 @@
  * deps: [1,648,662]
  */
 export default function __module_2141__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.game = e.blog = e.blogs = void 0);
-  var n = t(r(d[1])),
-    u = (function (b, h) {
-      if (!h && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
-        return {
-          default: b,
-        };
-      var j = o(h);
-      if (j && j.has(b)) return j.get(b);
-      var k = {},
-        q = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var s in b)
-        if ("default" !== s && Object.prototype.hasOwnProperty.call(b, s)) {
-          var v = q ? Object.getOwnPropertyDescriptor(b, s) : null;
-          v && (v.get || v.set) ? Object.defineProperty(k, s, v) : (k[s] = b[s]);
-        }
-      (k.default = b), j && j.set(b, k);
-      return k;
-    })(r(d[2]));
-  function o(b) {
-    if ("function" != typeof WeakMap) return null;
-    var h = new WeakMap(),
-      j = new WeakMap();
-    return (o = function (k) {
-      return k ? j : h;
-    })(b);
-  }
-  (e.blogs = function (b, h, j) {
-    var k = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-    return function (q) {
-      return (
-        q(f(j, k)),
-        n.default.fetchGet(
-          b,
-          h,
-          function (s) {
-            return q(c(s.data));
-          },
-          function (s) {
-            q(c(s));
-          }
-        )
-      );
-    };
-  }),
-    (e.blog = function (b, h, j) {
-      return (
-        arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        function (k) {
-          return (
-            k(l(j)),
-            n.default.fetchGet(
-              b,
-              h,
-              function (q) {
-                return k(p(q.data));
-              },
-              function (q) {
-                k(p(q));
-              }
-            )
-          );
-        }
-      );
-    }),
-    (e.game = function (b, h, j) {
-      return (
-        arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        function (k) {
-          return (
-            k(O(j)),
-            n.default.fetchGet(
-              b,
-              h,
-              function (q) {
-                return k(_(q.data));
-              },
-              function (q) {
-                k(_(q));
-              }
-            )
-          );
-        }
-      );
-    });
-  var f = function (b, h) {
+  });
+  var interopDefault = r(d[0]),
+    apiClient = interopDefault(r(d[1])),
+    actionTypes = r(d[2]);
+
+  var loadBlogsList = function (isLoading, isLoadMore) {
       return {
-        type: u.LOAD_BLOGS_LIST,
-        isLoading: b,
-        isLoadMore: h,
+        type: actionTypes.LOAD_BLOGS_LIST,
+        isLoading: isLoading,
+        isLoadMore: isLoadMore,
       };
     },
-    c = function (b) {
+    getBlogsList = function (blogs) {
       return {
-        type: u.GET_BLOGS_LIST,
-        blogs: b,
+        type: actionTypes.GET_BLOGS_LIST,
+        blogs: blogs,
       };
     },
-    l = function (b) {
+    loadBlogInfo = function (isLoading) {
       return {
-        type: u.LOAD_BLOG_INFO,
-        isBlogLoading: b,
+        type: actionTypes.LOAD_BLOG_INFO,
+        isBlogLoading: isLoading,
       };
     },
-    p = function (b) {
+    getBlogInfo = function (blog) {
       return {
-        type: u.GET_BLOG_INFO,
-        blog: b,
+        type: actionTypes.GET_BLOG_INFO,
+        blog: blog,
       };
     },
-    O = function (b) {
+    loadGameInfo = function (isLoading) {
       return {
-        type: u.LOAD_GAME_INFO,
-        isGameLoading: b,
+        type: actionTypes.LOAD_GAME_INFO,
+        isGameLoading: isLoading,
       };
     },
-    _ = function (b) {
+    getGameInfo = function (game) {
       return {
-        type: u.GET_GAME_INFO,
-        game: b,
+        type: actionTypes.GET_GAME_INFO,
+        game: game,
       };
     };
+
+  // 博客列表；第四个参数为是否加载更多，缺省 false。
+  e.blogs = function (url, params, isLoading, isLoadMore) {
+    var loadMore = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    return function (dispatch) {
+      dispatch(loadBlogsList(isLoading, loadMore));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        function (response) {
+          return dispatch(getBlogsList(response.data));
+        },
+        function (error) {
+          dispatch(getBlogsList(error));
+        }
+      );
+    };
+  };
+
+  // 博客详情（GET）。
+  e.blog = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadBlogInfo(isLoading));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        function (response) {
+          return dispatch(getBlogInfo(response.data));
+        },
+        function (error) {
+          dispatch(getBlogInfo(error));
+        }
+      );
+    };
+  };
+
+  // 游戏详情（GET）。
+  e.game = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadGameInfo(isLoading));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        function (response) {
+          return dispatch(getGameInfo(response.data));
+        },
+        function (error) {
+          dispatch(getGameInfo(error));
+        }
+      );
+    };
+  };
 }

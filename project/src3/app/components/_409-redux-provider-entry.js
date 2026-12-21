@@ -3,46 +3,61 @@
  * deps: [1,155,156,157,159,162,55,410,439,656,582]
  */
 export default function __module_409__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
+  var interopDefault = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
   }),
     (e.default = void 0);
-  var n = t(r(d[1])),
-    u = t(r(d[2])),
-    f = t(r(d[3])),
-    o = t(r(d[4])),
-    l = t(r(d[5])),
-    c = (function (b, j) {
-      if (!j && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
+
+  // Babel 编译 ES5 class 时产生的继承辅助函数。
+  var classCallCheck = interopDefault(r(d[1])),
+    createClass = interopDefault(r(d[2])),
+    inherits = interopDefault(r(d[3])),
+    possibleConstructorReturn = interopDefault(r(d[4])),
+    getPrototypeOf = interopDefault(r(d[5])),
+    // React 以命名空间方式引入（内部使用 React.default.createElement）
+    React = (function (module, cacheOwner) {
+      if (!cacheOwner && module && module.__esModule) return module;
+      if (null === module || ("object" != typeof module && "function" != typeof module))
         return {
-          default: b,
+          default: module,
         };
-      var k = v(j);
-      if (k && k.has(b)) return k.get(b);
-      var q = {},
-        w = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var x in b)
-        if ("default" !== x && Object.prototype.hasOwnProperty.call(b, x)) {
-          var z = w ? Object.getOwnPropertyDescriptor(b, x) : null;
-          z && (z.get || z.set) ? Object.defineProperty(q, x, z) : (q[x] = b[x]);
+      var cache = getWeakMapCache(cacheOwner);
+      if (cache && cache.has(module)) return cache.get(module);
+      var namespace = {},
+        getOwnPropertyDescriptor =
+          Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var key in module)
+        if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
+          var descriptor = getOwnPropertyDescriptor
+            ? Object.getOwnPropertyDescriptor(module, key)
+            : null;
+          descriptor && (descriptor.get || descriptor.set)
+            ? Object.defineProperty(namespace, key, descriptor)
+            : (namespace[key] = module[key]);
         }
-      (q.default = b), k && k.set(b, q);
-      return q;
+      (namespace.default = module), cache && cache.set(module, namespace);
+      return namespace;
     })(r(d[6])),
-    p = r(d[7]),
-    s = t(r(d[8])),
-    y = t(r(d[9]));
-  function v(b) {
+    Provider = r(d[7]),
+    App = interopDefault(r(d[8])),
+    store = interopDefault(r(d[9]));
+
+  // 副作用导入：保持与上游一致的模块初始化顺序。
+  r(d[10]);
+
+  // WeakMap 缓存：避免同一模块被重复包装成命名空间对象。
+  function getWeakMapCache(cacheOwner) {
     if ("function" != typeof WeakMap) return null;
-    var j = new WeakMap(),
-      k = new WeakMap();
-    return (v = function (q) {
-      return q ? k : j;
-    })(b);
+    var weakMap = new WeakMap(),
+      secondaryWeakMap = new WeakMap();
+    return (getWeakMapCache = function (owner) {
+      return owner ? secondaryWeakMap : weakMap;
+    })(cacheOwner);
   }
-  function O() {
+
+  // 判断当前运行环境是否支持带 newTarget 的 Reflect.construct。
+  function canUseReflectConstruct() {
     if ("undefined" == typeof Reflect || !Reflect.construct) return false;
     if (Reflect.construct.sham) return false;
     if ("function" == typeof Proxy) return true;
@@ -51,47 +66,51 @@ export default function __module_409__(g, r, i, a, m, e, d) {
         Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
         true
       );
-    } catch (b) {
+    } catch (e) {
       return false;
     }
   }
-  r(d[10]);
-  var h = (function (b) {
-    f.default(w, b);
-    var j,
-      k,
-      q =
-        ((j = w),
-        (k = O()),
+
+  // 根组件：将 Redux store 注入应用树，并渲染 App。
+  var RootProvider = (function (BaseComponent) {
+    inherits.default(RootProvider, BaseComponent);
+    var self,
+      hasReflectConstruct,
+      superCall =
+        ((self = RootProvider),
+        (hasReflectConstruct = canUseReflectConstruct()),
         function () {
-          var x,
-            z = l.default(j);
-          if (k) {
-            var A = l.default(this).constructor;
-            x = Reflect.construct(z, arguments, A);
-          } else x = z.apply(this, arguments);
-          return o.default(this, x);
+          var instance,
+            Super = getPrototypeOf.default(self);
+          if (hasReflectConstruct) {
+            var NewTarget = getPrototypeOf.default(this).constructor;
+            instance = Reflect.construct(Super, arguments, NewTarget);
+          } else instance = Super.apply(this, arguments);
+          return possibleConstructorReturn.default(this, instance);
         });
-    function w() {
-      return n.default(this, w), q.apply(this, arguments);
+    function RootProvider() {
+      return (
+        classCallCheck.default(this, RootProvider),
+        superCall.apply(this, arguments)
+      );
     }
     return (
-      u.default(w, [
+      createClass.default(RootProvider, [
         {
           key: "render",
           value: function () {
-            return c.default.createElement(
-              p.Provider,
+            return React.default.createElement(
+              Provider.Provider,
               {
-                store: y.default,
+                store: store.default,
               },
-              c.default.createElement(s.default, null)
+              React.default.createElement(App.default, null)
             );
           },
         },
       ]),
-      w
+      RootProvider
     );
-  })(c.Component);
-  e.default = h;
+  })(React.Component);
+  e.default = RootProvider;
 }

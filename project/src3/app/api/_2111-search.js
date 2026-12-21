@@ -3,496 +3,295 @@
  * deps: [1,155,156,157,159,162,55,2,729,718,825,2048,650,805,1868,410,651,648]
  */
 export default function __module_2111__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
   }),
     (e.default = void 0);
-  var o = t(r(d[1])),
-    n = t(r(d[2])),
-    l = t(r(d[3])),
-    c = t(r(d[4])),
-    u = t(r(d[5])),
-    s = S(r(d[6])),
-    f = r(d[7]),
-    y = r(d[8]),
-    k = t(r(d[9])),
-    p = S(r(d[10])),
-    h = t(r(d[11])),
-    v = S(r(d[12])),
-    T = t(r(d[13])),
-    w = r(d[14]),
-    E = r(d[15]),
-    b = r(d[16]),
-    x = t(r(d[17]));
-  function P(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      z = new WeakMap();
-    return (P = function (A) {
-      return A ? z : q;
-    })(j);
-  }
-  function S(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
+  var interopDefault = r(d[0]),
+    React = (function (module) {
+      if (module && module.__esModule) return module;
+      if (null === module || ("object" != typeof module && "function" != typeof module))
+        return { default: module };
+      var namespace = {},
+        getOwnPropertyDescriptor = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var key in module)
+        if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
+          var descriptor = getOwnPropertyDescriptor
+            ? Object.getOwnPropertyDescriptor(module, key)
+            : null;
+          descriptor && (descriptor.get || descriptor.set)
+            ? Object.defineProperty(namespace, key, descriptor)
+            : (namespace[key] = module[key]);
+        }
+      namespace.default = module;
+      return namespace;
+    })(r(d[6])),
+    ReactNative = r(d[7]),
+    colors = r(d[8]).colors,
+    windowDimensions = interopDefault(r(d[9])),
+    navigation = r(d[10]),
+    HeaderBar = interopDefault(r(d[11])),
+    apiEndpoints = r(d[12]),
+    LoadingSpinner = interopDefault(r(d[13])),
+    categoryActions = r(d[14]),
+    reactRedux = r(d[15]),
+    lang = r(d[16]),
+    apiClient = interopDefault(r(d[17]));
+
+  // 更多分类页：热门标签、分类入口、排行榜入口以及后台配置的自定义分类块。
+  class MoreCategoriesScreen extends React.Component {
+    constructor(props) {
+      super(props);
+      this.state = {
+        hotTags: [],
       };
-    var z = P(q);
-    if (z && z.has(j)) return z.get(j);
-    var A = {},
-      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var F in j)
-      if ("default" !== F && Object.prototype.hasOwnProperty.call(j, F)) {
-        var G = B ? Object.getOwnPropertyDescriptor(j, F) : null;
-        G && (G.get || G.set) ? Object.defineProperty(A, F, G) : (A[F] = j[F]);
-      }
-    return (A.default = j), z && z.set(j, A), A;
-  }
-  function M() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (j) {
-      return false;
     }
-  }
-  var C = (function (j) {
-      l.default(B, j);
-      var q,
-        z,
-        A =
-          ((q = B),
-          (z = M()),
-          function () {
-            var F,
-              G = u.default(q);
-            if (z) {
-              var H = u.default(this).constructor;
-              F = Reflect.construct(G, arguments, H);
-            } else F = G.apply(this, arguments);
-            return c.default(this, F);
-          });
-      function B(F) {
-        var G;
-        return (
-          o.default(this, B),
-          ((G = A.call(this, F)).initData = function () {
-            x.default.fetchSkipEc(
-              v.API_COMBIC_HOT_TAGS,
-              {},
-              function (H) {
-                H.data &&
-                  H.data.length > 0 &&
-                  G.setState({
-                    hotTags: H.data,
-                  });
-              },
-              function (H) {}
-            );
-          }),
-          (G.state = {
-            hotTags: [],
-          }),
-          G
-        );
-      }
-      return (
-        n.default(B, [
+
+    initData() {
+      apiClient.default.fetchSkipEc(
+        apiEndpoints.API_COMBIC_HOT_TAGS,
+        {},
+        (response) => {
+          if (response.data && response.data.length > 0) {
+            this.setState({
+              hotTags: response.data,
+            });
+          }
+        },
+        function () {}
+      );
+    }
+
+    componentDidMount() {
+      this.props.categories(apiEndpoints.API_CATEGORIES_LIST, {}, true);
+      this.initData();
+    }
+
+    render() {
+      var CategoriesState = this.props.CategoriesState,
+        hotTags = this.state.hotTags,
+        isDark = "1" === g.darkMode;
+      var darkRowStyle = isDark ? { backgroundColor: colors.backgroundDark } : {};
+      var darkTextStyle = isDark ? { color: colors.textPrimaryDark } : {};
+      return React.default.createElement(
+        ReactNative.SafeAreaView,
+        {
+          style: safeAreaStyles.AndroidSafeArea,
+        },
+        React.default.createElement(
+          ReactNative.View,
           {
-            key: "componentDidMount",
-            value: function () {
-              this.props.categories(v.API_CATEGORIES_LIST, {}, true), this.initData();
-            },
+            style: [
+              styles.container,
+              isDark ? { backgroundColor: colors.primaryDark } : {},
+            ],
           },
-          {
-            key: "render",
-            value: function () {
-              var F = this.props.CategoriesState,
-                G = this.state.hotTags;
-              return s.default.createElement(
-                f.SafeAreaView,
+          React.default.createElement(HeaderBar.default, {
+            title: lang.lang("更多分類"),
+          }),
+          CategoriesState.isLoading
+            ? React.default.createElement(LoadingSpinner.default, null)
+            : React.default.createElement(
+                ReactNative.ScrollView,
                 {
-                  style: _.AndroidSafeArea,
-                },
-                s.default.createElement(
-                  f.View,
-                  {
-                    style: [
-                      O.container,
-                      "1" === g.darkMode
-                        ? {
-                            backgroundColor: y.colors.primaryDark,
-                          }
-                        : {},
-                    ],
+                  contentContainerStyle: {
+                    paddingTop: 20,
                   },
-                  s.default.createElement(h.default, {
-                    title: b.lang("更多分類"),
-                  }),
-                  F.isLoading
-                    ? s.default.createElement(T.default, null)
-                    : s.default.createElement(
-                        f.ScrollView,
+                },
+                React.default.createElement(
+                  ReactNative.View,
+                  {
+                    style: [styles.row, darkRowStyle],
+                  },
+                  React.default.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [styles.rowTitle, darkTextStyle],
+                    },
+                    lang.lang("熱門成人主題")
+                  ),
+                  React.default.createElement(
+                    ReactNative.View,
+                    {
+                      style: styles.itemBlock,
+                    },
+                    (hotTags == null ? void 0 : hotTags.length) > 0 &&
+                      hotTags.map(function (tag, index) {
+                        return React.default.createElement(
+                          ReactNative.TouchableOpacity,
+                          {
+                            key: tag + "_" + index,
+                            onPress: function () {
+                              return navigation.navigate("Search", {
+                                searchText: tag,
+                              });
+                            },
+                          },
+                          React.default.createElement(
+                            ReactNative.Text,
+                            {
+                              numberOfLines: 1,
+                              style: [styles.item, darkTextStyle],
+                            },
+                            tag
+                          )
+                        );
+                      })
+                  )
+                ),
+                React.default.createElement(
+                  ReactNative.View,
+                  {
+                    style: [styles.row, darkRowStyle],
+                  },
+                  React.default.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [styles.rowTitle, darkTextStyle],
+                    },
+                    lang.lang("類別")
+                  ),
+                  React.default.createElement(
+                    ReactNative.View,
+                    {
+                      style: styles.itemBlock,
+                    },
+                    CategoriesState.categoriesList &&
+                      CategoriesState.categoriesList.categories.map(function (category, index) {
+                        return React.default.createElement(
+                          ReactNative.TouchableOpacity,
+                          {
+                            key: category + "_" + index,
+                            onPress: function () {
+                              "search" === category.type
+                                ? navigation.navigate("Search", {
+                                    searchText: category.slug,
+                                  })
+                                : navigation.navigate("Categories", {
+                                    slug: category.slug,
+                                  });
+                            },
+                          },
+                          React.default.createElement(
+                            ReactNative.Text,
+                            {
+                              style: [styles.item, darkTextStyle],
+                            },
+                            category.name
+                          )
+                        );
+                      })
+                  )
+                ),
+                React.default.createElement(
+                  ReactNative.View,
+                  {
+                    style: [styles.row, darkRowStyle],
+                  },
+                  React.default.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [styles.rowTitle, darkTextStyle],
+                    },
+                    lang.lang("漫畫排行榜")
+                  ),
+                  React.default.createElement(
+                    ReactNative.View,
+                    {
+                      style: styles.itemBlock,
+                    },
+                    [
+                      { key: "mv", order: "mv", label: "總排行" },
+                      { key: "mv_m", order: "mv_m", label: "月排行" },
+                      { key: "mv_w", order: "mv_w", label: "週排行" },
+                      { key: "mv_t", order: "mv_t", label: "日排行" },
+                    ].map(function (ranking) {
+                      return React.default.createElement(
+                        ReactNative.TouchableOpacity,
                         {
-                          contentContainerStyle: {
-                            paddingTop: 20,
+                          key: ranking.key,
+                          onPress: function () {
+                            return navigation.navigate("Categories", {
+                              order: ranking.order,
+                            });
                           },
                         },
-                        s.default.createElement(
-                          f.View,
+                        React.default.createElement(
+                          ReactNative.Text,
                           {
-                            style: [
-                              O.row,
-                              "1" === g.darkMode
-                                ? {
-                                    backgroundColor: y.colors.backgroundDark,
-                                  }
-                                : {},
-                            ],
+                            style: [styles.item, darkTextStyle],
                           },
-                          s.default.createElement(
-                            f.Text,
+                          lang.lang(ranking.label)
+                        )
+                      );
+                    })
+                  )
+                ),
+                CategoriesState.categoriesList &&
+                  CategoriesState.categoriesList.blocks.map(function (block, index) {
+                    return React.default.createElement(
+                      ReactNative.View,
+                      {
+                        style: [styles.row, darkRowStyle],
+                        key: index,
+                      },
+                      React.default.createElement(
+                        ReactNative.Text,
+                        {
+                          style: [styles.rowTitle, darkTextStyle],
+                        },
+                        block.title
+                      ),
+                      React.default.createElement(
+                        ReactNative.View,
+                        {
+                          style: styles.itemBlock,
+                        },
+                        block.content.map(function (tag, tagIndex) {
+                          return React.default.createElement(
+                            ReactNative.TouchableOpacity,
                             {
-                              style: [
-                                O.rowTitle,
-                                "1" === g.darkMode
-                                  ? {
-                                      color: y.colors.textPrimaryDark,
-                                    }
-                                  : {},
-                              ],
-                            },
-                            b.lang("熱門成人主題")
-                          ),
-                          s.default.createElement(
-                            f.View,
-                            {
-                              style: O.itemBlock,
-                            },
-                            (null == G ? void 0 : G.length) > 0 &&
-                              G.map(function (H, I) {
-                                return s.default.createElement(
-                                  f.TouchableOpacity,
-                                  {
-                                    key: H + "_" + I,
-                                    onPress: function () {
-                                      return p.navigate("Search", {
-                                        searchText: H,
-                                      });
-                                    },
-                                  },
-                                  s.default.createElement(
-                                    f.Text,
-                                    {
-                                      numberOfLines: 1,
-                                      style: [
-                                        O.item,
-                                        "1" === g.darkMode
-                                          ? {
-                                              color: y.colors.textPrimaryDark,
-                                            }
-                                          : {},
-                                      ],
-                                    },
-                                    H
-                                  )
-                                );
-                              })
-                          )
-                        ),
-                        s.default.createElement(
-                          f.View,
-                          {
-                            style: [
-                              O.row,
-                              "1" === g.darkMode
-                                ? {
-                                    backgroundColor: y.colors.backgroundDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          s.default.createElement(
-                            f.Text,
-                            {
-                              style: [
-                                O.rowTitle,
-                                "1" === g.darkMode
-                                  ? {
-                                      color: y.colors.textPrimaryDark,
-                                    }
-                                  : {},
-                              ],
-                            },
-                            b.lang("類別")
-                          ),
-                          s.default.createElement(
-                            f.View,
-                            {
-                              style: O.itemBlock,
-                            },
-                            F.categoriesList &&
-                              F.categoriesList.categories.map(function (H, I) {
-                                return s.default.createElement(
-                                  f.TouchableOpacity,
-                                  {
-                                    key: H + "_" + I,
-                                    onPress: function () {
-                                      "search" === H.type
-                                        ? p.navigate("Search", {
-                                            searchText: H.slug,
-                                          })
-                                        : p.navigate("Categories", {
-                                            slug: H.slug,
-                                          });
-                                    },
-                                  },
-                                  s.default.createElement(
-                                    f.Text,
-                                    {
-                                      style: [
-                                        O.item,
-                                        "1" === g.darkMode
-                                          ? {
-                                              color: y.colors.textPrimaryDark,
-                                            }
-                                          : {},
-                                      ],
-                                    },
-                                    H.name
-                                  )
-                                );
-                              })
-                          )
-                        ),
-                        s.default.createElement(
-                          f.View,
-                          {
-                            style: [
-                              O.row,
-                              "1" === g.darkMode
-                                ? {
-                                    backgroundColor: y.colors.backgroundDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          s.default.createElement(
-                            f.Text,
-                            {
-                              style: [
-                                O.rowTitle,
-                                "1" === g.darkMode
-                                  ? {
-                                      color: y.colors.textPrimaryDark,
-                                    }
-                                  : {},
-                              ],
-                            },
-                            b.lang("漫畫排行榜")
-                          ),
-                          s.default.createElement(
-                            f.View,
-                            {
-                              style: O.itemBlock,
-                            },
-                            s.default.createElement(
-                              f.TouchableOpacity,
-                              {
-                                key: "mv",
-                                onPress: function () {
-                                  return p.navigate("Categories", {
-                                    order: "mv",
-                                  });
-                                },
+                              key: tag + "_" + tagIndex,
+                              onPress: function () {
+                                return navigation.navigate("Search", {
+                                  searchText: tag,
+                                });
                               },
-                              s.default.createElement(
-                                f.Text,
-                                {
-                                  style: [
-                                    O.item,
-                                    "1" === g.darkMode
-                                      ? {
-                                          color: y.colors.textPrimaryDark,
-                                        }
-                                      : {},
-                                  ],
-                                },
-                                b.lang("總排行")
-                              )
-                            ),
-                            s.default.createElement(
-                              f.TouchableOpacity,
+                            },
+                            React.default.createElement(
+                              ReactNative.Text,
                               {
-                                key: "mv_m",
-                                onPress: function () {
-                                  return p.navigate("Categories", {
-                                    order: "mv_m",
-                                  });
-                                },
+                                style: [styles.item, darkTextStyle],
                               },
-                              s.default.createElement(
-                                f.Text,
-                                {
-                                  style: [
-                                    O.item,
-                                    "1" === g.darkMode
-                                      ? {
-                                          color: y.colors.textPrimaryDark,
-                                        }
-                                      : {},
-                                  ],
-                                },
-                                b.lang("月排行")
-                              )
-                            ),
-                            s.default.createElement(
-                              f.TouchableOpacity,
-                              {
-                                key: "mv_w",
-                                onPress: function () {
-                                  return p.navigate("Categories", {
-                                    order: "mv_w",
-                                  });
-                                },
-                              },
-                              s.default.createElement(
-                                f.Text,
-                                {
-                                  style: [
-                                    O.item,
-                                    "1" === g.darkMode
-                                      ? {
-                                          color: y.colors.textPrimaryDark,
-                                        }
-                                      : {},
-                                  ],
-                                },
-                                b.lang("週排行")
-                              )
-                            ),
-                            s.default.createElement(
-                              f.TouchableOpacity,
-                              {
-                                key: "mv_t",
-                                onPress: function () {
-                                  return p.navigate("Categories", {
-                                    order: "mv_t",
-                                  });
-                                },
-                              },
-                              s.default.createElement(
-                                f.Text,
-                                {
-                                  style: [
-                                    O.item,
-                                    "1" === g.darkMode
-                                      ? {
-                                          color: y.colors.textPrimaryDark,
-                                        }
-                                      : {},
-                                  ],
-                                },
-                                b.lang("日排行")
-                              )
+                              tag
                             )
-                          )
-                        ),
-                        F.categoriesList &&
-                          F.categoriesList.blocks.map(function (H, I) {
-                            return s.default.createElement(
-                              f.View,
-                              {
-                                style: [
-                                  O.row,
-                                  "1" === g.darkMode
-                                    ? {
-                                        backgroundColor: y.colors.backgroundDark,
-                                      }
-                                    : {},
-                                ],
-                                key: I,
-                              },
-                              s.default.createElement(
-                                f.Text,
-                                {
-                                  style: [
-                                    O.rowTitle,
-                                    "1" === g.darkMode
-                                      ? {
-                                          color: y.colors.textPrimaryDark,
-                                        }
-                                      : {},
-                                  ],
-                                },
-                                H.title
-                              ),
-                              s.default.createElement(
-                                f.View,
-                                {
-                                  style: O.itemBlock,
-                                },
-                                H.content.map(function (J, K) {
-                                  return s.default.createElement(
-                                    f.TouchableOpacity,
-                                    {
-                                      key: J + "_" + K,
-                                      onPress: function () {
-                                        return p.navigate("Search", {
-                                          searchText: J,
-                                        });
-                                      },
-                                    },
-                                    s.default.createElement(
-                                      f.Text,
-                                      {
-                                        style: [
-                                          O.item,
-                                          "1" === g.darkMode
-                                            ? {
-                                                color: y.colors.textPrimaryDark,
-                                              }
-                                            : {},
-                                        ],
-                                      },
-                                      J
-                                    )
-                                  );
-                                })
-                              )
-                            );
-                          })
+                          );
+                        })
                       )
-                )
-              );
-            },
-          },
-        ]),
-        B
+                    );
+                  })
+              )
+        )
       );
-    })(s.Component),
-    D = E.connect(
-      function (j) {
-        return {
-          CategoriesState: j.CategoriesState,
-          Search: j.Search,
-        };
-      },
-      {
-        categories: w.categories,
-      }
-    )(C);
-  e.default = D;
-  var O = f.StyleSheet.create({
+    }
+  }
+
+  var ConnectedMoreCategoriesScreen = reactRedux.connect(
+    function (state) {
+      return {
+        CategoriesState: state.CategoriesState,
+        Search: state.Search,
+      };
+    },
+    {
+      categories: categoryActions.categories,
+    }
+  )(MoreCategoriesScreen);
+  e.default = ConnectedMoreCategoriesScreen;
+
+  var styles = ReactNative.StyleSheet.create({
       container: {
-        backgroundColor: y.colors.primary,
+        backgroundColor: colors.primary,
       },
       row: {
         backgroundColor: "white",
@@ -506,20 +305,21 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
       item: {
         borderWidth: 1,
         borderRadius: 5,
-        borderColor: y.colors.primary,
+        borderColor: colors.primary,
         fontSize: 12,
         padding: 10,
         marginTop: 5,
         marginRight: 5,
-        width: k.default.window.width / 4 - 10,
+        width: windowDimensions.default.window.width / 4 - 10,
         textAlign: "center",
       },
     }),
-    _ = f.StyleSheet.create({
+    safeAreaStyles = ReactNative.StyleSheet.create({
       AndroidSafeArea: {
         flex: 1,
-        backgroundColor: y.colors.main,
-        paddingTop: "android" === f.Platform.OS ? f.StatusBar.currentHeight : 0,
+        backgroundColor: colors.main,
+        paddingTop:
+          "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
       },
     });
 }

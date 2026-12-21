@@ -3,14 +3,15 @@
  * deps: [1,2,409,2157]
  */
 export default function __module_0__(g, r, i, a, m, e, d) {
-  var n = r(d[0]),
-    t = r(d[1]),
-    o = n(r(d[2])),
-    f = r(d[3]);
-  t.AppRegistry.registerComponent(
-    "ios" === t.Platform.OS ? f.ios_name : f.name,
+  // 应用入口：向 React Native 注册根组件，由原生端按应用名拉起。
+  var interopDefault = r(d[0]),
+    ReactNative = r(d[1]),
+    App = interopDefault(r(d[2])),
+    appMeta = r(d[3]);
+  ReactNative.AppRegistry.registerComponent(
+    "ios" === ReactNative.Platform.OS ? appMeta.ios_name : appMeta.name,
     function () {
-      return o.default;
+      return App.default;
     }
   );
 }

@@ -3,405 +3,340 @@
  * deps: [1,440,155,156,157,159,162,55,2,718,729,651,410,1629,650,647,648,655]
  */
 export default function __module_2125__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
   }),
     (e.default = void 0);
-  var n = t(r(d[1])),
-    o = t(r(d[2])),
-    l = t(r(d[3])),
-    c = t(r(d[4])),
-    u = t(r(d[5])),
-    s = t(r(d[6])),
-    f = E(r(d[7])),
-    h = r(d[8]),
-    p = t(r(d[9])),
-    v = r(d[10]),
-    y = r(d[11]),
-    _ = r(d[12]),
-    w = t(r(d[13])),
-    S = E(r(d[14])),
-    A = r(d[15]),
-    b = t(r(d[16])),
-    k = r(d[17]);
-  function P(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      z = new WeakMap();
-    return (P = function (B) {
-      return B ? z : q;
-    })(j);
-  }
-  function E(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
-      };
-    var z = P(q);
-    if (z && z.has(j)) return z.get(j);
-    var B = {},
-      C = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var D in j)
-      if ("default" !== D && Object.prototype.hasOwnProperty.call(j, D)) {
-        var F = C ? Object.getOwnPropertyDescriptor(j, D) : null;
-        F && (F.get || F.set) ? Object.defineProperty(B, D, F) : (B[D] = j[D]);
+  var interopDefault = r(d[0]),
+    // React 以命名空间方式引入（React.default.createElement / React.Component）
+    React = (function (module) {
+      if (!module || !module.__esModule) {
+        if (null === module || ("object" != typeof module && "function" != typeof module))
+          return {
+            default: module,
+          };
+        var namespace = {},
+          getOwnPropertyDescriptor =
+            Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var key in module)
+          if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
+            var descriptor = getOwnPropertyDescriptor
+              ? Object.getOwnPropertyDescriptor(module, key)
+              : null;
+            descriptor && (descriptor.get || descriptor.set)
+              ? Object.defineProperty(namespace, key, descriptor)
+              : (namespace[key] = module[key]);
+          }
+        namespace.default = module;
+        return namespace;
       }
-    return (B.default = j), z && z.set(j, B), B;
+      return module;
+    })(r(d[7])),
+    ReactNative = r(d[8]),
+    windowDimensions = interopDefault(r(d[9])),
+    colors = r(d[10]).colors,
+    lang = r(d[11]),
+    reactRedux = r(d[12]),
+    apiEndpoints = r(d[14]),
+    apiSettingActions = r(d[15]),
+    apiClient = interopDefault(r(d[16])),
+    theme = r(d[17]);
+
+  // 根据测得的延迟（毫秒）返回线路状态索引：0 顺畅 ~ 3 雍塞。
+  function findStatusIndex(ranges, latency) {
+    if (latency < Math.min.apply(null, ranges)) return 0;
+    if (latency >= Math.max.apply(null, ranges)) return ranges.length;
+    for (var i = 0, matchedIndex = 0, len = ranges.length; i < len; i++) {
+      if (ranges[i] > latency) {
+        matchedIndex = i;
+        break;
+      }
+    }
+    return matchedIndex;
   }
-  function x() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
+
+  // 线路选择页：展示所有 API 线路并测速，点击后切换 api_host 并进入主界面。
+  class ApiSwitcher extends React.Component {
+    constructor(props) {
+      super(props);
+      var servers = (g.api_data == null ? void 0 : g.api_data.Server) || [];
+      this.state = {
+        pressStatus: 0,
+        loading: new Array(servers.length).fill(true),
+        API_DATA: servers,
+        waiting_info: {
+          range: [3000, 6000, 10000],
+          status: [
+            lang.lang("順暢"),
+            lang.lang("普通"),
+            lang.lang("緩慢"),
+            lang.lang("雍塞"),
+          ],
+          color: ["green", "yellow", "red", "gray"],
+        },
+      };
+    }
+
+    // 广告位/换链配置：加载完成后异步获取兑换链接。
+    getExchangeLink() {
+      apiClient.default.fetchSkipEc(
+        apiEndpoints.API_ADVERTISE,
+        {
+          type: "link",
+          group: "exchange_link",
+          v: g.ad_cache_version,
+          lang: theme.getLanguage(),
+          ipcountry: theme.getIpCountry(),
+        },
+        function (response) {
+          if (!response.data) return;
+          var adv = response.data.adv;
+          var hasAdv = adv && adv.length > 0;
+          if (hasAdv || response.data.content) {
+            if (hasAdv) g.exchange_link = adv;
+            if (response.data.content) g.exchange_link = response.data.content;
+          }
+        }
       );
-    } catch (j) {
-      return false;
+    }
+
+    handlePress(host, index) {
+      var Setting = this.props.Setting,
+        setting = this.props.setting;
+      this.setState({
+        pressStatus: index,
+      });
+      g.api_host = host;
+      g.api_line_index = index + 1;
+      this.choiceApi();
+      if (0 === Setting.info.length) setting(apiEndpoints.API_APP_SETTING, {}, true);
+    }
+
+    choiceApi() {
+      this.props.navigation.navigate("Main");
+    }
+
+    componentDidUpdate(prevProps, prevState) {
+      var self = this,
+        Setting = this.props.Setting;
+      if (
+        0 === Object.keys(prevProps.Setting.info).length &&
+        0 !== Object.keys(Setting.info).length
+      ) {
+        this.getExchangeLink();
+      }
+      var apiData = this.state.API_DATA;
+      if (void 0 !== g.api_data && 0 === Object.keys(apiData).length) {
+        this.setState({
+          API_DATA: g.api_data.Server,
+        });
+      }
+      // 线路列表首次填充后并发测速：请求 https://<host> 并记录耗时。
+      if (0 === prevState.API_DATA.length && apiData.length > 0) {
+        var loading = this.state.loading,
+          hosts = apiData,
+          results = [];
+        this.setState({
+          result: results,
+        });
+        var measureHost = function (host, index) {
+          var startTime = Date.now(),
+            startRounded = Math.floor(startTime);
+          fetch("https://" + host)
+            .then(function (response) {
+              return response.text();
+            })
+            .then(function () {
+              startTime = Date.now();
+              var elapsed = Math.floor(startTime) - startRounded;
+              results[index] = elapsed;
+              loading[index] = false;
+              self.setState({
+                result: results,
+                loading: loading,
+              });
+            })
+            .catch(function (error) {
+              throw error;
+            });
+        };
+        hosts.map(function (host, index) {
+          measureHost(host, index);
+        });
+      }
+    }
+
+    render() {
+      var self = this,
+        Setting = this.props.Setting,
+        state = this.state,
+        result = state.result,
+        loading = state.loading,
+        apiData = state.API_DATA,
+        waitingInfo = state.waiting_info;
+      return React.default.createElement(
+        ReactNative.SafeAreaView,
+        {
+          style: styles.AndroidSafeArea,
+        },
+        React.default.createElement(
+          ReactNative.ScrollView,
+          {
+            showsVerticalScrollIndicator: false,
+            contentContainerStyle: {
+              alignItems: "center",
+              paddingVertical:
+                "android" === ReactNative.Platform.OS
+                  ? ReactNative.StatusBar.currentHeight + 50
+                  : 50,
+            },
+          },
+          React.default.createElement(
+            ReactNative.Text,
+            {
+              style: [
+                styles.title,
+                {
+                  marginVertical: 20,
+                },
+              ],
+            },
+            lang.lang("請選擇線路")
+          ),
+          React.default.createElement(
+            ReactNative.Text,
+            {
+              style: styles.subTitle,
+            },
+            lang.lang("＊如果不能連接或不能載圖，請嘗試切換線路")
+          ),
+          0 === apiData.length &&
+            React.default.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  marginTop: 50,
+                },
+              },
+              React.default.createElement(ReactNative.ActivityIndicator, {
+                size: "large",
+                style: {},
+                color: colors.primary,
+              }),
+              React.default.createElement(
+                ReactNative.Text,
+                {
+                  style: [
+                    styles.title,
+                    {
+                      marginTop: 20,
+                    },
+                  ],
+                },
+                lang.lang("線路讀取中...")
+              )
+            ),
+          apiData.map(function (host, index) {
+            // 第 5 条线路仅在中国大陆网络且夜间（22:00-04:00）显示。
+            if (
+              4 === index &&
+              !(1 === Setting.info.is_cn && (new Date().getHours() >= 22 || new Date().getHours() < 4))
+            ) {
+              return null;
+            }
+            var latency = result == null ? void 0 : result[index];
+            var statusIndex = findStatusIndex(waitingInfo.range, latency != null ? latency : -1);
+            return React.default.createElement(
+              ReactNative.TouchableOpacity,
+              {
+                key: index,
+                onPress: function () {
+                  self.handlePress(host, index);
+                },
+                style: [
+                  styles.btn,
+                  g.api_host === host
+                    ? {
+                        backgroundColor: colors.secondary,
+                      }
+                    : {},
+                ],
+              },
+              React.default.createElement(
+                ReactNative.Text,
+                {
+                  style: [
+                    styles.btnContent,
+                    g.api_host === host
+                      ? {
+                          color: "white",
+                        }
+                      : {},
+                  ],
+                },
+                lang.lang("線路" + (index + 1))
+              ),
+              React.default.createElement(
+                ReactNative.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    alignItems: "center",
+                    marginLeft: 10,
+                  },
+                },
+                loading[index]
+                  ? React.default.createElement(ReactNative.ActivityIndicator, {
+                      size: "small",
+                      color: colors.primary,
+                    })
+                  : React.default.createElement(
+                      React.default.Fragment,
+                      null,
+                      React.default.createElement(ReactNative.View, {
+                        style: {
+                          width: 10,
+                          height: 10,
+                          borderRadius: 5,
+                          backgroundColor: waitingInfo.color[statusIndex],
+                        },
+                      }),
+                      React.default.createElement(
+                        ReactNative.Text,
+                        {
+                          style: {
+                            fontSize: 10,
+                            marginLeft: 3,
+                            color: "white",
+                          },
+                        },
+                        lang.lang(waitingInfo.status[statusIndex])
+                      )
+                    )
+              )
+            );
+          })
+        )
+      );
     }
   }
-  var T = (function (j) {
-      c.default(C, j);
-      var q,
-        z,
-        B =
-          ((q = C),
-          (z = x()),
-          function () {
-            var D,
-              F = s.default(q);
-            if (z) {
-              var G = s.default(this).constructor;
-              D = Reflect.construct(F, arguments, G);
-            } else D = F.apply(this, arguments);
-            return u.default(this, D);
-          });
-      function C(D) {
-        var F, G;
-        o.default(this, C),
-          ((G = B.call(this, D)).getExchangeLink = function () {
-            b.default.fetchSkipEc(
-              S.API_ADVERTISE,
-              {
-                type: "link",
-                group: "exchange_link",
-                v: g.ad_cache_version,
-                lang: k.getLanguage(),
-                ipcountry: k.getIpCountry(),
-              },
-              function (J) {
-                var K, L, M, N;
-                J.data &&
-                  ((null == (K = J.data)
-                    ? void 0
-                    : null == (L = K.adv)
-                    ? void 0
-                    : L.length) > 0 ||
-                    J.data.content) &&
-                  ((null == (M = J.data)
-                    ? void 0
-                    : null == (N = M.adv)
-                    ? void 0
-                    : N.length) > 0 && (g.exchange_link = J.data.adv),
-                  J.data.content && (g.exchange_link = J.data.content));
-              }
-            );
-          }),
-          (G.handlePress = function (J, K) {
-            var L = G.props,
-              M = L.Setting,
-              N = L.setting;
-            G.setState({
-              pressStatus: K,
-            }),
-              (g.api_host = J),
-              (g.api_line_index = K + 1),
-              G.choiceApi(),
-              0 === M.info.length && N(S.API_APP_SETTING, {}, true);
-          }),
-          (G.choiceApi = function () {
-            var J = G.props.navigation;
-            J.navigate("Main");
-          });
-        var H = (null == (F = g.api_data) ? void 0 : F.Server) || [];
-        return (
-          (G.state = {
-            pressStatus: 0,
-            loading: new Array(H.length).fill(true),
-            API_DATA: H,
-            waiting_info: {
-              range: [3000, 6000, 10000],
-              status: [y.lang("順暢"), y.lang("普通"), y.lang("緩慢"), y.lang("雍塞")],
-              color: ["green", "yellow", "red", "gray"],
-            },
-          }),
-          G
-        );
-      }
-      return (
-        l.default(C, [
-          {
-            key: "componentDidUpdate",
-            value: function (D, F) {
-              var G = this,
-                H = this.props.Setting;
-              0 === Object.keys(D.Setting.info).length &&
-                0 !== Object.keys(H.info).length &&
-                this.getExchangeLink();
-              var J = this.state.API_DATA;
-              if (
-                (void 0 !== g.api_data &&
-                  0 === Object.keys(J).length &&
-                  this.setState({
-                    API_DATA: g.api_data.Server,
-                  }),
-                0 === F.API_DATA.length && J.length > 0)
-              ) {
-                var K = this.state.loading,
-                  L = J,
-                  M = [];
-                this.setState({
-                  result: M,
-                });
-                var N = function (Q, R) {
-                  var U, V;
-                  return n.default.async(
-                    function (W) {
-                      for (;;)
-                        switch ((W.prev = W.next)) {
-                          case 0:
-                            (U = Date.now()),
-                              (V = Math.floor(U)),
-                              fetch("https://" + Q)
-                                .then(function (X) {
-                                  return X.text();
-                                })
-                                .then(function () {
-                                  U = Date.now();
-                                  var X = Math.floor(U) - V;
-                                  (M[R] = X),
-                                    (K[R] = false),
-                                    G.setState({
-                                      result: M,
-                                      loading: K,
-                                    });
-                                })
-                                .catch(function (X) {
-                                  throw X;
-                                });
-                          case 3:
-                          case "end":
-                            return W.stop();
-                        }
-                    },
-                    null,
-                    null,
-                    null,
-                    Promise
-                  );
-                };
-                L.map(function (Q, R) {
-                  N(Q, R);
-                });
-              }
-            },
-          },
-          {
-            key: "render",
-            value: function () {
-              var D = this,
-                F = this.props.Setting,
-                G = this.state,
-                H = G.result,
-                J = G.loading,
-                K = G.API_DATA,
-                L = G.waiting_info;
-              function M(N, Q) {
-                if (Q < Math.min.apply(null, N)) return 0;
-                if (Q >= Math.max.apply(null, N)) return N.length;
-                for (var R = 0, U = 0, V = N.length; U < V; U++)
-                  if (N[U] > Q) {
-                    R = U;
-                    break;
-                  }
-                return R;
-              }
-              return f.default.createElement(
-                h.SafeAreaView,
-                {
-                  style: O.AndroidSafeArea,
-                },
-                f.default.createElement(
-                  h.ScrollView,
-                  {
-                    showsVerticalScrollIndicator: false,
-                    contentContainerStyle: {
-                      alignItems: "center",
-                      paddingVertical:
-                        "android" === h.Platform.OS ? h.StatusBar.currentHeight + 50 : 50,
-                    },
-                  },
-                  f.default.createElement(
-                    h.Text,
-                    {
-                      style: [
-                        O.title,
-                        {
-                          marginVertical: 20,
-                        },
-                      ],
-                    },
-                    y.lang("請選擇線路")
-                  ),
-                  f.default.createElement(
-                    h.Text,
-                    {
-                      style: O.subTitle,
-                    },
-                    y.lang("＊如果不能連接或不能載圖，請嘗試切換線路")
-                  ),
-                  0 === K.length &&
-                    f.default.createElement(
-                      h.View,
-                      {
-                        style: {
-                          marginTop: 50,
-                        },
-                      },
-                      f.default.createElement(h.ActivityIndicator, {
-                        size: "large",
-                        style: {},
-                        color: v.colors.primary,
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: [
-                            O.title,
-                            {
-                              marginTop: 20,
-                            },
-                          ],
-                        },
-                        y.lang("線路讀取中...")
-                      )
-                    ),
-                  K.map(function (N, Q) {
-                    var R, U, V;
-                    return 4 !== Q ||
-                      (1 === F.info.is_cn && ((V = new Date().getHours()) >= 22 || V < 4))
-                      ? f.default.createElement(
-                          h.TouchableOpacity,
-                          {
-                            key: Q,
-                            onPress: function () {
-                              D.handlePress(N, Q);
-                            },
-                            style: [
-                              O.btn,
-                              g.api_host === N
-                                ? {
-                                    backgroundColor: v.colors.secondary,
-                                  }
-                                : {},
-                            ],
-                          },
-                          f.default.createElement(
-                            h.Text,
-                            {
-                              style: [
-                                O.btnContent,
-                                g.api_host === N
-                                  ? {
-                                      color: "white",
-                                    }
-                                  : {},
-                              ],
-                            },
-                            y.lang("線路" + (Q + 1))
-                          ),
-                          f.default.createElement(
-                            h.View,
-                            {
-                              style: {
-                                flexDirection: "row",
-                                alignItems: "center",
-                                marginLeft: 10,
-                              },
-                            },
-                            J[Q]
-                              ? f.default.createElement(h.ActivityIndicator, {
-                                  size: "small",
-                                  color: v.colors.primary,
-                                })
-                              : f.default.createElement(
-                                  f.default.Fragment,
-                                  null,
-                                  f.default.createElement(h.View, {
-                                    style: {
-                                      width: 10,
-                                      height: 10,
-                                      borderRadius: 5,
-                                      backgroundColor:
-                                        L.color[
-                                          M(
-                                            L.range,
-                                            null != (R = null == H ? void 0 : H[Q])
-                                              ? R
-                                              : -1
-                                          )
-                                        ],
-                                    },
-                                  }),
-                                  f.default.createElement(
-                                    h.Text,
-                                    {
-                                      style: {
-                                        fontSize: 10,
-                                        marginLeft: 3,
-                                        color: "white",
-                                      },
-                                    },
-                                    y.lang(
-                                      L.status[
-                                        M(
-                                          L.range,
-                                          null != (U = null == H ? void 0 : H[Q]) ? U : -1
-                                        )
-                                      ]
-                                    )
-                                  )
-                                )
-                          )
-                        )
-                      : null;
-                  })
-                )
-              );
-            },
-          },
-        ]),
-        C
-      );
-    })(f.Component),
-    I = _.connect(
-      function (j) {
-        return {
-          Setting: j.Setting,
-        };
-      },
-      {
-        setting: A.setting,
-      }
-    )(T);
-  e.default = I;
-  var O = h.StyleSheet.create({
+
+  var ConnectedApiSwitcher = reactRedux.connect(
+    function (state) {
+      return {
+        Setting: state.Setting,
+      };
+    },
+    {
+      setting: apiSettingActions.setting,
+    }
+  )(ApiSwitcher);
+  e.default = ConnectedApiSwitcher;
+
+  var styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
-      backgroundColor: v.colors.tertiary,
+      backgroundColor: colors.tertiary,
       alignItems: "center",
       justifyContent: "center",
     },
@@ -418,10 +353,10 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
       color: "white",
     },
     btn: {
-      width: 0.4 * p.default.window.width,
+      width: 0.4 * windowDimensions.default.window.width,
       marginTop: 15,
       borderRadius: 30,
-      borderColor: v.colors.secondary,
+      borderColor: colors.secondary,
       borderWidth: 3,
       justifyContent: "center",
       alignItems: "center",
@@ -432,7 +367,7 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
       fontSize: 16,
       textAlign: "center",
       borderRadius: 25,
-      color: v.colors.secondary,
+      color: colors.secondary,
     },
   });
 }

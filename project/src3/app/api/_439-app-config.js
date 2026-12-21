@@ -3,81 +3,81 @@
  * deps: []
  */
 export default function __module_439__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
+  var interopDefault = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
   }),
     (e.default = void 0);
-  var n = t(r(d[1])),
-    o = t(r(d[2])),
-    c = t(r(d[3])),
-    l = t(r(d[4])),
-    u = t(r(d[5])),
-    s = t(r(d[6])),
-    f = t(r(d[7])),
-    p = ie(r(d[8])),
-    S = r(d[9]),
-    h = r(d[10]),
-    v = t(r(d[11])),
-    E = r(d[12]),
-    _ = r(d[13]),
-    y = t(r(d[14])),
-    w = t(r(d[15])),
-    k = t(r(d[16])),
-    x = t(r(d[17])),
-    A = t(r(d[18])),
-    P = t(r(d[19])),
-    I = t(r(d[20])),
-    C = t(r(d[21])),
-    b = t(r(d[22])),
-    R = t(r(d[23])),
-    M = t(r(d[24])),
-    O = t(r(d[25])),
-    j = t(r(d[26])),
-    L = t(r(d[27])),
-    N = t(r(d[28])),
-    B = t(r(d[29])),
-    T = t(r(d[30])),
-    D = t(r(d[31])),
-    F = t(r(d[32])),
-    U = t(r(d[33])),
-    V = t(r(d[34])),
-    W = t(r(d[35])),
-    H = t(r(d[36])),
-    Y = t(r(d[37])),
-    G = t(r(d[38])),
-    J = t(r(d[39])),
-    Q = r(d[40]),
-    z = t(r(d[41])),
-    K = t(r(d[42])),
-    X = ie(r(d[43])),
-    q = r(d[44]),
-    Z = r(d[45]),
-    $ = t(r(d[46])),
-    ee = t(r(d[47])),
-    te = t(r(d[48])),
-    ne = r(d[49]),
-    ae = t(r(d[50])),
-    re = t(r(d[51])),
-    oe = t(r(d[52])),
-    ce = r(d[53]),
-    le = r(d[54]),
-    ue = r(d[55]);
-  function se(aa) {
+  var regenerator = interopDefault(r(d[1])),
+    objectExtend = interopDefault(r(d[2])),
+    classCallCheck = interopDefault(r(d[3])),
+    createClass = interopDefault(r(d[4])),
+    inherits = interopDefault(r(d[5])),
+    possibleConstructorReturn = interopDefault(r(d[6])),
+    getPrototypeOf = interopDefault(r(d[7])),
+    React = interopNamespace(r(d[8])),
+    ReactNative = r(d[9]),
+    navigationNative = r(d[10]),
+    analyticsService = interopDefault(r(d[11])),
+    stackInterpolators = r(d[12]),
+    apiSettingActions = r(d[13]),
+    SplashScreen = interopDefault(r(d[14])),
+    MainScreen = interopDefault(r(d[15])),
+    MoreListScreen = interopDefault(r(d[16])),
+    SerializationListScreen = interopDefault(r(d[17])),
+    WeekScreen = interopDefault(r(d[18])),
+    CreatorScreen = interopDefault(r(d[19])),
+    CreatorWorkScreen = interopDefault(r(d[20])),
+    CreatorViewScreen = interopDefault(r(d[21])),
+    ChapterScreen = interopDefault(r(d[22])),
+    DetailScreen = interopDefault(r(d[23])),
+    MemberScreen = interopDefault(r(d[24])),
+    SearchScreen = interopDefault(r(d[25])),
+    CategoriesScreen = interopDefault(r(d[26])),
+    MoreCategoriesScreen = interopDefault(r(d[27])),
+    CommentModal = interopDefault(r(d[28])),
+    NewThemeModal = interopDefault(r(d[29])),
+    UpdateVersionScreen = interopDefault(r(d[30])),
+    ApiSwitcherScreen = interopDefault(r(d[31])),
+    UserEditScreen = interopDefault(r(d[32])),
+    RedeemJChargeScreen = interopDefault(r(d[33])),
+    GamesScreen = interopDefault(r(d[34])),
+    VideoListScreen = interopDefault(r(d[35])),
+    VideoViewScreen = interopDefault(r(d[36])),
+    BlogListScreen = interopDefault(r(d[37])),
+    BlogViewScreen = interopDefault(r(d[38])),
+    GameViewScreen = interopDefault(r(d[39])),
+    navigation = r(d[40]),
+    AppContent = interopDefault(r(d[41])),
+    Toast = interopDefault(r(d[42])),
+    apiEndpoints = interopNamespace(r(d[43])),
+    reactNativeScreens = r(d[44]),
+    nativeStack = r(d[45]),
+    utils = interopDefault(r(d[46])),
+    GameAdScreen = interopDefault(r(d[47])),
+    DownloadPageScreen = interopDefault(r(d[48])),
+    exceptionHandler = r(d[49]),
+    FullScreenAdScreen = interopDefault(r(d[50])),
+    apiClient = interopDefault(r(d[51])),
+    webViewHelper = interopDefault(r(d[52])),
+    reactRedux = r(d[53]),
+    appMeta = r(d[54]),
+    lang_1 = r(d[55]);
+  function getWeakMapCache(aa) {
     if ("function" != typeof WeakMap) return null;
     var ab = new WeakMap(),
       ac = new WeakMap();
-    return (se = function (ad) {
+    return (getWeakMapCache = function (ad) {
       return ad ? ac : ab;
     })(aa);
   }
-  function ie(aa, ab) {
+  function interopNamespace(aa, ab) {
     if (!ab && aa && aa.__esModule) return aa;
     if (null === aa || ("object" != typeof aa && "function" != typeof aa))
       return {
         default: aa,
       };
-    var ac = se(ab);
+    var ac = getWeakMapCache(ab);
     if (ac && ac.has(aa)) return ac.get(aa);
     var ad = {},
       af = Object.defineProperty && Object.getOwnPropertyDescriptor;
@@ -88,7 +88,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
       }
     return (ad.default = aa), ac && ac.set(aa, ad), ad;
   }
-  function fe() {
+  function canReflectConstruct() {
     if ("undefined" == typeof Reflect || !Reflect.construct) return false;
     if (Reflect.construct.sham) return false;
     if ("function" == typeof Proxy) return true;
@@ -101,30 +101,33 @@ export default function __module_439__(g, r, i, a, m, e, d) {
       return false;
     }
   }
-  g.localStorage = S.AsyncStorage;
-  var pe = Z.createNativeStackNavigator();
-  q.enableScreens();
-  var de = function (aa) {},
-    me = (function (aa) {
-      u.default(af, aa);
+  g.localStorage = ReactNative.AsyncStorage;
+  // 全局导航栈：应用所有页面都注册在这里。
+  var StackNavigator = nativeStack.createNativeStackNavigator();
+  reactNativeScreens.enableScreens();
+  // 应用根组件：初始化全局参数、拉取远程线路配置、设置全局异常处理与导航栈。
+  var noopErrorHandler = function (aa) {},
+    AppConfig = (function (aa) {
+      inherits.default(af, aa);
       var ab,
         ac,
         ad =
           ((ab = af),
-          (ac = fe()),
+          (ac = canReflectConstruct()),
           function () {
             var ag,
-              ah = f.default(ab);
+              ah = getPrototypeOf.default(ab);
             if (ac) {
-              var ai = f.default(this).constructor;
+              var ai = getPrototypeOf.default(this).constructor;
               ag = Reflect.construct(ah, arguments, ai);
             } else ag = ah.apply(this, arguments);
-            return s.default(this, ag);
+            return possibleConstructorReturn.default(this, ag);
           });
       function af(ag) {
         var ah;
         return (
-          c.default(this, af),
+          classCallCheck.default(this, af),
+          // 启动配置加载：优先读取远程线路列表（多个 CDN 源依次回退），再拉取 setting 接口。
           ((ah = ad.call(this, ag)).getJson = function () {
             var ai,
               aj,
@@ -146,7 +149,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               az,
               aA,
               aB;
-            return n.default.async(
+            return regenerator.default.async(
               function (aC) {
                 for (;;)
                   switch ((aC.prev = aC.next)) {
@@ -176,7 +179,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                         }),
                         (ar = function (aD, aE) {
                           var aF, aG;
-                          return n.default.async(
+                          return regenerator.default.async(
                             function (aH) {
                               for (;;)
                                 switch ((aH.prev = aH.next)) {
@@ -190,7 +193,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                                       })),
                                       (aG = fetch(aD, aE)),
                                       (aH.next = 5),
-                                      n.default.awrap(Promise.race([aG, aF]))
+                                      regenerator.default.awrap(Promise.race([aG, aF]))
                                     );
                                   case 5:
                                     return aH.abrupt("return", aH.sent);
@@ -209,7 +212,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                         }),
                         (as = function (aD) {
                           var aE, aF, aG, aH, aI, aJ;
-                          return n.default.async(
+                          return regenerator.default.async(
                             function (aK) {
                               for (;;)
                                 switch ((aK.prev = aK.next)) {
@@ -224,14 +227,16 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                                       (aG = aD + "?time=" + aF),
                                       (aK.prev = 3),
                                       (aK.next = 6),
-                                      n.default.awrap(ar(aG))
+                                      regenerator.default.awrap(ar(aG))
                                     );
                                   case 6:
                                     if (!(aH = aK.sent).ok || 200 !== aH.status) {
                                       aK.next = 13;
                                       break;
                                     }
-                                    return (aK.next = 10), n.default.awrap(aH.text());
+                                    return (
+                                      (aK.next = 10), regenerator.default.awrap(aH.text())
+                                    );
                                   case 10:
                                     return (
                                       (aI = aK.sent),
@@ -258,7 +263,9 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                         }),
                         (aC.prev = 11),
                         (aC.next = 14),
-                        n.default.awrap(S.AsyncStorage.getItem("shunt"))
+                        regenerator.default.awrap(
+                          ReactNative.AsyncStorage.getItem("shunt")
+                        )
                       );
                     case 14:
                       return (
@@ -269,7 +276,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                           }),
                         (ap = aq(am)),
                         (aC.next = 19),
-                        n.default.awrap(
+                        regenerator.default.awrap(
                           as(
                             "https://rup4a04-c02.tos-cn-hongkong.bytepluses.com/newsvr-2025.txt"
                           )
@@ -282,7 +289,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                       }
                       return (
                         (aC.next = 25),
-                        n.default.awrap(
+                        regenerator.default.awrap(
                           as(
                             "https://rup4a04-c01.tos-ap-southeast-1.bytepluses.com/newsvr-2025.txt"
                           )
@@ -297,7 +304,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                       }
                       return (
                         (aC.next = 31),
-                        n.default.awrap(
+                        regenerator.default.awrap(
                           as(
                             "https://rup4a04-c03.tos-cn-beijing.bytepluses.com.cn/newsvr-2025.txt"
                           )
@@ -316,7 +323,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                           (g.api_data = av),
                           (g.setting_host = av.Setting[0]),
                           (g.api_line_index = az + 1)),
-                        ak(X.API_APP_SETTING, ao, true),
+                        ak(apiEndpoints.API_APP_SETTING, ao, true),
                         (aC.next = 43);
                       break;
                     case 39:
@@ -331,7 +338,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                           (g.api_data = ap),
                           (g.setting_host = ap.Setting[0]),
                           (g.api_line_index = aB + 1)),
-                        ak(X.API_APP_SETTING, ao, true);
+                        ak(apiEndpoints.API_APP_SETTING, ao, true);
                     case 43:
                     case "end":
                       return aC.stop();
@@ -343,12 +350,13 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               Promise
             );
           }),
+          // 全局 JS 异常处理：弹出错误信息并上报 API_ERROR_LOG。
           (ah.errorHandler = function (ai, aj) {
             aj &&
-              (de(ai),
-              S.Alert.alert(
-                ue.lang("發生錯誤"),
-                ue.lang(
+              (noopErrorHandler(ai),
+              ReactNative.Alert.alert(
+                lang_1.lang("發生錯誤"),
+                lang_1.lang(
                   "Error: " +
                     (aj ? "Fatal:" : "") +
                     "\x20" +
@@ -356,55 +364,67 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                     "\x20" +
                     ai.message +
                     "\n\n目前版本為 " +
-                    le.version +
+                    appMeta.version +
                     "版，最新版本為 " +
                     g.setting_version +
                     "版\n\n若仍有問題請截圖到官方Discord群\nhttps://discord.gg/V74p7HM\n#網站與app問題回報\n\n請截圖至網站社群或信箱留言回報問題(Discord 、Telegram ...)\n\n"
                 ),
                 [
                   {
-                    text: ue.lang("關閉"),
+                    text: lang_1.lang("關閉"),
                     onPress: function () {
-                      S.BackHandler.exitApp();
+                      ReactNative.BackHandler.exitApp();
                     },
                   },
                 ]
               ),
-              re.default.fetchPost(X.API_ERROR_LOG, {
+              apiClient.default.fetchPost(apiEndpoints.API_ERROR_LOG, {
                 message: ai.message + ",\x20" + encodeURIComponent(g.current_url),
                 user_agent: g.ua,
               }));
           }),
+          // 从 AsyncStorage 读取语言与深色模式，首次启动写入默认值（zh_TW / 0）。
           (ah.setStorageParams = function () {
             var ai, aj;
-            return n.default.async(
+            return regenerator.default.async(
               function (ak) {
                 for (;;)
                   switch ((ak.prev = ak.next)) {
                     case 0:
                       return (
-                        (ak.next = 2), n.default.awrap(S.AsyncStorage.getItem("lang"))
+                        (ak.next = 2),
+                        regenerator.default.awrap(
+                          ReactNative.AsyncStorage.getItem("lang")
+                        )
                       );
                     case 2:
                       return (
                         (ai = ak.sent),
                         (ak.next = 5),
-                        n.default.awrap(
-                          S.AsyncStorage.setItem("lang", null != ai ? ai : "zh_TW")
+                        regenerator.default.awrap(
+                          ReactNative.AsyncStorage.setItem(
+                            "lang",
+                            null != ai ? ai : "zh_TW"
+                          )
                         )
                       );
                     case 5:
                       return (
                         (g.currentLang = null != ai ? ai : "zh_TW"),
                         (ak.next = 8),
-                        n.default.awrap(S.AsyncStorage.getItem("dark_mode"))
+                        regenerator.default.awrap(
+                          ReactNative.AsyncStorage.getItem("dark_mode")
+                        )
                       );
                     case 8:
                       return (
                         (aj = ak.sent),
                         (ak.next = 11),
-                        n.default.awrap(
-                          S.AsyncStorage.setItem("dark_mode", null != aj ? aj : "0")
+                        regenerator.default.awrap(
+                          ReactNative.AsyncStorage.setItem(
+                            "dark_mode",
+                            null != aj ? aj : "0"
+                          )
                         )
                       );
                     case 11:
@@ -420,19 +440,20 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               Promise
             );
           }),
+          // 前后台切换：从后台回到前台时刷新 setting 与 CN 线路域名。
           (ah._handleAppStateChange = function (ai) {
             if (ah.state.appState.match(/inactive|background/) && "active" === ai) {
               var aj = ah.props,
                 ak = aj.setting,
                 al = aj.Setting;
-              S.AsyncStorage.getItem("shunt").then(function (am) {
+              ReactNative.AsyncStorage.getItem("shunt").then(function (am) {
                 var an = {};
                 if (
                   (parseInt(am, 10) > 1 &&
                     (an = {
                       app_shunt: parseInt(am, 10),
                     }),
-                  ak(X.API_APP_SETTING, an, true),
+                  ak(apiEndpoints.API_APP_SETTING, an, true),
                   al.info.is_cn)
                 ) {
                   var ao = al.info.cn_base_url.split("/")[2];
@@ -444,28 +465,32 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               appState: ai,
             });
           }),
+          // DeepLink 跳转：按 URL 路由到对应页面。
           (ah._handleDeepLink = function (ai) {
-            $.default.redirectToScreen(ai.url);
+            utils.default.redirectToScreen(ai.url);
           }),
           (ah.state = {
-            appState: S.AppState.currentState,
+            appState: ReactNative.AppState.currentState,
           }),
-          ne.setJSExceptionHandler(ah.errorHandler, true),
+          exceptionHandler.setJSExceptionHandler(ah.errorHandler, true),
           ah
         );
       }
       return (
-        l.default(af, [
+        createClass.default(af, [
           {
             key: "componentDidMount",
             value: function () {
               (this._isMounted = true),
                 this.getJson(),
                 this.setStorageParams(),
-                (this.routeNameRef = p.default.createRef()),
-                S.AppState.addEventListener("change", this._handleAppStateChange),
-                S.Linking.addEventListener("url", this._handleDeepLink),
-                oe.default
+                (this.routeNameRef = React.default.createRef()),
+                ReactNative.AppState.addEventListener(
+                  "change",
+                  this._handleAppStateChange
+                ),
+                ReactNative.Linking.addEventListener("url", this._handleDeepLink),
+                webViewHelper.default
                   .getWebViewUserAgent()
                   .then(function (ag) {
                     g.ua = null != ag ? ag : void 0;
@@ -495,8 +520,11 @@ export default function __module_439__(g, r, i, a, m, e, d) {
             key: "componentWillUnmount",
             value: function () {
               (this._isMounted = false),
-                S.AppState.removeEventListener("change", this._handleAppStateChange),
-                S.Linking.removeEventListener("url"),
+                ReactNative.AppState.removeEventListener(
+                  "change",
+                  this._handleAppStateChange
+                ),
+                ReactNative.Linking.removeEventListener("url"),
                 (this.setState = function () {
                   return false;
                 });
@@ -505,32 +533,35 @@ export default function __module_439__(g, r, i, a, m, e, d) {
           {
             key: "render",
             value: function () {
+              // 渲染根导航容器、全部页面路由与全局 Toast 容器。
               var ag = this,
                 ah = {
                   headerShown: false,
                   animationEnabled: false,
                 };
-              return p.default.createElement(
-                p.default.Fragment,
+              return React.default.createElement(
+                React.default.Fragment,
                 null,
-                p.default.createElement(
-                  h.NavigationContainer,
+                React.default.createElement(
+                  navigationNative.NavigationContainer,
                   {
-                    ref: Q.navigationRef,
+                    ref: navigation.navigationRef,
                     onReady: function () {
                       return (ag.routeNameRef.current =
-                        Q.navigationRef.current.getCurrentRoute().name);
+                        navigation.navigationRef.current.getCurrentRoute().name);
                     },
                     onStateChange: function (ai) {
                       var aj, ak;
-                      return n.default.async(
+                      return regenerator.default.async(
                         function (al) {
                           for (;;)
                             switch ((al.prev = al.next)) {
                               case 0:
                                 if (
                                   ((aj = ag.routeNameRef.current),
-                                  (ak = Q.navigationRef.current.getCurrentRoute().name),
+                                  (ak =
+                                    navigation.navigationRef.current.getCurrentRoute()
+                                      .name),
                                   aj === ak)
                                 ) {
                                   al.next = 5;
@@ -538,8 +569,8 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                                 }
                                 return (
                                   (al.next = 5),
-                                  n.default.awrap(
-                                    v.default().logScreenView({
+                                  regenerator.default.awrap(
+                                    analyticsService.default().logScreenView({
                                       screen_name: ak,
                                       screen_class: ak,
                                     })
@@ -559,179 +590,183 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                       );
                     },
                   },
-                  p.default.createElement(z.default, null),
-                  p.default.createElement(
-                    pe.Navigator,
+                  React.default.createElement(AppContent.default, null),
+                  React.default.createElement(
+                    StackNavigator.Navigator,
                     {
                       screenOptions: {
                         animationEnabled: false,
                       },
                     },
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "ApiSwitcher",
-                      component: D.default,
+                      component: ApiSwitcherScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "FullScreenAd",
-                      component: ae.default,
+                      component: FullScreenAdScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Splash",
-                      component: y.default,
+                      component: SplashScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "GameAd",
-                      component: ee.default,
+                      component: GameAdScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Main",
-                      component: w.default,
+                      component: MainScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "MoreList",
-                      component: k.default,
+                      component: MoreListScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "SerializationList",
-                      component: x.default,
+                      component: SerializationListScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Week",
-                      component: A.default,
+                      component: WeekScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Creator",
-                      component: P.default,
+                      component: CreatorScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "CreatorWork",
-                      component: I.default,
+                      component: CreatorWorkScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "CreatorView",
-                      component: C.default,
+                      component: CreatorViewScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Detail",
-                      component: R.default,
+                      component: DetailScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Chapter",
-                      component: b.default,
+                      component: ChapterScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Member",
-                      component: M.default,
+                      component: MemberScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Search",
-                      component: O.default,
+                      component: SearchScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Categories",
-                      component: j.default,
+                      component: CategoriesScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "MoreCategories",
-                      component: L.default,
-                      options: o.default({}, ah, {
-                        cardStyleInterpolator: E.CardStyleInterpolators.forHorizontalIOS,
+                      component: MoreCategoriesScreen.default,
+                      options: objectExtend.default({}, ah, {
+                        cardStyleInterpolator:
+                          stackInterpolators.CardStyleInterpolators.forHorizontalIOS,
                       }),
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "CommentModal",
-                      component: N.default,
-                      options: o.default({}, ah, {
+                      component: CommentModal.default,
+                      options: objectExtend.default({}, ah, {
                         cardStyleInterpolator:
-                          E.CardStyleInterpolators.forRevealFromBottomAndroid,
+                          stackInterpolators.CardStyleInterpolators
+                            .forRevealFromBottomAndroid,
                       }),
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "NewThemeModal",
-                      component: B.default,
-                      options: o.default({}, ah, {
+                      component: NewThemeModal.default,
+                      options: objectExtend.default({}, ah, {
                         cardStyleInterpolator:
-                          E.CardStyleInterpolators.forRevealFromBottomAndroid,
+                          stackInterpolators.CardStyleInterpolators
+                            .forRevealFromBottomAndroid,
                       }),
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "UpdateVersion",
-                      component: T.default,
-                      options: o.default({}, ah, {
+                      component: UpdateVersionScreen.default,
+                      options: objectExtend.default({}, ah, {
                         cardStyleInterpolator:
-                          E.CardStyleInterpolators.forRevealFromBottomAndroid,
+                          stackInterpolators.CardStyleInterpolators
+                            .forRevealFromBottomAndroid,
                       }),
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "Games",
-                      component: V.default,
+                      component: GamesScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "VideoList",
-                      component: W.default,
+                      component: VideoListScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "VideoView",
-                      component: H.default,
+                      component: VideoViewScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "BlogList",
-                      component: Y.default,
+                      component: BlogListScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "BlogView",
-                      component: G.default,
+                      component: BlogViewScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "GameView",
-                      component: J.default,
+                      component: GameViewScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "DownloadPage",
-                      component: te.default,
+                      component: DownloadPageScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "UserEdit",
-                      component: F.default,
+                      component: UserEditScreen.default,
                       options: ah,
                     }),
-                    p.default.createElement(pe.Screen, {
+                    React.default.createElement(StackNavigator.Screen, {
                       name: "RedeemJCharge",
-                      component: U.default,
+                      component: RedeemJChargeScreen.default,
                       options: ah,
                     })
                   )
                 ),
-                p.default.createElement(K.default, {
+                React.default.createElement(Toast.default, {
                   ref: function (ai) {
                     return (g.toastTop = ai);
                   },
                   placement: "top",
                 }),
-                p.default.createElement(K.default, {
+                React.default.createElement(Toast.default, {
                   ref: function (ai) {
                     return (g.toastBottom = ai);
                   },
@@ -742,16 +777,16 @@ export default function __module_439__(g, r, i, a, m, e, d) {
         ]),
         af
       );
-    })(p.Component),
-    Se = ce.connect(
+    })(React.Component),
+    ConnectedAppConfig = reactRedux.connect(
       function (aa) {
         return {
           Setting: aa.Setting,
         };
       },
       {
-        setting: _.setting,
+        setting: apiSettingActions.setting,
       }
-    )(me);
-  e.default = Se;
+    )(AppConfig);
+  e.default = ConnectedAppConfig;
 }
