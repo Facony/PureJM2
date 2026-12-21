@@ -3,99 +3,70 @@
  * deps: [1,648,662]
  */
 export default function __module_2044__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.video = e.videos = void 0);
-  var n = t(r(d[1])),
-    o = (function (b, h) {
-      if (!h && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
-        return {
-          default: b,
-        };
-      var j = u(h);
-      if (j && j.has(b)) return j.get(b);
-      var k = {},
-        l = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var q in b)
-        if ("default" !== q && Object.prototype.hasOwnProperty.call(b, q)) {
-          var s = l ? Object.getOwnPropertyDescriptor(b, q) : null;
-          s && (s.get || s.set) ? Object.defineProperty(k, q, s) : (k[q] = b[q]);
-        }
-      (k.default = b), j && j.set(b, k);
-      return k;
-    })(r(d[2]));
-  function u(b) {
-    if ("function" != typeof WeakMap) return null;
-    var h = new WeakMap(),
-      j = new WeakMap();
-    return (u = function (k) {
-      return k ? j : h;
-    })(b);
-  }
-  (e.videos = function (b, h, j) {
-    var k = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-    return function (l) {
-      return (
-        l(f(j, k)),
-        n.default.fetchGet(
-          b,
-          h,
-          function (q) {
-            return l(c(q.data));
-          },
-          function (q) {
-            l(c(q));
-          }
-        )
-      );
+  });
+  var interopDefault = r(d[0]),
+    apiClient = interopDefault(r(d[1])),
+    actionTypes = r(d[2]);
+
+  var loadVideosList = function (isLoading, isLoadMore) {
+    return {
+      type: actionTypes.LOAD_VIDEOS_LIST,
+      isLoading,
+      isLoadMore,
     };
-  }),
-    (e.video = function (b, h, j) {
-      return (
-        arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        function (k) {
-          return (
-            k(p(j)),
-            n.default.fetchGet(
-              b,
-              h,
-              function (l) {
-                return k(v(l.data));
-              },
-              function (l) {
-                k(v(l));
-              }
-            )
-          );
+  };
+  var videosLoaded = function (videos) {
+    return {
+      type: actionTypes.GET_VIDEOS_LIST,
+      videos,
+    };
+  };
+  var loadVideoInfoStart = function (isVideoLoading) {
+    return {
+      type: actionTypes.LOAD_VIDEO_INFO,
+      isVideoLoading,
+    };
+  };
+  var videoInfoLoaded = function (video) {
+    return {
+      type: actionTypes.GET_VIDEO_INFO,
+      video,
+    };
+  };
+
+  // 拉取视频列表；失败时沿用完整响应对象。
+  e.videos = function (url, params, isLoading, isLoadMore = false) {
+    return function (dispatch) {
+      dispatch(loadVideosList(isLoading, isLoadMore));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        function (response) {
+          return dispatch(videosLoaded(response.data));
+        },
+        function (response) {
+          dispatch(videosLoaded(response));
         }
       );
-    });
-  var f = function (b, h) {
-      return {
-        type: o.LOAD_VIDEOS_LIST,
-        isLoading: b,
-        isLoadMore: h,
-      };
-    },
-    c = function (b) {
-      return {
-        type: o.GET_VIDEOS_LIST,
-        videos: b,
-      };
-    },
-    p = function (b) {
-      return {
-        type: o.LOAD_VIDEO_INFO,
-        isVideoLoading: b,
-      };
-    },
-    v = function (b) {
-      return {
-        type: o.GET_VIDEO_INFO,
-        video: b,
-      };
     };
+  };
+
+  // 拉取单个视频详情；失败时沿用完整响应对象。
+  e.video = function (url, params, isVideoLoading) {
+    return function (dispatch) {
+      dispatch(loadVideoInfoStart(isVideoLoading));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        function (response) {
+          return dispatch(videoInfoLoaded(response.data));
+        },
+        function (response) {
+          dispatch(videoInfoLoaded(response));
+        }
+      );
+    };
+  };
 }

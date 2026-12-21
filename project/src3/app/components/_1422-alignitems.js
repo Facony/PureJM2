@@ -3,140 +3,122 @@
  * deps: [1,55,2,1423,1424,825,651,729,655]
  */
 export default function __module_1422__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    o = r(d[2]),
-    l = r(d[3]),
-    c = t(r(d[4])),
-    u = (function (b, h) {
-      if (!h && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
-        return {
-          default: b,
-        };
-      var j = y(h);
-      if (j && j.has(b)) return j.get(b);
-      var k = {},
-        q = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var w in b)
-        if ("default" !== w && Object.prototype.hasOwnProperty.call(b, w)) {
-          var x = q ? Object.getOwnPropertyDescriptor(b, w) : null;
-          x && (x.get || x.set) ? Object.defineProperty(k, w, x) : (k[w] = b[w]);
-        }
-      (k.default = b), j && j.set(b, k);
-      return k;
-    })(r(d[5])),
-    s = r(d[6]),
-    f = r(d[7]),
-    p = r(d[8]);
-  function y(b) {
-    if ("function" != typeof WeakMap) return null;
-    var h = new WeakMap(),
-      j = new WeakMap();
-    return (y = function (k) {
-      return k ? j : h;
-    })(b);
-  }
-  var v = function (b) {
-    var h = b.item,
-      j = "26" === h.id;
-    return n.default.createElement(
-      o.View,
+  });
+  var interopDefault = r(d[0]),
+    React = interopDefault(r(d[1])),
+    ReactNative = r(d[2]),
+    horizontalListStyle = r(d[3]).comicHorizontalListStyle,
+    ComicListItem = interopDefault(r(d[4])),
+    navigation = r(d[5]),
+    lang = r(d[6]).lang,
+    colors = r(d[7]).colors,
+    theme = r(d[8]);
+
+  var WEEKDAY_TITLES = [
+    "週日連載更新",
+    "週一連載更新",
+    "週二連載更新",
+    "週三連載更新",
+    "週四連載更新",
+    "週五連載更新",
+    "週六連載更新",
+  ];
+
+  // 横向漫画列表区块：标题栏支持跳转“查看更多”，下方为横向 FlatList。
+  var ComicHorizontalListSection = function (props) {
+    var section = props.item;
+    var isWeeklyUpdate = section.id === "26";
+    var displayTitle = isWeeklyUpdate
+      ? lang(WEEKDAY_TITLES[new Date().getDay()])
+      : section.title;
+
+    var handleMorePress = function () {
+      if (section.id === "26") {
+        navigation.navigate("SerializationList");
+      } else if (section.type === "promote") {
+        navigation.navigate("MoreList", {
+          id: section.id,
+          page: 0,
+          title: section.title,
+        });
+      } else {
+        navigation.navigate("Categories", {
+          slug: section.slug,
+        });
+      }
+    };
+
+    return React.default.createElement(
+      ReactNative.View,
       {
         style: [
-          l.comicHorizontalListStyle.listBlock,
-          p.isDarkMode() && {
-            backgroundColor: f.colors.backgroundDark,
+          horizontalListStyle.listBlock,
+          theme.isDarkMode() && {
+            backgroundColor: colors.backgroundDark,
           },
         ],
       },
-      n.default.createElement(
-        o.View,
+      React.default.createElement(
+        ReactNative.View,
         {
           style: {
             flexDirection: "row",
             alignItems: "center",
           },
         },
-        n.default.createElement(
-          o.Text,
+        React.default.createElement(
+          ReactNative.Text,
           {
             style: [
-              l.comicHorizontalListStyle.listTitle,
-              p.isDarkMode() && {
-                color: f.colors.textPrimaryDark,
+              horizontalListStyle.listTitle,
+              theme.isDarkMode() && {
+                color: colors.textPrimaryDark,
               },
             ],
           },
-          j
-            ? s.lang(
-                [
-                  "週日連載更新",
-                  "週一連載更新",
-                  "週二連載更新",
-                  "週三連載更新",
-                  "週四連載更新",
-                  "週五連載更新",
-                  "週六連載更新",
-                ][new Date().getDay()]
-              )
-            : h.title
+          displayTitle
         ),
-        h.type &&
-          n.default.createElement(
-            o.Pressable,
+        section.type &&
+          React.default.createElement(
+            ReactNative.Pressable,
             {
               style: {
                 marginLeft: "auto",
                 paddingHorizontal: 10,
                 paddingVertical: 5,
               },
-              onPress: function () {
-                "26" === h.id
-                  ? u.navigate("SerializationList")
-                  : "promote" === h.type
-                  ? u.navigate("MoreList", {
-                      id: h.id,
-                      page: 0,
-                      title: h.title,
-                    })
-                  : u.navigate("Categories", {
-                      slug: h.slug,
-                    });
-              },
+              onPress: handleMorePress,
             },
-            n.default.createElement(
-              o.Text,
+            React.default.createElement(
+              ReactNative.Text,
               {
                 style: {
-                  color: f.colors.secondary,
+                  color: colors.secondary,
                 },
               },
-              s.lang("查看更多")
+              lang("查看更多")
             )
           )
       ),
-      n.default.createElement(o.FlatList, {
+      React.default.createElement(ReactNative.FlatList, {
         nestedScrollEnabled: true,
-        data: h.content,
-        renderItem: function (k) {
-          var q = k.item;
-          return n.default.createElement(c.default, {
-            showUpdate: j,
-            item: q,
+        data: section.content,
+        renderItem: function (renderProps) {
+          return React.default.createElement(ComicListItem.default, {
+            showUpdate: isWeeklyUpdate,
+            item: renderProps.item,
           });
         },
         horizontal: true,
-        keyExtractor: function (k) {
-          return k.id;
+        keyExtractor: function (item) {
+          return item.id;
         },
         showsHorizontalScrollIndicator: false,
       })
     );
   };
-  e.default = v;
+
+  e.default = ComicHorizontalListSection;
 }
