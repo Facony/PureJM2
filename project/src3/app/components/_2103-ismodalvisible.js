@@ -3,6 +3,8 @@
  * deps: []
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
+  // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
+  var SKIP_COIN_PURCHASE_CHECK = true;
   var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
@@ -221,7 +223,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
           }),
           (Q.handleDownload = function () {
             var Y = Q.props.data;
-            Y.is_aids && !Y.purchased
+            !SKIP_COIN_PURCHASE_CHECK && Y.is_aids && !Y.purchased
               ? Q.handleModal()
               : 0 === Y.series.length
               ? p.navigate("DownloadPage", {

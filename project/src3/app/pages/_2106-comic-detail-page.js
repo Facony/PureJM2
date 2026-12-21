@@ -19,6 +19,8 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
     LinearGradient = interopDefault(r(d[15])).default,
     apiClient = interopDefault(r(d[16])).default,
     endpoints = r(d[17]);
+  // 本地破解：跳过客户端金币购买校验，所有“禁漫去碼”漫画均按已购买处理。
+  var SKIP_COIN_PURCHASE_CHECK = true;
 
   var styles = ReactNative.StyleSheet.create({
     imageBackground: {
@@ -267,7 +269,7 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
               ReactNative.TouchableHighlight,
               {
                 onPress: function () {
-                  if (data.is_aids && !data.purchased) {
+                  if (!SKIP_COIN_PURCHASE_CHECK && data.is_aids && !data.purchased) {
                     self.handleModal();
                   } else {
                     navigation.navigate("Chapter", {
