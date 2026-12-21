@@ -2,7 +2,32 @@
  * module 1660
  * deps: [2,729]
  */
-export default function __module_1660__(g,r,i,a,m,e,d) {
-var _0x49f1de=_0xe9f2;(function(_0x39e87a,_0x21568e){var _0x1883fa=_0xe9f2,_0xc9476f=_0x39e87a();while(!![]){try{var _0x27e2a2=parseInt(_0x1883fa(0x13c))/1+parseInt(_0x1883fa(0x12d))/2*(parseInt(_0x1883fa(0x13f))/3)+parseInt(_0x1883fa(0x12c))/4*(parseInt(_0x1883fa(0x131))/5)+parseInt(_0x1883fa(0x130))/6*(-parseInt(_0x1883fa(0x138))/7)+parseInt(_0x1883fa(0x13d))/8+-parseInt(_0x1883fa(0x137))/9+parseInt(_0x1883fa(0x133))/10;if(_0x27e2a2===_0x21568e)break;else _0xc9476f['push'](_0xc9476f['shift']());}catch(_0x53827e){_0xc9476f['push'](_0xc9476f['shift']());}}}(_0x1b70,-0xb479e+-0x3*-0x3100a+0x8302e),(Object["defineProperty"](e,"__esModule",{'value':!0}),e["tabBarStyl"+'e']=void(-0x167e+0x1951+-0x3*0xf1)));var t=r(d[0x680+0x12ae+-0x192e]),n=r(d[0x1d*0x42+0x1*0x21af+-0x2928]),o=t["StyleSheet"]["create"]({'container':{'backgroundColor':n["colors"]["main"],'flexDirection':"column"},'tabs':{'padding':0x7,'marginTop':0x5,'flexDirection':"row"},'tab':{'flex':0x1,'justifyContent':"center",'alignItems':"center"},'item':{'flexDirection':"column",'alignItems':"center"}});e["tabBarStyl"+'e']=o;function _0xe9f2(_0x224f5b,_0x58f7da){var _0x2effa9=_0x1b70();return _0xe9f2=function(_0x10ceb4,_0x574ca5){_0x10ceb4=_0x10ceb4-299;var _0x3f6ecf=_0x2effa9[_0x10ceb4];return _0x3f6ecf;},_0xe9f2(_0x224f5b,_0x58f7da);}function _0x1b70(){var _0x3693fe=['StyleSheet','defineProp','264390wINdfX','5654024CBwmYo','tabBarStyl','3QarTZc','center','112VxGeNS','633584FBYGPG','main','colors','282WyYpvk','17315EhIFuk','create','594810cBSkKY','row','erty','column','5933745bJuist','57421wIoyOO','__esModule'];_0x1b70=function(){return _0x3693fe;};return _0x1b70();}
-
+export default function __module_1660__(g, r, i, a, m, e, d) {
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.tabBarStyle = void 0);
+  var t = r(d[0]),
+    n = r(d[1]),
+    o = t.StyleSheet.create({
+      container: {
+        backgroundColor: n.colors.main,
+        flexDirection: "column",
+      },
+      tabs: {
+        padding: 7,
+        marginTop: 5,
+        flexDirection: "row",
+      },
+      tab: {
+        flex: 1,
+        justifyContent: "center",
+        alignItems: "center",
+      },
+      item: {
+        flexDirection: "column",
+        alignItems: "center",
+      },
+    });
+  e.tabBarStyle = o;
 }

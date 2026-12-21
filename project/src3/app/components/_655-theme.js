@@ -2,7 +2,45 @@
  * module 655
  * deps: [1,656]
  */
-export default function __module_655__(g,r,i,a,m,e,d) {
-function _0x5e09(){var _0x2fdbe1=['getIpCount','42XdNYbJ','info','80970RLqDCz','gRViM','16323120TObzHH','default','8700995gviuhR','KUYFg','isDarkMode','AsTSg','18comic.vi','zh_TW','Setting','165Sfxvqv','darkMode','defineProp','sprUj','wISll','761789oZXncJ','234PCagsW','getCnWebHo','getState','erty','language','280AZsXKf','main_web_h','getLanguag','4VsjpMi','431672TKmMic','15864MqTDrU','optjz','__esModule','vULHI','vHxfG','813452TbJCze','ost','ipcountry'];_0x5e09=function(){return _0x2fdbe1;};return _0x5e09();}function _0x2091(_0x2e7140,_0x1da431){var _0x3b681b=_0x5e09();return _0x2091=function(_0x1d9416,_0x13ba71){_0x1d9416=_0x1d9416-315;var _0x2be2b4=_0x3b681b[_0x1d9416];return _0x2be2b4;},_0x2091(_0x2e7140,_0x1da431);}var _0x32dadd=_0x2091;(function(_0x4eafce,_0x809978){var _0x17656d=_0x2091,_0x4de6b3=_0x4eafce();while(!![]){try{var _0x62dbe9=-parseInt(_0x17656d(0x15d))/1+parseInt(_0x17656d(0x153))/2*(parseInt(_0x17656d(0x158))/3)+-parseInt(_0x17656d(0x156))/4*(-parseInt(_0x17656d(0x141))/5)+-parseInt(_0x17656d(0x13b))/6*(parseInt(_0x17656d(0x14d))/7)+-parseInt(_0x17656d(0x157))/8*(parseInt(_0x17656d(0x14e))/9)+-parseInt(_0x17656d(0x13d))/10*(-parseInt(_0x17656d(0x148))/11)+parseInt(_0x17656d(0x13f))/12;if(_0x62dbe9===_0x809978)break;else _0x4de6b3['push'](_0x4de6b3['shift']());}catch(_0x511056){_0x4de6b3['push'](_0x4de6b3['shift']());}}}(_0x5e09,-0x81478+0xd*-0x15ae4+0x28b607));var t=r(d[0x168b+-0xf05+-0x786]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["getCnWebHo"+'st']=e["getIpCount"+'ry']=e["getLanguag"+'e']=e["isDarkMode"]=void(0x20ba+-0x3*0x739+-0xb0f);var n=t(r(d[-0x8e7*0x1+-0xf*0x2d+0xb8b]));e["isDarkMode"]=function(){var _0x4c5bc1=_0x32dadd,_0x10891e={'optjz':function(_0x171f81,_0x5aa70d){return _0x171f81===_0x5aa70d;}};return _0x10891e["optjz"]('1',g["darkMode"]);},e["getLanguag"+'e']=function(){var _0x5d4f59=_0x32dadd,_0x42a44f={'wISll':function(_0x2231ee,_0x136087){return _0x2231ee===_0x136087;},'sprUj':"zh_TW"};return _0x42a44f["wISll"](_0x42a44f["sprUj"],g["language"])?'TW':'CN';},e["getIpCount"+'ry']=function(){var _0x3cb23b=_0x32dadd,_0x82f358={'gRViM':function(_0x50c6b1,_0x38968b){return _0x50c6b1==_0x38968b;},'vULHI':function(_0x4cfa44,_0x5b9667){return _0x4cfa44==_0x5b9667;}},_0x24deac,_0x2ff802,_0x1d3879=n["default"]["getState"]();return(_0x82f358["gRViM"](null,_0x1d3879)?void(-0x16*-0x41+0x1064+-0xc2*0x1d):_0x82f358["vULHI"](null,_0x24deac=_0x1d3879["Setting"])?void(0x1a4b+0x1*-0x1e03+0x3b8):_0x82f358["vULHI"](null,_0x2ff802=_0x24deac["info"])?void(-0x1ca4+-0xa77+-0x271b*-0x1):_0x2ff802["ipcountry"])||'CN';},e["getCnWebHo"+'st']=function(){var _0x3644eb=_0x32dadd,_0xb3a221={'vHxfG':function(_0x45ce9a,_0x227380){return _0x45ce9a==_0x227380;},'AsTSg':function(_0x517260,_0x1e0232){return _0x517260==_0x1e0232;},'KUYFg':"18comic.vi"+'p'},_0x4e8066,_0xd67366,_0x1df919=n["default"]["getState"]();return(_0xb3a221["vHxfG"](null,_0x1df919)?void(-0x1*0xdc4+-0x5*-0x55d+-0xd0d):_0xb3a221["AsTSg"](null,_0x4e8066=_0x1df919["Setting"])?void(-0x7*-0xe0+-0x1*0x23a2+0x2*0xec1):_0xb3a221["AsTSg"](null,_0xd67366=_0x4e8066["info"])?void(-0x251*-0xf+0xb8b+-0x2e4a):_0xd67366["main_web_host"])||_0xb3a221["KUYFg"];};
-
+export default function __module_655__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.getCnWebHost = e.getIpCountry = e.getLanguage = e.isDarkMode = void 0);
+  var n = t(r(d[1]));
+  (e.isDarkMode = function () {
+    return "1" === g.darkMode;
+  }),
+    (e.getLanguage = function () {
+      return "zh_TW" === g.language ? "TW" : "CN";
+    }),
+    (e.getIpCountry = function () {
+      var b,
+        c,
+        f = n.default.getState();
+      return (
+        (null == f
+          ? void 0
+          : null == (b = f.Setting)
+          ? void 0
+          : null == (c = b.info)
+          ? void 0
+          : c.ipcountry) || "CN"
+      );
+    }),
+    (e.getCnWebHost = function () {
+      var b,
+        c,
+        f = n.default.getState();
+      return (
+        (null == f
+          ? void 0
+          : null == (b = f.Setting)
+          ? void 0
+          : null == (c = b.info)
+          ? void 0
+          : c.main_web_host) || "18comic.vip"
+      );
+    });
 }

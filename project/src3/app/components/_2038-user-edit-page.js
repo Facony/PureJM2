@@ -2,7 +2,236 @@
  * module 2038
  * deps: [1,155,156,157,159,162,55,2,729,1918,651,825]
  */
-export default function __module_2038__(g,r,i,a,m,e,d) {
-var _0xf93544=_0x4d0a;(function(_0x8b01f0,_0x1cc53e){var _0x2bcf99=_0x4d0a,_0x361a11=_0x8b01f0();while(!![]){try{var _0x47d1e4=parseInt(_0x2bcf99(0x12d))/1+-parseInt(_0x2bcf99(0x135))/2*(-parseInt(_0x2bcf99(0x143))/3)+-parseInt(_0x2bcf99(0x11f))/4*(parseInt(_0x2bcf99(0x121))/5)+parseInt(_0x2bcf99(0x145))/6+-parseInt(_0x2bcf99(0x15f))/7+-parseInt(_0x2bcf99(0x155))/8+-parseInt(_0x2bcf99(0x15c))/9;if(_0x47d1e4===_0x1cc53e)break;else _0x361a11['push'](_0x361a11['shift']());}catch(_0x1b640c){_0x361a11['push'](_0x361a11['shift']());}}}(_0x2714,-0x16*-0x7e9c+-0x3*-0x3a123+-0x7d4d*0x20));var t=r(d[-0x1d03+-0x1693+0x3396]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0x994+0x137*-0x2+0x393*-0x2);var o=t(r(d[-0xe8b+0x1*-0x60d+-0x1*-0x1499])),n=t(r(d[0x251e+-0x473*0x4+0x6*-0x338])),l=t(r(d[-0x185e+0x162e+0x233])),u=t(r(d[-0xf40+-0x1864+0x27a8])),f=t(r(d[-0x611+-0x5b+0x671])),c=R(r(d[-0x149b+-0x1f*0xed+0x3154])),s=r(d[0x15ee+0x68*0x34+-0x2b07]),y=r(d[-0x3bd+-0x16*0x13d+0x1f03]),b=r(d[-0xa*-0x185+0x1111*-0x2+0x653*0x3]),k=r(d[0x8c7*-0x1+0x1614+-0xd43]),p=R(r(d[0x7*-0x22f+0x22a3+-0x1*0x134f]));function w(_0x5c9e64){var _0x48a328=_0xf93544,_0x1e1130={'IqNnH':function(_0x1b1529,_0x401dab){return _0x1b1529!=_0x401dab;},'WHIPX':"function"};if(_0x1e1130["IqNnH"](_0x1e1130["WHIPX"],typeof WeakMap))return null;var _0xc25cc2=new WeakMap(),_0x2d9cf0=new WeakMap();return(w=function(_0x18bdde){return _0x18bdde?_0x2d9cf0:_0xc25cc2;})(_0x5c9e64);}function _0x4d0a(_0xafd06e,_0x52790f){var _0x216046=_0x2714();return _0x4d0a=function(_0x5db1cb,_0xa1564e){_0x5db1cb=_0x5db1cb-261;var _0x50a1d8=_0x216046[_0x5db1cb];return _0x50a1d8;},_0x4d0a(_0xafd06e,_0x52790f);}function R(_0xd8129c,_0x596ad6){var _0x1dffdd=_0xf93544,_0x1fd78b={'KYSSY':"3|6|0|1|2|4|5",'paxdc':function(_0x24df60,_0x5e9dc6){return _0x24df60(_0x5e9dc6);},'YQScw':function(_0xa80565,_0xa65983){return _0xa80565&&_0xa65983;},'APVTw':function(_0x3f78ff,_0x3bef19){return _0x3f78ff!==_0x3bef19;},'hllbR':"default",'xBmeK':function(_0x2eefe0,_0x481db2){return _0x2eefe0===_0x481db2;},'CmwEn':function(_0x1d8d1f,_0x51f344){return _0x1d8d1f!=_0x51f344;},'TBSWv':"object",'pFBkq':"function"},_0x156817=_0x1fd78b["KYSSY"]["split"]('|'),_0x57dc40=0x437*-0x9+-0xcd7+0x32c6;while(!![]){switch(_0x156817[_0x57dc40++]){case'0':var _0x1c8e67=_0x1fd78b["paxdc"](w,_0x596ad6);continue;case'1':if(_0x1c8e67&&_0x1c8e67["has"](_0xd8129c))return _0x1c8e67["get"](_0xd8129c);continue;case'2':var _0x1ce7d4={},_0x30494b=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'3':if(_0x1fd78b["YQScw"](!_0x596ad6,_0xd8129c)&&_0xd8129c["__esModule"])return _0xd8129c;continue;case'4':for(var _0x1c492b in _0xd8129c)if(_0x1fd78b["APVTw"](_0x1fd78b["hllbR"],_0x1c492b)&&Object["prototype"]["hasOwnProperty"]["call"](_0xd8129c,_0x1c492b)){var _0x45e557=_0x30494b?Object["getOwnPropertyDescri"+"ptor"](_0xd8129c,_0x1c492b):null;_0x45e557&&(_0x45e557["get"]||_0x45e557["set"])?Object["defineProperty"](_0x1ce7d4,_0x1c492b,_0x45e557):_0x1ce7d4[_0x1c492b]=_0xd8129c[_0x1c492b];}continue;case'5':return _0x1ce7d4["default"]=_0xd8129c,_0x1c8e67&&_0x1c8e67["set"](_0xd8129c,_0x1ce7d4),_0x1ce7d4;case'6':if(_0x1fd78b["xBmeK"](null,_0xd8129c)||_0x1fd78b["CmwEn"](_0x1fd78b["TBSWv"],typeof _0xd8129c)&&_0x1fd78b["CmwEn"](_0x1fd78b["pFBkq"],typeof _0xd8129c))return{'default':_0xd8129c};continue;}break;}}function h(){var _0x4fe346=_0xf93544,_0x164136={'NMclz':function(_0x2af75b,_0x4fc492){return _0x2af75b==_0x4fc492;},'KyAgW':"undefined",'dAHGB':"function"};if(_0x164136["NMclz"](_0x164136["KyAgW"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x164136["NMclz"](_0x164136["dAHGB"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x11f1a1){return!1;}}var v=function(_0x1a3fba){var _0x476a4d=_0xf93544,_0xf2a7be={'KXnLq':"UserEdit",'IZsRp':function(_0x37acdb,_0x284591){return _0x37acdb===_0x284591;},'dluJr':function(_0x2f5edc,_0x1fd8f1){return _0x2f5edc===_0x1fd8f1;},'nAnwt':"-----",'NfApY':function(_0x418571,_0x3af2f3){return _0x418571===_0x3af2f3;},'Qrehu':function(_0x577338,_0x213c71){return _0x577338===_0x213c71;},'hlupO':"EMAIL",'KjUJY':function(_0x18772d,_0x3b360c){return _0x18772d===_0x3b360c;},'AseKL':function(_0x172b19,_0x2ab0dc){return _0x172b19===_0x2ab0dc;},'yKPNb':function(_0x552e86){return _0x552e86();},'qfZFi':"render"};(0x12fc+0x4b*-0x3d+0x11d*-0x1,l["default"])(_0x3d020c,_0x1a3fba);var _0x2e37ed,_0x28b824,_0x405236=(_0x2e37ed=_0x3d020c,_0x28b824=_0xf2a7be["yKPNb"](h),function(){var _0x50d25e=_0x476a4d,_0x1abbbd,_0x4cdb45=(0x187c+-0x22ea+0xa6e,f["default"])(_0x2e37ed);if(_0x28b824){var _0x48a371=(-0x14c4+0xdb9+0x70b,f["default"])(this)["constructo"+'r'];_0x1abbbd=Reflect["construct"](_0x4cdb45,arguments,_0x48a371);}else _0x1abbbd=_0x4cdb45["apply"](this,arguments);return(-0xf6e*0x1+-0x394*0x1+-0x656*-0x3,u["default"])(this,_0x1abbbd);});function _0x3d020c(){var _0x55b95f=_0x476a4d;return(0x3a+0x1f2b+-0x9*0x37d,o["default"])(this,_0x3d020c),_0x405236["apply"](this,arguments);}return(-0xc5f*-0x3+0x14fc+-0x3a19,n["default"])(_0x3d020c,[{'key':_0xf2a7be["qfZFi"],'value':function(){var _0x36c670=_0x476a4d,_0x566b2b=this["props"]["Member"];return c["default"]["createElement"](s["View"],{'style':[b["memberStyl"+'e']["infoPanel"],_0xf2a7be["IZsRp"]('1',g["darkMode"])?{'backgroundColor':y["colors"]["primaryDar"+'k']}:{}]},c["default"]["createElement"](s["View"],{'style':b["memberStyl"+'e']["settingRow"]},c["default"]["createElement"](s["View"],{'style':[b["memberStyl"+'e']["infoRow"],_0xf2a7be["IZsRp"]('1',g["darkMode"])?{'backgroundColor':y["colors"]["backgroundDark"]}:{}]},c["default"]["createElement"](s["Text"],{'style':[b["memberStyl"+'e']["infoRowLef"+'t'],_0xf2a7be["IZsRp"]('1',g["darkMode"])?{'color':y["colors"]["textPrimaryDark"]}:{}]},(0x187e+-0x178+0x1706*-0x1,k["lang"])('帳號')),c["default"]["createElement"](s["Text"],{'style':[b["memberStyl"+'e']["infoRowRig"+'ht'],_0xf2a7be["dluJr"]('1',g["darkMode"])?{'color':y["colors"]["textPrimaryDark"]}:{}]},_0x566b2b["isLogin"]?_0x566b2b["memberInfo"]["username"]:_0xf2a7be["nAnwt"])),c["default"]["createElement"](s["View"],{'style':[b["memberStyl"+'e']["infoRow"],_0xf2a7be["NfApY"]('1',g["darkMode"])?{'backgroundColor':y["colors"]["backgroundDark"]}:{}]},c["default"]["createElement"](s["Text"],{'style':[b["memberStyl"+'e']["infoRowLef"+'t'],_0xf2a7be["Qrehu"]('1',g["darkMode"])?{'color':y["colors"]["textPrimaryDark"]}:{}]},(0x29b+0x1fec+-0x2287*0x1,k["lang"])(_0xf2a7be["hlupO"])),c["default"]["createElement"](s["Text"],{'style':[b["memberStyl"+'e']["infoRowRig"+'ht'],_0xf2a7be["KjUJY"]('1',g["darkMode"])?{'color':y["colors"]["textPrimaryDark"]}:{}]},_0x566b2b["isLogin"]?_0x566b2b["memberInfo"]["email"]:_0xf2a7be["nAnwt"])),_0x566b2b["isLogin"]&&c["default"]["createElement"](s["View"],{'style':[b["memberStyl"+'e']["infoRow"],_0xf2a7be["AseKL"]('1',g["darkMode"])?{'backgroundColor':y["colors"]["backgroundDark"]}:{}]},c["default"]["createElement"](s["Text"],{'style':[b["memberStyl"+'e']["infoRowLef"+'t'],_0xf2a7be["AseKL"]('1',g["darkMode"])?{'color':y["colors"]["textPrimaryDark"]}:{}]},(0x4d1+-0x1cbd+0x17ec,k["lang"])('密碼')),c["default"]["createElement"](s["TouchableHighlight"],{'style':b["memberStyl"+'e']["infoRowRightButton"],'onPress':function(){var _0x1c9c56=_0x36c670;return p["navigate"](_0xf2a7be["KXnLq"]);}},c["default"]["createElement"](s["Text"],{'style':b["memberStyl"+'e']["infoRowRightButtonTe"+'xt']},(-0x2047*0x1+-0xd03+0x2d4a,k["lang"])('修改'))))));}}]),_0x3d020c;}(c["Component"]);e["default"]=v;function _0x2714(){var _0x32b09e=['primaryDar','CmwEn','KjUJY','qfZFi','infoRow','getOwnProp','memberStyl','colors','yDark','ertyDescri','lang','View','NMclz','render','IZsRp','KXnLq','erty','__esModule','props','dluJr','NfApY','633848jsHOah','apply','5lhWmby','set','hllbR','xBmeK','ptor','call','function','darkMode','3|6|0|1|2|','WHIPX','YQScw','yKPNb','774596NDMVpM','default','APVTw','isLogin','Member','sham','Text','createElem','36WXwpDn','undefined','AseKL','Dark','hasOwnProp','IqNnH','infoRowRig','username','ighlight','background','infoPanel','valueOf','Qrehu','hlupO','105903rleIkr','get','2273874EtihZA','htButton','construct','UserEdit','prototype','TouchableH','has','htButtonTe','infoRowLef','nAnwt','paxdc','navigate','KyAgW','EMAIL','pFBkq','dAHGB','1462024QtJJKl','memberInfo','TBSWv','settingRow','textPrimar','Component','constructo','6317757FEWkmG','ent','split','2419396EhaXna','KYSSY','defineProp','4|5','email','object','-----'];_0x2714=function(){return _0x32b09e;};return _0x2714();}
-
+export default function __module_2038__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var o = t(r(d[1])),
+    n = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    f = t(r(d[5])),
+    c = R(r(d[6])),
+    s = r(d[7]),
+    y = r(d[8]),
+    b = r(d[9]),
+    k = r(d[10]),
+    p = R(r(d[11]));
+  function w(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      x = new WeakMap();
+    return (w = function (z) {
+      return z ? x : q;
+    })(j);
+  }
+  function R(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var x = w(q);
+    if (x && x.has(j)) return x.get(j);
+    var z = {},
+      A = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var B in j)
+      if ("default" !== B && Object.prototype.hasOwnProperty.call(j, B)) {
+        var C = A ? Object.getOwnPropertyDescriptor(j, B) : null;
+        C && (C.get || C.set) ? Object.defineProperty(z, B, C) : (z[B] = j[B]);
+      }
+    return (z.default = j), x && x.set(j, z), z;
+  }
+  function h() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var v = (function (j) {
+    l.default(A, j);
+    var q,
+      x,
+      z =
+        ((q = A),
+        (x = h()),
+        function () {
+          var B,
+            C = f.default(q);
+          if (x) {
+            var D = f.default(this).constructor;
+            B = Reflect.construct(C, arguments, D);
+          } else B = C.apply(this, arguments);
+          return u.default(this, B);
+        });
+    function A() {
+      return o.default(this, A), z.apply(this, arguments);
+    }
+    return (
+      n.default(A, [
+        {
+          key: "render",
+          value: function () {
+            var B = this.props.Member;
+            return c.default.createElement(
+              s.View,
+              {
+                style: [
+                  b.memberStyle.infoPanel,
+                  "1" === g.darkMode
+                    ? {
+                        backgroundColor: y.colors.primaryDark,
+                      }
+                    : {},
+                ],
+              },
+              c.default.createElement(
+                s.View,
+                {
+                  style: b.memberStyle.settingRow,
+                },
+                c.default.createElement(
+                  s.View,
+                  {
+                    style: [
+                      b.memberStyle.infoRow,
+                      "1" === g.darkMode
+                        ? {
+                            backgroundColor: y.colors.backgroundDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  c.default.createElement(
+                    s.Text,
+                    {
+                      style: [
+                        b.memberStyle.infoRowLeft,
+                        "1" === g.darkMode
+                          ? {
+                              color: y.colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    k.lang("帳號")
+                  ),
+                  c.default.createElement(
+                    s.Text,
+                    {
+                      style: [
+                        b.memberStyle.infoRowRight,
+                        "1" === g.darkMode
+                          ? {
+                              color: y.colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    B.isLogin ? B.memberInfo.username : "-----"
+                  )
+                ),
+                c.default.createElement(
+                  s.View,
+                  {
+                    style: [
+                      b.memberStyle.infoRow,
+                      "1" === g.darkMode
+                        ? {
+                            backgroundColor: y.colors.backgroundDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  c.default.createElement(
+                    s.Text,
+                    {
+                      style: [
+                        b.memberStyle.infoRowLeft,
+                        "1" === g.darkMode
+                          ? {
+                              color: y.colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    k.lang("EMAIL")
+                  ),
+                  c.default.createElement(
+                    s.Text,
+                    {
+                      style: [
+                        b.memberStyle.infoRowRight,
+                        "1" === g.darkMode
+                          ? {
+                              color: y.colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    B.isLogin ? B.memberInfo.email : "-----"
+                  )
+                ),
+                B.isLogin &&
+                  c.default.createElement(
+                    s.View,
+                    {
+                      style: [
+                        b.memberStyle.infoRow,
+                        "1" === g.darkMode
+                          ? {
+                              backgroundColor: y.colors.backgroundDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    c.default.createElement(
+                      s.Text,
+                      {
+                        style: [
+                          b.memberStyle.infoRowLeft,
+                          "1" === g.darkMode
+                            ? {
+                                color: y.colors.textPrimaryDark,
+                              }
+                            : {},
+                        ],
+                      },
+                      k.lang("密碼")
+                    ),
+                    c.default.createElement(
+                      s.TouchableHighlight,
+                      {
+                        style: b.memberStyle.infoRowRightButton,
+                        onPress: function () {
+                          return p.navigate("UserEdit");
+                        },
+                      },
+                      c.default.createElement(
+                        s.Text,
+                        {
+                          style: b.memberStyle.infoRowRightButtonText,
+                        },
+                        k.lang("修改")
+                      )
+                    )
+                  )
+              )
+            );
+          },
+        },
+      ]),
+      A
+    );
+  })(c.Component);
+  e.default = v;
 }

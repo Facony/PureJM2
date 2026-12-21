@@ -2,7 +2,13 @@
  * module 651
  * deps: [652]
  */
-export default function __module_651__(g,r,i,a,m,e,d) {
-var _0x31d4ab=_0x59ea;function _0x563e(){var _0x4e8958=['spObg','cwxLT','2013HAjecD','38535tSkvJW','62268JhMykw','180896PUWmlm','tify','lang','currentLan','258WdXZjl','428552TtAyVP','sify','zh_CN','defineProp','9aZAIrI','__esModule','635966lRNjDs','7SIiIyk','erty','2447028xmEVeJ','1WZaoos','6630000lVIwJM'];_0x563e=function(){return _0x4e8958;};return _0x563e();}(function(_0x2a7c3b,_0x298441){var _0x10274a=_0x59ea,_0x4479be=_0x2a7c3b();while(!![]){try{var _0x3b35a3=-parseInt(_0x10274a(0xe9))/1*(parseInt(_0x10274a(0xfb))/2)+parseInt(_0x10274a(0xe8))/3+parseInt(_0x10274a(0xf0))/4+parseInt(_0x10274a(0xee))/5*(parseInt(_0x10274a(0xf4))/6)+-parseInt(_0x10274a(0xfc))/7*(parseInt(_0x10274a(0xf5))/8)+parseInt(_0x10274a(0xf9))/9*(parseInt(_0x10274a(0xea))/10)+parseInt(_0x10274a(0xed))/11*(-parseInt(_0x10274a(0xef))/12);if(_0x3b35a3===_0x298441)break;else _0x4479be['push'](_0x4479be['shift']());}catch(_0x49c339){_0x4479be['push'](_0x4479be['shift']());}}}(_0x563e,0x1ec*-0x71+-0x9585b+-0x3cfd*-0x4d),(Object["defineProperty"](e,"__esModule",{'value':!0}),e["lang"]=void(0x25ca+0x6*0x99+-0x2960)));function _0x59ea(_0x5e8924,_0x35ece3){var _0x3bfe0f=_0x563e();return _0x59ea=function(_0x5e3db6,_0x3fc6b3){_0x5e3db6=_0x5e3db6-232;var _0xc237ef=_0x3bfe0f[_0x5e3db6];return _0xc237ef;},_0x59ea(_0x5e8924,_0x35ece3);}var n=r(d[-0x669*0x2+0x24d+-0xa85*-0x1]);e["lang"]=function(_0x38f668){var _0x675d07=_0x31d4ab,_0xd56c4d={'cwxLT':function(_0x1f3150,_0x5523f4){return _0x1f3150==_0x5523f4;},'spObg':"zh_CN"};return _0xd56c4d["cwxLT"](_0xd56c4d["spObg"],g["currentLan"+'g'])?(-0xa*-0x36d+-0x1*0xd6a+-0x1d*0xb8,n["sify"])(_0x38f668):(-0x7e8+0x5*0x255+-0x3c1,n["tify"])(_0x38f668);};
-
+export default function __module_651__(g, r, i, a, m, e, d) {
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.lang = void 0);
+  var n = r(d[0]);
+  e.lang = function (b) {
+    return "zh_CN" == g.currentLang ? n.sify(b) : n.tify(b);
+  };
 }

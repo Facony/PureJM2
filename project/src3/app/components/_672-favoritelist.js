@@ -2,7 +2,96 @@
  * module 672
  * deps: [1,58,662]
  */
-export default function __module_672__(g,r,i,a,m,e,d) {
-var _0x5b6166=_0x1bf9;(function(_0x1549b7,_0x5080e7){var _0x285e0b=_0x1bf9,_0x46ee06=_0x1549b7();while(!![]){try{var _0x54c672=parseInt(_0x285e0b(0x141))/1+parseInt(_0x285e0b(0x152))/2*(parseInt(_0x285e0b(0x11a))/3)+-parseInt(_0x285e0b(0x122))/4+-parseInt(_0x285e0b(0x151))/5*(parseInt(_0x285e0b(0x138))/6)+parseInt(_0x285e0b(0x12b))/7+-parseInt(_0x285e0b(0x121))/8*(parseInt(_0x285e0b(0x11f))/9)+parseInt(_0x285e0b(0x125))/10;if(_0x54c672===_0x5080e7)break;else _0x46ee06['push'](_0x46ee06['shift']());}catch(_0x57ab88){_0x46ee06['push'](_0x46ee06['shift']());}}}(_0x1188,-0xaa4b3+-0x1*-0x53b01+0x3f11*0x2c));var t=r(d[-0x26ba+-0x1cc7+0x1*0x4381]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0x122b*0x1+0x2485+-0x118*0x32);var o=t(r(d[-0x2*-0x1217+0x1af2+-0x3f1f])),n=function(_0x182ac3,_0x406d75){var _0x403387=_0x5b6166,_0x3e5398={'sACfg':"4|7|5|6|0|3|2|1",'eGwTI':function(_0x59e6b6,_0x498a2c){return _0x59e6b6!==_0x498a2c;},'utSsU':"default",'VlKKz':function(_0x45479f,_0xb4e470){return _0x45479f&&_0xb4e470;},'nUGcl':function(_0x555831,_0x35acc8){return _0x555831(_0x35acc8);},'AaJxS':function(_0x2d2959,_0x1c1907){return _0x2d2959===_0x1c1907;},'QkYXc':function(_0x36cd04,_0x3ab2f9){return _0x36cd04!=_0x3ab2f9;},'UKLDx':"object",'xICcL':"function"},_0xcac97f=_0x3e5398["sACfg"]["split"]('|'),_0x1e3d18=0x30e+0x120+-0x217*0x2;while(!![]){switch(_0xcac97f[_0x1e3d18++]){case'0':var _0x3857ce={},_0x40eedc=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'1':return _0x3857ce;case'2':_0x3857ce["default"]=_0x182ac3,_0x36edbf&&_0x36edbf["set"](_0x182ac3,_0x3857ce);continue;case'3':for(var _0x3f8a2f in _0x182ac3)if(_0x3e5398["eGwTI"](_0x3e5398["utSsU"],_0x3f8a2f)&&Object["prototype"]["hasOwnProperty"]["call"](_0x182ac3,_0x3f8a2f)){var _0x8423be=_0x40eedc?Object["getOwnPropertyDescri"+"ptor"](_0x182ac3,_0x3f8a2f):null;_0x8423be&&(_0x8423be["get"]||_0x8423be["set"])?Object["defineProperty"](_0x3857ce,_0x3f8a2f,_0x8423be):_0x3857ce[_0x3f8a2f]=_0x182ac3[_0x3f8a2f];}continue;case'4':if(_0x3e5398["VlKKz"](!_0x406d75,_0x182ac3)&&_0x182ac3["__esModule"])return _0x182ac3;continue;case'5':var _0x36edbf=_0x3e5398["nUGcl"](s,_0x406d75);continue;case'6':if(_0x36edbf&&_0x36edbf["has"](_0x182ac3))return _0x36edbf["get"](_0x182ac3);continue;case'7':if(_0x3e5398["AaJxS"](null,_0x182ac3)||_0x3e5398["QkYXc"](_0x3e5398["UKLDx"],typeof _0x182ac3)&&_0x3e5398["QkYXc"](_0x3e5398["xICcL"],typeof _0x182ac3))return{'default':_0x182ac3};continue;}break;}}(r(d[0x59*-0x17+0x2213*0x1+-0x1a12]));function _0x1bf9(_0xf998ac,_0x153d0c){var _0x5e542f=_0x1188();return _0x1bf9=function(_0x4e8722,_0x1afc0e){_0x4e8722=_0x4e8722-273;var _0x1e1332=_0x5e542f[_0x4e8722];return _0x1e1332;},_0x1bf9(_0xf998ac,_0x153d0c);}function s(_0x4768c7){var _0x55d3c7=_0x5b6166,_0x292dcf={'sLixd':function(_0x49ba63,_0x1f54bd){return _0x49ba63!=_0x1f54bd;},'AwCBm':"function"};if(_0x292dcf["sLixd"](_0x292dcf["AwCBm"],typeof WeakMap))return null;var _0x2d65c7=new WeakMap(),_0x234949=new WeakMap();return(s=function(_0x46e92d){return _0x46e92d?_0x234949:_0x2d65c7;})(_0x4768c7);}var u={'favoriteList':[],'folderList':[],'isLoading':!0,'isLoadMore':!1,'isRefreshing':!1,'isAddOrRemoveLoading':!1,'isLikeLoading':!1,'likeResult':[],'addOrRemoveResult':[]},f=function(){var _0x5f23ae=_0x5b6166,_0x10155b={'NXbIm':function(_0x1222c9,_0x439247){return _0x1222c9>_0x439247;},'ofbKq':function(_0x205fe9,_0x89a7b){return _0x205fe9!==_0x89a7b;}},_0x24f58d=_0x10155b["NXbIm"](arguments["length"],-0x81+0xd7b+-0xcfa)&&_0x10155b["ofbKq"](void(-0x151e+0x9f*-0x20+0x28fe),arguments[-0x1f3b+0x2c*0x97+0x7*0xc1])?arguments[-0x70e+0x466*-0x8+0x2a3e]:u,_0x2d7d61=_0x10155b["NXbIm"](arguments["length"],0x1*0xde1+0x20f2*-0x1+0x989*0x2)?arguments[0x1699+0xd18+-0x23b0]:void(-0x1e1*0x2+-0x1182+-0x551*-0x4);switch(_0x2d7d61["type"]){case n["LOAD_FAVORITE_LIST"]:return(-0x2*0x1145+0x476+0x1e14,o["default"])({},_0x24f58d,{'isLoading':_0x2d7d61["isLoading"],'isLoadMore':_0x2d7d61["isLoadMore"],'isRefreshing':_0x2d7d61["isRefreshi"+'ng']});case n["GET_FAVORITE_LIST"]:var _0x25c620=_0x2d7d61["favoriteLi"+'st']["list"],_0x4ffa2b={'total':_0x2d7d61["favoriteLi"+'st']["total"],'list':_0x25c620};return _0x24f58d["isLoadMore"]&&(_0x4ffa2b["list"]=_0x24f58d["favoriteLi"+'st']["list"]["concat"](_0x25c620)),(0x3ce*0x1+-0x299+0x3*-0x67,o["default"])({},_0x24f58d,{'isLoading':!1,'isRefreshing':!1,'favoriteList':_0x4ffa2b,'folderList':_0x2d7d61["favoriteLi"+'st']["folder_lis"+'t']});case n["LOAD_FAVORITE_ADD_RE"+"MOVE"]:return(-0x1da9+-0x251c+0x42c5,o["default"])({},_0x24f58d,{'isAddOrRemoveLoading':_0x2d7d61["isAddOrRemoveLoading"]});case n["GET_FAVORITE_ADD_REM"+"OVE"]:return(0x4*-0x6ba+-0x2035+0x3b1d,o["default"])({},_0x24f58d,{'isAddOrRemoveLoading':!1,'addOrRemoveResult':_0x2d7d61["addOrRemoveResult"]});case n["LOAD_LIKE_DATA"]:return(-0x1b37*-0x1+-0x89e+0x9*-0x211,o["default"])({},_0x24f58d,{'isLikeLoading':_0x2d7d61["isLikeLoading"]});case n["GET_LIKE_DATA"]:return(0x1f2d+-0x223*0xe+0x11*-0x13,o["default"])({},_0x24f58d,{'isLikeLoading':!1,'likeResult':_0x2d7d61["likeResult"]});default:return _0x24f58d;}};function _0x1188(){var _0x1fc854=['isAddOrRem','LOAD_LIKE_','AaJxS','defineProp','addOrRemov','NXbIm','ing','ptor','erty','object','__esModule','21rNjZrl','GET_LIKE_D','default','hasOwnProp','DATA','397539Bpwnxr','list','56AydoMo','642936clOnhn','getOwnProp','total','2002040gVEYQY','MOVE','GET_FAVORI','isRefreshi','isLoadMore','likeResult','4460393ZBCRCC','utSsU','eGwTI','sLixd','split','isLoading','function','AwCBm','OVE','TE_ADD_REM','set','ofbKq','xICcL','6zFsnaK','type','TE_LIST','eResult','UKLDx','ATA','prototype','favoriteLi','ITE_ADD_RE','358742WNdAJk','oveLoading','concat','call','has','ertyDescri','folder_lis','LOAD_FAVOR','4|7|5|6|0|','sACfg','isLikeLoad','nUGcl','VlKKz','length','3|2|1','QkYXc','3253315EyOtSb','80026OdTisc','get','ITE_LIST'];_0x1188=function(){return _0x1fc854;};return _0x1188();}e["default"]=f;
-
+export default function __module_672__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var o = t(r(d[1])),
+    n = (function (b, c) {
+      if (!c && b && b.__esModule) return b;
+      if (null === b || ("object" != typeof b && "function" != typeof b))
+        return {
+          default: b,
+        };
+      var h = s(c);
+      if (h && h.has(b)) return h.get(b);
+      var j = {},
+        k = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var l in b)
+        if ("default" !== l && Object.prototype.hasOwnProperty.call(b, l)) {
+          var p = k ? Object.getOwnPropertyDescriptor(b, l) : null;
+          p && (p.get || p.set) ? Object.defineProperty(j, l, p) : (j[l] = b[l]);
+        }
+      (j.default = b), h && h.set(b, j);
+      return j;
+    })(r(d[2]));
+  function s(b) {
+    if ("function" != typeof WeakMap) return null;
+    var c = new WeakMap(),
+      h = new WeakMap();
+    return (s = function (j) {
+      return j ? h : c;
+    })(b);
+  }
+  var u = {
+      favoriteList: [],
+      folderList: [],
+      isLoading: true,
+      isLoadMore: false,
+      isRefreshing: false,
+      isAddOrRemoveLoading: false,
+      isLikeLoading: false,
+      likeResult: [],
+      addOrRemoveResult: [],
+    },
+    f = function () {
+      var b = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : u,
+        c = arguments.length > 1 ? arguments[1] : void 0;
+      switch (c.type) {
+        case n.LOAD_FAVORITE_LIST:
+          return o.default({}, b, {
+            isLoading: c.isLoading,
+            isLoadMore: c.isLoadMore,
+            isRefreshing: c.isRefreshing,
+          });
+        case n.GET_FAVORITE_LIST:
+          var h = c.favoriteList.list,
+            j = {
+              total: c.favoriteList.total,
+              list: h,
+            };
+          return (
+            b.isLoadMore && (j.list = b.favoriteList.list.concat(h)),
+            o.default({}, b, {
+              isLoading: false,
+              isRefreshing: false,
+              favoriteList: j,
+              folderList: c.favoriteList.folder_list,
+            })
+          );
+        case n.LOAD_FAVORITE_ADD_REMOVE:
+          return o.default({}, b, {
+            isAddOrRemoveLoading: c.isAddOrRemoveLoading,
+          });
+        case n.GET_FAVORITE_ADD_REMOVE:
+          return o.default({}, b, {
+            isAddOrRemoveLoading: false,
+            addOrRemoveResult: c.addOrRemoveResult,
+          });
+        case n.LOAD_LIKE_DATA:
+          return o.default({}, b, {
+            isLikeLoading: c.isLikeLoading,
+          });
+        case n.GET_LIKE_DATA:
+          return o.default({}, b, {
+            isLikeLoading: false,
+            likeResult: c.likeResult,
+          });
+        default:
+          return b;
+      }
+    };
+  e.default = f;
 }

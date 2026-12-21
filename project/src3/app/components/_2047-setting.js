@@ -2,7 +2,370 @@
  * module 2047
  * deps: [1,155,156,157,159,162,55,2,2048,410,650,804,805,809,1424,810,729,582,1600,1620,1621,1628]
  */
-export default function __module_2047__(g,r,i,a,m,e,d) {
-var _0x8bb3e=_0x6986;(function(_0x579ee4,_0x539a61){var _0x116ca5=_0x6986,_0x50ecaa=_0x579ee4();while(!![]){try{var _0x39b374=parseInt(_0x116ca5(0x9d))/1+-parseInt(_0x116ca5(0xb2))/2*(parseInt(_0x116ca5(0xeb))/3)+parseInt(_0x116ca5(0x11e))/4+-parseInt(_0x116ca5(0x8f))/5*(parseInt(_0x116ca5(0xea))/6)+-parseInt(_0x116ca5(0x9e))/7*(-parseInt(_0x116ca5(0x120))/8)+parseInt(_0x116ca5(0xd9))/9*(-parseInt(_0x116ca5(0xf2))/10)+-parseInt(_0x116ca5(0xba))/11;if(_0x39b374===_0x539a61)break;else _0x50ecaa['push'](_0x50ecaa['shift']());}catch(_0x5d65e6){_0x50ecaa['push'](_0x50ecaa['shift']());}}}(_0x18da,-0x2d6d2+-0xdf2e+-0x15a2f*-0x5));var t=r(d[-0x9a3+-0x15b1+0x191*0x14]);function _0x18da(){var _0xe1d2e7=['apply','createRef','createAnim','title','exPath','render','set','container','focus','NREuE','ouXeI','listCardCo','mnDark','eArea','dxGnO','isMoreList','48qNcmxS','3faTcKc','Setting','ght','Component','TZCsF','Loading','kXKpw','3130KYrWSD','defineProp','mcxrx','BqMoe','contentCon','rHpFq','page','currentHei','RrbqM','atedCompon','hLastDateF','white','tYhIr','lYGVL','MdUjk','YjEiW','valueOf','calListSty','map','StyleSheet','has','android','zBnmv','BStMX','setState','FiNzL','tainer','Value','_onEndReac','row','tainerDark','Bar','CzmkE','pczvY','initData','rzLJD','props','ios','_unsubscri','kBWAg','__esModule','fXlqv','darkMode','getOwnProp','1201396AJVIKh','Dark','167288QKeHgJ','state','View','IZlVK','IST','0|2','colors','light-cont','XlquT','_isMounted','mainStyle','hasOwnProp','ieDub','Platform','undefined','_renderFlo','ChineseWit','navigation','xfzXL','event','ooter','scrollTo','mUELu','upGxi','list','ertyDescri','secondary','SafeAreaVi','listCatego','AndroidSaf','oktEE','116870bzGEvf','componentD','LargeList','main','scroll','vsSEu','split','interpolat','default','call','atButtons','newestColu','constructo','center','360605XzefOo','91QbxDuJ','KxXwS','dHOEk','PnNWJ','hLastDateH','route','isAllLoade','aNcYW','JusoM','componentW','ntainer','eader','ent','idMount','object','params','ButtonClic','FlatListRe','sham','Animated','146018IGYLlP','erty','tKWhZ','Main','le-up','get','handleBack','WlItZ','866954mpcUqS','ptor','createElem','absolute','moreList','construct','BgXmi','connect','showStatus','oOqdT','HISTZ','prototype','create','function','StatusBar','_PROMOTE_L','illUnmount','dInzV','background','comicVerti','_renderInd','addListene','angle-doub','length','eAuSU','5|3|1|4|6|','total','vnYJM','modifyData','endLoading','API_COMBIC','11331bAkLop'];_0x18da=function(){return _0xe1d2e7;};return _0x18da();}Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0xd*0x15a+0x13a+-0x12cc);function _0x6986(_0x2c1a98,_0x224fb0){var _0x15394=_0x18da();return _0x6986=function(_0x5e6aa1,_0x148b4e){_0x5e6aa1=_0x5e6aa1-125;var _0x15b2cd=_0x15394[_0x5e6aa1];return _0x15b2cd;},_0x6986(_0x2c1a98,_0x224fb0);}var n=t(r(d[0x120d+-0xf52+-0x2ba])),o=t(r(d[0x1aba+-0x1128+0x22*-0x48])),l=t(r(d[0x1*0x8+0x1*-0x481+0x47c])),u=t(r(d[-0x825+0x1*0x7c7+0x62])),s=t(r(d[-0x5*-0x182+0x3*-0x89+-0x5ea])),c=P(r(d[0x12b*-0x1b+-0xbd3+-0x12*-0x269])),f=r(d[-0xda*0x17+-0x1c15+0x2fb2]),h=t(r(d[0x4f7*-0x3+-0xc3c+0x199*0x11])),p=r(d[-0x1093+0x19b1+-0x915]),y=P(r(d[0x1*-0x236d+0x1ba4+0x7d3])),S=r(d[-0x1aca+-0x1*-0x573+0x1562]),v=t(r(d[-0x3b4+0x11*-0x71+0x2b*0x43])),L=r(d[0x1*-0xf33+-0x21a8+0x4e4*0xa]),w=t(r(d[0x25c7+0x1*-0x2452+-0x167])),_=t(r(d[-0x347*0x9+-0x266*0xd+0xa9*0x5c])),M=r(d[0x2*0xf5d+-0x1*-0x14fe+-0x33a8]),b=(r(d[-0x1636+-0x346+0x1f*0xd3]),r(d[-0x78d+0xb*-0x27f+0x382*0xa])),k=r(d[0xb7*-0x9+0x21b6+-0x1b34]),C=r(d[0x167b+-0x163*-0x7+-0x201c]),B=t(r(d[0x109c+-0x9a3*0x1+-0x6e4]));function O(_0x53a03a){var _0x58703f=_0x8bb3e,_0x1738cc={'vsSEu':function(_0xc559a8,_0x290654){return _0xc559a8!=_0x290654;},'CzmkE':"function"};if(_0x1738cc["vsSEu"](_0x1738cc["CzmkE"],typeof WeakMap))return null;var _0x3c1085=new WeakMap(),_0x2a598e=new WeakMap();return(O=function(_0x1f85a8){return _0x1f85a8?_0x2a598e:_0x3c1085;})(_0x53a03a);}function P(_0x3a8e94,_0x4cb428){var _0x6b1e6c=_0x8bb3e,_0x50bb31={'aNcYW':"5|3|1|4|6|0|2",'fXlqv':function(_0xe63b58,_0xbf65c){return _0xe63b58!==_0xbf65c;},'mUELu':"default",'dHOEk':function(_0x3a5403,_0x28475e){return _0x3a5403(_0x28475e);},'kXKpw':function(_0x9d09c7,_0x5f11ef){return _0x9d09c7===_0x5f11ef;},'IZlVK':function(_0x5a55d7,_0x5276d0){return _0x5a55d7!=_0x5276d0;},'oktEE':"object",'rzLJD':"function",'BqMoe':function(_0x276b6d,_0x246ccd){return _0x276b6d&&_0x246ccd;}},_0xe73701=_0x50bb31["aNcYW"]["split"]('|'),_0x4cd9f3=-0x29*-0xef+-0x21c3*0x1+-0x121*0x4;while(!![]){switch(_0xe73701[_0x4cd9f3++]){case'0':for(var _0x13aeda in _0x3a8e94)if(_0x50bb31["fXlqv"](_0x50bb31["mUELu"],_0x13aeda)&&Object["prototype"]["hasOwnProperty"]["call"](_0x3a8e94,_0x13aeda)){var _0x5567b1=_0x34b78b?Object["getOwnPropertyDescri"+"ptor"](_0x3a8e94,_0x13aeda):null;_0x5567b1&&(_0x5567b1["get"]||_0x5567b1["set"])?Object["defineProperty"](_0x5af646,_0x13aeda,_0x5567b1):_0x5af646[_0x13aeda]=_0x3a8e94[_0x13aeda];}continue;case'1':var _0x5d3499=_0x50bb31["dHOEk"](O,_0x4cb428);continue;case'2':return _0x5af646["default"]=_0x3a8e94,_0x5d3499&&_0x5d3499["set"](_0x3a8e94,_0x5af646),_0x5af646;case'3':if(_0x50bb31["kXKpw"](null,_0x3a8e94)||_0x50bb31["IZlVK"](_0x50bb31["oktEE"],typeof _0x3a8e94)&&_0x50bb31["IZlVK"](_0x50bb31["rzLJD"],typeof _0x3a8e94))return{'default':_0x3a8e94};continue;case'4':if(_0x5d3499&&_0x5d3499["has"](_0x3a8e94))return _0x5d3499["get"](_0x3a8e94);continue;case'5':if(_0x50bb31["BqMoe"](!_0x4cb428,_0x3a8e94)&&_0x3a8e94["__esModule"])return _0x3a8e94;continue;case'6':var _0x5af646={},_0x34b78b=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;}break;}}function R(){var _0x1e2720=_0x8bb3e,_0xca8998={'mcxrx':function(_0x494754,_0x5b99aa){return _0x494754==_0x5b99aa;},'pczvY':"undefined",'upGxi':"function"};if(_0xca8998["mcxrx"](_0xca8998["pczvY"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0xca8998["mcxrx"](_0xca8998["upGxi"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x4f325f){return!1;}}var E=f["Animated"]["createAnimatedCompon"+"ent"](f["StatusBar"]),A=!0,D=!1,I=!1,F={'page':0x0},V=function(_0x9e5cab){var _0xadac09=_0x8bb3e,_0x366015={'PnNWJ':function(_0x2b2769,_0x2c80e8,_0x2543f9,_0x376948,_0x5a65dd,_0x123a64){return _0x2b2769(_0x2c80e8,_0x2543f9,_0x376948,_0x5a65dd,_0x123a64);},'YjEiW':function(_0x590044,_0x374fdc){return _0x590044>=_0x374fdc;},'oOqdT':function(_0x64fe20,_0x3ea957){return _0x64fe20==_0x3ea957;},'NREuE':function(_0x2c5679,_0x5dd888){return _0x2c5679(_0x5dd888);},'lYGVL':function(_0x30bbb8,_0x4c51b7,_0xbca86a){return _0x30bbb8(_0x4c51b7,_0xbca86a);},'rHpFq':function(_0x235b83,_0x539045){return _0x235b83===_0x539045;},'dInzV':"absolute",'KxXwS':"center",'vnYJM':"angle-double-up",'FiNzL':"white",'WlItZ':function(_0x1444fa,_0xaaf67f,_0x13411b){return _0x1444fa(_0xaaf67f,_0x13411b);},'BgXmi':"focus",'RrbqM':function(_0x411e22,_0x6c9509){return _0x411e22===_0x6c9509;},'tKWhZ':"ios",'ouXeI':function(_0x1e1536,_0xf2706e){return _0x1e1536===_0xf2706e;},'MdUjk':"light-content",'JusoM':function(_0x4aaa5e){return _0x4aaa5e();},'kBWAg':"componentDidMount",'eAuSU':"componentWillUnmount",'ieDub':"render"};(0x191a+0x1842+-0x315c,l["default"])(_0x30ee95,_0x9e5cab);var _0x24675d,_0x5dbd4e,_0x5868a1=(_0x24675d=_0x30ee95,_0x5dbd4e=_0x366015["JusoM"](R),function(){var _0x3e43ae=_0xadac09,_0x1bd778,_0x815648=(-0x68e*-0x5+-0x1457+0xc6f*-0x1,s["default"])(_0x24675d);if(_0x5dbd4e){var _0x24105d=(-0x171f+0x1a3*-0x14+0x37db,s["default"])(this)["constructo"+'r'];_0x1bd778=Reflect["construct"](_0x815648,arguments,_0x24105d);}else _0x1bd778=_0x815648["apply"](this,arguments);return(-0x136d*-0x2+0x303+-0x29dd,u["default"])(this,_0x1bd778);});function _0x30ee95(_0x2a57b9){var _0x1ec175=_0xadac09,_0xabb020={'XlquT':function(_0x7f2ccf,_0x2cbd93){var _0x3970da=_0x6986;return _0x366015["rHpFq"](_0x7f2ccf,_0x2cbd93);},'tYhIr':_0x366015["dInzV"],'xfzXL':_0x366015["KxXwS"],'TZCsF':_0x366015["vnYJM"],'zBnmv':_0x366015["FiNzL"]},_0x27f12e;return(0xe0c+-0x6aa+-0xe*0x87,n["default"])(this,_0x30ee95),(_0x27f12e=_0x5868a1["call"](this,_0x2a57b9))["scroll"]=new f[("Animated")][("Value")](0x1d6b*-0x1+-0xb*-0x119+0x1158),_0x27f12e["initData"]=function(){var _0x18eae5=_0x1ec175,_0x1b4bd3=_0x27f12e["props"],_0x422b68=_0x1b4bd3["moreList"],_0x4f829c=_0x1b4bd3["route"];_0x366015["PnNWJ"](_0x422b68,y["API_COMBIC_PROMOTE_L"+"IST"],{'id':_0x4f829c["params"]['id'],'page':0x0},A,D,I);},_0x27f12e["_renderIndexPath"]=function(_0xa23867){var _0x3fae67=_0x1ec175,_0x27e3e3=_0xa23867["row"],_0xa68c8b=_0x27f12e["props"]["Main"],_0x4ed6a7=B["default"]["modifyData"](_0xa68c8b["moreList"]["list"]),_0x52dc3c=_0x4ed6a7&&_0x4ed6a7[_0x27e3e3]&&_0x4ed6a7[_0x27e3e3]["map"](function(_0x2b9eaf,_0xfe58b2){var _0x12f314=_0x3fae67;return c["default"]["createElement"](w["default"],{'key':_0xfe58b2,'item':_0x2b9eaf,'categoryStyle':k["comicVerticalListSty"+'le']["listCatego"+'ry'],'containerStyle':k["comicVerticalListSty"+'le']["listCardContainer"]});});return c["default"]["createElement"](f["View"],{'style':_0xabb020["XlquT"]('1',g["darkMode"])?L["mainStyle"]["newestColumnDark"]:L["mainStyle"]["newestColu"+'mn']},_0x52dc3c);},_0x27f12e["_renderFloatButtons"]=function(){var _0x541f93=_0x1ec175,_0x27a2f8=_0x27f12e["scroll"]["interpolat"+'e']({'inputRange':[0x344*-0x4+-0x1127+0x1eff,0xc7a+0xca8+-0x17f6],'outputRange':[0x959*-0x3+0x24f0+-0x8e5,0x9b6+0x218b+-0x2b40]});return c["default"]["createElement"](f["Animated"]["View"],{'style':{'position':_0xabb020["tYhIr"],'right':0xa,'bottom':0x46,'width':0x32,'height':0x32,'opacity':_0x27a2f8,'zIndex':_0x27a2f8}},c["default"]["createElement"](f["View"],{'style':{'width':0x32,'height':0x32,'borderRadius':0x19,'backgroundColor':M["colors"]["secondary"],'justifyContent':_0xabb020["xfzXL"],'alignItems':_0xabb020["xfzXL"]}},c["default"]["createElement"](_["default"],{'name':_0xabb020["TZCsF"],'onPress':function(){var _0x2ab8a5=_0x541f93;return _0x27f12e["FlatListRe"+'f']["scrollTo"]({'x':0x0,'y':0x0});},'color':_0xabb020["zBnmv"],'size':0x16,'style':{'padding':0xd,'paddingHorizontal':0x12,'borderRadius':0x19}})));},_0x27f12e["_onEndReac"+'h']=function(){var _0x89bbf=_0x1ec175,_0x8f4172,_0x22ac82,_0x41462e=_0x27f12e["props"],_0x232f64=_0x41462e["Main"],_0x586e03=_0x41462e["route"];if(_0x366015["YjEiW"](_0x366015["oOqdT"](null,_0x8f4172=_0x232f64["moreList"])?void(0x229c+-0x94*0x35+-0x1fc*0x2):_0x8f4172["list"]["length"],_0x366015["NREuE"](parseInt,_0x366015["oOqdT"](null,_0x22ac82=_0x232f64["moreList"])?void(-0xe88+0x19*-0x184+-0x16*-0x262):_0x22ac82["total"])))return _0x27f12e["setState"]({'isAllLoaded':!0}),!1;_0x366015["lYGVL"](setTimeout,function(){var _0x381683=_0x89bbf;_0x27f12e["FlatListRe"+'f']["endLoading"](),D=!0,A=!1,I=!1,F["page"]+=0x1cdc+-0x1*-0x1597+-0x1939*0x2,F['id']=_0x586e03["params"]['id'],(0x3dc+0x1123+0x7d*-0x2b,_0x27f12e["props"]["moreList"])(y["API_COMBIC_PROMOTE_L"+"IST"],F,A,D,I);},0x1ba5+0xa98+0x205*-0x11);},_0x27f12e["state"]={'showStatusBar':!0,'isAllLoaded':!1,'showBanner':!0},_0x27f12e["FlatListRe"+'f']=c["default"]["createRef"](),_0x27f12e;}return(-0x6a*0x5d+0x4e2+0x434*0x8,o["default"])(_0x30ee95,[{'key':_0x366015["kBWAg"],'value':function(){var _0x24bf8e=_0xadac09,_0x96752d={'dxGnO':function(_0x2f1863,_0x50f2c1,_0x56bab5){var _0x3c38fa=_0x6986;return _0x366015["WlItZ"](_0x2f1863,_0x50f2c1,_0x56bab5);}},_0x423b49=this,_0x19f32f=this["props"]["navigation"];this["_isMounted"]=!0,this["_unsubscri"+'be']=_0x19f32f["addListene"+'r'](_0x366015["BgXmi"],function(){var _0x34b00a=_0x24bf8e;_0x423b49["_isMounted"]&&_0x423b49["setState"]({'showStatusBar':!_0x423b49["state"]["showStatusBar"],'showBanner':!1},function(){var _0x4afaa8=_0x34b00a;_0x96752d["dxGnO"](setTimeout,function(){var _0x2ba073=_0x4afaa8;_0x423b49["_isMounted"]&&_0x423b49["setState"]({'showStatusBar':!_0x423b49["state"]["showStatusBar"],'showBanner':!0});},-0xa75+-0xbfa+0x1670);});}),this["initData"]();}},{'key':_0x366015["eAuSU"],'value':function(){var _0x8703ce=_0xadac09;this["_isMounted"]=!1,this["_unsubscri"+'be']();}},{'key':_0x366015["ieDub"],'value':function(){var _0x3d7368=_0xadac09,_0x460bd2={'HISTZ':function(_0x3a5dab,_0x4ca2e0){var _0x308dc1=_0x6986;return _0x366015["RrbqM"](_0x3a5dab,_0x4ca2e0);},'BStMX':_0x366015["tKWhZ"]},_0x431d71=this,_0x50be04=this["props"],_0x81b9e1=_0x50be04["Main"],_0x2fcf2e=_0x50be04["route"],_0x114358=this["state"]["isAllLoade"+'d'],_0x5c748d=_0x81b9e1?_0x81b9e1["moreList"]["list"]:[],_0x35fdb2=[{'items':B["default"]["modifyData"](_0x5c748d)}];return c["default"]["createElement"](f["SafeAreaVi"+'ew'],{'style':x["AndroidSafeArea"]},c["default"]["createElement"](f["View"],{'style':[L["mainStyle"]["container"],_0x366015["rHpFq"]('1',g["darkMode"])?{'backgroundColor':M["colors"]["backgroundDark"]}:{}]},_0x81b9e1["isMoreListLoading"]?c["default"]["createElement"](v["default"],null):c["default"]["createElement"](f["View"],{'style':_0x366015["ouXeI"]('1',g["darkMode"])?L["mainStyle"]["contentContainerDark"]:L["mainStyle"]["contentContainer"]},c["default"]["createElement"](E,{'backgroundColor':M["colors"]["main"],'translucent':!0,'barStyle':_0x366015["MdUjk"],'hidden':!1}),c["default"]["createElement"](h["default"],{'handleBackButtonClick':this["handleBackButtonClic"+'k'],'headerStyle':{'marginBottom':0xa},'title':_0x2fcf2e["params"]["title"]}),c["default"]["createElement"](b["LargeList"],{'ref':function(_0x58bcd8){var _0x2b08c9=_0x3d7368;_0x431d71["FlatListRe"+'f']=_0x58bcd8;},'data':_0x35fdb2,'heightForSection':function(){var _0x670a2d=_0x3d7368;return _0x460bd2["HISTZ"](_0x460bd2["BStMX"],f["Platform"]['OS'])?-0x1b1*0x1+-0x739+0x926:-0x1*0x1612+0xb78+0xa9a;},'heightForIndexPath':function(){return-0x8*0x241+0x21c6+-0x1*0xebf;},'renderIndexPath':this["_renderIndexPath"],'loadingFooter':C["ChineseWithLastDateF"+"ooter"],'allLoaded':_0x114358,'onLoading':this["_onEndReac"+'h'],'refreshHeader':C["ChineseWithLastDateH"+"eader"],'onScroll':f["Animated"]["event"]([{'nativeEvent':{'contentOffset':{'y':this["scroll"]}}}],{'useNativeDriver':!1})}),this["_renderFloatButtons"]())));}}]),_0x30ee95;}(c["Component"]),j=(0x2*0x470+0xb4e+-0x142e,p["connect"])(function(_0x43a559){var _0x2d6645=_0x8bb3e;return{'Main':_0x43a559["Main"],'Setting':_0x43a559["Setting"]};},{'moreList':S["moreList"]})(V);e["default"]=j;var x=f["StyleSheet"]["create"]({'AndroidSafeArea':{'flex':0x1,'backgroundColor':M["colors"]["main"],'paddingTop':"android"===f["Platform"]['OS']?f["StatusBar"]["currentHeight"]:-0x2f*-0x4d+0x1595+0x5f4*-0x6}});
-
+export default function __module_2047__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    s = t(r(d[5])),
+    c = P(r(d[6])),
+    f = r(d[7]),
+    h = t(r(d[8])),
+    p = r(d[9]),
+    y = P(r(d[10])),
+    S = r(d[11]),
+    v = t(r(d[12])),
+    L = r(d[13]),
+    w = t(r(d[14])),
+    _ = t(r(d[15])),
+    M = r(d[16]),
+    b = (r(d[17]), r(d[18])),
+    k = r(d[19]),
+    C = r(d[20]),
+    B = t(r(d[21]));
+  function O(q) {
+    if ("function" != typeof WeakMap) return null;
+    var z = new WeakMap(),
+      G = new WeakMap();
+    return (O = function (H) {
+      return H ? G : z;
+    })(q);
+  }
+  function P(q, z) {
+    if (!z && q && q.__esModule) return q;
+    if (null === q || ("object" != typeof q && "function" != typeof q))
+      return {
+        default: q,
+      };
+    var G = O(z);
+    if (G && G.has(q)) return G.get(q);
+    var H = {},
+      J = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var K in q)
+      if ("default" !== K && Object.prototype.hasOwnProperty.call(q, K)) {
+        var N = J ? Object.getOwnPropertyDescriptor(q, K) : null;
+        N && (N.get || N.set) ? Object.defineProperty(H, K, N) : (H[K] = q[K]);
+      }
+    return (H.default = q), G && G.set(q, H), H;
+  }
+  function R() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (q) {
+      return false;
+    }
+  }
+  var E = f.Animated.createAnimatedComponent(f.StatusBar),
+    A = true,
+    D = false,
+    I = false,
+    F = {
+      page: 0,
+    },
+    V = (function (q) {
+      l.default(J, q);
+      var z,
+        G,
+        H =
+          ((z = J),
+          (G = R()),
+          function () {
+            var K,
+              N = s.default(z);
+            if (G) {
+              var Q = s.default(this).constructor;
+              K = Reflect.construct(N, arguments, Q);
+            } else K = N.apply(this, arguments);
+            return u.default(this, K);
+          });
+      function J(K) {
+        var N;
+        return (
+          n.default(this, J),
+          ((N = H.call(this, K)).scroll = new f.Animated.Value(0)),
+          (N.initData = function () {
+            var Q = N.props,
+              T = Q.moreList,
+              U = Q.route;
+            T(
+              y.API_COMBIC_PROMOTE_LIST,
+              {
+                id: U.params.id,
+                page: 0,
+              },
+              A,
+              D,
+              I
+            );
+          }),
+          (N._renderIndexPath = function (Q) {
+            var T = Q.row,
+              U = N.props.Main,
+              W = B.default.modifyData(U.moreList.list),
+              X =
+                W &&
+                W[T] &&
+                W[T].map(function (Y, Z) {
+                  return c.default.createElement(w.default, {
+                    key: Z,
+                    item: Y,
+                    categoryStyle: k.comicVerticalListStyle.listCategory,
+                    containerStyle: k.comicVerticalListStyle.listCardContainer,
+                  });
+                });
+            return c.default.createElement(
+              f.View,
+              {
+                style:
+                  "1" === g.darkMode
+                    ? L.mainStyle.newestColumnDark
+                    : L.mainStyle.newestColumn,
+              },
+              X
+            );
+          }),
+          (N._renderFloatButtons = function () {
+            var Q = N.scroll.interpolate({
+              inputRange: [200, 300],
+              outputRange: [0, 1],
+            });
+            return c.default.createElement(
+              f.Animated.View,
+              {
+                style: {
+                  position: "absolute",
+                  right: 10,
+                  bottom: 70,
+                  width: 50,
+                  height: 50,
+                  opacity: Q,
+                  zIndex: Q,
+                },
+              },
+              c.default.createElement(
+                f.View,
+                {
+                  style: {
+                    width: 50,
+                    height: 50,
+                    borderRadius: 25,
+                    backgroundColor: M.colors.secondary,
+                    justifyContent: "center",
+                    alignItems: "center",
+                  },
+                },
+                c.default.createElement(_.default, {
+                  name: "angle-double-up",
+                  onPress: function () {
+                    return N.FlatListRef.scrollTo({
+                      x: 0,
+                      y: 0,
+                    });
+                  },
+                  color: "white",
+                  size: 22,
+                  style: {
+                    padding: 13,
+                    paddingHorizontal: 18,
+                    borderRadius: 25,
+                  },
+                })
+              )
+            );
+          }),
+          (N._onEndReach = function () {
+            var Q,
+              T,
+              U = N.props,
+              W = U.Main,
+              X = U.route;
+            if (
+              (null == (Q = W.moreList) ? void 0 : Q.list.length) >=
+              parseInt(null == (T = W.moreList) ? void 0 : T.total)
+            )
+              return (
+                N.setState({
+                  isAllLoaded: true,
+                }),
+                false
+              );
+            setTimeout(function () {
+              N.FlatListRef.endLoading(),
+                (D = true),
+                (A = false),
+                (I = false),
+                (F.page += 1),
+                (F.id = X.params.id),
+                N.props.moreList(y.API_COMBIC_PROMOTE_LIST, F, A, D, I);
+            }, 1000);
+          }),
+          (N.state = {
+            showStatusBar: true,
+            isAllLoaded: false,
+            showBanner: true,
+          }),
+          (N.FlatListRef = c.default.createRef()),
+          N
+        );
+      }
+      return (
+        o.default(J, [
+          {
+            key: "componentDidMount",
+            value: function () {
+              var K = this,
+                N = this.props.navigation;
+              (this._isMounted = true),
+                (this._unsubscribe = N.addListener("focus", function () {
+                  K._isMounted &&
+                    K.setState(
+                      {
+                        showStatusBar: !K.state.showStatusBar,
+                        showBanner: false,
+                      },
+                      function () {
+                        setTimeout(function () {
+                          K._isMounted &&
+                            K.setState({
+                              showStatusBar: !K.state.showStatusBar,
+                              showBanner: true,
+                            });
+                        }, 1);
+                      }
+                    );
+                })),
+                this.initData();
+            },
+          },
+          {
+            key: "componentWillUnmount",
+            value: function () {
+              (this._isMounted = false), this._unsubscribe();
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var K = this,
+                N = this.props,
+                Q = N.Main,
+                T = N.route,
+                U = this.state.isAllLoaded,
+                W = Q ? Q.moreList.list : [],
+                X = [
+                  {
+                    items: B.default.modifyData(W),
+                  },
+                ];
+              return c.default.createElement(
+                f.SafeAreaView,
+                {
+                  style: x.AndroidSafeArea,
+                },
+                c.default.createElement(
+                  f.View,
+                  {
+                    style: [
+                      L.mainStyle.container,
+                      "1" === g.darkMode
+                        ? {
+                            backgroundColor: M.colors.backgroundDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  Q.isMoreListLoading
+                    ? c.default.createElement(v.default, null)
+                    : c.default.createElement(
+                        f.View,
+                        {
+                          style:
+                            "1" === g.darkMode
+                              ? L.mainStyle.contentContainerDark
+                              : L.mainStyle.contentContainer,
+                        },
+                        c.default.createElement(E, {
+                          backgroundColor: M.colors.main,
+                          translucent: true,
+                          barStyle: "light-content",
+                          hidden: false,
+                        }),
+                        c.default.createElement(h.default, {
+                          handleBackButtonClick: this.handleBackButtonClick,
+                          headerStyle: {
+                            marginBottom: 10,
+                          },
+                          title: T.params.title,
+                        }),
+                        c.default.createElement(b.LargeList, {
+                          ref: function (Y) {
+                            K.FlatListRef = Y;
+                          },
+                          data: X,
+                          heightForSection: function () {
+                            return "ios" === f.Platform.OS ? 60 : 0;
+                          },
+                          heightForIndexPath: function () {
+                            return 255;
+                          },
+                          renderIndexPath: this._renderIndexPath,
+                          loadingFooter: C.ChineseWithLastDateFooter,
+                          allLoaded: U,
+                          onLoading: this._onEndReach,
+                          refreshHeader: C.ChineseWithLastDateHeader,
+                          onScroll: f.Animated.event(
+                            [
+                              {
+                                nativeEvent: {
+                                  contentOffset: {
+                                    y: this.scroll,
+                                  },
+                                },
+                              },
+                            ],
+                            {
+                              useNativeDriver: false,
+                            }
+                          ),
+                        }),
+                        this._renderFloatButtons()
+                      )
+                )
+              );
+            },
+          },
+        ]),
+        J
+      );
+    })(c.Component),
+    j = p.connect(
+      function (q) {
+        return {
+          Main: q.Main,
+          Setting: q.Setting,
+        };
+      },
+      {
+        moreList: S.moreList,
+      }
+    )(V);
+  e.default = j;
+  var x = f.StyleSheet.create({
+    AndroidSafeArea: {
+      flex: 1,
+      backgroundColor: M.colors.main,
+      paddingTop: "android" === f.Platform.OS ? f.StatusBar.currentHeight : 0,
+    },
+  });
 }

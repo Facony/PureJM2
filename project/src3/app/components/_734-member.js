@@ -2,7 +2,213 @@
  * module 734
  * deps: [1,155,156,157,159,162,55,735,2,803,1652,1661,1871,2041,2043,651,2046,729,410]
  */
-export default function __module_734__(g,r,i,a,m,e,d) {
-var _0x279ea8=_0x2bdf;(function(_0x250b11,_0x57616f){var _0x4c583f=_0x2bdf,_0x5be99d=_0x250b11();while(!![]){try{var _0x49ca73=-parseInt(_0x4c583f(0xff))/1*(parseInt(_0x4c583f(0x115))/2)+-parseInt(_0x4c583f(0x130))/3+-parseInt(_0x4c583f(0xfd))/4*(-parseInt(_0x4c583f(0xe8))/5)+parseInt(_0x4c583f(0xe4))/6+-parseInt(_0x4c583f(0xdb))/7+-parseInt(_0x4c583f(0xd2))/8+parseInt(_0x4c583f(0xdd))/9;if(_0x49ca73===_0x57616f)break;else _0x5be99d['push'](_0x5be99d['shift']());}catch(_0x3dfb5f){_0x5be99d['push'](_0x5be99d['shift']());}}}(_0x4b4b,-0x103866+-0xf5e1*0x4+-0x1d6839*-0x1));function _0x2bdf(_0x772ddf,_0x26a4a5){var _0x6de5d8=_0x4b4b();return _0x2bdf=function(_0x26ace2,_0x1f91ea){_0x26ace2=_0x26ace2-202;var _0xf0fdff=_0x6de5d8[_0x26ace2];return _0xf0fdff;},_0x2bdf(_0x772ddf,_0x26a4a5);}var t=r(d[-0x1*-0xdd3+0x9*0x125+0x304*-0x8]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0x25d3*0x1+0x3cc+-0x119*-0x1f);var n=t(r(d[-0x16a3+-0x2106+0x37aa])),o=t(r(d[0x21cf*0x1+0x2*-0x955+-0xf23])),l=t(r(d[0x1ee*-0x14+0xb15+0x1b86])),c=t(r(d[-0x1bc7+-0x15a2+-0x316d*-0x1])),u=t(r(d[-0x1ed1+0xb*-0x47+-0x19*-0x15b])),f=function(_0x15a1b1,_0xb73e2e){var _0x276a44=_0x279ea8,_0x30c6c5={'OSiYE':"7|3|5|4|2|0|6|1",'KGUmM':function(_0x5e5b23,_0xe8869f){return _0x5e5b23!==_0xe8869f;},'dizil':"default",'irTPc':function(_0x166344,_0x21b6fd){return _0x166344===_0x21b6fd;},'LxtwB':function(_0x1fdf0b,_0x8dec36){return _0x1fdf0b!=_0x8dec36;},'MnXQm':"object",'ZKsDQ':function(_0x1365cc,_0x2d6f69){return _0x1365cc!=_0x2d6f69;},'uHrbR':"function",'GJYBO':function(_0xc7d55f,_0x50bf32){return _0xc7d55f(_0x50bf32);},'lcFGv':function(_0x249820,_0x5f1404){return _0x249820&&_0x5f1404;}},_0x155b68=_0x30c6c5["OSiYE"]["split"]('|'),_0x14fa5c=0x37a+-0x1eb8+0x2*0xd9f;while(!![]){switch(_0x155b68[_0x14fa5c++]){case'0':for(var _0x2283a6 in _0x15a1b1)if(_0x30c6c5["KGUmM"](_0x30c6c5["dizil"],_0x2283a6)&&Object["prototype"]["hasOwnProperty"]["call"](_0x15a1b1,_0x2283a6)){var _0x1841ad=_0x140bb2?Object["getOwnPropertyDescri"+"ptor"](_0x15a1b1,_0x2283a6):null;_0x1841ad&&(_0x1841ad["get"]||_0x1841ad["set"])?Object["defineProperty"](_0x59ed47,_0x2283a6,_0x1841ad):_0x59ed47[_0x2283a6]=_0x15a1b1[_0x2283a6];}continue;case'1':return _0x59ed47;case'2':var _0x59ed47={},_0x140bb2=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'3':if(_0x30c6c5["irTPc"](null,_0x15a1b1)||_0x30c6c5["LxtwB"](_0x30c6c5["MnXQm"],typeof _0x15a1b1)&&_0x30c6c5["ZKsDQ"](_0x30c6c5["uHrbR"],typeof _0x15a1b1))return{'default':_0x15a1b1};continue;case'4':if(_0x1aaf5d&&_0x1aaf5d["has"](_0x15a1b1))return _0x1aaf5d["get"](_0x15a1b1);continue;case'5':var _0x1aaf5d=_0x30c6c5["GJYBO"](_,_0xb73e2e);continue;case'6':_0x59ed47["default"]=_0x15a1b1,_0x1aaf5d&&_0x1aaf5d["set"](_0x15a1b1,_0x59ed47);continue;case'7':if(_0x30c6c5["lcFGv"](!_0xb73e2e,_0x15a1b1)&&_0x15a1b1["__esModule"])return _0x15a1b1;continue;}break;}}(r(d[0x6fb+0x1*0x10f1+-0x17e6])),p=r(d[-0x2*-0x783+-0x240a*0x1+0x1*0x150b]),s=r(d[-0x7*-0x389+-0x21e6+0x92f]),v=t(r(d[0x20b6+0xb*0x1ef+-0x1*0x35f2])),y=t(r(d[0x316+0x8ba+-0xbc6])),b=t(r(d[-0xcbb+-0x11*-0x77+0x4df])),h=t(r(d[0xd58+-0x1a8e+-0xd42*-0x1])),S=t(r(d[-0x1f*0x6b+-0x3e+-0x40*-0x35])),w=t(r(d[0x100*0x20+0x3*-0x281+-0x186f])),M=r(d[-0xebc*-0x2+-0x20b1+0xc*0x46]),O=t(r(d[0x90c*0x2+0x1529*-0x1+0x321])),E=r(d[-0x59f+0x25*-0x35+0xd59]),P=r(d[-0xcf5*-0x3+-0x18f5+-0xdd8]);function _(_0x120bdc){var _0x5c0627=_0x279ea8,_0x2a9138={'lIvfL':function(_0x4045e6,_0x337df5){return _0x4045e6!=_0x337df5;},'bIQxa':"function"};if(_0x2a9138["lIvfL"](_0x2a9138["bIQxa"],typeof WeakMap))return null;var _0x5e934f=new WeakMap(),_0x388af6=new WeakMap();return(_=function(_0x144a37){return _0x144a37?_0x388af6:_0x5e934f;})(_0x120bdc);}function j(){var _0xf5782c=_0x279ea8,_0x13c28f={'YDnmM':function(_0x9a6f6b,_0x5104b2){return _0x9a6f6b==_0x5104b2;},'KeXjo':"undefined",'dRvAU':function(_0x50c597,_0x1df657){return _0x50c597==_0x1df657;},'mubsj':"function"};if(_0x13c28f["YDnmM"](_0x13c28f["KeXjo"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x13c28f["dRvAU"](_0x13c28f["mubsj"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0xe25d05){return!1;}}var k=(-0x3b*0x13+-0x1*-0x4e5+-0x84,p["createMaterialTopTab"+"Navigator"])(),A=function(_0xcc0ed2){var _0x4e17ca=_0x279ea8,_0x3a5451={'zqnvn':function(_0x506129,_0x33e9e6){return _0x506129<_0x33e9e6;},'CFiFJ':function(_0x9e6f4,_0x38672f){return _0x9e6f4+_0x38672f;},'YlUKX':function(_0x16ac3e,_0x36078e){return _0x16ac3e==_0x36078e;},'yDhmE':function(_0x41a35e,_0x1dc766){return _0x41a35e==_0x1dc766;},'NqvyQ':"never",'xRUMW':"bottom",'PAcrm':"Home",'EWLRL':"home",'bjfjM':"Categories",'anUGD':"layer-grou"+'p','PngwC':"Games",'CksSx':"gamepad",'suRkb':"Video",'LLDtY':"小電影",'UABEk':"video",'VkRbK':"Forum",'aSCxo':"討論區",'UTPBF':"comment-do"+'ts','RpODc':"Member",'WWntx':"個人中心",'KlHHU':"user-circl"+'e','jLqwA':function(_0x420bd6){return _0x420bd6();},'fkWSy':"componentDidMount",'XVcUk':"render"};(0x3*0x49c+-0x15*-0x121+-0x2589,l["default"])(_0xdd0bbe,_0xcc0ed2);var _0xf14b69,_0x5dd4e1,_0x217cf5=(_0xf14b69=_0xdd0bbe,_0x5dd4e1=_0x3a5451["jLqwA"](j),function(){var _0x454662=_0x4e17ca,_0x39bff7,_0x244d8a=(0x239c+-0x1ec4+-0x4d8,u["default"])(_0xf14b69);if(_0x5dd4e1){var _0x3072c3=(0x1e84+-0x47c+-0x1a08,u["default"])(this)["constructo"+'r'];_0x39bff7=Reflect["construct"](_0x244d8a,arguments,_0x3072c3);}else _0x39bff7=_0x244d8a["apply"](this,arguments);return(-0x6f*0x21+0x2af*0x2+0x8f1,c["default"])(this,_0x39bff7);});function _0xdd0bbe(){var _0x221ef0=_0x4e17ca,_0x42adcf;(-0x176e+-0x16c1+-0x3*-0xf65,n["default"])(this,_0xdd0bbe);for(var _0x41a482=arguments["length"],_0x8adc5d=new Array(_0x41a482),_0x49f33e=0x1a0e+0xb6+-0x1ac4;_0x3a5451["zqnvn"](_0x49f33e,_0x41a482);_0x49f33e++)_0x8adc5d[_0x49f33e]=arguments[_0x49f33e];return(_0x42adcf=_0x217cf5["call"]["apply"](_0x217cf5,[this]["concat"](_0x8adc5d)))["scrollableTabView"]={},_0x42adcf["state"]={},_0x42adcf;}return(0x42d*0x9+-0x1c1c+-0x979,o["default"])(_0xdd0bbe,[{'key':_0x3a5451["fkWSy"],'value':function(){}},{'key':_0x3a5451["XVcUk"],'value':function(){var _0x44f3b8=_0x4e17ca,_0x2c375c,_0x5a4d57,_0x1a9c19=this["props"],_0x250447=_0x1a9c19["Notifications"],_0xf013e7=_0x1a9c19["Member"],_0x83c509=_0x3a5451["CFiFJ"](_0x3a5451["YlUKX"](null,_0x250447)?void(0x205e+-0x681+-0x1*0x19dd):_0x3a5451["YlUKX"](null,_0x2c375c=_0x250447["notifications"])?void(0x1e*0xa3+-0x4*-0x994+-0x396a*0x1):_0x2c375c["comic_foll"+'ow'],_0x3a5451["YlUKX"](null,_0x250447)?void(0x2*0x4e0+0x36e+-0xd2e):_0x3a5451["yDhmE"](null,_0x5a4d57=_0x250447["notifications"])?void(0xa42+0x1db*0x12+-0x2ba8):_0x5a4d57["site_notic"+'e'])||-0xb8c*0x2+-0x67*-0x49+-0x647;return f["default"]["createElement"](s["SafeAreaVi"+'ew'],{'style':N["AndroidSafeArea"],'forceInset':{'top':_0x3a5451["NqvyQ"]}},f["default"]["createElement"](k["Navigator"],{'lazy':!0,'tabBarPosition':_0x3a5451["xRUMW"],'swipeEnabled':!1,'removeClippedSubviews':!1,'tabBar':function(_0x1611fe){var _0x2c90f0=_0x44f3b8;return f["default"]["createElement"](O["default"],_0x1611fe);}},f["default"]["createElement"](k["Screen"],{'name':_0x3a5451["PAcrm"],'options':{'title':(-0x263+-0x130c*0x2+-0x1*-0x287b,M["lang"])('首頁'),'icon':_0x3a5451["EWLRL"]},'component':v["default"]}),f["default"]["createElement"](k["Screen"],{'name':_0x3a5451["bjfjM"],'options':{'title':(-0x1cf7+-0x5ad+-0x2*-0x1152,M["lang"])('分類'),'icon':_0x3a5451["anUGD"]},'component':b["default"]}),f["default"]["createElement"](k["Screen"],{'name':_0x3a5451["PngwC"],'options':{'title':(0x1aab*0x1+-0x7ad+-0x2*0x97f,M["lang"])('遊戲'),'icon':_0x3a5451["CksSx"]},'component':function(){return null}}),f["default"]["createElement"](k["Screen"],{'name':_0x3a5451["suRkb"],'options':{'title':(0x1*-0x26cf+-0x8c3*-0x3+0x1*0xc86,M["lang"])(_0x3a5451["LLDtY"]),'icon':_0x3a5451["UABEk"]},'component':function(){return null}}),f["default"]["createElement"](k["Screen"],{'name':_0x3a5451["VkRbK"],'options':{'title':(-0x1e5d+-0xc7*-0x14+0xed1,M["lang"])(_0x3a5451["aSCxo"]),'icon':_0x3a5451["UTPBF"]},'component':y["default"]}),f["default"]["createElement"](k["Screen"],{'name':_0x3a5451["RpODc"],'options':{'title':(-0x4*0x5db+0xaf9*0x3+-0x97f,M["lang"])(_0x3a5451["WWntx"]),'icon':_0x3a5451["KlHHU"],'unreadTotal':_0xf013e7["isLogin"]?_0x83c509:0xb30+-0x21bb+0x1*0x168b},'component':h["default"]})));}}]),_0xdd0bbe;}(f["PureComponent"]),B=(-0xf56+-0x664+0xce*0x1b,P["connect"])(function(_0x2123ee){var _0x434ea3=_0x279ea8;return{'Notifications':_0x2123ee["Notifications"],'Member':_0x2123ee["Member"]};})(A);e["default"]=B;function _0x4b4b(){var _0x3e7ed1=['Games','9797832ZxMHvC','VkRbK','dRvAU','ons','hasOwnProp','bottom','MnXQm','Member','gamepad','912184Bpcqtm','Home','18757161FcAoQP','yDhmE','prototype','function','StyleSheet','scrollable','ent','569436wPcyHy','ptor','7|3|5|4|2|','XVcUk','25POWoEP','lIvfL','uHrbR','LLDtY','never','split','defineProp','componentD','render','isLogin','RpODc','erty','Screen','comment-do','video','currentHei','Forum','KeXjo','Categories','home','suRkb','783332UbWALA','StatusBar','7unYqxl','create','createMate','has','ZKsDQ','aSCxo','0|6|1','mubsj','constructo','lcFGv','bjfjM','undefined','site_notic','__esModule','anUGD','fkWSy','bIQxa','rialTopTab','PAcrm','main','UABEk','ertyDescri','270738NtexiL','TabView','AndroidSaf','jLqwA','討論區','set','connect','WWntx','call','PngwC','getOwnProp','dizil','length','Navigator','idMount','個人中心','CFiFJ','SafeAreaVi','GJYBO','irTPc','user-circl','lang','KGUmM','construct','notificati','OSiYE','EWLRL','729435gwkcud','concat','Video','sham','zqnvn','小電影','YDnmM','comic_foll','apply','eArea','ght','NqvyQ','LxtwB','valueOf','YlUKX','android','state','layer-grou','xRUMW','CksSx','createElem','props','colors','KlHHU','default','PureCompon','Platform','get','object','UTPBF','Notificati'];_0x4b4b=function(){return _0x3e7ed1;};return _0x4b4b();}var N=s["StyleSheet"]["create"]({'AndroidSafeArea':{'flex':0x1,'backgroundColor':E["colors"]["main"],'paddingTop':"android"===s["Platform"]['OS']?s["StatusBar"]["currentHeight"]:-0x68d+-0xe7c+0x1509}});
-
+export default function __module_734__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    c = t(r(d[4])),
+    u = t(r(d[5])),
+    f = (function (q, x) {
+      if (!x && q && q.__esModule) return q;
+      if (null === q || ("object" != typeof q && "function" != typeof q))
+        return {
+          default: q,
+        };
+      var z = _(x);
+      if (z && z.has(q)) return z.get(q);
+      var C = {},
+        D = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var F in q)
+        if ("default" !== F && Object.prototype.hasOwnProperty.call(q, F)) {
+          var G = D ? Object.getOwnPropertyDescriptor(q, F) : null;
+          G && (G.get || G.set) ? Object.defineProperty(C, F, G) : (C[F] = q[F]);
+        }
+      (C.default = q), z && z.set(q, C);
+      return C;
+    })(r(d[6])),
+    p = r(d[7]),
+    s = r(d[8]),
+    v = t(r(d[9])),
+    y = t(r(d[10])),
+    b = t(r(d[11])),
+    h = t(r(d[12])),
+    S = t(r(d[13])),
+    w = t(r(d[14])),
+    M = r(d[15]),
+    O = t(r(d[16])),
+    E = r(d[17]),
+    P = r(d[18]);
+  function _(q) {
+    if ("function" != typeof WeakMap) return null;
+    var x = new WeakMap(),
+      z = new WeakMap();
+    return (_ = function (C) {
+      return C ? z : x;
+    })(q);
+  }
+  function j() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (q) {
+      return false;
+    }
+  }
+  var k = p.createMaterialTopTabNavigator(),
+    A = (function (q) {
+      l.default(D, q);
+      var x,
+        z,
+        C =
+          ((x = D),
+          (z = j()),
+          function () {
+            var F,
+              G = u.default(x);
+            if (z) {
+              var H = u.default(this).constructor;
+              F = Reflect.construct(G, arguments, H);
+            } else F = G.apply(this, arguments);
+            return c.default(this, F);
+          });
+      function D() {
+        var F;
+        n.default(this, D);
+        for (var G = arguments.length, H = new Array(G), I = 0; I < G; I++)
+          H[I] = arguments[I];
+        return (
+          ((F = C.call.apply(C, [this].concat(H))).scrollableTabView = {}),
+          (F.state = {}),
+          F
+        );
+      }
+      return (
+        o.default(D, [
+          {
+            key: "componentDidMount",
+            value: function () {},
+          },
+          {
+            key: "render",
+            value: function () {
+              var F,
+                G,
+                H = this.props,
+                I = H.Notifications,
+                J = H.Member,
+                K =
+                  (null == I
+                    ? void 0
+                    : null == (F = I.notifications)
+                    ? void 0
+                    : F.comic_follow) +
+                    (null == I
+                      ? void 0
+                      : null == (G = I.notifications)
+                      ? void 0
+                      : G.site_notice) || 0;
+              return f.default.createElement(
+                s.SafeAreaView,
+                {
+                  style: N.AndroidSafeArea,
+                  forceInset: {
+                    top: "never",
+                  },
+                },
+                f.default.createElement(
+                  k.Navigator,
+                  {
+                    lazy: true,
+                    tabBarPosition: "bottom",
+                    swipeEnabled: false,
+                    removeClippedSubviews: false,
+                    tabBar: function (L) {
+                      return f.default.createElement(O.default, L);
+                    },
+                  },
+                  f.default.createElement(k.Screen, {
+                    name: "Home",
+                    options: {
+                      title: M.lang("首頁"),
+                      icon: "home",
+                    },
+                    component: v.default,
+                  }),
+                  f.default.createElement(k.Screen, {
+                    name: "Categories",
+                    options: {
+                      title: M.lang("分類"),
+                      icon: "layer-group",
+                    },
+                    component: b.default,
+                  }),
+                  f.default.createElement(k.Screen, {
+                    name: "Games",
+                    options: {
+                      title: M.lang("遊戲"),
+                      icon: "gamepad",
+                    },
+                    component: function () {
+                      return null;
+                    },
+                  }),
+                  f.default.createElement(k.Screen, {
+                    name: "Video",
+                    options: {
+                      title: M.lang("小電影"),
+                      icon: "video",
+                    },
+                    component: function () {
+                      return null;
+                    },
+                  }),
+                  f.default.createElement(k.Screen, {
+                    name: "Forum",
+                    options: {
+                      title: M.lang("討論區"),
+                      icon: "comment-dots",
+                    },
+                    component: y.default,
+                  }),
+                  f.default.createElement(k.Screen, {
+                    name: "Member",
+                    options: {
+                      title: M.lang("個人中心"),
+                      icon: "user-circle",
+                      unreadTotal: J.isLogin ? K : 0,
+                    },
+                    component: h.default,
+                  })
+                )
+              );
+            },
+          },
+        ]),
+        D
+      );
+    })(f.PureComponent),
+    B = P.connect(function (q) {
+      return {
+        Notifications: q.Notifications,
+        Member: q.Member,
+      };
+    })(A);
+  e.default = B;
+  var N = s.StyleSheet.create({
+    AndroidSafeArea: {
+      flex: 1,
+      backgroundColor: E.colors.main,
+      paddingTop: "android" === s.Platform.OS ? s.StatusBar.currentHeight : 0,
+    },
+  });
 }

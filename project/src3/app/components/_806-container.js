@@ -2,7 +2,36 @@
  * module 806
  * deps: [1,2,718,729]
  */
-export default function __module_806__(g,r,i,a,m,e,d) {
-function _0x3677(_0x4c98bb,_0x1788ba){var _0x1d2bc7=_0xa4b6();return _0x3677=function(_0x3d9e12,_0x1bb14f){_0x3d9e12=_0x3d9e12-489;var _0x8d4f93=_0x1d2bc7[_0x3d9e12];return _0x8d4f93;},_0x3677(_0x4c98bb,_0x1788ba);}var _0x5e35dc=_0x3677;(function(_0x3ab5c4,_0x5bdbc6){var _0x29be54=_0x3677,_0x56cf7a=_0x3ab5c4();while(!![]){try{var _0x360041=parseInt(_0x29be54(0x1ea))/1*(-parseInt(_0x29be54(0x1ec))/2)+-parseInt(_0x29be54(0x200))/3*(parseInt(_0x29be54(0x1ff))/4)+parseInt(_0x29be54(0x1f6))/5*(parseInt(_0x29be54(0x1f3))/6)+-parseInt(_0x29be54(0x1eb))/7+-parseInt(_0x29be54(0x1f0))/8+-parseInt(_0x29be54(0x1fd))/9+parseInt(_0x29be54(0x1ef))/10;if(_0x360041===_0x5bdbc6)break;else _0x56cf7a['push'](_0x56cf7a['shift']());}catch(_0x3eace9){_0x56cf7a['push'](_0x56cf7a['shift']());}}}(_0xa4b6,0xad9*-0x15a+0x9*0x1385c+0xb06ad));var t=r(d[0xb6a+-0x1062+-0x1a8*-0x3]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["loadingSty"+'le']=void(-0x1d1e+-0x2*-0x55e+0x1262);var o=r(d[0x2405*0x1+0x1e49+-0x607*0xb]),n=t(r(d[0xb66+0x109*0x3+-0xe7f])),l=(r(d[-0x1264+0x2*0xfab+-0xcef]),o["StyleSheet"]["create"]({'container':{'width':0x64,'height':0x50,'alignItems':"center",'justifyContent':"center",'backgroundColor':"transparen"+'t','position':"absolute",'top':(n["default"]["window"]["height"]-50)/2,'left':(n["default"]["window"]["width"]-100)/2,'flexDirection':"column"},'img':{'width':0x64,'height':0x64},'title':{'fontSize':0xe,'color':"gray"}}));function _0xa4b6(){var _0x3519a1=['height','523080rUqZzo','__esModule','136YoRgnO','25869XEUBjj','absolute','center','1jzzzMC','904575VOeebF','3778LdVeaq','default','column','12183680wMsZfl','4946240WvTQsh','erty','transparen','6WXayFt','StyleSheet','loadingSty','1818835BEjuIC','gray','width','defineProp','window','create'];_0xa4b6=function(){return _0x3519a1;};return _0xa4b6();}e["loadingSty"+'le']=l;
-
+export default function __module_806__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.loadingStyle = void 0);
+  var o = r(d[1]),
+    n = t(r(d[2])),
+    l =
+      (r(d[3]),
+      o.StyleSheet.create({
+        container: {
+          width: 100,
+          height: 80,
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: "transparent",
+          position: "absolute",
+          top: (n.default.window.height - 50) / 2,
+          left: (n.default.window.width - 100) / 2,
+          flexDirection: "column",
+        },
+        img: {
+          width: 100,
+          height: 100,
+        },
+        title: {
+          fontSize: 14,
+          color: "gray",
+        },
+      }));
+  e.loadingStyle = l;
 }

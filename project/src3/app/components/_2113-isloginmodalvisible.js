@@ -2,7 +2,248 @@
  * module 2113
  * deps: [1,155,156,157,159,162,55,2,2048,718,650,410,1655,1639,1629,651,729]
  */
-export default function __module_2113__(g,r,i,a,m,e,d) {
-var _0x335bec=_0x3844;(function(_0x17e290,_0x5648d3){var _0x5266ae=_0x3844,_0x21a9ee=_0x17e290();while(!![]){try{var _0x216f56=parseInt(_0x5266ae(0xd6))/1*(parseInt(_0x5266ae(0xef))/2)+-parseInt(_0x5266ae(0x12c))/3*(-parseInt(_0x5266ae(0x129))/4)+-parseInt(_0x5266ae(0x147))/5+parseInt(_0x5266ae(0xf7))/6*(parseInt(_0x5266ae(0xc4))/7)+-parseInt(_0x5266ae(0x13a))/8*(-parseInt(_0x5266ae(0xed))/9)+-parseInt(_0x5266ae(0xdb))/10*(parseInt(_0x5266ae(0xe9))/11)+-parseInt(_0x5266ae(0x10c))/12;if(_0x216f56===_0x5648d3)break;else _0x21a9ee['push'](_0x21a9ee['shift']());}catch(_0x1b78d1){_0x21a9ee['push'](_0x21a9ee['shift']());}}}(_0x2fc0,-0x5*-0x7217+0x9263+0xd37*0x1b));var t=r(d[0x1*0xa22+-0x2*-0xda7+-0x4ae*0x8]);function _0x3844(_0x5d5763,_0x32e7d8){var _0x3e6740=_0x2fc0();return _0x3844=function(_0x593eb6,_0x296025){_0x593eb6=_0x593eb6-189;var _0x596b66=_0x3e6740[_0x593eb6];return _0x596b66;},_0x3844(_0x5d5763,_0x32e7d8);}Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0x50b*-0x1+0xe45+0x2*-0x49d);var o=t(r(d[-0xb41+-0x10bd*0x2+-0x7*-0x664])),n=t(r(d[0x4b0+-0x914*-0x3+-0x1fea])),l=t(r(d[-0xd7*-0xc+-0x3e0+0x13d*-0x5])),u=t(r(d[-0x1*-0xb6f+-0x2155*0x1+0x15ea])),c=t(r(d[0x15*0x7f+0x190e*-0x1+-0x43*-0x38])),s=C(r(d[0x2d*-0x6f+0x261d+-0x1294])),f=r(d[0xc60+-0x54a*-0x4+-0x2181]),p=t(r(d[-0x5f8*0x2+0x1351+-0x759])),h=t(r(d[-0x2487+0xcb6+-0xbed*-0x2])),y=C(r(d[-0x271*-0xd+-0x1d4b*0x1+-0x268])),v=r(d[-0x1aed+0xbf*0x2c+-0x5dc]),w=r(d[0x6df+-0x25e+-0x1*0x475]),M=t(r(d[-0xb*-0x33+0x2135+-0x2359*0x1])),b=t(r(d[0x1*-0x56b+0x1*-0x236f+0x28e8])),x=r(d[-0x1*-0x15c9+0x1fd2+-0x358c]),R=r(d[0x985+0x1c21+0x22*-0x11b]);function k(_0x1e6544){var _0x2eab59=_0x335bec,_0x3a446b={'oeBow':function(_0x1691bb,_0x26c97e){return _0x1691bb!=_0x26c97e;},'CkCsT':"function"};if(_0x3a446b["oeBow"](_0x3a446b["CkCsT"],typeof WeakMap))return null;var _0xd9f479=new WeakMap(),_0x2b257c=new WeakMap();return(k=function(_0x468484){return _0x468484?_0x2b257c:_0xd9f479;})(_0x1e6544);}function C(_0x3557cc,_0x328311){var _0x3f3bbb=_0x335bec,_0x2be0b0={'nNSKn':"1|6|5|4|3|2|0",'EkOQb':function(_0x5b1427,_0x279435){return _0x5b1427&&_0x279435;},'HLnpX':function(_0x29eea2,_0x3717b2){return _0x29eea2!==_0x3717b2;},'nRBkk':"default",'mvENd':function(_0x282d78,_0x4f987a){return _0x282d78(_0x4f987a);},'qlJlp':function(_0xcad099,_0x31a217){return _0xcad099===_0x31a217;},'RRqvw':function(_0x59b997,_0x47fbe3){return _0x59b997!=_0x47fbe3;},'wCxDD':"object",'WPRPN':function(_0x4976d7,_0x3cec68){return _0x4976d7!=_0x3cec68;},'jdSfi':"function"},_0x316df3=_0x2be0b0["nNSKn"]["split"]('|'),_0x182439=-0x8ef+-0x18f9+-0x10f4*-0x2;while(!![]){switch(_0x316df3[_0x182439++]){case'0':return _0x343486["default"]=_0x3557cc,_0x2ef5a8&&_0x2ef5a8["set"](_0x3557cc,_0x343486),_0x343486;case'1':if(_0x2be0b0["EkOQb"](!_0x328311,_0x3557cc)&&_0x3557cc["__esModule"])return _0x3557cc;continue;case'2':for(var _0x40a1ab in _0x3557cc)if(_0x2be0b0["HLnpX"](_0x2be0b0["nRBkk"],_0x40a1ab)&&Object["prototype"]["hasOwnProperty"]["call"](_0x3557cc,_0x40a1ab)){var _0x2df7d1=_0x47234e?Object["getOwnPropertyDescri"+"ptor"](_0x3557cc,_0x40a1ab):null;_0x2df7d1&&(_0x2df7d1["get"]||_0x2df7d1["set"])?Object["defineProperty"](_0x343486,_0x40a1ab,_0x2df7d1):_0x343486[_0x40a1ab]=_0x3557cc[_0x40a1ab];}continue;case'3':var _0x343486={},_0x47234e=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'4':if(_0x2ef5a8&&_0x2ef5a8["has"](_0x3557cc))return _0x2ef5a8["get"](_0x3557cc);continue;case'5':var _0x2ef5a8=_0x2be0b0["mvENd"](k,_0x328311);continue;case'6':if(_0x2be0b0["qlJlp"](null,_0x3557cc)||_0x2be0b0["RRqvw"](_0x2be0b0["wCxDD"],typeof _0x3557cc)&&_0x2be0b0["WPRPN"](_0x2be0b0["jdSfi"],typeof _0x3557cc))return{'default':_0x3557cc};continue;}break;}}function L(){var _0x355406=_0x335bec,_0x59f33e={'ZIcRM':function(_0x4abaee,_0x1446db){return _0x4abaee==_0x1446db;},'qxMHg':"undefined",'evMDc':"function"};if(_0x59f33e["ZIcRM"](_0x59f33e["qxMHg"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x59f33e["ZIcRM"](_0x59f33e["evMDc"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x267191){return!1;}}var S=function(_0x4b2de8){var _0x21ffad=_0x335bec,_0x44bbee={'qwluh':"2|1|4|3|0",'spkOt':function(_0x3f13b0,_0x3b510d){return _0x3f13b0!=_0x3b510d;},'ZBiAp':function(_0x573e44,_0x357db5,_0x29f032,_0x364b23){return _0x573e44(_0x357db5,_0x29f032,_0x364b23);},'bxHMy':function(_0x1f0e85,_0x4a6e90){return _0x1f0e85<_0x4a6e90;},'MYlAj':function(_0x105d96,_0x25158a){return _0x105d96===_0x25158a;},'UVtOI':function(_0x31bd0d,_0x1721e6){return _0x31bd0d===_0x1721e6;},'kTYrG':function(_0x3f931c,_0x498238){return _0x3f931c!==_0x498238;},'YqUIH':"danger",'SSwHK':"success",'PfiaN':"column",'UhHGa':"開啟新話題",'NAQbM':function(_0xcfe6d4,_0x5ea613){return _0xcfe6d4-_0x5ea613;},'MIfkv':"100%",'OzRRE':function(_0x18b3b6,_0x19174e){return _0x18b3b6===_0x19174e;},'GyVnw':"開啟新話題，說點什麼"+'吧！','ZZIzD':function(_0x20315e,_0x317c34){return _0x20315e===_0x317c34;},'FdhVP':"white",'aXNiK':function(_0x55250c,_0x2a76b9){return _0x55250c*_0x2a76b9;},'ERhBL':function(_0x118d70,_0x7709c9){return _0x118d70/_0x7709c9;},'czueL':"app_forum_new_theme_"+"bottom",'fpThT':function(_0x33a3a6){return _0x33a3a6();},'iIgje':"componentDidUpdate",'xPgOo':"render"};(0x1c1d+-0x3e*-0x87+0x3*-0x1445,l["default"])(_0x515b2f,_0x4b2de8);var _0x27be05,_0x5b932b,_0x5635c6=(_0x27be05=_0x515b2f,_0x5b932b=_0x44bbee["fpThT"](L),function(){var _0x48d85c=_0x21ffad,_0x5733d7,_0x5cfd32=(-0x2077*0x1+-0x216d+0x41e4,c["default"])(_0x27be05);if(_0x5b932b){var _0x592f42=(-0x1c4*0x3+0x92*-0x44+0x2c14,c["default"])(this)["constructo"+'r'];_0x5733d7=Reflect["construct"](_0x5cfd32,arguments,_0x592f42);}else _0x5733d7=_0x5cfd32["apply"](this,arguments);return(0x2c*0xa9+-0xfc4+-0x8*0x1a9,u["default"])(this,_0x5733d7);});function _0x515b2f(){var _0x5b763d=_0x21ffad,_0x5c30a3=_0x44bbee["qwluh"]["split"]('|'),_0x14c6cd=-0x1*-0x2669+-0x26d5+0x6c;while(!![]){switch(_0x5c30a3[_0x14c6cd++]){case'0':return(_0x8652d7=_0x5635c6["call"]["apply"](_0x5635c6,[this]["concat"](_0x381775)))["state"]={'commentText':'','isCommentResultLoading':!1,'isLoginModalVisible':!1},_0x8652d7["toggleLoginModal"]=function(){var _0xa71a8a=_0x5b763d;_0x8652d7["setState"]({'isLoginModalVisible':!_0x8652d7["state"]["isLoginModalVisible"]});},_0x8652d7["setSpoiled"]=function(_0x47f87b){var _0x4c229a=_0x5b763d;_0x8652d7["setState"]({'checkBoxValue':_0x47f87b});},_0x8652d7["sendCommen"+'t']=function(){var _0x3bf353=_0x5b763d,_0x308de9,_0x393055,_0x35a515=_0x8652d7["props"],_0x370aaf=_0x35a515["comment"],_0x4174a6=_0x35a515["route"],_0xa30268={'comment':_0x8652d7["state"]["commentTex"+'t'],'status':_0x8652d7["state"]["checkBoxValue"]};_0x493616["TomRJ"](null,_0x308de9=_0x4174a6["params"])&&_0x308de9["aid"]&&(_0xa30268["aid"]=_0x4174a6["params"]["aid"]),_0x493616["TomRJ"](null,_0x393055=_0x4174a6["params"])&&_0x393055["bid"]&&(_0xa30268["bid"]=_0x4174a6["params"]["bid"]),_0x8652d7["setState"]({'commentText':'','isCommentResultLoading':!0}),_0x493616["RdKFG"](_0x370aaf,y["API_COMMENT_SEND"],_0xa30268,!0);},_0x8652d7;case'1':var _0x8652d7;continue;case'2':var _0x493616={'TomRJ':function(_0x3d5362,_0x396d8c){var _0x35d503=_0x5b763d;return _0x44bbee["spkOt"](_0x3d5362,_0x396d8c);},'RdKFG':function(_0x5df9a1,_0x4a1a9f,_0x5c77bf,_0x2c8397){var _0xb24e36=_0x5b763d;return _0x44bbee["ZBiAp"](_0x5df9a1,_0x4a1a9f,_0x5c77bf,_0x2c8397);}};continue;case'3':for(var _0x16b246=arguments["length"],_0x381775=new Array(_0x16b246),_0x2f564a=0xd3f+-0x1c10*0x1+0xed1;_0x44bbee["bxHMy"](_0x2f564a,_0x16b246);_0x2f564a++)_0x381775[_0x2f564a]=arguments[_0x2f564a];continue;case'4':(0x9b1*0x2+0x11*-0x23e+0x12bc,o["default"])(this,_0x515b2f);continue;}break;}}return(-0x4a*-0x25+-0x1*-0x1cbb+0x276d*-0x1,n["default"])(_0x515b2f,[{'key':_0x44bbee["iIgje"],'value':function(_0x3d35e9){var _0x2ee2db=_0x21ffad,_0x25588f={'mapSU':function(_0x4670b5,_0xcd3d6a){var _0x3e2f98=_0x3844;return _0x44bbee["MYlAj"](_0x4670b5,_0xcd3d6a);}},_0x235b41=this,_0xdc58e3=this["props"]["Forum"];if(_0x3d35e9["Forum"]["isCommentResultLoadi"+'ng']&&!_0xdc58e3["isCommentResultLoadi"+'ng']&&_0x44bbee["UVtOI"](!0,this["state"]["isCommentResultLoadi"+'ng'])){var _0x55b7ea=_0x44bbee["MYlAj"](0x16a4+0x5a7*0x6+-0x37c6,_0xdc58e3["commentResult"]["code"])?_0xdc58e3["commentResult"]["data"]["msg"]:_0xdc58e3["commentResult"]["errorMsg"],_0x292f5a={'duration':0xbb8,'style':{'padding':0x0,'zIndex':0x270f},'textStyle':{'fontSize':0x10},'type':_0x44bbee["kTYrG"](-0xc4a+-0x162+0x25*0x64,_0xdc58e3["commentResult"]["code"])?_0x44bbee["YqUIH"]:_0x44bbee["SSwHK"]};_0x44bbee["UVtOI"](-0x196a+0x32d*0x5+-0xb1a*-0x1,_0xdc58e3["commentResult"]["code"])&&this["toggleLoginModal"](),g["toastTop"]["show"](_0x55b7ea,_0x292f5a),this["setState"]({'isCommentResultLoading':!1},function(){var _0xc7ff04=_0x2ee2db;_0x25588f["mapSU"](-0x16a*0xd+0x2191+0x3*-0x4cd,_0xdc58e3["commentResult"]["code"])&&_0x235b41["props"]["navigation"]["goBack"]();});}}},{'key':_0x44bbee["xPgOo"],'value':function(){var _0x3239a9=_0x21ffad,_0x55d292=this;return s["default"]["createElement"](f["View"],{'style':[{'flex':0x1,'flexDirection':_0x44bbee["PfiaN"],'paddingTop':0x23},_0x44bbee["UVtOI"]('1',g["darkMode"])?{'backgroundColor':R["colors"]["primaryDar"+'k']}:{}]},s["default"]["createElement"](p["default"],{'title':(0x1*0x23bb+-0x2*-0x1c6+0x1*-0x2747,x["lang"])(_0x44bbee["UhHGa"]),'checkBox':!0,'rightButtonFunction':function(){var _0xbbea92=_0x3239a9;return _0x55d292["sendCommen"+'t']();},'rightButtonText':(0x480+0x1e4+-0x4*0x199,x["lang"])('發表'),'setSpoiled':this["setSpoiled"]}),s["default"]["createElement"](M["default"],{'isModalVisible':this["state"]["isLoginModalVisible"],'toggleModal':this["toggleLoginModal"]}),s["default"]["createElement"](f["View"],{'style':{'height':_0x44bbee["NAQbM"](h["default"]["window"]["height"],0x446*-0x1+0x27*0xbf+-0x1*0x180b)}},s["default"]["createElement"](f["TextInput"],{'multiline':!0,'onChangeText':function(_0x41808a){var _0x1dafbe=_0x3239a9;return _0x55d292["setState"]({'commentText':_0x41808a});},'style':[{'width':_0x44bbee["MIfkv"]},_0x44bbee["OzRRE"]('1',g["darkMode"])?{'color':R["colors"]["textPrimaryDark"]}:{}],'placeholder':(-0x4f*0x9+-0xb*0x216+0x19b9,x["lang"])(_0x44bbee["GyVnw"]),'placeholderTextColor':_0x44bbee["ZZIzD"]('1',g["darkMode"])?_0x44bbee["FdhVP"]:''})),s["default"]["createElement"](b["default"],{'width':h["default"]["window"]["width"],'height':_0x44bbee["aXNiK"](_0x44bbee["ERhBL"](h["default"]["window"]["width"],0x1e90+-0x24d+-0x1*0x196b),-0x1*0x12ce+0xea2*0x2+0x1*-0xa1c),'group':_0x44bbee["czueL"]}));}}]),_0x515b2f;}(s["Component"]),_=(-0x1*-0x293+-0x94f+0x6bc,v["connect"])(function(_0x267e63){var _0x490821=_0x335bec;return{'Forum':_0x267e63["Forum"],'Setting':_0x267e63["Setting"]};},{'forum':w["forum"],'comment':w["comment"]})(S);e["default"]=_;function _0x2fc0(){var _0xed19f2=['開啟新話題','evMDc','data','construct','valueOf','View','ZBiAp','default','qwluh','prototype','1470843RWmLpw','constructo','set','sendCommen','45XpTKpN','開啟新話題，說點什麼','14ToEUdA','jdSfi','length','1|6|5|4|3|','ERhBL','call','EkOQb','width','37902QuQRrw','connect','split','YqUIH','ZZIzD','column','errorMsg','colors','nNSKn','oeBow','apply','czueL','sham','lang','isLoginMod','hasOwnProp','UhHGa','function','fpThT','getOwnProp','has','1169520HATujQ','__esModule','CkCsT','FdhVP','API_COMMEN','comment','erty','props','qlJlp','MIfkv','success','forum','code','nModal','ent','goBack','commentRes','xPgOo','RdKFG','createElem','GyVnw','UVtOI','kTYrG','TomRJ','HLnpX','object','SSwHK','idUpdate','2|1|4|3|0','242732OqYJdo','wCxDD','NAQbM','12sbSMZh','bid','danger','ptor','new_theme_','alVisible','app_forum_','componentD','toggleLogi','T_SEND','bxHMy','lue','bottom','mapSU','100664KWbOkA','qxMHg','setSpoiled','ZIcRM','checkBoxVa','ertyDescri','msg','ult','yDark','Component','height','mvENd','RRqvw','932510IDJKyx','isCommentR','iIgje','aXNiK','2|0','state','100%','Forum','params','toastTop','aid','119qBRnkI','concat','darkMode','MYlAj','primaryDar','window','Setting','setState','WPRPN','defineProp','esultLoadi','undefined','TextInput','spkOt','navigation','get','OzRRE','route','59029LluDQN','show','PfiaN','nRBkk','commentTex','20uPffZX','textPrimar','render','white'];_0x2fc0=function(){return _0xed19f2;};return _0x2fc0();}
-
+export default function __module_2113__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var o = t(r(d[1])),
+    n = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    c = t(r(d[5])),
+    s = C(r(d[6])),
+    f = r(d[7]),
+    p = t(r(d[8])),
+    h = t(r(d[9])),
+    y = C(r(d[10])),
+    v = r(d[11]),
+    w = r(d[12]),
+    M = t(r(d[13])),
+    b = t(r(d[14])),
+    x = r(d[15]),
+    R = r(d[16]);
+  function k(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      z = new WeakMap();
+    return (k = function (A) {
+      return A ? z : q;
+    })(j);
+  }
+  function C(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var z = k(q);
+    if (z && z.has(j)) return z.get(j);
+    var A = {},
+      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var D in j)
+      if ("default" !== D && Object.prototype.hasOwnProperty.call(j, D)) {
+        var E = B ? Object.getOwnPropertyDescriptor(j, D) : null;
+        E && (E.get || E.set) ? Object.defineProperty(A, D, E) : (A[D] = j[D]);
+      }
+    return (A.default = j), z && z.set(j, A), A;
+  }
+  function L() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var S = (function (j) {
+      l.default(B, j);
+      var q,
+        z,
+        A =
+          ((q = B),
+          (z = L()),
+          function () {
+            var D,
+              E = c.default(q);
+            if (z) {
+              var F = c.default(this).constructor;
+              D = Reflect.construct(E, arguments, F);
+            } else D = E.apply(this, arguments);
+            return u.default(this, D);
+          });
+      function B() {
+        var D;
+        o.default(this, B);
+        for (var E = arguments.length, F = new Array(E), G = 0; G < E; G++)
+          F[G] = arguments[G];
+        return (
+          ((D = A.call.apply(A, [this].concat(F))).state = {
+            commentText: "",
+            isCommentResultLoading: false,
+            isLoginModalVisible: false,
+          }),
+          (D.toggleLoginModal = function () {
+            D.setState({
+              isLoginModalVisible: !D.state.isLoginModalVisible,
+            });
+          }),
+          (D.setSpoiled = function (H) {
+            D.setState({
+              checkBoxValue: H,
+            });
+          }),
+          (D.sendComment = function () {
+            var H,
+              I,
+              J = D.props,
+              K = J.comment,
+              N = J.route,
+              O = {
+                comment: D.state.commentText,
+                status: D.state.checkBoxValue,
+              };
+            null != (H = N.params) && H.aid && (O.aid = N.params.aid),
+              null != (I = N.params) && I.bid && (O.bid = N.params.bid),
+              D.setState({
+                commentText: "",
+                isCommentResultLoading: true,
+              }),
+              K(y.API_COMMENT_SEND, O, true);
+          }),
+          D
+        );
+      }
+      return (
+        n.default(B, [
+          {
+            key: "componentDidUpdate",
+            value: function (D) {
+              var E = this,
+                F = this.props.Forum;
+              if (
+                D.Forum.isCommentResultLoading &&
+                !F.isCommentResultLoading &&
+                true === this.state.isCommentResultLoading
+              ) {
+                var G =
+                    200 === F.commentResult.code
+                      ? F.commentResult.data.msg
+                      : F.commentResult.errorMsg,
+                  H = {
+                    duration: 3000,
+                    style: {
+                      padding: 0,
+                      zIndex: 9999,
+                    },
+                    textStyle: {
+                      fontSize: 16,
+                    },
+                    type: 200 !== F.commentResult.code ? "danger" : "success",
+                  };
+                401 === F.commentResult.code && this.toggleLoginModal(),
+                  g.toastTop.show(G, H),
+                  this.setState(
+                    {
+                      isCommentResultLoading: false,
+                    },
+                    function () {
+                      200 === F.commentResult.code && E.props.navigation.goBack();
+                    }
+                  );
+              }
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var D = this;
+              return s.default.createElement(
+                f.View,
+                {
+                  style: [
+                    {
+                      flex: 1,
+                      flexDirection: "column",
+                      paddingTop: 35,
+                    },
+                    "1" === g.darkMode
+                      ? {
+                          backgroundColor: R.colors.primaryDark,
+                        }
+                      : {},
+                  ],
+                },
+                s.default.createElement(p.default, {
+                  title: x.lang("開啟新話題"),
+                  checkBox: true,
+                  rightButtonFunction: function () {
+                    return D.sendComment();
+                  },
+                  rightButtonText: x.lang("發表"),
+                  setSpoiled: this.setSpoiled,
+                }),
+                s.default.createElement(M.default, {
+                  isModalVisible: this.state.isLoginModalVisible,
+                  toggleModal: this.toggleLoginModal,
+                }),
+                s.default.createElement(
+                  f.View,
+                  {
+                    style: {
+                      height: h.default.window.height - 200,
+                    },
+                  },
+                  s.default.createElement(f.TextInput, {
+                    multiline: true,
+                    onChangeText: function (E) {
+                      return D.setState({
+                        commentText: E,
+                      });
+                    },
+                    style: [
+                      {
+                        width: "100%",
+                      },
+                      "1" === g.darkMode
+                        ? {
+                            color: R.colors.textPrimaryDark,
+                          }
+                        : {},
+                    ],
+                    placeholder: x.lang("開啟新話題，說點什麼吧！"),
+                    placeholderTextColor: "1" === g.darkMode ? "white" : "",
+                  })
+                ),
+                s.default.createElement(b.default, {
+                  width: h.default.window.width,
+                  height: (h.default.window.width / 728) * 90,
+                  group: "app_forum_new_theme_bottom",
+                })
+              );
+            },
+          },
+        ]),
+        B
+      );
+    })(s.Component),
+    _ = v.connect(
+      function (j) {
+        return {
+          Forum: j.Forum,
+          Setting: j.Setting,
+        };
+      },
+      {
+        forum: w.forum,
+        comment: w.comment,
+      }
+    )(S);
+  e.default = _;
 }

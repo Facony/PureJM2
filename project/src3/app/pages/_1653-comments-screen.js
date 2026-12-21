@@ -2,6 +2,758 @@
  * module 1653
  * deps: []
  */
-export default function __module_1653__(g,r,i,a,m,e,d) {
-var _0x405a55=_0x5dbf;function _0x3490(){var _0x2450d5=['scrollEnab','MCZGZ','ZwqEq','FcBxb','errorMsg','hcKSy','create','xbKay','object','rgba(236,\x20','data','ZrZax','navigate','uid','#aaa','event','jzSda','onEndReach','McXoI','erty','DSInY','kULCz','Animated','1|3','IEgdW','setState','NYFYw','componentD','render','hideReplyI','zOTkP','VLNPv','ualAV','OKQDG','index','success','YwfGi','scroll','fxrNL','BHsVh','commentOpe','split','CJezs','valueOf','QbLax','comment','_renderIte','code','rXqSB','nModal','comment_id','props','prototype','Dlxyk','XgoMR','info','mtIyU','renderLoad','length','RpLXw','apply','undefined','juRyA','xlqxW','T_SEND','led','uyVzM','commentOnE','favOnEnd','onRefresh','CNVDW','idUpdate','center','ajwhU','Component','bJETv','Member','sendCommen','toastTop','AID','isBlogView','oPSJj','background','ckDFo','niqGd','CommentMod','zyxRm','CID','initData','YkHxV','HZHGj','jdEvV','jmJOM','ajHuK','pacity','item','BRoql','rs/','gzobd','isLogin','interactiv','loadMoreTe','ringMoment','0|6|4|5|2|','show','TouchableO','940FpGzwb','IMklJ','BREwS','Forum','ertyDescri','constructo','white','ter','concat','#fff','ybfaD','loadMoreBu','mode','ZCoAM','SIYMY','已經到底啦','oxRAs','VLCQN','6|1','lang','edCalledDu','LHjMH','has','tton','Fragment','MgZtD','yyDmn','Lejil','QLbls','page','construct','OQEoA','msg','toggleLogi','PWVxP','function','100,\x20100,\x20','LIST','KlpHE','call','Text','img_host','1765648aggWwR','textPrimar','YTsfN','YiRWJ','botqE','/media/use','#ececec','column','kfFfU','eGjyg','ent','reply','phPCJ','vAifd','PypRe','get','idMount','connect','createElem','paxjS','ShlfP','348068tesMsp','NkLcX','shedAll','default','UID','Wmwny','rgba(200,\x20','ghdGT','isLoginMod','commentRes','isLoadFini','yDark','esultLoadi','ult','LWBCH','state','EBVWg','vSJhl','0|2|4|5|3|','map','aid','MmAsK','ZQGAA','給個回應','getOwnProp','VdjXH','transparen','_renderFoo','CtbrQ','hgMIP','ting','row','primaryDar','set','isLoading','SktAo','iting','handleLoad','More','wVWZE','ByloD','lcsxh','list','forum','1263760SRKKNJ','NXSin','TextInput','2166BWinKE','View','LsjnQ','加載更多','DLMFR','kvWZm','HPaxo','qzmVy','snhgD','目前沒有留言','nput','setReplyEd','wDsNi','VKblI','hasOwnProp','darkMode','replys','trol','Style','938172ifVxkT','UpfNN','iuLEL','236,\x20236,\x20','hideFooter','250oJlfRY','API_FORUM_','secondary','__esModule','0.6)','WDZtU','NpNBJ','Setting','commentTex','90%','total','UvNTp','2325shkkRt','tContainer','Dark','XsGqK','RefreshCon','kpTCW','onEnd','209340LKLQia','API_COMMEN','VFZoM','StyleSheet','isRefreshi','isMemberSi','listHeader','isReplyEdi','sham','footerInpu','forumList','PHKKE','FlatList','kJzkG','bid','isCommentR','meqxR','JFDVa','200,\x20200,\x20','gzYEm','isLoadMore','alVisible','ptor','9VnqFIM','rgba(100,\x20','ANwDx','nZwih','danger','colors','defineProp','33YavVSS','AVfus'];_0x3490=function(){return _0x2450d5;};return _0x3490();}(function(_0x174a5b,_0x34895c){var _0x5da7e4=_0x5dbf,_0x38c093=_0x174a5b();while(!![]){try{var _0x510985=-parseInt(_0x5da7e4(0x1e3))/(0x41a+0xa*-0x2c8+0x17b7)*(-parseInt(_0x5da7e4(0x15d))/(-0x136e+-0x2ab+0x161b*0x1))+-parseInt(_0x5da7e4(0x1de))/(-0x1*0xae5+0xc*0x1d5+0x1*-0xb14)+parseInt(_0x5da7e4(0x1f6))/(0x1492*0x1+-0x60*-0x18+0xc2*-0x27)+-parseInt(_0x5da7e4(0x1ef))/(0x5fe+-0x1902+-0x1309*-0x1)*(parseInt(_0x5da7e4(0x1cb))/(-0x1*-0x1b25+-0x817+-0x32c*0x6))+-parseInt(_0x5da7e4(0x19c))/(0x11e4+-0x1827*-0x1+0x2a04*-0x1)+parseInt(_0x5da7e4(0x187))/(0x1c9b*-0x1+-0x26f*-0xa+-0x1*-0x44d)*(parseInt(_0x5da7e4(0x20d))/(-0x654+0x4*0x41d+-0xa17))+-parseInt(_0x5da7e4(0x1c8))/(-0x1e9d*0x1+0x1*-0x6c1+0x18*0x18f)*(-parseInt(_0x5da7e4(0x214))/(-0xb6+-0x1ef6+0x1fb7));if(_0x510985===_0x34895c)break;else _0x38c093['push'](_0x38c093['shift']());}catch(_0x37daf9){_0x38c093['push'](_0x38c093['shift']());}}}(_0x3490,-0x185*0x36c+0x630e8+0x2a930));var t=r(d[-0xe05+0x2a3*0x3+0x61c]);Object[_0x405a55(0x213)+_0x405a55(0x229)](e,_0x405a55(0x1e6),{'value':!(-0x261f+-0x1*0x21fa+0x4819)}),e[_0x405a55(0x19f)]=void(0x15e*-0x2+-0x1*0x7f+-0x33b*-0x1);var n=t(r(d[0x4c7*0x1+-0x1*0x5c9+-0x25*-0x7])),o=t(r(d[0x839+-0xf36+0x6ff])),l=t(r(d[-0x6b+0xf11+-0x4e1*0x3])),s=t(r(d[0x25e2+0xc4c*0x1+-0x1*0x322a])),u=t(r(d[0x9*-0x24+-0xe*-0x208+-0x1b27])),c=O(r(d[0x1*0x21e2+-0x1*0x1af6+-0x2*0x373])),f=r(d[-0x2710+0xc*-0xd4+0x7*0x701]),p=t(r(d[0x26a5+0x1c37*0x1+0x524*-0xd])),h=O(r(d[-0x2305+0x1717+0xbf7])),y=t(r(d[-0x1*-0x64c+-0x61*-0x1c+0x86f*-0x2])),E=t(r(d[0x1*0xa9f+-0x643+-0x451])),L=t(r(d[0x209c+-0x27a+0x2*-0xf0b])),b=O(r(d[0x251c+-0x50f+-0x2000])),R=r(d[0xc3d+0x1b2e+-0x275d]),M=r(d[0xd5f+0x255e+-0x32ae]),v=t(r(d[0x26b+0xc01+-0xe5c])),C=t(r(d[0x5f*-0x9+-0x167*-0xa+-0xa9e])),S=t(r(d[0x259*-0x1+0x24ce*-0x1+0x2739])),I=t(r(d[-0x2*-0x83b+-0xba1*-0x1+0x146*-0x16])),k=r(d[0xa70+0xa6*-0x3+-0x86a]),T=r(d[0x5*-0x421+0xad*-0x12+0x20e4]);function D(_0x2db48a){var _0x54d287=_0x405a55,_0x23a5d0={'ghdGT':function(_0x30759f,_0x3a6437){return _0x30759f!=_0x3a6437;},'bJETv':_0x54d287(0x180)};if(_0x23a5d0[_0x54d287(0x1a3)](_0x23a5d0[_0x54d287(0x261)],typeof WeakMap))return null;var _0x184127=new WeakMap(),_0x419dd1=new WeakMap();return(D=function(_0x170c10){return _0x170c10?_0x419dd1:_0x184127;})(_0x2db48a);}function O(_0xea327e,_0x32bcf6){var _0x366047=_0x405a55,_0x427fa0={'JFDVa':_0x366047(0x1ae)+_0x366047(0x16f),'VKblI':function(_0x3bc51d,_0x300051){return _0x3bc51d&&_0x300051;},'yyDmn':function(_0xc53223,_0x1a5d8d){return _0xc53223===_0x1a5d8d;},'kvWZm':function(_0x5b1f84,_0x41ccec){return _0x5b1f84!=_0x41ccec;},'MgZtD':_0x366047(0x21e),'BREwS':function(_0x581c14,_0x42980e){return _0x581c14!=_0x42980e;},'lcsxh':_0x366047(0x180),'CJezs':function(_0x2375b8,_0x4b916a){return _0x2375b8(_0x4b916a);},'SktAo':function(_0x205ac0,_0x57a4d4){return _0x205ac0!==_0x57a4d4;},'jmJOM':_0x366047(0x19f)},_0x566612=_0x427fa0[_0x366047(0x207)][_0x366047(0x23f)]('|'),_0x51b6a9=0x24dd*-0x1+-0x763*-0x1+0x1d7a;while(!![]){switch(_0x566612[_0x51b6a9++]){case'0':if(_0x427fa0[_0x366047(0x1d8)](!_0x32bcf6,_0xea327e)&&_0xea327e[_0x366047(0x1e6)])return _0xea327e;continue;case'1':return _0x1a605a[_0x366047(0x19f)]=_0xea327e,_0x2e9fa1&&_0x2e9fa1[_0x366047(0x1bd)](_0xea327e,_0x1a605a),_0x1a605a;case'2':if(_0x427fa0[_0x366047(0x177)](null,_0xea327e)||_0x427fa0[_0x366047(0x1d0)](_0x427fa0[_0x366047(0x176)],typeof _0xea327e)&&_0x427fa0[_0x366047(0x15f)](_0x427fa0[_0x366047(0x1c5)],typeof _0xea327e))return{'default':_0xea327e};continue;case'3':var _0x1a605a={},_0x4e9606=Object[_0x366047(0x213)+_0x366047(0x229)]&&Object[_0x366047(0x1b4)+_0x366047(0x161)+_0x366047(0x20c)];continue;case'4':var _0x2e9fa1=_0x427fa0[_0x366047(0x240)](D,_0x32bcf6);continue;case'5':if(_0x2e9fa1&&_0x2e9fa1[_0x366047(0x173)](_0xea327e))return _0x2e9fa1[_0x366047(0x196)](_0xea327e);continue;case'6':for(var _0x329276 in _0xea327e)if(_0x427fa0[_0x366047(0x1bf)](_0x427fa0[_0x366047(0x272)],_0x329276)&&Object[_0x366047(0x24a)][_0x366047(0x1d9)+_0x366047(0x229)][_0x366047(0x184)](_0xea327e,_0x329276)){var _0x49b2f1=_0x4e9606?Object[_0x366047(0x1b4)+_0x366047(0x161)+_0x366047(0x20c)](_0xea327e,_0x329276):null;_0x49b2f1&&(_0x49b2f1[_0x366047(0x196)]||_0x49b2f1[_0x366047(0x1bd)])?Object[_0x366047(0x213)+_0x366047(0x229)](_0x1a605a,_0x329276,_0x49b2f1):_0x1a605a[_0x329276]=_0xea327e[_0x329276];}continue;}break;}}function x(){var _0x361613=_0x405a55,_0x1497ee={'phPCJ':function(_0x3b0f07,_0x569f33){return _0x3b0f07==_0x569f33;},'hcKSy':_0x361613(0x253),'McXoI':function(_0xe92486,_0x384561){return _0xe92486==_0x384561;},'DSInY':_0x361613(0x180)};if(_0x1497ee[_0x361613(0x193)](_0x1497ee[_0x361613(0x21b)],typeof Reflect)||!Reflect[_0x361613(0x17b)])return!(0x1127+-0x179b+0x675);if(Reflect[_0x361613(0x17b)][_0x361613(0x1fe)])return!(-0xdca+0x2*-0x5ee+0x19a7);if(_0x1497ee[_0x361613(0x228)](_0x1497ee[_0x361613(0x22a)],typeof Proxy))return!(0x26dc+0x1c7b*-0x1+-0xa61);try{return Boolean[_0x361613(0x24a)][_0x361613(0x241)][_0x361613(0x184)](Reflect[_0x361613(0x17b)](Boolean,[],function(){})),!(-0x647*-0x5+-0x1223*0x1+0x10*-0xd4);}catch(_0x4a479d){return!(0x10*0x121+-0x29*0x44+-0x72b*0x1);}}var F=function(_0x4d4d51){var _0x4beda6=_0x405a55,_0x1cfe14={'DLMFR':function(_0x3a4696,_0x256f01){return _0x3a4696>_0x256f01;},'rXqSB':function(_0x1dcb09,_0x2c1c31,_0x5d1860){return _0x1dcb09(_0x2c1c31,_0x5d1860);},'HZHGj':function(_0x30577e,_0x257cee){return _0x30577e||_0x257cee;},'OKQDG':function(_0x58412e,_0x3230d6){return _0x58412e&&_0x3230d6;},'ajHuK':function(_0x23f932,_0x4e9a84){return _0x23f932(_0x4e9a84);},'BRoql':_0x4beda6(0x25e),'Wmwny':function(_0x2c2c6e,_0x47ce61){return _0x2c2c6e===_0x47ce61;},'QbLax':_0x4beda6(0x16c),'YiRWJ':function(_0x5c61b9,_0x220caf){return _0x5c61b9&&_0x220caf;},'SIYMY':_0x4beda6(0x1ce),'mtIyU':function(_0x33a747,_0x532b56){return _0x33a747+_0x532b56;},'kpTCW':function(_0x4d8321,_0x40343d){return _0x4d8321>_0x40343d;},'fxrNL':function(_0x4ecc4d,_0x3421d0,_0x10a766){return _0x4ecc4d(_0x3421d0,_0x10a766);},'juRyA':function(_0x11d069,_0x22adcb,_0x51b827,_0x54d5b5,_0x343f06){return _0x11d069(_0x22adcb,_0x51b827,_0x54d5b5,_0x343f06);},'CNVDW':function(_0x31c69d,_0x360e26,_0x52c4c8,_0x4d89ec,_0xb2125c){return _0x31c69d(_0x360e26,_0x52c4c8,_0x4d89ec,_0xb2125c);},'ybfaD':function(_0x4150c3,_0x5767e2){return _0x4150c3+_0x5767e2;},'niqGd':function(_0x14c3e1,_0xe1f7a7){return _0x14c3e1>_0xe1f7a7;},'xbKay':function(_0x2d6a4a,_0x4a5a57,_0x1d770e,_0x2b5711,_0x5bf884){return _0x2d6a4a(_0x4a5a57,_0x1d770e,_0x2b5711,_0x5bf884);},'LsjnQ':function(_0x4603ca,_0x37d6eb){return _0x4603ca+_0x37d6eb;},'ZQGAA':function(_0x3e847e,_0x4f85d9){return _0x3e847e+_0x4f85d9;},'gzYEm':_0x4beda6(0x18c)+_0x4beda6(0x154),'KlpHE':_0x4beda6(0x26b)+'al','VLNPv':_0x4beda6(0x18e),'BHsVh':function(_0x3f2ae6,_0x5d3454){return _0x3f2ae6>_0x5d3454;},'eGjyg':function(_0x5e5ac2,_0x138439){return _0x5e5ac2==_0x138439;},'Lejil':function(_0xb8c6bb,_0x855889){return _0xb8c6bb%_0x855889;},'YwfGi':_0x4beda6(0x1bb),'XgoMR':_0x4beda6(0x21f)+_0x4beda6(0x1e1)+_0x4beda6(0x1e7),'oxRAs':_0x4beda6(0x1a2)+_0x4beda6(0x208)+_0x4beda6(0x1e7),'LWBCH':_0x4beda6(0x1b3),'IMklJ':_0x4beda6(0x1ec),'HPaxo':_0x4beda6(0x163),'FcBxb':_0x4beda6(0x1b6)+'t','AVfus':_0x4beda6(0x192),'kJzkG':_0x4beda6(0x18d),'nZwih':_0x4beda6(0x224),'VLCQN':function(_0x4fe4e9,_0xb8746c){return _0x4fe4e9===_0xb8746c;},'NpNBJ':_0x4beda6(0x20e)+_0x4beda6(0x181)+_0x4beda6(0x1e7),'PypRe':function(_0x10c6b0,_0x3851be,_0x156da3,_0x586343){return _0x10c6b0(_0x3851be,_0x156da3,_0x586343);},'EBVWg':function(_0x10b653,_0x1917f1){return _0x10b653!=_0x1917f1;},'hgMIP':function(_0xbd01f7,_0x49238b){return _0xbd01f7>_0x49238b;},'wVWZE':_0x4beda6(0x15a)+_0x4beda6(0x22d),'NXSin':function(_0x14bfb9,_0x92744b){return _0x14bfb9!==_0x92744b;},'jdEvV':function(_0x47d7da,_0x4b0cd1){return _0x47d7da!==_0x4b0cd1;},'ShlfP':_0x4beda6(0x211),'IEgdW':_0x4beda6(0x239),'NYFYw':function(_0x57530b,_0x21037c){return _0x57530b===_0x21037c;},'RpLXw':function(_0x5bea8e,_0x2ee7fb,_0x4291c4){return _0x5bea8e(_0x2ee7fb,_0x4291c4);},'qzmVy':function(_0xccac7,_0x452a84,_0x270a09){return _0xccac7(_0x452a84,_0x270a09);},'NkLcX':function(_0x3b2c50,_0x4422a6){return _0x3b2c50+_0x4422a6;},'VdjXH':function(_0x3232a6,_0x404e4d){return _0x3232a6+_0x404e4d;},'vSJhl':function(_0x485283,_0x50e1b9){return _0x485283===_0x50e1b9;},'VFZoM':function(_0x5b9e23,_0x4c88c1){return _0x5b9e23!=_0x4c88c1;},'snhgD':function(_0x5dd2cb,_0x3a4e7a){return _0x5dd2cb==_0x3a4e7a;},'ckDFo':_0x4beda6(0x157)+'e','jzSda':function(_0x452b27,_0x451f67){return _0x452b27===_0x451f67;},'LHjMH':function(_0x2ec1ba,_0x42dc62){return _0x2ec1ba===_0x42dc62;},'meqxR':_0x4beda6(0x1d4),'QLbls':function(_0x16abbc){return _0x16abbc();},'kfFfU':_0x4beda6(0x231)+_0x4beda6(0x25d),'ZrZax':_0x4beda6(0x231)+_0x4beda6(0x197),'YkHxV':_0x4beda6(0x232)};(0x1699+0x2*-0x1265+0x3*0x4bb,l[_0x4beda6(0x19f)])(_0x2c877f,_0x4d4d51);var _0xfd89cf,_0x5197af,_0x5ea112=(_0xfd89cf=_0x2c877f,_0x5197af=_0x1cfe14[_0x4beda6(0x179)](x),function(){var _0x3fba16=_0x4beda6,_0x3c5568,_0x283176=(0x95*0x8+0x1c*0xf7+-0x1fac,u[_0x3fba16(0x19f)])(_0xfd89cf);if(_0x5197af){var _0x44ffe1=(-0x41*0x97+0x1f81+0x23*0x32,u[_0x3fba16(0x19f)])(this)[_0x3fba16(0x162)+'r'];_0x3c5568=Reflect[_0x3fba16(0x17b)](_0x283176,arguments,_0x44ffe1);}else _0x3c5568=_0x283176[_0x3fba16(0x252)](this,arguments);return(-0x326+0x644+0x7*-0x72,s[_0x3fba16(0x19f)])(this,_0x3c5568);});function _0x2c877f(_0x1b9ee5){var _0x22bfc4=_0x4beda6,_0x4750e3={'OQEoA':function(_0x2243b2,_0x1ad546){var _0x12c715=_0x5dbf;return _0x1cfe14[_0x12c715(0x1b2)](_0x2243b2,_0x1ad546);},'kULCz':_0x1cfe14[_0x22bfc4(0x209)],'WDZtU':function(_0x348431,_0x345bd7){var _0x3bb135=_0x22bfc4;return _0x1cfe14[_0x3bb135(0x1a1)](_0x348431,_0x345bd7);},'CtbrQ':_0x1cfe14[_0x22bfc4(0x183)],'xlqxW':_0x1cfe14[_0x22bfc4(0x235)],'zOTkP':function(_0xb1a43,_0x51e5c0){var _0x4de8d6=_0x22bfc4;return _0x1cfe14[_0x4de8d6(0x23d)](_0xb1a43,_0x51e5c0);},'PHKKE':function(_0x41c8ef,_0xd1fec2){var _0x21f7d8=_0x22bfc4;return _0x1cfe14[_0x21f7d8(0x190)](_0x41c8ef,_0xd1fec2);},'XsGqK':function(_0x3e423a,_0x11c718){var _0x582e63=_0x22bfc4;return _0x1cfe14[_0x582e63(0x178)](_0x3e423a,_0x11c718);},'UvNTp':function(_0xcdee9f,_0x5252be){var _0x267eb2=_0x22bfc4;return _0x1cfe14[_0x267eb2(0x24e)](_0xcdee9f,_0x5252be);},'ZCoAM':function(_0x11101d,_0x4a9b2e){var _0x31f95b=_0x22bfc4;return _0x1cfe14[_0x31f95b(0x237)](_0x11101d,_0x4a9b2e);},'ualAV':_0x1cfe14[_0x22bfc4(0x23a)],'YTsfN':_0x1cfe14[_0x22bfc4(0x24c)],'botqE':_0x1cfe14[_0x22bfc4(0x16d)],'vAifd':_0x1cfe14[_0x22bfc4(0x1aa)],'wDsNi':_0x1cfe14[_0x22bfc4(0x15e)],'gzobd':_0x1cfe14[_0x22bfc4(0x1d1)],'UpfNN':_0x1cfe14[_0x22bfc4(0x219)],'iuLEL':_0x1cfe14[_0x22bfc4(0x215)],'ZwqEq':_0x1cfe14[_0x22bfc4(0x203)],'MmAsK':_0x1cfe14[_0x22bfc4(0x210)],'ajwhU':function(_0xefa9c9,_0x41459a){var _0x3bb61e=_0x22bfc4;return _0x1cfe14[_0x3bb61e(0x16e)](_0xefa9c9,_0x41459a);},'ByloD':_0x1cfe14[_0x22bfc4(0x1e9)],'uyVzM':function(_0x6d1e35,_0x4904bd,_0x22fb8e,_0x175333){var _0x442048=_0x22bfc4;return _0x1cfe14[_0x442048(0x195)](_0x6d1e35,_0x4904bd,_0x22fb8e,_0x175333);},'ANwDx':function(_0x241987,_0x1244c4){var _0x519f1d=_0x22bfc4;return _0x1cfe14[_0x519f1d(0x1ac)](_0x241987,_0x1244c4);},'paxjS':function(_0x53dfe6,_0x3f4149,_0x43aaa1){var _0x405969=_0x22bfc4;return _0x1cfe14[_0x405969(0x23c)](_0x53dfe6,_0x3f4149,_0x43aaa1);},'Dlxyk':function(_0x3694a0,_0xa96801){var _0x1caab6=_0x22bfc4;return _0x1cfe14[_0x1caab6(0x1b2)](_0x3694a0,_0xa96801);},'zyxRm':function(_0x59bcb6,_0x1eddb6){var _0x5e04ad=_0x22bfc4;return _0x1cfe14[_0x5e04ad(0x1b9)](_0x59bcb6,_0x1eddb6);},'PWVxP':function(_0x18ab17,_0x4cd743,_0x401078,_0x45b71f,_0xa9fe4d){var _0x34ec30=_0x22bfc4;return _0x1cfe14[_0x34ec30(0x25c)](_0x18ab17,_0x4cd743,_0x401078,_0x45b71f,_0xa9fe4d);},'oPSJj':function(_0x42fbd2,_0x42b647){var _0x51d5f1=_0x22bfc4;return _0x1cfe14[_0x51d5f1(0x1cd)](_0x42fbd2,_0x42b647);}},_0x4f85c1;return(-0xa5+-0x238f+0x2434,n[_0x22bfc4(0x19f)])(this,_0x2c877f),(_0x4f85c1=_0x5ea112[_0x22bfc4(0x184)](this,_0x1b9ee5))[_0x22bfc4(0x17e)+_0x22bfc4(0x247)]=function(){var _0x311c6c=_0x22bfc4;_0x4f85c1[_0x311c6c(0x22f)]({'isLoginModalVisible':!_0x4f85c1[_0x311c6c(0x1ab)][_0x311c6c(0x1a4)+_0x311c6c(0x20b)]});},_0x4f85c1[_0x22bfc4(0x244)+'m']=function(_0x302c77){var _0x318598=_0x22bfc4,_0x18ebef=_0x302c77[_0x318598(0x152)],_0x575fe7=_0x302c77[_0x318598(0x238)],_0x394f3b=_0x4f85c1[_0x318598(0x249)],_0x589c8f=_0x394f3b[_0x318598(0x233)+_0x318598(0x1d5)],_0x59f017=_0x394f3b[_0x318598(0x23e)+_0x318598(0x247)],_0x3052c0=_0x394f3b[_0x318598(0x1ea)],_0x4e67cf=_0x394f3b[_0x318598(0x262)],_0x3b633b=_0x394f3b[_0x318598(0x160)];return c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](f[_0x318598(0x1cc)],{'style':[{'flex':0x1,'flexDirection':_0x4750e3[_0x318598(0x255)],'paddingBottom':0x5,'paddingTop':0x5},_0x4750e3[_0x318598(0x1e8)]('1',g[_0x318598(0x1da)])?{'backgroundColor':k[_0x318598(0x212)][_0x318598(0x1bc)+'k']}:{}]},_0x4750e3[_0x318598(0x234)](_0x575fe7,-0x26ff+0x5b3+0x214c)&&_0x4750e3[_0x318598(0x201)](_0x4750e3[_0x318598(0x1f2)](_0x575fe7,0xa*0x89+0x1653+-0x1ba6),0xe43+-0xc7*-0x1d+-0x24ce)&&c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](E[_0x318598(0x19f)],{'avatarBasePath':_0x4750e3[_0x318598(0x17c)](_0x3052c0[_0x318598(0x24d)][_0x318598(0x186)],_0x4750e3[_0x318598(0x22b)])}),c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](y[_0x318598(0x19f)],{'avatarBasePath':_0x4750e3[_0x318598(0x1ee)](_0x3052c0[_0x318598(0x24d)][_0x318598(0x186)],_0x4750e3[_0x318598(0x22b)]),'item':_0x18ebef,'isReply':!(0x140+-0xbad+0xa6e)}),_0x18ebef[_0x318598(0x1db)]&&_0x4750e3[_0x318598(0x234)](_0x18ebef[_0x318598(0x1db)][_0x318598(0x250)],0xa*0x1bc+0x11f9+-0x1*0x2351)&&_0x18ebef[_0x318598(0x1db)][_0x318598(0x1af)](function(_0x4f8a5c,_0x69f02a){var _0x486d7a=_0x318598;return c[_0x486d7a(0x19f)][_0x486d7a(0x199)+_0x486d7a(0x191)](y[_0x486d7a(0x19f)],{'avatarBasePath':_0x4750e3[_0x486d7a(0x17c)](_0x3052c0[_0x486d7a(0x24d)][_0x486d7a(0x186)],_0x4750e3[_0x486d7a(0x22b)]),'key':_0x69f02a,'item':_0x4f8a5c,'isReply':!(0x1*-0x19ce+0x45b+0x11*0x143)});}),_0x4750e3[_0x318598(0x16a)](!_0x589c8f,_0x59f017)?c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](f[_0x318598(0x15c)+_0x318598(0x274)],{'style':[{'flexDirection':_0x4750e3[_0x318598(0x236)],'backgroundColor':_0x4750e3[_0x318598(0x189)],'padding':0xa,'paddingLeft':0xf,'paddingRight':0xf},_0x4750e3[_0x318598(0x1e8)]('1',g[_0x318598(0x1da)])?{'backgroundColor':_0x4750e3[_0x318598(0x18b)]}:{}],'onPress':function(){var _0x504d83=_0x318598;return _0x4750e3[_0x504d83(0x1e8)](!(0x1c3f+0xd90+0x29cf*-0x1),_0x4e67cf[_0x504d83(0x156)])?h[_0x504d83(0x222)](_0x4750e3[_0x504d83(0x1b8)],{'aid':_0x18ebef[_0x504d83(0x265)]}):_0x4f85c1[_0x504d83(0x17e)+_0x504d83(0x247)]();}},c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](f[_0x318598(0x1ca)],{'editable':!(0x1219+0xfb5+0x1fd*-0x11),'placeholder':(0x25cb+-0x1d0d+-0x3*0x2ea,T[_0x318598(0x170)])(_0x4750e3[_0x318598(0x194)]),'dismiss':!(-0x26*0x13+-0x1399*-0x1+-0x5*0x35b),'disableFullscreenUI':!(0x5*-0x2fd+-0x14c9*-0x1+-0x5d8),'style':{'width':_0x4750e3[_0x318598(0x1d7)],'height':0x28,'borderRadius':0xa,'paddingLeft':0x5,'backgroundColor':_0x4750e3[_0x318598(0x155)],'borderColor':_0x4750e3[_0x318598(0x1df)],'borderWidth':0x1}}),c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](f[_0x318598(0x1cc)],{'style':{'padding':0x3,'paddingLeft':0xa}},c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](p[_0x318598(0x19f)],{'name':_0x4750e3[_0x318598(0x1e0)],'size':0xf,'color':_0x4750e3[_0x318598(0x218)],'style':{'backgroundColor':_0x4750e3[_0x318598(0x1b1)],'borderRadius':0x14,'padding':0x8}}))):!_0x589c8f&&c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](f[_0x318598(0x1cc)],{'style':[{'flexDirection':_0x4750e3[_0x318598(0x236)],'backgroundColor':_0x4750e3[_0x318598(0x189)],'padding':0xa,'paddingLeft':0xf,'paddingRight':0xf},_0x4750e3[_0x318598(0x25f)]('1',g[_0x318598(0x1da)])?{'backgroundColor':_0x4750e3[_0x318598(0x1c4)]}:{}]},c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](S[_0x318598(0x19f)],{'isLogin':_0x4e67cf[_0x318598(0x156)],'toggleLoginModal':_0x4f85c1[_0x318598(0x17e)+_0x318598(0x247)],'item':_0x18ebef,'sendComment':_0x4f85c1[_0x318598(0x263)+'t'],'isReplyEditing':_0x4f85c1[_0x318598(0x1ab)][_0x318598(0x1fd)+_0x318598(0x1ba)],'setReplyEditing':_0x4f85c1[_0x318598(0x1d6)+_0x318598(0x1c0)]}),c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](f[_0x318598(0x15c)+_0x318598(0x274)],{'onPress':function(){var _0x1ec659=_0x318598;return _0x4e67cf[_0x1ec659(0x156)]?_0x4f85c1[_0x1ec659(0x263)+'t'](_0x18ebef):_0x4f85c1[_0x1ec659(0x17e)+_0x1ec659(0x247)]();},'disabled':_0x3b633b[_0x318598(0x205)+_0x318598(0x1a8)+'ng']},c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](f[_0x318598(0x1cc)],{'style':{'padding':0x3,'paddingLeft':0xa}},c[_0x318598(0x19f)][_0x318598(0x199)+_0x318598(0x191)](p[_0x318598(0x19f)],{'name':_0x4750e3[_0x318598(0x1e0)],'size':0xf,'color':_0x4750e3[_0x318598(0x218)],'style':{'backgroundColor':_0x4750e3[_0x318598(0x1b1)],'borderRadius':0x14,'padding':0x8}})))));},_0x4f85c1[_0x22bfc4(0x1d6)+_0x22bfc4(0x1c0)]=function(_0x50972b,_0x576bc9){var _0x177a5d=_0x22bfc4;_0x4f85c1[_0x177a5d(0x22f)]({'isReplyEditing':_0x50972b,'commentText':_0x576bc9});},_0x4f85c1[_0x22bfc4(0x1b7)+_0x22bfc4(0x164)]=function(){var _0x245241=_0x22bfc4,_0x4d8ff4=_0x4f85c1[_0x245241(0x249)][_0x245241(0x1ff)+_0x245241(0x1f0)+_0x245241(0x1dd)];return c[_0x245241(0x19f)][_0x245241(0x199)+_0x245241(0x191)](L[_0x245241(0x19f)],{'initData':function(){var _0x57ae31=_0x245241;return _0x4f85c1[_0x57ae31(0x26e)]();},'aid':_0x4f85c1[_0x245241(0x249)][_0x245241(0x1b0)],'bid':_0x4f85c1[_0x245241(0x249)][_0x245241(0x204)],'newTheme':!(0x2c5+0x1*0x1687+-0x194c*0x1),'footerInputContainerStyle':_0x4d8ff4});},_0x4f85c1[_0x22bfc4(0x26e)]=function(){var _0x4bc7d5=_0x22bfc4,_0x32a142=_0x4f85c1[_0x4bc7d5(0x249)],_0x3e3d3c=_0x32a142[_0x4bc7d5(0x1c7)],_0x10ae85=_0x32a142[_0x4bc7d5(0x169)],_0x2e7cbd=_0x32a142[_0x4bc7d5(0x1b0)],_0xf24ff5=_0x32a142[_0x4bc7d5(0x223)],_0x55ad1d=_0x32a142[_0x4bc7d5(0x204)],_0x5eba0e={'page':0x1,'mode':_0x10ae85};_0x2e7cbd&&(_0x5eba0e[_0x4bc7d5(0x1b0)]=_0x2e7cbd),_0x55ad1d&&(_0x5eba0e[_0x4bc7d5(0x204)]=_0x55ad1d),_0xf24ff5&&_0x1cfe14[_0x4bc7d5(0x1cf)](_0x1cfe14[_0x4bc7d5(0x246)](parseInt,_0xf24ff5,-0x8c4+0x16d6+-0x2*0x704),0x1*-0x1363+0x212b+-0xdc8)&&(_0x5eba0e[_0x4bc7d5(0x223)]=_0xf24ff5),_0x4f85c1[_0x4bc7d5(0x22f)]({'isLoading':!(0x923*0x3+-0x12d7+-0x892),'page':0x1,'list':[]},function(){var _0x8be4ff=_0x4bc7d5;return _0x4750e3[_0x8be4ff(0x258)](_0x3e3d3c,b[_0x8be4ff(0x1e4)+_0x8be4ff(0x182)],_0x5eba0e,!(-0x2*0x115d+0x97f+0x193b));});},_0x4f85c1[_0x22bfc4(0x263)+'t']=function(_0x29beb1,_0x128571){var _0xe3007a=_0x22bfc4,_0x9f4046=_0x4f85c1[_0xe3007a(0x249)],_0x2a302b=_0x9f4046[_0xe3007a(0x243)],_0x120dc4=_0x9f4046[_0xe3007a(0x1b0)],_0x2873f4=_0x9f4046[_0xe3007a(0x204)],_0x41e087={'comment':_0x4750e3[_0xe3007a(0x20f)](null,_0x128571)?_0x128571:_0x4f85c1[_0xe3007a(0x1ab)][_0xe3007a(0x1eb)+'t']};_0x120dc4&&(_0x41e087[_0xe3007a(0x1b0)]=_0x120dc4),_0x29beb1[_0xe3007a(0x26d)]&&(_0x41e087[_0xe3007a(0x248)]=_0x4750e3[_0xe3007a(0x19a)](parseInt,_0x29beb1[_0xe3007a(0x26d)],-0x1d1a+-0x269d+-0x43c1*-0x1)),_0x2873f4&&(_0x41e087[_0xe3007a(0x204)]=_0x2873f4),_0x4f85c1[_0xe3007a(0x22f)]({'commentText':'','isCommentResultLoading':!(-0x4ae*-0x3+0x3e6+-0x11f0*0x1)}),_0x4750e3[_0xe3007a(0x258)](_0x2a302b,b[_0xe3007a(0x1f7)+_0xe3007a(0x256)],_0x41e087,!(0xe3c+0x1*0x107+-0xf43));},_0x4f85c1[_0x22bfc4(0x25b)]=function(){var _0x331906=_0x22bfc4,_0x5038a={'MCZGZ':function(_0x4acbc3,_0x48a795,_0x47745c){var _0x1a9d6f=_0x5dbf;return _0x4750e3[_0x1a9d6f(0x19a)](_0x4acbc3,_0x48a795,_0x47745c);}};_0x4f85c1[_0x331906(0x22f)]({'isRefreshing':!(0xb*-0x29b+0x1*-0x260f+-0xd58*-0x5)},function(){var _0x1e5a9d=_0x331906;_0x4f85c1[_0x1e5a9d(0x26e)](),_0x5038a[_0x1e5a9d(0x217)](setTimeout,function(){var _0xf1f22b=_0x1e5a9d;return _0x4f85c1[_0xf1f22b(0x22f)]({'isRefreshing':!(0x1b7f+0x1*-0x161f+-0x19*0x37),'page':0x1});},-0x2b*-0x6+0x1fb0+0x1ebe*-0x1);});},_0x4f85c1[_0x22bfc4(0x24f)+_0x22bfc4(0x1c2)]=function(){var _0x5839fc=_0x22bfc4,_0x4e7bee=_0x4f85c1[_0x5839fc(0x249)],_0x79acd6=_0x4e7bee[_0x5839fc(0x266)],_0x216dc9=_0x4e7bee[_0x5839fc(0x1fb)+'te'],_0x3b8373=_0x4e7bee[_0x5839fc(0x160)],_0x139d43=_0x4f85c1[_0x5839fc(0x1ab)][_0x5839fc(0x1a6)+_0x5839fc(0x19e)];return _0x1cfe14[_0x5839fc(0x270)](!_0x216dc9,_0x139d43)||_0x3b8373[_0x5839fc(0x1be)]?_0x1cfe14[_0x5839fc(0x237)](_0x216dc9,!_0x139d43)&&_0x3b8373[_0x5839fc(0x1be)]&&_0x3b8373[_0x5839fc(0x20a)]?c[_0x5839fc(0x19f)][_0x5839fc(0x199)+_0x5839fc(0x191)](v[_0x5839fc(0x19f)],{'source':_0x1cfe14[_0x5839fc(0x273)](r,d[0x1f1b+-0x1519+-0x9ec]),'style':{'width':0x32,'height':0x32,'alignSelf':_0x1cfe14[_0x5839fc(0x153)],'marginTop':0x14}}):_0x1cfe14[_0x5839fc(0x237)](_0x216dc9,_0x139d43)?c[_0x5839fc(0x19f)][_0x5839fc(0x199)+_0x5839fc(0x191)](f[_0x5839fc(0x185)],{'style':[{'flex':0x1,'alignSelf':_0x1cfe14[_0x5839fc(0x153)],'alignItems':_0x1cfe14[_0x5839fc(0x153)],'justifyContent':_0x1cfe14[_0x5839fc(0x153)],'marginTop':0x14},_0x1cfe14[_0x5839fc(0x1a1)]('1',g[_0x5839fc(0x1da)])?{'color':k[_0x5839fc(0x212)][_0x5839fc(0x188)+_0x5839fc(0x1a7)]}:{}]},(0x6bf*0x4+-0x19*0xc7+-0x78d,T[_0x5839fc(0x170)])(_0x1cfe14[_0x5839fc(0x242)])):_0x4f85c1[_0x5839fc(0x1ab)][_0x5839fc(0x1a6)+_0x5839fc(0x19e)]?_0x4f85c1[_0x5839fc(0x1ab)][_0x5839fc(0x1a6)+_0x5839fc(0x19e)]?c[_0x5839fc(0x19f)][_0x5839fc(0x199)+_0x5839fc(0x191)](f[_0x5839fc(0x185)],{'style':[{'flex':0x1,'alignSelf':_0x1cfe14[_0x5839fc(0x153)],'alignItems':_0x1cfe14[_0x5839fc(0x153)],'justifyContent':_0x1cfe14[_0x5839fc(0x153)],'marginTop':0x14},_0x1cfe14[_0x5839fc(0x1a1)]('1',g[_0x5839fc(0x1da)])?{'color':k[_0x5839fc(0x212)][_0x5839fc(0x188)+_0x5839fc(0x1a7)]}:{}]},(0x1c14+-0x16fa+-0x51a,T[_0x5839fc(0x170)])(_0x1cfe14[_0x5839fc(0x242)])):void(-0x12f1+0x1bb*0xd+-0x38e):c[_0x5839fc(0x19f)][_0x5839fc(0x199)+_0x5839fc(0x191)](v[_0x5839fc(0x19f)],{'source':_0x1cfe14[_0x5839fc(0x273)](r,d[-0x1336+-0x2512+-0xb9*-0x4e]),'style':[{'width':0x32,'height':0x32,'alignSelf':_0x1cfe14[_0x5839fc(0x153)],'marginTop':0x14,'marginBottom':0x28},_0x1cfe14[_0x5839fc(0x18a)](_0x79acd6,{'width':0x28,'height':0x28,'marginTop':0xa,'marginBottom':0x0})]}):c[_0x5839fc(0x19f)][_0x5839fc(0x199)+_0x5839fc(0x191)](f[_0x5839fc(0x1cc)],{'style':{'alignItems':_0x1cfe14[_0x5839fc(0x153)]}},c[_0x5839fc(0x19f)][_0x5839fc(0x199)+_0x5839fc(0x191)](f[_0x5839fc(0x15c)+_0x5839fc(0x274)],{'onPress':function(){var _0x117797=_0x5839fc;_0x4f85c1[_0x117797(0x1c1)+_0x117797(0x1c2)]();},'style':_[_0x5839fc(0x168)+_0x5839fc(0x174)]},c[_0x5839fc(0x19f)][_0x5839fc(0x199)+_0x5839fc(0x191)](f[_0x5839fc(0x185)],{'style':_[_0x5839fc(0x158)+'xt']},(0x1c13+0x436+-0x2049,T[_0x5839fc(0x170)])(_0x1cfe14[_0x5839fc(0x16b)]))));},_0x4f85c1[_0x22bfc4(0x1c1)+_0x22bfc4(0x1c2)]=function(){var _0x5d8f16=_0x22bfc4,_0x2aafb9=_0x4f85c1[_0x5d8f16(0x249)],_0x3bc6e7=_0x2aafb9[_0x5d8f16(0x1c7)],_0x3e4cf8=_0x2aafb9[_0x5d8f16(0x169)],_0x5cb2ac=_0x2aafb9[_0x5d8f16(0x1b0)],_0x1c6137=_0x2aafb9[_0x5d8f16(0x223)],_0x4b67cf=_0x2aafb9[_0x5d8f16(0x204)],_0x13f086={'page':_0x4750e3[_0x5d8f16(0x24b)](_0x4f85c1[_0x5d8f16(0x1ab)][_0x5d8f16(0x17a)],0x1*0xc17+-0xd81+-0x3*-0x79),'mode':_0x3e4cf8};_0x4f85c1[_0x5d8f16(0x1ab)][_0x5d8f16(0x1a6)+_0x5d8f16(0x19e)]||(_0x5cb2ac&&(_0x13f086[_0x5d8f16(0x1b0)]=_0x5cb2ac),_0x4750e3[_0x5d8f16(0x26c)](_0x4750e3[_0x5d8f16(0x19a)](parseInt,_0x1c6137,0x270c+0x2285+-0x4987),0x55a*0x1+-0x3d*-0x65+-0x1d6b)&&(_0x13f086[_0x5d8f16(0x223)]=_0x1c6137),_0x4b67cf&&(_0x13f086[_0x5d8f16(0x204)]=_0x4b67cf),_0x4750e3[_0x5d8f16(0x17f)](_0x3bc6e7,b[_0x5d8f16(0x1e4)+_0x5d8f16(0x182)],_0x13f086,!(-0x2*-0x222+-0x11c0+0xd7c),!(-0x4ea*-0x1+-0x1bbd+0x16d3)),_0x4f85c1[_0x5d8f16(0x22f)]({'page':_0x4750e3[_0x5d8f16(0x267)](_0x4f85c1[_0x5d8f16(0x1ab)][_0x5d8f16(0x17a)],0x1011+-0x24ed+0x14dd*0x1),'isLoading':!(0x219c+0xc4e+-0x2dea),'onEnd':!(0x2027*0x1+-0x1*0x191b+0x1*-0x70b)}));},_0x4f85c1[_0x22bfc4(0x227)+'ed']=function(){var _0x531bd0=_0x22bfc4,_0x182383=_0x4f85c1[_0x531bd0(0x249)],_0x40a4c7=_0x182383[_0x531bd0(0x1c7)],_0x414e2a=_0x182383[_0x531bd0(0x169)],_0x46d23d=_0x182383[_0x531bd0(0x1b0)],_0x282ba2=_0x182383[_0x531bd0(0x223)],_0x40c130=_0x182383[_0x531bd0(0x204)],_0xb3c39f={'page':_0x1cfe14[_0x531bd0(0x24e)](_0x4f85c1[_0x531bd0(0x1ab)][_0x531bd0(0x17a)],-0x1c75+-0x47c*-0x1+0x1*0x17fa),'mode':_0x414e2a};!_0x4f85c1[_0x531bd0(0x1ab)][_0x531bd0(0x1a6)+_0x531bd0(0x19e)]&&_0x4f85c1[_0x531bd0(0x1ab)][_0x531bd0(0x1f5)]&&(_0x46d23d&&(_0xb3c39f[_0x531bd0(0x1b0)]=_0x46d23d),_0x1cfe14[_0x531bd0(0x1f4)](_0x1cfe14[_0x531bd0(0x23c)](parseInt,_0x282ba2,0xa*0x55+0x26f+0x7*-0xd1),-0x18*0xba+0x295*0x2+-0x623*-0x2)&&(_0xb3c39f[_0x531bd0(0x223)]=_0x282ba2),_0x40c130&&(_0xb3c39f[_0x531bd0(0x204)]=_0x40c130),_0x1cfe14[_0x531bd0(0x254)](_0x40a4c7,b[_0x531bd0(0x1e4)+_0x531bd0(0x182)],_0xb3c39f,!(0x59*-0x3a+0x12b4+-0x176*-0x1),!(-0x65*0x4+0x1a7a+0x18e6*-0x1)),_0x4f85c1[_0x531bd0(0x22f)]({'page':_0x1cfe14[_0x531bd0(0x24e)](_0x4f85c1[_0x531bd0(0x1ab)][_0x531bd0(0x17a)],-0x2073+0x1c78+0x3fc),'isLoading':!(-0x547+0x144*0xb+0x8a5*-0x1),'onEnd':!(0x1c54+0x1661+-0x32b4)}),_0x4f85c1[_0x531bd0(0x227)+_0x531bd0(0x171)+_0x531bd0(0x159)+'um']=!(-0x15e7+-0xb73+0x3*0xb1e)),_0x4f85c1[_0x531bd0(0x227)+_0x531bd0(0x171)+_0x531bd0(0x159)+'um']||(_0x46d23d&&(_0xb3c39f[_0x531bd0(0x1b0)]=_0x46d23d),_0x1cfe14[_0x531bd0(0x1cf)](_0x1cfe14[_0x531bd0(0x273)](parseInt,_0x282ba2),0x456+0x1*0x80b+-0xc61)&&(_0xb3c39f[_0x531bd0(0x223)]=_0x282ba2),_0x40c130&&(_0xb3c39f[_0x531bd0(0x204)]=_0x40c130),_0x1cfe14[_0x531bd0(0x25c)](_0x40a4c7,b[_0x531bd0(0x1e4)+_0x531bd0(0x182)],_0xb3c39f,!(-0x2076+0x9b0+0x16c6),!(0x1*0x365+0xa99+-0xdfe)),_0x4f85c1[_0x531bd0(0x22f)]({'page':_0x1cfe14[_0x531bd0(0x167)](_0x4f85c1[_0x531bd0(0x1ab)][_0x531bd0(0x17a)],0x70d+-0x238b+0x1c7f),'isLoading':!(-0x991+-0x4b*-0x47+0x2*-0x59e)}),_0x4f85c1[_0x531bd0(0x227)+_0x531bd0(0x171)+_0x531bd0(0x159)+'um']=!(0x1*0x1c6e+-0x117*0xd+-0xe43)),_0x4f85c1[_0x531bd0(0x1ab)][_0x531bd0(0x259)+'nd']&&(_0x46d23d&&(_0xb3c39f[_0x531bd0(0x1b0)]=_0x46d23d),_0x1cfe14[_0x531bd0(0x26a)](_0x1cfe14[_0x531bd0(0x246)](parseInt,_0x282ba2,-0x3e3+-0x24*-0xd4+-0x3*0x8a1),-0x21dc+-0x1*-0x1c9b+0x541)&&(_0xb3c39f[_0x531bd0(0x223)]=_0x282ba2),_0x40c130&&(_0xb3c39f[_0x531bd0(0x204)]=_0x40c130),_0x1cfe14[_0x531bd0(0x21d)](_0x40a4c7,b[_0x531bd0(0x1e4)+_0x531bd0(0x182)],_0xb3c39f,!(-0x586+-0x1*0xca6+0x122c),!(-0xe91+0x1cd9*-0x1+0x2b6a*0x1)),_0x4f85c1[_0x531bd0(0x22f)]({'page':_0x1cfe14[_0x531bd0(0x1cd)](_0x4f85c1[_0x531bd0(0x1ab)][_0x531bd0(0x17a)],0x25f3+0x15c*0xf+-0x1372*0x3),'isLoading':!(0x941*0x1+0x151e+-0x1e5f),'commentOnEnd':!(-0x51d+0x141e*-0x1+0x5*0x50c)}));},_0x4f85c1[_0x22bfc4(0x1ab)]={'page':0x1,'list':[],'isLoading':!(0x8*0x104+0x3*0x4+-0x82c),'isReplyEditing':!(0x1868+0xab6+-0x231d*0x1),'isCommentResultLoading':!(-0xd*0x2d0+0xc0e+0x1883),'isRefreshing':!(-0x20bb+0x678+-0x29*-0xa4),'isLoadFinishedAll':!(0x2612+-0x43*-0x1d+-0xf38*0x3),'commentText':'','commentIndex':0x0,'onEnd':!(-0xc3f+0x2bd*-0xa+0x27a2),'commentOnEnd':!(0x629*-0x1+-0x119b+-0x4c1*-0x5)},_0x4f85c1[_0x22bfc4(0x227)+_0x22bfc4(0x171)+_0x22bfc4(0x159)+'um']=!(0x1*0x210d+0x435*0x4+-0xe4*0x38),_0x4f85c1;}return(0x19e1*-0x1+-0x970+0x2351,o[_0x4beda6(0x19f)])(_0x2c877f,[{'key':_0x1cfe14[_0x4beda6(0x18f)],'value':function(_0x41685a){var _0x3eb5f2=_0x4beda6,_0x4659ae=_0x1cfe14[_0x3eb5f2(0x1c3)][_0x3eb5f2(0x23f)]('|'),_0x39d666=-0x982+-0x204e+-0x18*-0x1be;while(!![]){switch(_0x4659ae[_0x39d666++]){case'0':var _0x50adcf=this,_0x50485d=this[_0x3eb5f2(0x249)][_0x3eb5f2(0x160)];continue;case'1':var _0x4d26a7=this[_0x3eb5f2(0x249)][_0x3eb5f2(0x259)+'nd'];continue;case'2':_0x3a5392&&_0x1cfe14[_0x3eb5f2(0x1a1)](!_0x41685a[_0x3eb5f2(0x25a)],_0x3a5392)&&(this[_0x3eb5f2(0x22f)]({'onEnd':!(-0x215d+-0x8*0x4d+0x23c5)}),_0x1cfe14[_0x3eb5f2(0x246)](setTimeout,function(){var _0x4745fe=_0x3eb5f2;_0x50adcf[_0x4745fe(0x227)+'ed']();},-0x201+0x6*0x5d1+-0x1cfd));continue;case'3':_0x4d26a7&&_0x1cfe14[_0x3eb5f2(0x1a1)](!_0x41685a[_0x3eb5f2(0x259)+'nd'],_0x4d26a7)&&(this[_0x3eb5f2(0x22f)]({'commentOnEnd':!(0x10a2+-0x1*-0xab5+-0x1b57*0x1)}),_0x1cfe14[_0x3eb5f2(0x23c)](setTimeout,function(){var _0x2333ac=_0x3eb5f2;_0x50adcf[_0x2333ac(0x227)+'ed']();},0x189b+-0x173b+-0x4*-0xa2)),this[_0x3eb5f2(0x249)][_0x3eb5f2(0x204)]&&_0x1cfe14[_0x3eb5f2(0x1c9)](this[_0x3eb5f2(0x249)][_0x3eb5f2(0x204)],_0x41685a[_0x3eb5f2(0x204)])&&this[_0x3eb5f2(0x26e)]();continue;case'4':if(_0x41685a[_0x3eb5f2(0x160)][_0x3eb5f2(0x205)+_0x3eb5f2(0x1a8)+'ng']&&!_0x50485d[_0x3eb5f2(0x205)+_0x3eb5f2(0x1a8)+'ng']&&_0x1cfe14[_0x3eb5f2(0x1a1)](!(-0x199*-0x10+-0x2653+0x441*0x3),this[_0x3eb5f2(0x1ab)][_0x3eb5f2(0x205)+_0x3eb5f2(0x1a8)+'ng'])){var _0x5e68c1=_0x1cfe14[_0x3eb5f2(0x16e)](0x15d5+-0x12a*-0x17+-0x9f*0x4d,_0x50485d[_0x3eb5f2(0x1a5)+_0x3eb5f2(0x1a9)][_0x3eb5f2(0x245)])?_0x50485d[_0x3eb5f2(0x1a5)+_0x3eb5f2(0x1a9)][_0x3eb5f2(0x220)][_0x3eb5f2(0x17d)]:_0x50485d[_0x3eb5f2(0x1a5)+_0x3eb5f2(0x1a9)][_0x3eb5f2(0x21a)],_0xed9c3={'duration':0xbb8,'style':{'padding':0x0,'zIndex':0x270f},'textStyle':{'fontSize':0x10},'type':_0x1cfe14[_0x3eb5f2(0x271)](-0xd55+-0x1f2+0x100f,_0x50485d[_0x3eb5f2(0x1a5)+_0x3eb5f2(0x1a9)][_0x3eb5f2(0x245)])?_0x1cfe14[_0x3eb5f2(0x19b)]:_0x1cfe14[_0x3eb5f2(0x22e)]};_0x1cfe14[_0x3eb5f2(0x1a1)](0xf8c+-0x18e3+0x15d*0x8,_0x50485d[_0x3eb5f2(0x1a5)+_0x3eb5f2(0x1a9)][_0x3eb5f2(0x245)])&&this[_0x3eb5f2(0x17e)+_0x3eb5f2(0x247)](),g[_0x3eb5f2(0x264)][_0x3eb5f2(0x15b)](_0x5e68c1,_0xed9c3),this[_0x3eb5f2(0x22f)]({'isCommentResultLoading':!(-0x745*-0x1+0xbd7*0x2+-0x1ef2),'list':[]},function(){var _0x4b5f3a=_0x3eb5f2;_0x50adcf[_0x4b5f3a(0x26e)]();});}continue;case'5':var _0x3a5392=this[_0x3eb5f2(0x249)][_0x3eb5f2(0x25a)];continue;case'6':if(_0x41685a[_0x3eb5f2(0x160)][_0x3eb5f2(0x1be)]&&!_0x50485d[_0x3eb5f2(0x1be)]&&_0x1cfe14[_0x3eb5f2(0x230)](!(-0x2b6*0xb+0xf*-0x20e+0x3ca4),this[_0x3eb5f2(0x1ab)][_0x3eb5f2(0x1be)])){var _0x3e0a29=_0x1cfe14[_0x3eb5f2(0x1c9)](this[_0x3eb5f2(0x1ab)][_0x3eb5f2(0x1c6)][_0x3eb5f2(0x250)],_0x1cfe14[_0x3eb5f2(0x251)](parseInt,_0x50485d[_0x3eb5f2(0x200)][_0x3eb5f2(0x1ed)],0x220d+-0x15*0x11a+-0x5*0x22d))?this[_0x3eb5f2(0x1ab)][_0x3eb5f2(0x1c6)][_0x3eb5f2(0x165)](_0x50485d[_0x3eb5f2(0x200)][_0x3eb5f2(0x1c6)]):this[_0x3eb5f2(0x1ab)][_0x3eb5f2(0x1c6)];_0x1cfe14[_0x3eb5f2(0x271)](_0x3e0a29[_0x3eb5f2(0x250)],_0x1cfe14[_0x3eb5f2(0x1d2)](parseInt,_0x50485d[_0x3eb5f2(0x200)][_0x3eb5f2(0x1ed)],-0x10aa+0x24*0x4b+0x4*0x18a))||this[_0x3eb5f2(0x1ab)][_0x3eb5f2(0x1a6)+_0x3eb5f2(0x19e)]?this[_0x3eb5f2(0x22f)]({'list':_0x3e0a29,'isLoading':!(-0x771+0xdbb+-0x649*0x1)}):this[_0x3eb5f2(0x22f)]({'list':_0x3e0a29,'isLoadFinishedAll':!(-0x215e+0x1d44+-0x23*-0x1e),'isLoading':!(0x9*0x2d7+-0x53e*0x1+-0x1450)});}continue;}break;}}},{'key':_0x1cfe14[_0x4beda6(0x221)],'value':function(){var _0x5883ab=_0x4beda6;this[_0x5883ab(0x26e)]();}},{'key':_0x1cfe14[_0x4beda6(0x26f)],'value':function(){var _0xb364ea=_0x4beda6,_0x510606=this,_0x1fab0e=this[_0xb364ea(0x249)],_0x2c2bd9=_0x1fab0e[_0xb364ea(0x1e2)],_0x59acf9=_0x1fab0e[_0xb364ea(0x1fc)+_0xb364ea(0x260)],_0x53e926=_0x1fab0e[_0xb364ea(0x216)+_0xb364ea(0x257)],_0x2d8ccc=_0x1fab0e[_0xb364ea(0x160)],_0x35ce96=_0x1fab0e[_0xb364ea(0x23b)];return c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](f[_0xb364ea(0x1cc)],{'style':{'flex':0x1}},_0x2d8ccc[_0xb364ea(0x1be)]&&!_0x2d8ccc[_0xb364ea(0x20a)]&&c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](I[_0xb364ea(0x19f)],null),_0x2c2bd9&&_0x1cfe14[_0xb364ea(0x1ad)](!(0x1fdc+0x121*-0x1a+-0x282),_0x2c2bd9)||this[_0xb364ea(0x1ab)][_0xb364ea(0x1fd)+_0xb364ea(0x1ba)]?c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](c[_0xb364ea(0x19f)][_0xb364ea(0x175)],null):this[_0xb364ea(0x1b7)+_0xb364ea(0x164)](),_0x1cfe14[_0xb364ea(0x26a)](this[_0xb364ea(0x1ab)][_0xb364ea(0x1c6)][_0xb364ea(0x250)],0x1*0x10af+-0x12*0xb4+0x1*-0x407)&&this[_0xb364ea(0x1ab)][_0xb364ea(0x1c6)][0x5*-0x530+0xd71+0xc7f]&&c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](f[_0xb364ea(0x1cc)],{'style':[{'flex':0x1},_0x1cfe14[_0xb364ea(0x1a1)]('1',g[_0xb364ea(0x1da)])?{'backgroundColor':k[_0xb364ea(0x212)][_0xb364ea(0x1bc)+'k']}:{}]},c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](C[_0xb364ea(0x19f)],{'isModalVisible':this[_0xb364ea(0x1ab)][_0xb364ea(0x1a4)+_0xb364ea(0x20b)],'toggleModal':this[_0xb364ea(0x17e)+_0xb364ea(0x247)]}),c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](f[_0xb364ea(0x202)],{'data':this[_0xb364ea(0x1ab)][_0xb364ea(0x1c6)],'ListHeaderComponent':_0x1cfe14[_0xb364ea(0x1f8)](null,_0x59acf9)?_0x59acf9:c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](c[_0xb364ea(0x19f)][_0xb364ea(0x175)],null),'renderItem':this[_0xb364ea(0x244)+'m'],'keyExtractor':function(_0x595d82,_0x5d43e5){var _0x4c9eca=_0xb364ea;return _0x1cfe14[_0x4c9eca(0x1b2)](_0x1cfe14[_0x4c9eca(0x19d)](_0x1cfe14[_0x4c9eca(0x1b5)](_0x595d82[_0x4c9eca(0x26d)],'_'),_0x595d82[_0x4c9eca(0x1a0)]),_0x5d43e5);},'onEndReached':this[_0xb364ea(0x227)+'ed'],'onEndReachedThreshold':0.3,'onMomentumScrollBegin':function(){var _0x5bad70=_0xb364ea;_0x510606[_0x5bad70(0x227)+_0x5bad70(0x171)+_0x5bad70(0x159)+'um']=!(0x233a*0x1+0x1a4f+-0x3d88);},'ListFooterComponent':function(){var _0x5dec10=_0xb364ea;return _0x510606[_0x5dec10(0x24f)+_0x5dec10(0x1c2)]();},'contentContainerStyle':{'paddingBottom':0x14},'scrollEnabled':_0x1cfe14[_0xb364ea(0x1d3)](null,_0x53e926)||_0x53e926,'keyboardDismissMode':_0x1cfe14[_0xb364ea(0x269)],'initialNumToRender':0xa,'windowSize':0x3,'removeClippedSubviews':!(-0xd27+-0xde*-0x1b+-0xa43),'maxToRenderPerBatch':0xa,'updateCellsBatchingPeriod':0x32,'refreshControl':c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](f[_0xb364ea(0x1f3)+_0xb364ea(0x1dc)],{'refreshing':this[_0xb364ea(0x1ab)][_0xb364ea(0x1fa)+'ng'],'onRefresh':this[_0xb364ea(0x25b)],'progressViewOffset':0xa}),'onScroll':_0x35ce96?f[_0xb364ea(0x22c)][_0xb364ea(0x225)]([{'nativeEvent':{'contentOffset':{'y':_0x35ce96}}}],{'useNativeDriver':!(0x3*-0x3fd+0x21dc+0x3b*-0x5f)}):function(){}})),_0x1cfe14[_0xb364ea(0x23d)](!this[_0xb364ea(0x1ab)][_0xb364ea(0x1c6)][_0xb364ea(0x250)],-0x26ff*-0x1+0x1c35+-0x4334)&&!_0x2d8ccc[_0xb364ea(0x1be)]&&c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](f[_0xb364ea(0x1cc)],{'style':[{'height':0x41,'justifyContent':_0x1cfe14[_0xb364ea(0x153)],'alignItems':_0x1cfe14[_0xb364ea(0x153)]},_0x1cfe14[_0xb364ea(0x226)]('1',g[_0xb364ea(0x1da)])?{'backgroundColor':k[_0xb364ea(0x212)][_0xb364ea(0x268)+_0xb364ea(0x1f1)]}:{}]},c[_0xb364ea(0x19f)][_0xb364ea(0x199)+_0xb364ea(0x191)](f[_0xb364ea(0x185)],{'style':_0x1cfe14[_0xb364ea(0x172)]('1',g[_0xb364ea(0x1da)])?{'color':k[_0xb364ea(0x212)][_0xb364ea(0x188)+_0xb364ea(0x1a7)]}:{}},(-0x1*-0x19b+0x83*-0xa+0x383,T[_0xb364ea(0x170)])(_0x1cfe14[_0xb364ea(0x206)]))));}}]),_0x2c877f;}(c[_0x405a55(0x260)]),w=(0x1*-0xdd9+-0x11c4+0x1f9d,R[_0x405a55(0x198)])(function(_0x339447){var _0x4c6453=_0x405a55;return{'Forum':_0x339447[_0x4c6453(0x160)],'Setting':_0x339447[_0x4c6453(0x1ea)],'Member':_0x339447[_0x4c6453(0x262)]};},{'forum':M[_0x405a55(0x1c7)],'comment':M[_0x405a55(0x243)]})(F);e[_0x405a55(0x19f)]=w;function _0x5dbf(_0x145a93,_0x467345){var _0x4dd048=_0x3490();return _0x5dbf=function(_0x468f,_0x33a496){_0x468f=_0x468f-(0x132*0x1+-0x2*0xd91+0x1b42);var _0x10fac9=_0x4dd048[_0x468f];return _0x10fac9;},_0x5dbf(_0x145a93,_0x467345);}var _=f[_0x405a55(0x1f9)][_0x405a55(0x21c)]({'loadMoreButton':{'padding':0xa,'backgroundColor':k[_0x405a55(0x212)][_0x405a55(0x1e5)],'borderRadius':0x8,'margin':0xa},'loadMoreText':{'color':_0x405a55(0x166)}});
+export default function __module_1653__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    s = t(r(d[4])),
+    u = t(r(d[5])),
+    c = O(r(d[6])),
+    f = r(d[7]),
+    p = t(r(d[8])),
+    h = O(r(d[9])),
+    y = t(r(d[10])),
+    E = t(r(d[11])),
+    L = t(r(d[12])),
+    b = O(r(d[13])),
+    R = r(d[14]),
+    M = r(d[15]),
+    v = t(r(d[16])),
+    C = t(r(d[17])),
+    S = t(r(d[18])),
+    I = t(r(d[19])),
+    k = r(d[20]),
+    T = r(d[21]);
+  function D(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      z = new WeakMap();
+    return (D = function (A) {
+      return A ? z : q;
+    })(j);
+  }
+  function O(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var z = D(q);
+    if (z && z.has(j)) return z.get(j);
+    var A = {},
+      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var G in j)
+      if ("default" !== G && Object.prototype.hasOwnProperty.call(j, G)) {
+        var H = B ? Object.getOwnPropertyDescriptor(j, G) : null;
+        H && (H.get || H.set) ? Object.defineProperty(A, G, H) : (A[G] = j[G]);
+      }
+    return (A.default = j), z && z.set(j, A), A;
+  }
+  function x() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var F = (function (j) {
+      l.default(B, j);
+      var q,
+        z,
+        A =
+          ((q = B),
+          (z = x()),
+          function () {
+            var G,
+              H = u.default(q);
+            if (z) {
+              var J = u.default(this).constructor;
+              G = Reflect.construct(H, arguments, J);
+            } else G = H.apply(this, arguments);
+            return s.default(this, G);
+          });
+      function B(G) {
+        var H;
+        return (
+          n.default(this, B),
+          ((H = A.call(this, G)).toggleLoginModal = function () {
+            H.setState({
+              isLoginModalVisible: !H.state.isLoginModalVisible,
+            });
+          }),
+          (H._renderItem = function (J) {
+            var K = J.item,
+              N = J.index,
+              P = H.props,
+              Q = P.hideReplyInput,
+              U = P.commentOpenModal,
+              V = P.Setting,
+              W = P.Member,
+              X = P.Forum;
+            return c.default.createElement(
+              f.View,
+              {
+                style: [
+                  {
+                    flex: 1,
+                    flexDirection: "column",
+                    paddingBottom: 5,
+                    paddingTop: 5,
+                  },
+                  "1" === g.darkMode
+                    ? {
+                        backgroundColor: k.colors.primaryDark,
+                      }
+                    : {},
+                ],
+              },
+              N > 0 &&
+                N % 7 == 0 &&
+                c.default.createElement(E.default, {
+                  avatarBasePath: V.info.img_host + "/media/users/",
+                }),
+              c.default.createElement(y.default, {
+                avatarBasePath: V.info.img_host + "/media/users/",
+                item: K,
+                isReply: false,
+              }),
+              K.replys &&
+                K.replys.length > 0 &&
+                K.replys.map(function (Y, Z) {
+                  return c.default.createElement(y.default, {
+                    avatarBasePath: V.info.img_host + "/media/users/",
+                    key: Z,
+                    item: Y,
+                    isReply: true,
+                  });
+                }),
+              !Q && U
+                ? c.default.createElement(
+                    f.TouchableOpacity,
+                    {
+                      style: [
+                        {
+                          flexDirection: "row",
+                          backgroundColor: "rgba(236, 236, 236, 0.6)",
+                          padding: 10,
+                          paddingLeft: 15,
+                          paddingRight: 15,
+                        },
+                        "1" === g.darkMode
+                          ? {
+                              backgroundColor: "rgba(200, 200, 200, 0.6)",
+                            }
+                          : {},
+                      ],
+                      onPress: function () {
+                        return true === W.isLogin
+                          ? h.navigate("CommentModal", {
+                              aid: K.AID,
+                            })
+                          : H.toggleLoginModal();
+                      },
+                    },
+                    c.default.createElement(f.TextInput, {
+                      editable: false,
+                      placeholder: T.lang("給個回應"),
+                      dismiss: true,
+                      disableFullscreenUI: true,
+                      style: {
+                        width: "90%",
+                        height: 40,
+                        borderRadius: 10,
+                        paddingLeft: 5,
+                        backgroundColor: "white",
+                        borderColor: "transparent",
+                        borderWidth: 1,
+                      },
+                    }),
+                    c.default.createElement(
+                      f.View,
+                      {
+                        style: {
+                          padding: 3,
+                          paddingLeft: 10,
+                        },
+                      },
+                      c.default.createElement(p.default, {
+                        name: "reply",
+                        size: 15,
+                        color: "#ececec",
+                        style: {
+                          backgroundColor: "#aaa",
+                          borderRadius: 20,
+                          padding: 8,
+                        },
+                      })
+                    )
+                  )
+                : !Q &&
+                    c.default.createElement(
+                      f.View,
+                      {
+                        style: [
+                          {
+                            flexDirection: "row",
+                            backgroundColor: "rgba(236, 236, 236, 0.6)",
+                            padding: 10,
+                            paddingLeft: 15,
+                            paddingRight: 15,
+                          },
+                          "1" === g.darkMode
+                            ? {
+                                backgroundColor: "rgba(100, 100, 100, 0.6)",
+                              }
+                            : {},
+                        ],
+                      },
+                      c.default.createElement(S.default, {
+                        isLogin: W.isLogin,
+                        toggleLoginModal: H.toggleLoginModal,
+                        item: K,
+                        sendComment: H.sendComment,
+                        isReplyEditing: H.state.isReplyEditing,
+                        setReplyEditing: H.setReplyEditing,
+                      }),
+                      c.default.createElement(
+                        f.TouchableOpacity,
+                        {
+                          onPress: function () {
+                            return W.isLogin ? H.sendComment(K) : H.toggleLoginModal();
+                          },
+                          disabled: X.isCommentResultLoading,
+                        },
+                        c.default.createElement(
+                          f.View,
+                          {
+                            style: {
+                              padding: 3,
+                              paddingLeft: 10,
+                            },
+                          },
+                          c.default.createElement(p.default, {
+                            name: "reply",
+                            size: 15,
+                            color: "#ececec",
+                            style: {
+                              backgroundColor: "#aaa",
+                              borderRadius: 20,
+                              padding: 8,
+                            },
+                          })
+                        )
+                      )
+                    )
+            );
+          }),
+          (H.setReplyEditing = function (J, K) {
+            H.setState({
+              isReplyEditing: J,
+              commentText: K,
+            });
+          }),
+          (H._renderFooter = function () {
+            var J = H.props.footerInputContainerStyle;
+            return c.default.createElement(L.default, {
+              initData: function () {
+                return H.initData();
+              },
+              aid: H.props.aid,
+              bid: H.props.bid,
+              newTheme: true,
+              footerInputContainerStyle: J,
+            });
+          }),
+          (H.initData = function () {
+            var J = H.props,
+              K = J.forum,
+              N = J.mode,
+              P = J.aid,
+              Q = J.uid,
+              U = J.bid,
+              V = {
+                page: 1,
+                mode: N,
+              };
+            P && (V.aid = P),
+              U && (V.bid = U),
+              Q && parseInt(Q, 10) > 0 && (V.uid = Q),
+              H.setState(
+                {
+                  isLoading: true,
+                  page: 1,
+                  list: [],
+                },
+                function () {
+                  return K(b.API_FORUM_LIST, V, true);
+                }
+              );
+          }),
+          (H.sendComment = function (J, K) {
+            var N = H.props,
+              P = N.comment,
+              Q = N.aid,
+              U = N.bid,
+              V = {
+                comment: null != K ? K : H.state.commentText,
+              };
+            Q && (V.aid = Q),
+              J.CID && (V.comment_id = parseInt(J.CID, 10)),
+              U && (V.bid = U),
+              H.setState({
+                commentText: "",
+                isCommentResultLoading: true,
+              }),
+              P(b.API_COMMENT_SEND, V, true);
+          }),
+          (H.onRefresh = function () {
+            H.setState(
+              {
+                isRefreshing: true,
+              },
+              function () {
+                H.initData(),
+                  setTimeout(function () {
+                    return H.setState({
+                      isRefreshing: false,
+                      page: 1,
+                    });
+                  }, 500);
+              }
+            );
+          }),
+          (H.renderLoadMore = function () {
+            var J = H.props,
+              K = J.isBlogView,
+              N = J.isMemberSite,
+              P = J.Forum,
+              Q = H.state.isLoadFinishedAll;
+            return !N || Q || P.isLoading
+              ? N && !Q && P.isLoading && P.isLoadMore
+                ? c.default.createElement(v.default, {
+                    source: r(d[22]),
+                    style: {
+                      width: 50,
+                      height: 50,
+                      alignSelf: "center",
+                      marginTop: 20,
+                    },
+                  })
+                : N && Q
+                ? c.default.createElement(
+                    f.Text,
+                    {
+                      style: [
+                        {
+                          flex: 1,
+                          alignSelf: "center",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          marginTop: 20,
+                        },
+                        "1" === g.darkMode
+                          ? {
+                              color: k.colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    T.lang("已經到底啦")
+                  )
+                : H.state.isLoadFinishedAll
+                ? H.state.isLoadFinishedAll
+                  ? c.default.createElement(
+                      f.Text,
+                      {
+                        style: [
+                          {
+                            flex: 1,
+                            alignSelf: "center",
+                            alignItems: "center",
+                            justifyContent: "center",
+                            marginTop: 20,
+                          },
+                          "1" === g.darkMode
+                            ? {
+                                color: k.colors.textPrimaryDark,
+                              }
+                            : {},
+                        ],
+                      },
+                      T.lang("已經到底啦")
+                    )
+                  : void 0
+                : c.default.createElement(v.default, {
+                    source: r(d[22]),
+                    style: [
+                      {
+                        width: 50,
+                        height: 50,
+                        alignSelf: "center",
+                        marginTop: 20,
+                        marginBottom: 40,
+                      },
+                      K && {
+                        width: 40,
+                        height: 40,
+                        marginTop: 10,
+                        marginBottom: 0,
+                      },
+                    ],
+                  })
+              : c.default.createElement(
+                  f.View,
+                  {
+                    style: {
+                      alignItems: "center",
+                    },
+                  },
+                  c.default.createElement(
+                    f.TouchableOpacity,
+                    {
+                      onPress: function () {
+                        H.handleLoadMore();
+                      },
+                      style: _.loadMoreButton,
+                    },
+                    c.default.createElement(
+                      f.Text,
+                      {
+                        style: _.loadMoreText,
+                      },
+                      T.lang("加載更多")
+                    )
+                  )
+                );
+          }),
+          (H.handleLoadMore = function () {
+            var J = H.props,
+              K = J.forum,
+              N = J.mode,
+              P = J.aid,
+              Q = J.uid,
+              U = J.bid,
+              V = {
+                page: H.state.page + 1,
+                mode: N,
+              };
+            H.state.isLoadFinishedAll ||
+              (P && (V.aid = P),
+              parseInt(Q, 10) > 0 && (V.uid = Q),
+              U && (V.bid = U),
+              K(b.API_FORUM_LIST, V, true, true),
+              H.setState({
+                page: H.state.page + 1,
+                isLoading: true,
+                onEnd: false,
+              }));
+          }),
+          (H.onEndReached = function () {
+            var J = H.props,
+              K = J.forum,
+              N = J.mode,
+              P = J.aid,
+              Q = J.uid,
+              U = J.bid,
+              V = {
+                page: H.state.page + 1,
+                mode: N,
+              };
+            !H.state.isLoadFinishedAll &&
+              H.state.onEnd &&
+              (P && (V.aid = P),
+              parseInt(Q, 10) > 0 && (V.uid = Q),
+              U && (V.bid = U),
+              K(b.API_FORUM_LIST, V, true, true),
+              H.setState({
+                page: H.state.page + 1,
+                isLoading: true,
+                onEnd: false,
+              }),
+              (H.onEndReachedCalledDuringMomentum = true)),
+              H.onEndReachedCalledDuringMomentum ||
+                (P && (V.aid = P),
+                parseInt(Q) > 0 && (V.uid = Q),
+                U && (V.bid = U),
+                K(b.API_FORUM_LIST, V, true, true),
+                H.setState({
+                  page: H.state.page + 1,
+                  isLoading: true,
+                }),
+                (H.onEndReachedCalledDuringMomentum = true)),
+              H.state.commentOnEnd &&
+                (P && (V.aid = P),
+                parseInt(Q, 10) > 0 && (V.uid = Q),
+                U && (V.bid = U),
+                K(b.API_FORUM_LIST, V, true, true),
+                H.setState({
+                  page: H.state.page + 1,
+                  isLoading: true,
+                  commentOnEnd: false,
+                }));
+          }),
+          (H.state = {
+            page: 1,
+            list: [],
+            isLoading: true,
+            isReplyEditing: false,
+            isCommentResultLoading: false,
+            isRefreshing: false,
+            isLoadFinishedAll: false,
+            commentText: "",
+            commentIndex: 0,
+            onEnd: false,
+            commentOnEnd: false,
+          }),
+          (H.onEndReachedCalledDuringMomentum = false),
+          H
+        );
+      }
+      return (
+        o.default(B, [
+          {
+            key: "componentDidUpdate",
+            value: function (G) {
+              var H = this,
+                J = this.props.Forum;
+              if (G.Forum.isLoading && !J.isLoading && true === this.state.isLoading) {
+                var K =
+                  this.state.list.length !== parseInt(J.forumList.total, 10)
+                    ? this.state.list.concat(J.forumList.list)
+                    : this.state.list;
+                K.length !== parseInt(J.forumList.total, 10) ||
+                this.state.isLoadFinishedAll
+                  ? this.setState({
+                      list: K,
+                      isLoading: false,
+                    })
+                  : this.setState({
+                      list: K,
+                      isLoadFinishedAll: true,
+                      isLoading: false,
+                    });
+              }
+              if (
+                G.Forum.isCommentResultLoading &&
+                !J.isCommentResultLoading &&
+                true === this.state.isCommentResultLoading
+              ) {
+                var N =
+                    200 === J.commentResult.code
+                      ? J.commentResult.data.msg
+                      : J.commentResult.errorMsg,
+                  P = {
+                    duration: 3000,
+                    style: {
+                      padding: 0,
+                      zIndex: 9999,
+                    },
+                    textStyle: {
+                      fontSize: 16,
+                    },
+                    type: 200 !== J.commentResult.code ? "danger" : "success",
+                  };
+                401 === J.commentResult.code && this.toggleLoginModal(),
+                  g.toastTop.show(N, P),
+                  this.setState(
+                    {
+                      isCommentResultLoading: false,
+                      list: [],
+                    },
+                    function () {
+                      H.initData();
+                    }
+                  );
+              }
+              var Q = this.props.favOnEnd;
+              Q &&
+                !G.favOnEnd === Q &&
+                (this.setState({
+                  onEnd: true,
+                }),
+                setTimeout(function () {
+                  H.onEndReached();
+                }, 1000));
+              var U = this.props.commentOnEnd;
+              U &&
+                !G.commentOnEnd === U &&
+                (this.setState({
+                  commentOnEnd: true,
+                }),
+                setTimeout(function () {
+                  H.onEndReached();
+                }, 1000)),
+                this.props.bid && this.props.bid !== G.bid && this.initData();
+            },
+          },
+          {
+            key: "componentDidMount",
+            value: function () {
+              this.initData();
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var G = this,
+                H = this.props,
+                J = H.hideFooter,
+                K = H.listHeaderComponent,
+                N = H.scrollEnabled,
+                P = H.Forum,
+                Q = H.scroll;
+              return c.default.createElement(
+                f.View,
+                {
+                  style: {
+                    flex: 1,
+                  },
+                },
+                P.isLoading && !P.isLoadMore && c.default.createElement(I.default, null),
+                (J && true === J) || this.state.isReplyEditing
+                  ? c.default.createElement(c.default.Fragment, null)
+                  : this._renderFooter(),
+                this.state.list.length > 0 &&
+                  this.state.list[0] &&
+                  c.default.createElement(
+                    f.View,
+                    {
+                      style: [
+                        {
+                          flex: 1,
+                        },
+                        "1" === g.darkMode
+                          ? {
+                              backgroundColor: k.colors.primaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    c.default.createElement(C.default, {
+                      isModalVisible: this.state.isLoginModalVisible,
+                      toggleModal: this.toggleLoginModal,
+                    }),
+                    c.default.createElement(f.FlatList, {
+                      data: this.state.list,
+                      ListHeaderComponent:
+                        null != K ? K : c.default.createElement(c.default.Fragment, null),
+                      renderItem: this._renderItem,
+                      keyExtractor: function (U, V) {
+                        return U.CID + "_" + U.UID + V;
+                      },
+                      onEndReached: this.onEndReached,
+                      onEndReachedThreshold: 0.3,
+                      onMomentumScrollBegin: function () {
+                        G.onEndReachedCalledDuringMomentum = false;
+                      },
+                      ListFooterComponent: function () {
+                        return G.renderLoadMore();
+                      },
+                      contentContainerStyle: {
+                        paddingBottom: 20,
+                      },
+                      scrollEnabled: null == N || N,
+                      keyboardDismissMode: "interactive",
+                      initialNumToRender: 10,
+                      windowSize: 3,
+                      removeClippedSubviews: true,
+                      maxToRenderPerBatch: 10,
+                      updateCellsBatchingPeriod: 50,
+                      refreshControl: c.default.createElement(f.RefreshControl, {
+                        refreshing: this.state.isRefreshing,
+                        onRefresh: this.onRefresh,
+                        progressViewOffset: 10,
+                      }),
+                      onScroll: Q
+                        ? f.Animated.event(
+                            [
+                              {
+                                nativeEvent: {
+                                  contentOffset: {
+                                    y: Q,
+                                  },
+                                },
+                              },
+                            ],
+                            {
+                              useNativeDriver: true,
+                            }
+                          )
+                        : function () {},
+                    })
+                  ),
+                !this.state.list.length > 0 &&
+                  !P.isLoading &&
+                  c.default.createElement(
+                    f.View,
+                    {
+                      style: [
+                        {
+                          height: 65,
+                          justifyContent: "center",
+                          alignItems: "center",
+                        },
+                        "1" === g.darkMode
+                          ? {
+                              backgroundColor: k.colors.backgroundDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    c.default.createElement(
+                      f.Text,
+                      {
+                        style:
+                          "1" === g.darkMode
+                            ? {
+                                color: k.colors.textPrimaryDark,
+                              }
+                            : {},
+                      },
+                      T.lang("目前沒有留言")
+                    )
+                  )
+              );
+            },
+          },
+        ]),
+        B
+      );
+    })(c.Component),
+    w = R.connect(
+      function (j) {
+        return {
+          Forum: j.Forum,
+          Setting: j.Setting,
+          Member: j.Member,
+        };
+      },
+      {
+        forum: M.forum,
+        comment: M.comment,
+      }
+    )(F);
+  e.default = w;
+  var _ = f.StyleSheet.create({
+    loadMoreButton: {
+      padding: 10,
+      backgroundColor: k.colors.secondary,
+      borderRadius: 8,
+      margin: 10,
+    },
+    loadMoreText: {
+      color: "#fff",
+    },
+  });
 }

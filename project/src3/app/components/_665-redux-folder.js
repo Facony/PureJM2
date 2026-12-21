@@ -2,7 +2,110 @@
  * module 665
  * deps: [1,58,662]
  */
-export default function __module_665__(g,r,i,a,m,e,d) {
-function _0x3f88(_0x272d3e,_0x542c79){var _0x16f472=_0x2ec0();return _0x3f88=function(_0x50aadc,_0x2c6ebb){_0x50aadc=_0x50aadc-459;var _0x394d63=_0x16f472[_0x50aadc];return _0x394d63;},_0x3f88(_0x272d3e,_0x542c79);}var _0x40da16=_0x3f88;function _0x2ec0(){var _0x36741e=['pZkpE','ptor','erInfo','__esModule','erLoading','_FOLDER','GET_ADD_FO','isAddFolde','R_INFO','hVqjI','XAoQD','12LvUVGK','isLoading','prototype','2263098qvGxwg','defineProp','split','LOAD_EDIT_','set','object','getOwnProp','get','151380NsyPjp','editFolder','HQJmq','170sVtaQv','GET_MOVE_F','21321972uhfCmZ','ertyDescri','LOAD_MOVE_','clLNk','XFfOC','WuTBB','FOLDER','hasOwnProp','isDeleteFo','hyvfV','2123513MYbJLH','default','Info','addFolderI','OLDER','LOAD_MEMBE','_INFO','LOAD_ADD_F','code','HKctP','rLoading','584092efQRwU','isEditFold','errorMsg','GET_DELETE','LDER','call','5867576kwYrvS','BfOsl','data','has','WtjbT','moveFolder','nfo','memberInfo','LOAD_DELET','6|3|5','GET_EDIT_F','yhVDh','type','VmJnk','length','23106RMuTlm','deleteFold','function','4|1|0|2|7|','isMoveFold','GET_MEMBER','apXeb','erty','jZJjb','xEQAx','lderLoadin','E_FOLDER'];_0x2ec0=function(){return _0x36741e;};return _0x2ec0();}(function(_0x20aff8,_0x555a01){var _0x343838=_0x3f88,_0x3017a5=_0x20aff8();while(!![]){try{var _0x4b23dc=-parseInt(_0x343838(0x206))/1+-parseInt(_0x343838(0x1ef))/2*(parseInt(_0x343838(0x21b))/3)+-parseInt(_0x343838(0x1e1))/4*(-parseInt(_0x343838(0x1ec))/5)+-parseInt(_0x343838(0x1e4))/6+parseInt(_0x343838(0x1fb))/7+-parseInt(_0x343838(0x20c))/8+parseInt(_0x343838(0x1f1))/9;if(_0x4b23dc===_0x555a01)break;else _0x3017a5['push'](_0x3017a5['shift']());}catch(_0x6ae63d){_0x3017a5['push'](_0x3017a5['shift']());}}}(_0x2ec0,0x5fc5*0xd+0x638be+-0x989e*0x8));var o=r(d[0x1246+-0x1*0x228a+0x56c*0x3]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0x217e+-0x28*0x3+-0x2*0x1083);var n=o(r(d[0x5*0x2af+-0x853*-0x1+-0x15bd])),t=function(_0x14570d,_0x543adf){var _0x5b6f3d=_0x40da16,_0xeeab61={'jZJjb':"4|1|0|2|7|6|3|5",'VmJnk':function(_0x347036,_0x1f5999){return _0x347036(_0x1f5999);},'HKctP':function(_0x5a6c09,_0x280b8e){return _0x5a6c09===_0x280b8e;},'hVqjI':function(_0x2f5e6d,_0x314602){return _0x2f5e6d!=_0x314602;},'yhVDh':"object",'apXeb':"function",'xEQAx':function(_0x6d4c13,_0x59b5b6){return _0x6d4c13&&_0x59b5b6;},'BfOsl':function(_0x344bb8,_0x4851d9){return _0x344bb8!==_0x4851d9;},'XFfOC':"default"},_0x2c9123=_0xeeab61["jZJjb"]["split"]('|'),_0x5d6634=-0x7*0x51b+-0x1177*0x1+0x3534;while(!![]){switch(_0x2c9123[_0x5d6634++]){case'0':var _0x4ed7aa=_0xeeab61["VmJnk"](l,_0x543adf);continue;case'1':if(_0xeeab61["HKctP"](null,_0x14570d)||_0xeeab61["hVqjI"](_0xeeab61["yhVDh"],typeof _0x14570d)&&_0xeeab61["hVqjI"](_0xeeab61["apXeb"],typeof _0x14570d))return{'default':_0x14570d};continue;case'2':if(_0x4ed7aa&&_0x4ed7aa["has"](_0x14570d))return _0x4ed7aa["get"](_0x14570d);continue;case'3':_0x2b5a1f["default"]=_0x14570d,_0x4ed7aa&&_0x4ed7aa["set"](_0x14570d,_0x2b5a1f);continue;case'4':if(_0xeeab61["xEQAx"](!_0x543adf,_0x14570d)&&_0x14570d["__esModule"])return _0x14570d;continue;case'5':return _0x2b5a1f;case'6':for(var _0x1d52aa in _0x14570d)if(_0xeeab61["BfOsl"](_0xeeab61["XFfOC"],_0x1d52aa)&&Object["prototype"]["hasOwnProperty"]["call"](_0x14570d,_0x1d52aa)){var _0x4327ab=_0x39cdd1?Object["getOwnPropertyDescri"+"ptor"](_0x14570d,_0x1d52aa):null;_0x4327ab&&(_0x4327ab["get"]||_0x4327ab["set"])?Object["defineProperty"](_0x2b5a1f,_0x1d52aa,_0x4327ab):_0x2b5a1f[_0x1d52aa]=_0x14570d[_0x1d52aa];}continue;case'7':var _0x2b5a1f={},_0x39cdd1=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;}break;}}(r(d[0xc*-0xb5+-0x5*0x1a9+0x3*0x599]));function l(_0x3b9ad9){var _0x1f1384=_0x40da16,_0x1f3706={'HQJmq':function(_0x1d4c49,_0x4b778b){return _0x1d4c49!=_0x4b778b;},'clLNk':"function"};if(_0x1f3706["HQJmq"](_0x1f3706["clLNk"],typeof WeakMap))return null;var _0x620e01=new WeakMap(),_0x50f1c0=new WeakMap();return(l=function(_0x377eed){return _0x377eed?_0x50f1c0:_0x620e01;})(_0x3b9ad9);}var f={'memberInfo':{},'isLoading':!1,'isLogin':!1,'addFolderInfo':[],'editFolderInfo':[],'deleteFolderInfo':[],'moveFolderInfo':[],'isAddFolderLoading':!1,'isEditFolderLoading':!1,'isDeleteFolderLoading':!1,'isMoveFolderLoading':!1},u=function(){var _0x51bed9=_0x40da16,_0xcff716={'XAoQD':function(_0x5e8681,_0xacae3d){return _0x5e8681>_0xacae3d;},'hyvfV':function(_0x17ef5f,_0x5821a4){return _0x17ef5f!==_0x5821a4;},'WtjbT':function(_0x4c0b60,_0x55196f){return _0x4c0b60>_0x55196f;},'pZkpE':function(_0x17a27e,_0xbbb9ed){return _0x17a27e!==_0xbbb9ed;},'WuTBB':function(_0x20cf0c,_0x37084c){return _0x20cf0c===_0x37084c;}},_0x4d3bca=_0xcff716["XAoQD"](arguments["length"],0xe*-0x1e0+0x2347*-0x1+0x3d87)&&_0xcff716["hyvfV"](void(0x4*0x1c4+-0x34d+-0x9*0x6b),arguments[0x1357*-0x1+0x1845+-0x4ee])?arguments[-0x15ed+0xc62+0x98b]:f,_0x3c9df6=_0xcff716["WtjbT"](arguments["length"],-0x2*-0x29b+0x208a+-0x25bf)?arguments[0x1b4c+0x93*0x1a+-0x2a39]:void(0xa3e+-0x1b*0x167+-0x1*-0x1b9f);switch(_0x3c9df6["type"]){case t["LOAD_MEMBER_INFO"]:return(-0x554+0x2129*0x1+-0x3*0x947,n["default"])({},_0x4d3bca,{'isLoading':_0x3c9df6["isLoading"]});case t["GET_MEMBER_INFO"]:return(0x1627*-0x1+0x4d2+0x33*0x57,n["default"])({},_0x4d3bca,{'isLoading':!1,'memberInfo':_0xcff716["pZkpE"](0x29*0xed+-0x25e9+0x2*0x5e,_0x3c9df6["memberInfo"]["code"])?{'errorMsg':_0x3c9df6["memberInfo"]["errorMsg"]}:_0x3c9df6["memberInfo"]["data"],'isLogin':_0xcff716["WuTBB"](-0x120e+-0x3*-0x467+-0x83*-0xb,_0x3c9df6["memberInfo"]["code"])});case t["LOAD_ADD_FOLDER"]:return(-0x164e+0x17f3+0x1a5*-0x1,n["default"])({},_0x4d3bca,{'isAddFolderLoading':_0x3c9df6["isAddFolderLoading"]});case t["GET_ADD_FOLDER"]:return(-0x7*-0x507+-0x55c*0x2+-0x1879,n["default"])({},_0x4d3bca,{'isAddFolderLoading':!1,'addFolderInfo':_0x3c9df6["addFolderInfo"]});case t["LOAD_EDIT_FOLDER"]:return(0x354+-0x1*0x113f+-0x1fd*-0x7,n["default"])({},_0x4d3bca,{'isEditFolderLoading':_0x3c9df6["isEditFolderLoading"]});case t["GET_EDIT_FOLDER"]:return(-0x1b0a+-0x1*0x106e+0x2b78,n["default"])({},_0x4d3bca,{'isEditFolderLoading':!1,'editFolderInfo':_0x3c9df6["editFolderInfo"]});case t["LOAD_DELETE_FOLDER"]:return(-0x49b*0x6+0x5*-0x192+0x237c,n["default"])({},_0x4d3bca,{'isDeleteFolderLoading':_0x3c9df6["isDeleteFolderLoadin"+'g']});case t["GET_DELETE_FOLDER"]:return(0x77d+-0xc38*0x3+0x1d2b,n["default"])({},_0x4d3bca,{'isDeleteFolderLoading':!1,'deleteFolderInfo':_0x3c9df6["deleteFolderInfo"]});case t["LOAD_MOVE_FOLDER"]:return(0x2c*-0x6c+0x13e6+-0x39*0x6,n["default"])({},_0x4d3bca,{'isMoveFolderLoading':_0x3c9df6["isMoveFolderLoading"]});case t["GET_MOVE_FOLDER"]:return(-0x1033*-0x1+0xc8*-0x5+-0xc4b,n["default"])({},_0x4d3bca,{'isMoveFolderLoading':!1,'moveFolderInfo':_0x3c9df6["moveFolderInfo"]});default:return _0x4d3bca;}};e["default"]=u;
-
+export default function __module_665__(g, r, i, a, m, e, d) {
+  var o = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = o(r(d[1])),
+    t = (function (b, c) {
+      if (!c && b && b.__esModule) return b;
+      if (null === b || ("object" != typeof b && "function" != typeof b))
+        return {
+          default: b,
+        };
+      var h = l(c);
+      if (h && h.has(b)) return h.get(b);
+      var j = {},
+        k = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var p in b)
+        if ("default" !== p && Object.prototype.hasOwnProperty.call(b, p)) {
+          var q = k ? Object.getOwnPropertyDescriptor(b, p) : null;
+          q && (q.get || q.set) ? Object.defineProperty(j, p, q) : (j[p] = b[p]);
+        }
+      (j.default = b), h && h.set(b, j);
+      return j;
+    })(r(d[2]));
+  function l(b) {
+    if ("function" != typeof WeakMap) return null;
+    var c = new WeakMap(),
+      h = new WeakMap();
+    return (l = function (j) {
+      return j ? h : c;
+    })(b);
+  }
+  var f = {
+      memberInfo: {},
+      isLoading: false,
+      isLogin: false,
+      addFolderInfo: [],
+      editFolderInfo: [],
+      deleteFolderInfo: [],
+      moveFolderInfo: [],
+      isAddFolderLoading: false,
+      isEditFolderLoading: false,
+      isDeleteFolderLoading: false,
+      isMoveFolderLoading: false,
+    },
+    u = function () {
+      var b = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : f,
+        c = arguments.length > 1 ? arguments[1] : void 0;
+      switch (c.type) {
+        case t.LOAD_MEMBER_INFO:
+          return n.default({}, b, {
+            isLoading: c.isLoading,
+          });
+        case t.GET_MEMBER_INFO:
+          return n.default({}, b, {
+            isLoading: false,
+            memberInfo:
+              200 !== c.memberInfo.code
+                ? {
+                    errorMsg: c.memberInfo.errorMsg,
+                  }
+                : c.memberInfo.data,
+            isLogin: 200 === c.memberInfo.code,
+          });
+        case t.LOAD_ADD_FOLDER:
+          return n.default({}, b, {
+            isAddFolderLoading: c.isAddFolderLoading,
+          });
+        case t.GET_ADD_FOLDER:
+          return n.default({}, b, {
+            isAddFolderLoading: false,
+            addFolderInfo: c.addFolderInfo,
+          });
+        case t.LOAD_EDIT_FOLDER:
+          return n.default({}, b, {
+            isEditFolderLoading: c.isEditFolderLoading,
+          });
+        case t.GET_EDIT_FOLDER:
+          return n.default({}, b, {
+            isEditFolderLoading: false,
+            editFolderInfo: c.editFolderInfo,
+          });
+        case t.LOAD_DELETE_FOLDER:
+          return n.default({}, b, {
+            isDeleteFolderLoading: c.isDeleteFolderLoading,
+          });
+        case t.GET_DELETE_FOLDER:
+          return n.default({}, b, {
+            isDeleteFolderLoading: false,
+            deleteFolderInfo: c.deleteFolderInfo,
+          });
+        case t.LOAD_MOVE_FOLDER:
+          return n.default({}, b, {
+            isMoveFolderLoading: c.isMoveFolderLoading,
+          });
+        case t.GET_MOVE_FOLDER:
+          return n.default({}, b, {
+            isMoveFolderLoading: false,
+            moveFolderInfo: c.moveFolderInfo,
+          });
+        default:
+          return b;
+      }
+    };
+  e.default = u;
 }

@@ -5,3 +5,4 @@ tools/
 bundle.new.js
 app-unsigned.apk
 app-aligned.apk
+_tmp/

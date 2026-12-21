@@ -2,7 +2,444 @@
  * module 2049
  * deps: [1,448,459,55,2,2048,650,805,809,1424,729,1620,651,648,718,655]
  */
-export default function __module_2049__(g,r,i,a,m,e,d) {
-var _0x1cafa6=_0x2d72;(function(_0x51922f,_0x12a009){var _0x196750=_0x2d72,_0x2f0ee7=_0x51922f();while(!![]){try{var _0x1c9cb9=parseInt(_0x196750(0x1d6))/1*(-parseInt(_0x196750(0x165))/2)+-parseInt(_0x196750(0x1cb))/3*(parseInt(_0x196750(0x1eb))/4)+-parseInt(_0x196750(0x1d7))/5+-parseInt(_0x196750(0x166))/6*(-parseInt(_0x196750(0x1fa))/7)+parseInt(_0x196750(0x191))/8+-parseInt(_0x196750(0x1f9))/9+parseInt(_0x196750(0x1af))/10*(parseInt(_0x196750(0x1b5))/11);if(_0x1c9cb9===_0x12a009)break;else _0x2f0ee7['push'](_0x2f0ee7['shift']());}catch(_0x3f5a34){_0x2f0ee7['push'](_0x2f0ee7['shift']());}}}(_0x1b4a,-0x209*-0x663+-0x4aebc+0x585ff));var t=r(d[0x1f*0x128+0x21a0+-0x4578]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0x4ab+-0x26c1*-0x1+0x634*-0x7);var n=t(r(d[-0x1d2e+-0x61*0x61+0x1a6*0x28])),l=t(r(d[0xc78+0x114c+-0xd*0x24a])),o=C(r(d[0x25b4+0x47e+-0x2a2f])),c=r(d[-0x3*0xa8f+0xdef*-0x1+0x8*0x5b4]),u=t(r(d[0xd96+-0x4*-0x22a+-0x1639])),f=C(r(d[-0x199*0x1+-0x1*-0x1483+-0x12e4])),s=t(r(d[-0x2ea*-0x7+-0x1e20+0x9c1])),y=r(d[-0xf01+-0x6a2*-0x4+-0xb7f]),p=t(r(d[0x261d*-0x1+-0x15a5*0x1+-0x3bcb*-0x1])),v=r(d[-0x638+-0xe66+0x14a8]),S=r(d[0x55*0x11+-0x3*0xdc+-0x306]),w=r(d[-0x27*-0x9d+-0xd03+-0xadc]),E=t(r(d[0x1741*-0x1+-0x41*0x1d+0x1eab])),b=t(r(d[-0x511*0x1+0x12cb+-0xdac])),h=r(d[-0x1d29+-0x1*0x1678+0x2*0x19d8]);function k(_0x14611a){var _0x4e2df1=_0x1cafa6,_0x5cfcd2={'FemDx':function(_0x2daadb,_0x32fc0d){return _0x2daadb!=_0x32fc0d;},'xeuqt':"function"};if(_0x5cfcd2["FemDx"](_0x5cfcd2["xeuqt"],typeof WeakMap))return null;var _0x2cd913=new WeakMap(),_0x489c29=new WeakMap();return(k=function(_0x441440){return _0x441440?_0x489c29:_0x2cd913;})(_0x14611a);}function C(_0x144edb,_0x3ac120){var _0x273acf=_0x1cafa6,_0x18b4d3={'VVvFn':"6|3|1|4|0|2|5",'ePLpR':function(_0x414f99,_0x3bc841){return _0x414f99(_0x3bc841);},'tXZre':function(_0x56e81b,_0x47937a){return _0x56e81b!==_0x47937a;},'TtQVP':"default",'DOMsS':function(_0x4a03b1,_0x4b23ed){return _0x4a03b1===_0x4b23ed;},'mnoLk':function(_0x43eab2,_0x46234a){return _0x43eab2!=_0x46234a;},'qGmrz':"object",'jXPtk':function(_0x49783d,_0x46078d){return _0x49783d!=_0x46078d;},'ewNfD':"function",'wbtJk':function(_0x4fa781,_0x4f71d7){return _0x4fa781&&_0x4f71d7;}},_0x35bff3=_0x18b4d3["VVvFn"]["split"]('|'),_0x3c1af4=0x56c+-0x1afb+0x158f;while(!![]){switch(_0x35bff3[_0x3c1af4++]){case'0':var _0x4056dc={},_0x4e1400=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'1':var _0x58c915=_0x18b4d3["ePLpR"](k,_0x3ac120);continue;case'2':for(var _0x5e2218 in _0x144edb)if(_0x18b4d3["tXZre"](_0x18b4d3["TtQVP"],_0x5e2218)&&Object["prototype"]["hasOwnProperty"]["call"](_0x144edb,_0x5e2218)){var _0x3128f3=_0x4e1400?Object["getOwnPropertyDescri"+"ptor"](_0x144edb,_0x5e2218):null;_0x3128f3&&(_0x3128f3["get"]||_0x3128f3["set"])?Object["defineProperty"](_0x4056dc,_0x5e2218,_0x3128f3):_0x4056dc[_0x5e2218]=_0x144edb[_0x5e2218];}continue;case'3':if(_0x18b4d3["DOMsS"](null,_0x144edb)||_0x18b4d3["mnoLk"](_0x18b4d3["qGmrz"],typeof _0x144edb)&&_0x18b4d3["jXPtk"](_0x18b4d3["ewNfD"],typeof _0x144edb))return{'default':_0x144edb};continue;case'4':if(_0x58c915&&_0x58c915["has"](_0x144edb))return _0x58c915["get"](_0x144edb);continue;case'5':return _0x4056dc["default"]=_0x144edb,_0x58c915&&_0x58c915["set"](_0x144edb,_0x4056dc),_0x4056dc;case'6':if(_0x18b4d3["wbtJk"](!_0x3ac120,_0x144edb)&&_0x144edb["__esModule"])return _0x144edb;continue;}break;}}function _0x1b4a(){var _0x3a44d5=['typeBox','scrollView','ntainer','KwpVh','createElem','已經到底啦','yLmJe','KuXRO','8xmZyOR','78NicSnA','ptor','prototype','TouchableO','pacity','type','secondary','xeuqt','FnZwa','window','hmHEV','wbtJk','contentCon','WMzvs','list','Platform','VVvFn','dicator','mainStyle','Container','PRvUd','data','jXPtk','View','ertyDescri','RDksd','ePLpR','kxfSa','ldmpi','ent','useEffect','currentHei','TPepo','flex-end','暫無內容','item','4|2|5|1|3|','StatusBar','2|5','width','concat','FemDx','all','10994512MrMbGj','primary','set','NwdCz','EbCef','tnSOA','DOMsS','useCallbac','dltzB','UvRph','JPLlr','QvZkV','getDay','hbnSb','tMAmo','Text','listCatego','__esModule','split','container','iJJVJ','Dark','YFcJs','listCardCo','KSmIY','#323232','loadMoreBu','BWGmq','defineProp','has','1957520HCoStc','ewNfD','tainerDark','lang','white','colors','110RPIHGD','headerTitl','YKaVj','object','hasOwnProp','fetchGet','uikbb','SafeAreaVi','erty','FlatList','ccjbd','AndroidSaf','cdOjs','center','RefreshCon','VCpNX','加載更多','trol','TtQVP','space-betw','useState','isDarkMode','3LkzUMJ','default','JFCMR','calListSty','tainer','main','getOwnProp','eArea','primaryDar','StyleSheet','已完結','449751UFgEOA','6453405LQUFnB','android','dWkfg','background','row','call','ght','een','comicVerti','API_SERIAL','BQEpe','toString','title','manga','BUYaM','rJLoX','function','gray','ZcTLo','wyEWZ','1418852EyLQJm','fNuTt','get','mnoLk','IZATION','HWWHM','useRef','ActivityIn','hanman','CyJNI','zjdQm','length','NHYsP','GrIjD','4782429pCtSqe','835093JwBQZg','每週連載更新','ZhRKP','6|3|1|4|0|','JLyQz','qGmrz','tton','current','map','tXZre','create','juqQr','guzLC'];_0x1b4a=function(){return _0x3a44d5;};return _0x1b4a();}function _0x2d72(_0x115218,_0x30e9ac){var _0x4d8746=_0x1b4a();return _0x2d72=function(_0x21b948,_0x2d1f51){_0x21b948=_0x21b948-343;var _0x3fa23c=_0x4d8746[_0x21b948];return _0x3fa23c;},_0x2d72(_0x115218,_0x30e9ac);}var x=function(){var _0x414c7f=_0x1cafa6,_0x390e68={'tnSOA':"4|2|5|1|3|"+'0','YFcJs':function(_0x17c39b,_0x525543){return _0x17c39b(_0x525543);},'wyEWZ':function(_0x4e170e,_0x1d23f7){return _0x4e170e>_0x1d23f7;},'KwpVh':function(_0x39313a,_0x3e07b9){return _0x39313a!==_0x3e07b9;},'ZcTLo':function(_0x4b36ca,_0x34d839){return _0x4b36ca+_0x34d839;},'yLmJe':function(_0x2b95d3,_0x571325){return _0x2b95d3>_0x571325;},'ccjbd':function(_0x475d40,_0xb63a58){return _0x475d40(_0xb63a58);},'uikbb':function(_0x4cd90e,_0x355748){return _0x4cd90e==_0x355748;},'JLyQz':function(_0x4b40fe,_0x294249){return _0x4b40fe==_0x294249;},'YKaVj':function(_0x90aa44,_0x2ce34a){return _0x90aa44(_0x2ce34a);},'NwdCz':function(_0x23f900,_0x3fc4cf){return _0x23f900(_0x3fc4cf);},'fNuTt':function(_0x326f4c,_0x3d2a50){return _0x326f4c(_0x3d2a50);},'BWGmq':function(_0x14a2bf,_0x13f5b1){return _0x14a2bf(_0x13f5b1);},'hmHEV':function(_0x26f363,_0x3c94e1){return _0x26f363(_0x3c94e1);},'JPLlr':function(_0x142ad5,_0x4c595d){return _0x142ad5||_0x4c595d;},'PRvUd':function(_0x205b22){return _0x205b22();},'BUYaM':function(_0x12d086,_0x15efa7){return _0x12d086(_0x15efa7);},'GrIjD':function(_0x4dc1c8,_0x252668){return _0x4dc1c8===_0x252668;},'RDksd':"white",'KuXRO':function(_0x15a51a,_0x29a38c){return _0x15a51a(_0x29a38c);},'rJLoX':"center",'EbCef':"gray",'TPepo':"暫無內容",'HWWHM':function(_0x20345b,_0x20370f){return _0x20345b&&_0x20370f;},'iJJVJ':"加載更多",'KSmIY':"已經到底啦",'dWkfg':function(_0x30d6a4){return _0x30d6a4();},'kxfSa':"all",'ZhRKP':"已完結",'cdOjs':"manga",'VCpNX':"hanman",'dltzB':"row",'hbnSb':"flex-end",'ldmpi':"每週連載更新",'BQEpe':"space-between",'WMzvs':function(_0x3da9d3,_0x1d5974){return _0x3da9d3/_0x1d5974;},'QvZkV':function(_0x19acc9,_0x4bee2f){return _0x19acc9*_0x4bee2f;}},_0x2c350a,_0x45d114=(-0xba+0x1767+-0x16ad,o["useState"])(_0x390e68["GrIjD"](0x14fd+0x2086+-0x3583,_0x2c350a=new Date()["getDay"]())?'7':_0x2c350a["toString"]()),_0x2bd442=(0x17*0x83+-0x1f6a+0x13a5,l["default"])(_0x45d114,-0xb3e*0x3+-0x163*-0x1b+-0xd*0x49),_0x1edec0=_0x2bd442[0x72b+-0x169c+0x1*0xf71],_0x502fc0=_0x2bd442[0x1*-0x1994+-0x7e*-0x22+0x8d9],_0x52d080=(0x662+0x254f+0x5*-0x8bd,o["useState"])(_0x390e68["kxfSa"]),_0x4dfe13=(0x1e5*0x7+0x242a+-0x316d,l["default"])(_0x52d080,-0x1*0x13eb+-0x230b*-0x1+-0xf1e),_0x263268=_0x4dfe13[-0x3*-0x20b+-0x1*-0x1f0f+-0x46*0x88],_0x23589e=_0x4dfe13[-0x1*0x16+0x139e+-0x1387*0x1],_0x2310ac=(-0xe*0xdf+0x5*0x6b+-0xd*-0xc7,o["useState"])([]),_0x4f752a=(-0x197*-0x7+0x1f0d+-0x2a2e,l["default"])(_0x2310ac,-0x1d8*0x2+0x2*0x1337+-0x22bc),_0x19c81c=_0x4f752a[-0x1*-0x269b+-0xa61+0x1c3a*-0x1],_0x511617=_0x4f752a[0x12c3+-0x1a3a+0x4*0x1de],_0x3ef90d=(-0x139d+0xf47+0x456,o["useState"])(!0),_0x39f8dc=(-0x5*0x6b6+-0x32a+0x24b8,l["default"])(_0x3ef90d,-0x2708*0x1+0x113*-0x1c+0x451e),_0x2733b7=_0x39f8dc[-0x14a3+-0x1*-0xae+0x13f5],_0x54da91=_0x39f8dc[-0x5*-0x623+0x1e1a+-0x3cc8],_0xc3fcfa=(-0xf0a+-0x1439*0x1+0x2343,o["useState"])(!1),_0x807192=(-0x115*-0x22+0x14e9+0x1*-0x39b3,l["default"])(_0xc3fcfa,-0xee3*0x1+-0x650+0x1535),_0x59cb97=_0x807192[-0x1a98+-0x1f61*-0x1+-0x4c9],_0x2e56d9=_0x807192[-0x1*-0x2405+-0x14f2+-0x789*0x2],_0xbeeab5=(0x1c28+-0x7e1+0x1447*-0x1,o["useState"])(!0),_0x577389=(-0x1270+0xd81*-0x1+-0x1*-0x1ff1,l["default"])(_0xbeeab5,0x6ac+0x15d0+-0x1c7a),_0x4aad84=_0x577389[-0x2*-0x1258+0x7db*0x1+-0x2c8b],_0x30b3ea=_0x577389[0x1*-0x19eb+-0x196c+0x3358],_0xc5089e=(-0x9d*-0x30+-0x143b*0x1+-0x935,o["useState"])(!1),_0x1f4f3f=(-0x1*-0x20ca+-0x21c7+0xfd,l["default"])(_0xc5089e,-0x16*-0x127+0x10c3+0x2a1b*-0x1),_0x26b665=_0x1f4f3f[-0xb1d+-0x2128+0x2c45],_0x4d83e3=_0x1f4f3f[0xb77+0x5*0x1ab+0x25*-0x89],_0xe0adfb=(-0x4*0x871+-0x23*-0x5d+0x11*0x13d,o["useRef"])([{'id':'1','title':(0x253d+0x1bd5+-0x4112,w["lang"])('週一')},{'id':'2','title':(-0x1*-0x1475+0x1711+-0x2b86,w["lang"])('週二')},{'id':'3','title':(-0x9bc+0x1c2b*0x1+-0x126f,w["lang"])('週三')},{'id':'4','title':(0x1*-0x1304+0x1*0xbf5+0x70f*0x1,w["lang"])('週四')},{'id':'5','title':(0xcc3+-0x9*-0xeb+-0x3*0x702,w["lang"])('週五')},{'id':'6','title':(0x1a6b+0x23e8+0x5*-0xc77,w["lang"])('週六')},{'id':'7','title':(0x44*0x1b+-0xb84*-0x3+-0x1e*0x164,w["lang"])('週日')},{'id':'0','title':(-0x1028*-0x1+-0x1553+0x52b,w["lang"])(_0x390e68["ZhRKP"])}]),_0x5db83d=(-0x1811+-0x49*0x70+-0x12ab*-0x3,o["useRef"])([{'id':_0x390e68["kxfSa"],'title':(0x228*0xd+-0x7*-0x512+-0xad*0x5e,w["lang"])('全部')},{'id':_0x390e68["cdOjs"],'title':(-0x71d+-0x181d+0x1f3a,w["lang"])('日漫')},{'id':_0x390e68["VCpNX"],'title':(-0x226b+-0x2a5*0xb+0x1fc1*0x2,w["lang"])('韓漫')}]),_0x545e96=(-0x1996+-0x1413+0x2da9,o["useRef"])(-0x1dd6+-0x102f+0x2e06),_0x4be068=(-0x3b*-0x6f+-0x1e1*0xb+-0x4ea,o["useRef"])({}),_0x52e3ba=(0xa1*0x1+-0x116*-0x8+0x9f*-0xf,o["useRef"])({}),_0x597a3c=(0x837*-0x3+0x153*-0x1+0x67e*0x4,o["useCallbac"+'k'])(function(){var _0x429ff0=_0x414c7f,_0x483e32=_0x390e68["tnSOA"]["split"]('|'),_0x80e7c1=-0xc3d+0x1faf*0x1+-0x26*0x83;while(!![]){switch(_0x483e32[_0x80e7c1++]){case'0':E["default"]["fetchGet"](f["API_SERIALIZATION"],_0x3afecb,function(_0x4dd7a6){var _0x18ad86=_0x429ff0,_0xc1b5c1={'guzLC':function(_0x5c1636,_0x3dd32f){var _0x33d695=_0x2d72;return _0x1e837c["JFCMR"](_0x5c1636,_0x3dd32f);},'tMAmo':function(_0x56a73f,_0x4a2de0){var _0x37b348=_0x2d72;return _0x1e837c["CyJNI"](_0x56a73f,_0x4a2de0);}},_0x3bc580,_0x207329=(_0x1e837c["UvRph"](null,_0x4dd7a6)?void(0x8d*0x39+0x3d*0x3+-0x2ad*0xc):_0x1e837c["NHYsP"](null,_0x3bc580=_0x4dd7a6["data"])?void(0x1*0x6c3+-0x1*0xa61+0x39e):_0x3bc580["list"])||[];_0x1e88b0?_0x1e837c["zjdQm"](_0x511617,function(_0x237277){var _0x59411a=_0x18ad86,_0x3c884f=[]["concat"]((-0x1*0x157a+-0x495+0x7*0x3b9,n["default"])(_0x237277),(-0xad*-0x31+-0x1*0x9ae+0x176f*-0x1,n["default"])(_0x207329));return _0x4be068["current"][_0x2a47ed]=_0x3c884f,_0xc1b5c1["guzLC"](_0x207329["length"],-0x53*0x23+0x1fe1+-0x1488)?(_0x545e96["current"]+=0x1bb7+0x1d69+-0x391f,_0x52e3ba["current"][_0x2a47ed]=_0x545e96["current"]):_0xc1b5c1["tMAmo"](_0x30b3ea,!1),_0x3c884f;}):(_0x1e837c["zjdQm"](_0x511617,_0x207329),_0x4be068["current"][_0x2a47ed]=_0x207329,_0x52e3ba["current"][_0x2a47ed]=0x76b*0x3+-0x1f85+0x945*0x1),_0x1e837c["CyJNI"](_0x54da91,!1),_0x1e837c["zjdQm"](_0x2e56d9,!1),_0x1e837c["FnZwa"](_0x4d83e3,!1);});continue;case'1':_0x1e88b0?_0x390e68["YFcJs"](_0x4d83e3,!0):(_0x390e68["YFcJs"](_0x54da91,!0),_0x545e96["current"]=-0x1596*-0x1+-0x1c3*0x3+-0x104c,_0x390e68["YFcJs"](_0x30b3ea,!0));continue;case'2':var _0x1e88b0=_0x390e68["wyEWZ"](arguments["length"],-0x10ea+0x1*-0x187c+-0x5ea*-0x7)&&_0x390e68["KwpVh"](void(0x862+0xe64+-0x16c6*0x1),arguments[0x9*-0x1b1+0x1*-0xf07+-0x2c*-0xb0])&&arguments[-0x5c1+0x902+-0x341],_0x2a47ed=_0x390e68["ZcTLo"](_0x390e68["ZcTLo"](_0x1edec0,'_'),_0x263268);continue;case'3':var _0x3afecb={'date':_0x1edec0,'type':_0x263268,'page':_0x1e88b0?_0x390e68["ZcTLo"](_0x545e96["current"],0x110a+0x187f*0x1+-0x2988):0x1814+0xc0b+-0x2*0x120f};continue;case'4':var _0x1e837c={'JFCMR':function(_0x35df2e,_0x363011){var _0x44b051=_0x429ff0;return _0x390e68["yLmJe"](_0x35df2e,_0x363011);},'CyJNI':function(_0x2c4d1b,_0x56f3ef){var _0x1cecb1=_0x429ff0;return _0x390e68["ccjbd"](_0x2c4d1b,_0x56f3ef);},'UvRph':function(_0x796652,_0x2f5a99){var _0x2b4cad=_0x429ff0;return _0x390e68["uikbb"](_0x796652,_0x2f5a99);},'NHYsP':function(_0x5cef66,_0x18af0b){var _0x34f70e=_0x429ff0;return _0x390e68["JLyQz"](_0x5cef66,_0x18af0b);},'zjdQm':function(_0x2f50b3,_0x2ecc40){var _0x2c4274=_0x429ff0;return _0x390e68["YKaVj"](_0x2f50b3,_0x2ecc40);},'FnZwa':function(_0x25f1fc,_0x10573e){var _0x487bf4=_0x429ff0;return _0x390e68["YKaVj"](_0x25f1fc,_0x10573e);}};continue;case'5':if(!_0x1e88b0&&_0x4be068["current"][_0x2a47ed])return _0x390e68["NwdCz"](_0x511617,_0x4be068["current"][_0x2a47ed]),_0x390e68["fNuTt"](_0x54da91,!1),_0x390e68["BWGmq"](_0x2e56d9,!1),_0x390e68["hmHEV"](_0x30b3ea,!0),void(_0x545e96["current"]=_0x52e3ba["current"][_0x2a47ed]||-0x1c78+0x66+-0x1*-0x1c13);continue;}break;}},[_0x1edec0,_0x263268]),_0x5929d2=function(){var _0x4971c9=_0x414c7f;_0x390e68["JPLlr"](_0x2733b7,_0x26b665)||!_0x4aad84||_0x390e68["ccjbd"](_0x597a3c,!0);};return(-0x1e23*-0x1+0x3ae+-0xb*0x313,o["useEffect"])(function(){var _0x319c58=_0x414c7f;_0x390e68["PRvUd"](_0x597a3c);},[_0x597a3c]),o["default"]["createElement"](c["SafeAreaVi"+'ew'],{'style':D["AndroidSafeArea"]},o["default"]["createElement"](c["View"],{'style':[y["mainStyle"]["container"],(-0x14c3*-0x1+-0x118d*-0x1+0x994*-0x4,h["isDarkMode"])()&&{'backgroundColor':v["colors"]["backgroundDark"]}]},o["default"]["createElement"](c["View"],{'style':(0x1204+-0x2575+-0x3f*-0x4f,h["isDarkMode"])()?y["mainStyle"]["contentContainerDark"]:y["mainStyle"]["contentContainer"]},o["default"]["createElement"](u["default"],{'title':o["default"]["createElement"](c["View"],{'style':{'flexDirection':_0x390e68["dltzB"],'alignItems':_0x390e68["hbnSb"]}},o["default"]["createElement"](c["Text"],{'style':D["headerTitl"+'e']},(-0xbff+-0x97e+0x157d,w["lang"])(_0x390e68["ldmpi"])))}),o["default"]["createElement"](c["View"],{'style':[D["typeBox"],{'justifyContent':_0x390e68["BQEpe"]}]},_0xe0adfb["current"]["map"](function(_0x4312a6){var _0x36df04=_0x414c7f;return o["default"]["createElement"](c["TouchableOpacity"],{'key':_0x4312a6['id'],'onPress':function(){var _0x2c9920=_0x36df04;return _0x82f86b=_0x4312a6['id'],void _0x390e68["BUYaM"](_0x502fc0,_0x82f86b);var _0x82f86b;}},o["default"]["createElement"](c["Text"],{'style':[D["type"],_0x390e68["GrIjD"](_0x4312a6['id'],_0x1edec0)?{'color':v["colors"]["secondary"]}:{'color':_0x390e68["RDksd"]}]},_0x4312a6["title"]));})),o["default"]["createElement"](c["View"],{'style':D["typeBox"]},_0x5db83d["current"]["map"](function(_0xa075f0){var _0x69048d=_0x414c7f,_0x3aa29b={'juqQr':function(_0x51b776,_0x9461c){var _0x2282f0=_0x2d72;return _0x390e68["KuXRO"](_0x51b776,_0x9461c);}};return o["default"]["createElement"](c["TouchableOpacity"],{'key':_0xa075f0['id'],'onPress':function(){var _0x4ad810=_0x69048d;return _0x1c4845=_0xa075f0['id'],void _0x3aa29b["juqQr"](_0x23589e,_0x1c4845);var _0x1c4845;}},o["default"]["createElement"](c["Text"],{'style':[D["type"],_0x390e68["GrIjD"](_0xa075f0['id'],_0x263268)?{'color':v["colors"]["secondary"]}:{'color':_0x390e68["RDksd"]}]},_0xa075f0["title"]));})),_0x390e68["HWWHM"](_0x2733b7,!_0x59cb97)?o["default"]["createElement"](s["default"],null):o["default"]["createElement"](c["FlatList"],{'data':_0x19c81c,'style':[{'paddingLeft':_0x390e68["WMzvs"](_0x390e68["QvZkV"](-0x130a*0x1+-0x17f1+0x2afb+0.040000000000000036,b["default"]["window"]["width"]),-0x8bd*-0x2+-0x15e4+0x236*0x2)},(-0x3*-0x843+0x52*-0x29+0x1*-0xba7,h["isDarkMode"])()&&{'backgroundColor':v["colors"]["backgroundDark"]}],'keyExtractor':function(_0x1bd42d){var _0xb6422f=_0x414c7f;return _0x1bd42d['id']["toString"]();},'numColumns':0x3,'renderItem':function(_0x204a0c){var _0x2e3e83=_0x414c7f,_0xbb0e77=_0x204a0c["item"];return o["default"]["createElement"](p["default"],{'showUpdate':!0,'item':_0xbb0e77,'categoryStyle':S["comicVerticalListSty"+'le']["listCatego"+'ry'],'containerStyle':S["comicVerticalListSty"+'le']["listCardContainer"]});},'ListEmptyComponent':function(){var _0x1e855d=_0x414c7f;return o["default"]["createElement"](c["View"],{'style':{'padding':0x14,'alignItems':_0x390e68["rJLoX"]}},o["default"]["createElement"](c["Text"],{'style':{'color':_0x390e68["EbCef"]}},(-0x3ca+-0x2*0x12f5+0x22*0x13a,w["lang"])(_0x390e68["TPepo"])));},'ListFooterComponent':function(){var _0x594c4f=_0x414c7f;return _0x4aad84?o["default"]["createElement"](c["TouchableOpacity"],{'onPress':_0x5929d2,'disabled':_0x26b665,'style':[D["loadMoreButton"],_0x390e68["HWWHM"](_0x26b665,{'opacity':0.5})]},_0x26b665?o["default"]["createElement"](c["ActivityIndicator"],{'color':v["colors"]["secondary"]}):o["default"]["createElement"](c["Text"],{'style':{'color':_0x390e68["RDksd"]}},(0x49d+0x18f3+-0x1d90,w["lang"])(_0x390e68["iJJVJ"]))):o["default"]["createElement"](c["View"],{'style':{'padding':0xf,'alignItems':_0x390e68["rJLoX"]}},o["default"]["createElement"](c["Text"],{'style':{'color':_0x390e68["EbCef"]}},(0x29*-0x9+0xb57+-0x9e6,w["lang"])(_0x390e68["KSmIY"])));},'refreshControl':o["default"]["createElement"](c["RefreshControl"],{'refreshing':_0x59cb97,'onRefresh':function(){var _0x2324c6=_0x414c7f,_0x406e15=_0x390e68["ZcTLo"](_0x390e68["ZcTLo"](_0x1edec0,'_'),_0x263268);_0x390e68["YFcJs"](_0x2e56d9,!0),delete _0x4be068["current"][_0x406e15],delete _0x52e3ba["current"][_0x406e15],_0x390e68["dWkfg"](_0x597a3c);},'colors':[v["colors"]["secondary"]]}),'contentContainerStyle':[D["scrollViewContainer"],(-0x1373+0x1dda+-0xa67,h["isDarkMode"])()&&{'backgroundColor':v["colors"]["primaryDar"+'k']}],'removeClippedSubviews':!0}))));};e["default"]=x;var D=c["StyleSheet"]["create"]({'AndroidSafeArea':{'flex':0x1,'backgroundColor':v["colors"]["main"],'paddingTop':"android"===c["Platform"]['OS']?c["StatusBar"]["currentHeight"]:-0x14*-0x125+0x1551+-0x2c35*0x1},'headerTitle':{'color':v["colors"]["secondary"],'fontSize':0x14},'scrollViewContainer':{'backgroundColor':v["colors"]["primary"],'paddingBottom':0x14},'typeBox':{'backgroundColor':"#323232",'flexDirection':"row",'borderBottomColor':v["colors"]["main"],'borderBottomWidth':0.2,'height':0x23,'alignItems':"center"},'type':{'color':"white",'paddingHorizontal':0xa,'fontSize':0xc},'loadMoreButton':{'padding':0xa,'backgroundColor':v["colors"]["secondary"],'borderRadius':0x8,'margin':0xa,'alignSelf':"center"}});
-
+export default function __module_2049__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    l = t(r(d[2])),
+    o = C(r(d[3])),
+    c = r(d[4]),
+    u = t(r(d[5])),
+    f = C(r(d[6])),
+    s = t(r(d[7])),
+    y = r(d[8]),
+    p = t(r(d[9])),
+    v = r(d[10]),
+    S = r(d[11]),
+    w = r(d[12]),
+    E = t(r(d[13])),
+    b = t(r(d[14])),
+    h = r(d[15]);
+  function k(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      z = new WeakMap();
+    return (k = function (A) {
+      return A ? z : q;
+    })(j);
+  }
+  function C(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var z = k(q);
+    if (z && z.has(j)) return z.get(j);
+    var A = {},
+      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var F in j)
+      if ("default" !== F && Object.prototype.hasOwnProperty.call(j, F)) {
+        var G = B ? Object.getOwnPropertyDescriptor(j, F) : null;
+        G && (G.get || G.set) ? Object.defineProperty(A, F, G) : (A[F] = j[F]);
+      }
+    return (A.default = j), z && z.set(j, A), A;
+  }
+  var x = function () {
+    var j,
+      q = o.useState(0 === (j = new Date().getDay()) ? "7" : j.toString()),
+      z = l.default(q, 2),
+      A = z[0],
+      B = z[1],
+      F = o.useState("all"),
+      G = l.default(F, 2),
+      H = G[0],
+      I = G[1],
+      J = o.useState([]),
+      K = l.default(J, 2),
+      L = K[0],
+      M = K[1],
+      N = o.useState(true),
+      O = l.default(N, 2),
+      P = O[0],
+      Q = O[1],
+      R = o.useState(false),
+      T = l.default(R, 2),
+      U = T[0],
+      V = T[1],
+      W = o.useState(true),
+      X = l.default(W, 2),
+      Y = X[0],
+      Z = X[1],
+      aa = o.useState(false),
+      ab = l.default(aa, 2),
+      ac = ab[0],
+      ad = ab[1],
+      ae = o.useRef([
+        {
+          id: "1",
+          title: w.lang("週一"),
+        },
+        {
+          id: "2",
+          title: w.lang("週二"),
+        },
+        {
+          id: "3",
+          title: w.lang("週三"),
+        },
+        {
+          id: "4",
+          title: w.lang("週四"),
+        },
+        {
+          id: "5",
+          title: w.lang("週五"),
+        },
+        {
+          id: "6",
+          title: w.lang("週六"),
+        },
+        {
+          id: "7",
+          title: w.lang("週日"),
+        },
+        {
+          id: "0",
+          title: w.lang("已完結"),
+        },
+      ]),
+      af = o.useRef([
+        {
+          id: "all",
+          title: w.lang("全部"),
+        },
+        {
+          id: "manga",
+          title: w.lang("日漫"),
+        },
+        {
+          id: "hanman",
+          title: w.lang("韓漫"),
+        },
+      ]),
+      ag = o.useRef(1),
+      ah = o.useRef({}),
+      ai = o.useRef({}),
+      aj = o.useCallback(
+        function () {
+          var al = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+            am = A + "_" + H;
+          if (!al && ah.current[am])
+            return (
+              M(ah.current[am]),
+              Q(false),
+              V(false),
+              Z(true),
+              void (ag.current = ai.current[am] || 1)
+            );
+          al ? ad(true) : (Q(true), (ag.current = 1), Z(true));
+          var an = {
+            date: A,
+            type: H,
+            page: al ? ag.current + 1 : 1,
+          };
+          E.default.fetchGet(f.API_SERIALIZATION, an, function (ao) {
+            var ap,
+              aq =
+                (null == ao ? void 0 : null == (ap = ao.data) ? void 0 : ap.list) || [];
+            al
+              ? M(function (ar) {
+                  var as = [].concat(n.default(ar), n.default(aq));
+                  return (
+                    (ah.current[am] = as),
+                    aq.length > 0
+                      ? ((ag.current += 1), (ai.current[am] = ag.current))
+                      : Z(false),
+                    as
+                  );
+                })
+              : (M(aq), (ah.current[am] = aq), (ai.current[am] = 1)),
+              Q(false),
+              V(false),
+              ad(false);
+          });
+        },
+        [A, H]
+      ),
+      ak = function () {
+        P || ac || !Y || aj(true);
+      };
+    return (
+      o.useEffect(
+        function () {
+          aj();
+        },
+        [aj]
+      ),
+      o.default.createElement(
+        c.SafeAreaView,
+        {
+          style: D.AndroidSafeArea,
+        },
+        o.default.createElement(
+          c.View,
+          {
+            style: [
+              y.mainStyle.container,
+              h.isDarkMode() && {
+                backgroundColor: v.colors.backgroundDark,
+              },
+            ],
+          },
+          o.default.createElement(
+            c.View,
+            {
+              style: h.isDarkMode()
+                ? y.mainStyle.contentContainerDark
+                : y.mainStyle.contentContainer,
+            },
+            o.default.createElement(u.default, {
+              title: o.default.createElement(
+                c.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    alignItems: "flex-end",
+                  },
+                },
+                o.default.createElement(
+                  c.Text,
+                  {
+                    style: D.headerTitle,
+                  },
+                  w.lang("每週連載更新")
+                )
+              ),
+            }),
+            o.default.createElement(
+              c.View,
+              {
+                style: [
+                  D.typeBox,
+                  {
+                    justifyContent: "space-between",
+                  },
+                ],
+              },
+              ae.current.map(function (al) {
+                return o.default.createElement(
+                  c.TouchableOpacity,
+                  {
+                    key: al.id,
+                    onPress: function () {
+                      return (am = al.id), void B(am);
+                      var am;
+                    },
+                  },
+                  o.default.createElement(
+                    c.Text,
+                    {
+                      style: [
+                        D.type,
+                        al.id === A
+                          ? {
+                              color: v.colors.secondary,
+                            }
+                          : {
+                              color: "white",
+                            },
+                      ],
+                    },
+                    al.title
+                  )
+                );
+              })
+            ),
+            o.default.createElement(
+              c.View,
+              {
+                style: D.typeBox,
+              },
+              af.current.map(function (al) {
+                return o.default.createElement(
+                  c.TouchableOpacity,
+                  {
+                    key: al.id,
+                    onPress: function () {
+                      return (am = al.id), void I(am);
+                      var am;
+                    },
+                  },
+                  o.default.createElement(
+                    c.Text,
+                    {
+                      style: [
+                        D.type,
+                        al.id === H
+                          ? {
+                              color: v.colors.secondary,
+                            }
+                          : {
+                              color: "white",
+                            },
+                      ],
+                    },
+                    al.title
+                  )
+                );
+              })
+            ),
+            P && !U
+              ? o.default.createElement(s.default, null)
+              : o.default.createElement(c.FlatList, {
+                  data: L,
+                  style: [
+                    {
+                      paddingLeft: (0.040000000000000036 * b.default.window.width) / 2,
+                    },
+                    h.isDarkMode() && {
+                      backgroundColor: v.colors.backgroundDark,
+                    },
+                  ],
+                  keyExtractor: function (al) {
+                    return al.id.toString();
+                  },
+                  numColumns: 3,
+                  renderItem: function (al) {
+                    var am = al.item;
+                    return o.default.createElement(p.default, {
+                      showUpdate: true,
+                      item: am,
+                      categoryStyle: S.comicVerticalListStyle.listCategory,
+                      containerStyle: S.comicVerticalListStyle.listCardContainer,
+                    });
+                  },
+                  ListEmptyComponent: function () {
+                    return o.default.createElement(
+                      c.View,
+                      {
+                        style: {
+                          padding: 20,
+                          alignItems: "center",
+                        },
+                      },
+                      o.default.createElement(
+                        c.Text,
+                        {
+                          style: {
+                            color: "gray",
+                          },
+                        },
+                        w.lang("暫無內容")
+                      )
+                    );
+                  },
+                  ListFooterComponent: function () {
+                    return Y
+                      ? o.default.createElement(
+                          c.TouchableOpacity,
+                          {
+                            onPress: ak,
+                            disabled: ac,
+                            style: [
+                              D.loadMoreButton,
+                              ac && {
+                                opacity: 0.5,
+                              },
+                            ],
+                          },
+                          ac
+                            ? o.default.createElement(c.ActivityIndicator, {
+                                color: v.colors.secondary,
+                              })
+                            : o.default.createElement(
+                                c.Text,
+                                {
+                                  style: {
+                                    color: "white",
+                                  },
+                                },
+                                w.lang("加載更多")
+                              )
+                        )
+                      : o.default.createElement(
+                          c.View,
+                          {
+                            style: {
+                              padding: 15,
+                              alignItems: "center",
+                            },
+                          },
+                          o.default.createElement(
+                            c.Text,
+                            {
+                              style: {
+                                color: "gray",
+                              },
+                            },
+                            w.lang("已經到底啦")
+                          )
+                        );
+                  },
+                  refreshControl: o.default.createElement(c.RefreshControl, {
+                    refreshing: U,
+                    onRefresh: function () {
+                      var al = A + "_" + H;
+                      V(true), delete ah.current[al], delete ai.current[al], aj();
+                    },
+                    colors: [v.colors.secondary],
+                  }),
+                  contentContainerStyle: [
+                    D.scrollViewContainer,
+                    h.isDarkMode() && {
+                      backgroundColor: v.colors.primaryDark,
+                    },
+                  ],
+                  removeClippedSubviews: true,
+                })
+          )
+        )
+      )
+    );
+  };
+  e.default = x;
+  var D = c.StyleSheet.create({
+    AndroidSafeArea: {
+      flex: 1,
+      backgroundColor: v.colors.main,
+      paddingTop: "android" === c.Platform.OS ? c.StatusBar.currentHeight : 0,
+    },
+    headerTitle: {
+      color: v.colors.secondary,
+      fontSize: 20,
+    },
+    scrollViewContainer: {
+      backgroundColor: v.colors.primary,
+      paddingBottom: 20,
+    },
+    typeBox: {
+      backgroundColor: "#323232",
+      flexDirection: "row",
+      borderBottomColor: v.colors.main,
+      borderBottomWidth: 0.2,
+      height: 35,
+      alignItems: "center",
+    },
+    type: {
+      color: "white",
+      paddingHorizontal: 10,
+      fontSize: 12,
+    },
+    loadMoreButton: {
+      padding: 10,
+      backgroundColor: v.colors.secondary,
+      borderRadius: 8,
+      margin: 10,
+      alignSelf: "center",
+    },
+  });
 }

@@ -2,7 +2,86 @@
  * module 671
  * deps: [1,58,662]
  */
-export default function __module_671__(g,r,i,a,m,e,d) {
-var _0x24536d=_0x186f;(function(_0x4cbf09,_0x4b2ef7){var _0xa99921=_0x186f,_0x202429=_0x4cbf09();while(!![]){try{var _0x1d96c1=parseInt(_0xa99921(0x81))/1+-parseInt(_0xa99921(0xa6))/2+parseInt(_0xa99921(0x8b))/3+parseInt(_0xa99921(0x80))/4+-parseInt(_0xa99921(0x8c))/5+-parseInt(_0xa99921(0xa7))/6*(parseInt(_0xa99921(0xa3))/7)+parseInt(_0xa99921(0x6d))/8*(parseInt(_0xa99921(0x7b))/9);if(_0x1d96c1===_0x4b2ef7)break;else _0x202429['push'](_0x202429['shift']());}catch(_0xe8cafd){_0x202429['push'](_0x202429['shift']());}}}(_0x282d,-0x39e*0x1a3+0x5cb4f+0xc5063));var t=r(d[0x24fa+-0x42d*-0x2+-0x2d54]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0xed3+-0xf*-0x17+-0x23f*-0x6);function _0x186f(_0xbc00d0,_0x3ed9d9){var _0x1ad284=_0x282d();return _0x186f=function(_0x43a5ca,_0x2d3d4b){_0x43a5ca=_0x43a5ca-109;var _0x4cc4ff=_0x1ad284[_0x43a5ca];return _0x4cc4ff;},_0x186f(_0xbc00d0,_0x3ed9d9);}var n=t(r(d[-0x23fc+0x1ef3+-0x2b*-0x1e])),o=function(_0x8ee5b3,_0x3e1b37){var _0x541c69=_0x24536d,_0x57d569={'gosdf':"3|5|6|7|2|4|1|0",'kEGDD':function(_0x47a62d,_0x6b88e4){return _0x47a62d&&_0x6b88e4;},'bsSfb':function(_0x4ac5ff,_0xace80a){return _0x4ac5ff!==_0xace80a;},'YlFPq':"default",'vclTJ':function(_0x148162,_0x3faa0b){return _0x148162===_0x3faa0b;},'KfDJS':function(_0x2b318d,_0x13d690){return _0x2b318d!=_0x13d690;},'yyVcW':"object",'CxjdP':"function",'bKCdN':function(_0x2e5700,_0x4e4618){return _0x2e5700(_0x4e4618);}},_0x299050=_0x57d569["gosdf"]["split"]('|'),_0x37af6f=0x502*0x7+-0x1938+-0x2*0x4eb;while(!![]){switch(_0x299050[_0x37af6f++]){case'0':return _0x52a289;case'1':_0x52a289["default"]=_0x8ee5b3,_0x1b9daf&&_0x1b9daf["set"](_0x8ee5b3,_0x52a289);continue;case'2':var _0x52a289={},_0x63e17d=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'3':if(_0x57d569["kEGDD"](!_0x3e1b37,_0x8ee5b3)&&_0x8ee5b3["__esModule"])return _0x8ee5b3;continue;case'4':for(var _0xdd911b in _0x8ee5b3)if(_0x57d569["bsSfb"](_0x57d569["YlFPq"],_0xdd911b)&&Object["prototype"]["hasOwnProperty"]["call"](_0x8ee5b3,_0xdd911b)){var _0x54b06e=_0x63e17d?Object["getOwnPropertyDescri"+"ptor"](_0x8ee5b3,_0xdd911b):null;_0x54b06e&&(_0x54b06e["get"]||_0x54b06e["set"])?Object["defineProperty"](_0x52a289,_0xdd911b,_0x54b06e):_0x52a289[_0xdd911b]=_0x8ee5b3[_0xdd911b];}continue;case'5':if(_0x57d569["vclTJ"](null,_0x8ee5b3)||_0x57d569["KfDJS"](_0x57d569["yyVcW"],typeof _0x8ee5b3)&&_0x57d569["KfDJS"](_0x57d569["CxjdP"],typeof _0x8ee5b3))return{'default':_0x8ee5b3};continue;case'6':var _0x1b9daf=_0x57d569["bKCdN"](u,_0x3e1b37);continue;case'7':if(_0x1b9daf&&_0x1b9daf["has"](_0x8ee5b3))return _0x1b9daf["get"](_0x8ee5b3);continue;}break;}}(r(d[0xad2+0x1b02+0x2f*-0xce]));function u(_0x453423){var _0xc8fdfc=_0x24536d,_0x56b130={'hiIko':function(_0x90a269,_0x5957dc){return _0x90a269!=_0x5957dc;},'tPGXy':"function"};if(_0x56b130["hiIko"](_0x56b130["tPGXy"],typeof WeakMap))return null;var _0x2584d0=new WeakMap(),_0x46bd08=new WeakMap();return(u=function(_0x25e6e8){return _0x25e6e8?_0x46bd08:_0x2584d0;})(_0x453423);}var s={'forumList':[],'isLoading':!0,'isLoadMore':!1,'isRefreshing':!1,'isCommentResultLoading':!1,'commentResult':null,'voteData':null,'isVoteLoading':!1},f=function(){var _0x3bb4d6=_0x24536d,_0x4ac775={'tcRWn':function(_0x56e2a7,_0x114b14){return _0x56e2a7>_0x114b14;},'AcKPM':function(_0x3708af,_0x3ffffc){return _0x3708af!==_0x3ffffc;},'qdGgJ':function(_0x21ed8c,_0x5d1b15){return _0x21ed8c>_0x5d1b15;}},_0x4c58b2=_0x4ac775["tcRWn"](arguments["length"],0x2*0x51f+0x17*-0x2f+-0x605)&&_0x4ac775["AcKPM"](void(0x1*-0x1c19+0x1*-0x4f9+0x2112),arguments[-0x285+0x21fc+-0x1f77])?arguments[0x75*0x2b+-0x2550+-0x3*-0x5e3]:s,_0x449578=_0x4ac775["qdGgJ"](arguments["length"],0xa6*0x25+0x1c43+0x260*-0x16)?arguments[-0x12*-0x20b+-0x2b*0x6b+-0x12cc]:void(-0x1e0+-0x14bc+0x169c);switch(_0x449578["type"]){case o["LOAD_FORUM_LIST"]:return(-0x24d4+0x21f1+-0x1*-0x2e3,n["default"])({},_0x4c58b2,{'isLoading':_0x449578["isLoading"],'isLoadMore':_0x449578["isLoadMore"],'isRefreshing':_0x449578["isRefreshi"+'ng']});case o["GET_FORUM_LIST"]:return(0x107c+-0x215e+0x2*0x871,n["default"])({},_0x4c58b2,{'isLoading':!1,'isRefreshing':!1,'forumList':_0x449578["forumList"]});case o["LOAD_COMMENT_DATA"]:return(-0x6d7*-0x3+-0x973+0x6d*-0x1a,n["default"])({},_0x4c58b2,{'isCommentResultLoading':_0x449578["isCommentResultLoadi"+'ng']});case o["GET_COMMENT_DATA"]:return(0x1ef6+0xc*0x24f+-0x3aaa,n["default"])({},_0x4c58b2,{'isCommentResultLoading':!1,'commentResult':_0x449578["commentResult"]});case o["LOAD_FORUM_VOTE_DATA"]:return(-0x1e8b+0x2125*-0x1+0xfec*0x4,n["default"])({},_0x4c58b2,{'isVoteLoading':_0x449578["isVoteLoading"]});case o["GET_FORUM_VOTE_DATA"]:return(0xaae+-0x154f+0xaa1,n["default"])({},_0x4c58b2,{'isVoteLoading':!1,'voteData':_0x449578["voteData"]});default:return _0x4c58b2;}};function _0x282d(){var _0x50344b=['4|1|0','isVoteLoad','vclTJ','LOAD_FORUM','T_DATA','13306648SvXnBn','ptor','default','VOTE_DATA','GET_COMMEN','NT_DATA','object','CxjdP','split','AcKPM','defineProp','isLoadMore','tcRWn','qdGgJ','9UIvaUQ','function','_VOTE_DATA','ing','ertyDescri','3672932jflNmL','1162798PZDxBb','LIST','ult','prototype','yyVcW','call','hiIko','getOwnProp','get','kEGDD','795582tVbTzc','7906570cVGvZY','GET_FORUM_','esultLoadi','erty','LOAD_COMME','_LIST','isLoading','gosdf','bsSfb','tPGXy','3|5|6|7|2|','hasOwnProp','commentRes','type','bKCdN','__esModule','forumList','isCommentR','YlFPq','set','length','isRefreshi','has','6639115fiFCzJ','KfDJS','voteData','1362106kMOUVM','6dUUDZd'];_0x282d=function(){return _0x50344b;};return _0x282d();}e["default"]=f;
-
+export default function __module_671__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = (function (b, c) {
+      if (!c && b && b.__esModule) return b;
+      if (null === b || ("object" != typeof b && "function" != typeof b))
+        return {
+          default: b,
+        };
+      var h = u(c);
+      if (h && h.has(b)) return h.get(b);
+      var j = {},
+        k = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var l in b)
+        if ("default" !== l && Object.prototype.hasOwnProperty.call(b, l)) {
+          var p = k ? Object.getOwnPropertyDescriptor(b, l) : null;
+          p && (p.get || p.set) ? Object.defineProperty(j, l, p) : (j[l] = b[l]);
+        }
+      (j.default = b), h && h.set(b, j);
+      return j;
+    })(r(d[2]));
+  function u(b) {
+    if ("function" != typeof WeakMap) return null;
+    var c = new WeakMap(),
+      h = new WeakMap();
+    return (u = function (j) {
+      return j ? h : c;
+    })(b);
+  }
+  var s = {
+      forumList: [],
+      isLoading: true,
+      isLoadMore: false,
+      isRefreshing: false,
+      isCommentResultLoading: false,
+      commentResult: null,
+      voteData: null,
+      isVoteLoading: false,
+    },
+    f = function () {
+      var b = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : s,
+        c = arguments.length > 1 ? arguments[1] : void 0;
+      switch (c.type) {
+        case o.LOAD_FORUM_LIST:
+          return n.default({}, b, {
+            isLoading: c.isLoading,
+            isLoadMore: c.isLoadMore,
+            isRefreshing: c.isRefreshing,
+          });
+        case o.GET_FORUM_LIST:
+          return n.default({}, b, {
+            isLoading: false,
+            isRefreshing: false,
+            forumList: c.forumList,
+          });
+        case o.LOAD_COMMENT_DATA:
+          return n.default({}, b, {
+            isCommentResultLoading: c.isCommentResultLoading,
+          });
+        case o.GET_COMMENT_DATA:
+          return n.default({}, b, {
+            isCommentResultLoading: false,
+            commentResult: c.commentResult,
+          });
+        case o.LOAD_FORUM_VOTE_DATA:
+          return n.default({}, b, {
+            isVoteLoading: c.isVoteLoading,
+          });
+        case o.GET_FORUM_VOTE_DATA:
+          return n.default({}, b, {
+            isVoteLoading: false,
+            voteData: c.voteData,
+          });
+        default:
+          return b;
+      }
+    };
+  e.default = f;
 }

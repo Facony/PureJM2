@@ -2,7 +2,265 @@
  * module 2048
  * deps: [1,155,156,157,159,162,55,2,810,718,825,729,1427,651]
  */
-export default function __module_2048__(g,r,i,a,m,e,d) {
-var _0x4b7bf9=_0x5ef7;function _0x5ef7(_0x2a75a7,_0x6ac396){var _0x5e0963=_0x29c6();return _0x5ef7=function(_0x225f7d,_0x5cc650){_0x225f7d=_0x225f7d-379;var _0x5be74c=_0x5e0963[_0x225f7d];return _0x5be74c;},_0x5ef7(_0x2a75a7,_0x6ac396);}(function(_0x1f4c8d,_0x13948b){var _0x3e1b80=_0x5ef7,_0x5a4847=_0x1f4c8d();while(!![]){try{var _0x22645b=parseInt(_0x3e1b80(0x17d))/1*(parseInt(_0x3e1b80(0x1d3))/2)+parseInt(_0x3e1b80(0x19a))/3*(-parseInt(_0x3e1b80(0x1af))/4)+-parseInt(_0x3e1b80(0x1da))/5+-parseInt(_0x3e1b80(0x1bc))/6*(-parseInt(_0x3e1b80(0x1bd))/7)+-parseInt(_0x3e1b80(0x198))/8+parseInt(_0x3e1b80(0x1e1))/9+parseInt(_0x3e1b80(0x1e3))/10*(-parseInt(_0x3e1b80(0x1ad))/11);if(_0x22645b===_0x13948b)break;else _0x5a4847['push'](_0x5a4847['shift']());}catch(_0x575652){_0x5a4847['push'](_0x5a4847['shift']());}}}(_0x29c6,-0x70464+0x5e*-0x2d2+-0xe9e24*-0x1));var t=r(d[0x1*0x83f+-0x266a+0x1*0x1e2b]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0x9*-0x143+-0x1a22+0xec7);var n=t(r(d[-0x1df*-0x9+0x3*0x33+-0x1*0x116f])),o=t(r(d[-0x17b2+-0x2*0xeda+0x4*0xd5a])),l=t(r(d[-0xb2b*-0x3+0x1890+0x9ad*-0x6])),u=t(r(d[-0x2710+0x355+0x23bf*0x1])),c=t(r(d[0x2487+0x26c6+-0x646*0xc])),f=T(r(d[0x213c+-0x86a*0x2+0x1062*-0x1])),s=r(d[0x55d*-0x6+-0x1*-0x4c7+0x2*0xdb7]),h=t(r(d[0x167f*0x1+0xaae+-0x2125*0x1])),p=t(r(d[0x1155+0x655*-0x6+0x14b2])),y=T(r(d[0x17c+-0x166a+0x1e8*0xb])),v=r(d[0x1f5e*0x1+0x255d*-0x1+0x2*0x305]),w=t(r(d[-0x1*-0x1395+-0x1743+0x3ba])),B=r(d[-0x1*-0xde+0x1ce*0x2+-0x46d]);function x(_0x414018){var _0xd62726=_0x4b7bf9,_0x4fe17d={'OBybO':function(_0x2792c1,_0x13ceb3){return _0x2792c1!=_0x13ceb3;},'UiBgf':"function"};if(_0x4fe17d["OBybO"](_0x4fe17d["UiBgf"],typeof WeakMap))return null;var _0x3eb7bf=new WeakMap(),_0x5e5ecd=new WeakMap();return(x=function(_0x4377bc){return _0x4377bc?_0x5e5ecd:_0x3eb7bf;})(_0x414018);}function T(_0x21a4f9,_0x255cb9){var _0x5f1ae2=_0x4b7bf9,_0x57b0bd={'PfhKE':"1|5|0|6|4|2|3",'lOooc':function(_0x5c3c72,_0x523b97){return _0x5c3c72(_0x523b97);},'SsGqH':function(_0xe45c0,_0x5b72be){return _0xe45c0&&_0x5b72be;},'MnPGI':function(_0x2d07ba,_0x1000e0){return _0x2d07ba!==_0x1000e0;},'BDBJD':"default",'sCAco':function(_0x33a553,_0x49a33){return _0x33a553===_0x49a33;},'YyxWz':function(_0x541abe,_0x4b330b){return _0x541abe!=_0x4b330b;},'rzudw':"object",'AnOcA':function(_0x376df5,_0x57aa19){return _0x376df5!=_0x57aa19;},'HFIhi':"function"},_0x382178=_0x57b0bd["PfhKE"]["split"]('|'),_0x3b6848=-0x11ca+-0x1*-0x1ba9+0x1*-0x9df;while(!![]){switch(_0x382178[_0x3b6848++]){case'0':var _0x4a15f4=_0x57b0bd["lOooc"](x,_0x255cb9);continue;case'1':if(_0x57b0bd["SsGqH"](!_0x255cb9,_0x21a4f9)&&_0x21a4f9["__esModule"])return _0x21a4f9;continue;case'2':for(var _0x3f6417 in _0x21a4f9)if(_0x57b0bd["MnPGI"](_0x57b0bd["BDBJD"],_0x3f6417)&&Object["prototype"]["hasOwnProperty"]["call"](_0x21a4f9,_0x3f6417)){var _0x301cc6=_0x30efa1?Object["getOwnPropertyDescri"+"ptor"](_0x21a4f9,_0x3f6417):null;_0x301cc6&&(_0x301cc6["get"]||_0x301cc6["set"])?Object["defineProperty"](_0x1a5bbc,_0x3f6417,_0x301cc6):_0x1a5bbc[_0x3f6417]=_0x21a4f9[_0x3f6417];}continue;case'3':return _0x1a5bbc["default"]=_0x21a4f9,_0x4a15f4&&_0x4a15f4["set"](_0x21a4f9,_0x1a5bbc),_0x1a5bbc;case'4':var _0x1a5bbc={},_0x30efa1=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'5':if(_0x57b0bd["sCAco"](null,_0x21a4f9)||_0x57b0bd["YyxWz"](_0x57b0bd["rzudw"],typeof _0x21a4f9)&&_0x57b0bd["AnOcA"](_0x57b0bd["HFIhi"],typeof _0x21a4f9))return{'default':_0x21a4f9};continue;case'6':if(_0x4a15f4&&_0x4a15f4["has"](_0x21a4f9))return _0x4a15f4["get"](_0x21a4f9);continue;}break;}}function _0x29c6(){var _0x6f2142=['15%','YyxWz','790542RdlHcU','1|5|0|6|4|','10HCrzrb','ypHNX','CxkTJ','nFunction','goBack','auto','nIconStyle','icon','render','BtYlf','QpJDf','ent','colors','LCFKL','space-betw','apply','call','headerTitl','header','title','有劇透','2|3','width','GuRTf','TLIvt','632089wlFCTV','blsFA','Fragment','state','ptor','Text','nText','rzudw','MnPGI','constructo','rightButto','FEeYg','has','white','createElem','onChangeCh','BDBJD','een','setSpoiled','pymiP','UPUIA','Component','UiBgf','row','__esModule','right','valueOf','680304XoVkfR','concat','9123uoBTLR','main','arrow-left','checkBox','TouchableO','eck','erty','hasOwnProp','tText','function','split','aXsej','lue','50%','set','checkBoxVa','AnOcA','window','PfhKE','2457037WnkhKh','lang','292qnIsUd','OBybO','NzIkP','ezcBa','DFaLP','View','SsGqH','headerStyl','prototype','length','stretch','setState','mhGGE','18TbXoSF','1964571uCqADa','create','#ececec','headerRigh','object','square','nIcon','90%','headerLeft','defineProp','sham','ButtonClic','BCQNP','WxwEY','props','get','construct','pacity','sCAco','lOooc','undefined','secondary','2bfwJXs','default','ertyDescri','ImrRE','StyleSheet','HFIhi','center','3006220gWuNpJ','handleBack','75%','getOwnProp','gyjgN'];_0x29c6=function(){return _0x6f2142;};return _0x29c6();}function k(){var _0x3ba7c2=_0x4b7bf9,_0x3e1376={'GuRTf':function(_0x5733bf,_0x3b2312){return _0x5733bf==_0x3b2312;},'DFaLP':"undefined",'LCFKL':"function"};if(_0x3e1376["GuRTf"](_0x3e1376["DFaLP"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x3e1376["GuRTf"](_0x3e1376["LCFKL"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x388c66){return!1;}}var C=function(_0xb424bf){var _0x49749c=_0x4b7bf9,_0x2dae17={'TLIvt':function(_0x237e43,_0x107844){return _0x237e43<_0x107844;},'ypHNX':function(_0x546114){return _0x546114();},'gyjgN':function(_0x3fe1fc,_0x5a20eb,_0x40f9fe){return _0x3fe1fc(_0x5a20eb,_0x40f9fe);},'QpJDf':function(_0x14b55a,_0x5dab42){return _0x14b55a!=_0x5dab42;},'BCQNP':"arrow-left",'pymiP':"#ececec",'FEeYg':"50%",'blsFA':"75%",'ezcBa':"90%",'ImrRE':"white",'CxkTJ':"square",'WxwEY':"auto",'UPUIA':"有劇透",'mhGGE':function(_0x1767d4,_0x2d5812){return _0x1767d4+_0x2d5812;},'BtYlf':function(_0x516189){return _0x516189();},'aXsej':"render"};(0xea+-0x1b14+0xd15*0x2,l["default"])(_0x27add7,_0xb424bf);var _0x4a9d8c,_0x23c981,_0xa85073=(_0x4a9d8c=_0x27add7,_0x23c981=_0x2dae17["BtYlf"](k),function(){var _0x4f57b9=_0x49749c,_0x3cdb5f,_0x7ef577=(-0x18ef+0x7*0x349+0x1f0,c["default"])(_0x4a9d8c);if(_0x23c981){var _0x1cc050=(0x7*0x493+0x1*0x1ffc+-0x4001,c["default"])(this)["constructo"+'r'];_0x3cdb5f=Reflect["construct"](_0x7ef577,arguments,_0x1cc050);}else _0x3cdb5f=_0x7ef577["apply"](this,arguments);return(0x7e3*0x1+-0x1d8b+0x15a8*0x1,u["default"])(this,_0x3cdb5f);});function _0x27add7(){var _0x583a01=_0x49749c,_0x195822;(0x995*-0x4+-0x16c0+0x3d14,n["default"])(this,_0x27add7);for(var _0x1860f7=arguments["length"],_0x29beec=new Array(_0x1860f7),_0x44f4ee=-0x23c2+0x3bf*-0xa+-0x8*-0x927;_0x2dae17["TLIvt"](_0x44f4ee,_0x1860f7);_0x44f4ee++)_0x29beec[_0x44f4ee]=arguments[_0x44f4ee];return(_0x195822=_0xa85073["call"]["apply"](_0xa85073,[this]["concat"](_0x29beec)))["state"]={'checkBoxValue':!1},_0x195822["onChangeCheck"]=function(){var _0x3f0e0c=_0x583a01,_0x2233a5=_0x195822["state"]["checkBoxValue"];_0x195822["setState"]({'checkBoxValue':!_0x2233a5},function(){var _0x521332=_0x3f0e0c;!_0x2233a5&&_0x195822["props"]["setSpoiled"]('2'),_0x2233a5&&_0x195822["props"]["setSpoiled"]('1');});},_0x195822;}return(-0x1b2+-0x224f+0x2c5*0xd,o["default"])(_0x27add7,[{'key':_0x2dae17["aXsej"],'value':function(){var _0xf882ed=_0x49749c,_0x1975dd={'NzIkP':function(_0x135366){var _0x48c9eb=_0x5ef7;return _0x2dae17["ypHNX"](_0x135366);}},_0x1cbf5a=this,_0x3f8d9d=this["props"],_0x19befd=_0x3f8d9d["title"],_0xd4cda6=(_0x3f8d9d["icon"],_0x3f8d9d["rightButtonFunction"]),_0x587de1=_0x3f8d9d["rightButtonText"],_0x2e22de=_0x3f8d9d["rightButtonIcon"],_0x1558f6=_0x3f8d9d["rightButtonIconStyle"],_0x1e22cf=_0x3f8d9d["headerStyl"+'e'],_0x19d297=_0x3f8d9d["handleBackButtonClic"+'k'],_0x50b6d9=_0x3f8d9d["checkBox"],_0x5303ab=this["state"]["checkBoxValue"];return f["default"]["createElement"](s["View"],{'style':[b["header"],_0x2dae17["QpJDf"](null,_0x1e22cf)?_0x1e22cf:{}]},f["default"]["createElement"](s["TouchableOpacity"],{'style':b["headerLeft"],'onPress':function(){var _0x774a97=_0xf882ed;_0x19d297?(_0x2dae17["ypHNX"](_0x19d297),_0x2dae17["gyjgN"](setTimeout,function(){var _0x4bc3f9=_0x774a97;return y["goBack"]();},-0x1*0x3b+0x1166+-0x10f9)):y["goBack"]();}},f["default"]["createElement"](h["default"],{'style':{'marginLeft':0x5},'name':_0x2dae17["BCQNP"],'color':_0x2dae17["pymiP"],'size':0x18})),f["default"]["createElement"](s["View"],{'style':[b["headerTitl"+'e'],{'width':_0x50b6d9?_0x2dae17["FEeYg"]:_0xd4cda6?_0x2dae17["blsFA"]:_0x2dae17["ezcBa"]}]},f["default"]["createElement"](s["Text"],{'style':{'color':_0x2dae17["ImrRE"]},'numberOfLines':0x1},_0x19befd)),_0x50b6d9&&f["default"]["createElement"](f["default"]["Fragment"],null,f["default"]["createElement"](w["default"],{'boxType':_0x2dae17["CxkTJ"],'style':{'marginTop':_0x2dae17["WxwEY"],'marginBottom':_0x2dae17["WxwEY"]},'value':_0x5303ab,'tintColors':{'true':_0x2dae17["ImrRE"],'false':_0x2dae17["ImrRE"]},'onChange':function(){var _0x517774=_0xf882ed;return _0x1cbf5a["onChangeCheck"]();}}),f["default"]["createElement"](s["Text"],{'style':{'color':_0x2dae17["ImrRE"],'marginTop':_0x2dae17["WxwEY"],'marginBottom':_0x2dae17["WxwEY"]}},(0x1d18+0x23*0xdf+-0x883*0x7,B["lang"])(_0x2dae17["UPUIA"]))),_0xd4cda6&&f["default"]["createElement"](s["TouchableOpacity"],{'style':b["headerRigh"+'t'],'onPress':function(){var _0x42f233=_0xf882ed;return _0x1975dd["NzIkP"](_0xd4cda6);}},_0x2e22de&&f["default"]["createElement"](h["default"],{'size':0x18,'name':_0x2dae17["mhGGE"]('',_0x2e22de),'style':[b["headerRightText"],_0x2dae17["QpJDf"](null,_0x1558f6)?_0x1558f6:{}]}),_0x587de1&&f["default"]["createElement"](s["Text"],{'style':b["headerRightText"]},_0x587de1)));}}]),_0x27add7;}(f["Component"]);e["default"]=C;var b=s["StyleSheet"]["create"]({'header':{'zIndex':0x2,'backgroundColor':v["colors"]["main"],'width':p["default"]["window"]["width"],'height':0x2d,'flexDirection':"row",'justifyContent':"space-between",'paddingLeft':0x5,'paddingRight':0x7},'headerLeft':{'paddingTop':0xa,'paddingRight':0xf,'paddingBottom':0xa,'justifyContent':"center",'alignItems':"stretch",'alignSelf':"stretch"},'headerTitle':{'justifyContent':"center"},'headerRight':{'justifyContent':"center",'width':"15%"},'headerRightText':{'color':v["colors"]["secondary"],'paddingLeft':0xf,'paddingTop':0xa,'paddingRight':0x5,'paddingBottom':0xa,'justifyContent':"center",'alignItems':"stretch",'alignSelf':"stretch",'textAlign':"right"}});
-
+export default function __module_2048__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    c = t(r(d[5])),
+    f = T(r(d[6])),
+    s = r(d[7]),
+    h = t(r(d[8])),
+    p = t(r(d[9])),
+    y = T(r(d[10])),
+    v = r(d[11]),
+    w = t(r(d[12])),
+    B = r(d[13]);
+  function x(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      z = new WeakMap();
+    return (x = function (A) {
+      return A ? z : q;
+    })(j);
+  }
+  function T(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var z = x(q);
+    if (z && z.has(j)) return z.get(j);
+    var A = {},
+      D = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var E in j)
+      if ("default" !== E && Object.prototype.hasOwnProperty.call(j, E)) {
+        var F = D ? Object.getOwnPropertyDescriptor(j, E) : null;
+        F && (F.get || F.set) ? Object.defineProperty(A, E, F) : (A[E] = j[E]);
+      }
+    return (A.default = j), z && z.set(j, A), A;
+  }
+  function k() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var C = (function (j) {
+    l.default(D, j);
+    var q,
+      z,
+      A =
+        ((q = D),
+        (z = k()),
+        function () {
+          var E,
+            F = c.default(q);
+          if (z) {
+            var G = c.default(this).constructor;
+            E = Reflect.construct(F, arguments, G);
+          } else E = F.apply(this, arguments);
+          return u.default(this, E);
+        });
+    function D() {
+      var E;
+      n.default(this, D);
+      for (var F = arguments.length, G = new Array(F), H = 0; H < F; H++)
+        G[H] = arguments[H];
+      return (
+        ((E = A.call.apply(A, [this].concat(G))).state = {
+          checkBoxValue: false,
+        }),
+        (E.onChangeCheck = function () {
+          var I = E.state.checkBoxValue;
+          E.setState(
+            {
+              checkBoxValue: !I,
+            },
+            function () {
+              !I && E.props.setSpoiled("2"), I && E.props.setSpoiled("1");
+            }
+          );
+        }),
+        E
+      );
+    }
+    return (
+      o.default(D, [
+        {
+          key: "render",
+          value: function () {
+            var E = this,
+              F = this.props,
+              G = F.title,
+              H = (F.icon, F.rightButtonFunction),
+              I = F.rightButtonText,
+              J = F.rightButtonIcon,
+              K = F.rightButtonIconStyle,
+              L = F.headerStyle,
+              M = F.handleBackButtonClick,
+              N = F.checkBox,
+              O = this.state.checkBoxValue;
+            return f.default.createElement(
+              s.View,
+              {
+                style: [b.header, null != L ? L : {}],
+              },
+              f.default.createElement(
+                s.TouchableOpacity,
+                {
+                  style: b.headerLeft,
+                  onPress: function () {
+                    M
+                      ? (M(),
+                        setTimeout(function () {
+                          return y.goBack();
+                        }, 50))
+                      : y.goBack();
+                  },
+                },
+                f.default.createElement(h.default, {
+                  style: {
+                    marginLeft: 5,
+                  },
+                  name: "arrow-left",
+                  color: "#ececec",
+                  size: 24,
+                })
+              ),
+              f.default.createElement(
+                s.View,
+                {
+                  style: [
+                    b.headerTitle,
+                    {
+                      width: N ? "50%" : H ? "75%" : "90%",
+                    },
+                  ],
+                },
+                f.default.createElement(
+                  s.Text,
+                  {
+                    style: {
+                      color: "white",
+                    },
+                    numberOfLines: 1,
+                  },
+                  G
+                )
+              ),
+              N &&
+                f.default.createElement(
+                  f.default.Fragment,
+                  null,
+                  f.default.createElement(w.default, {
+                    boxType: "square",
+                    style: {
+                      marginTop: "auto",
+                      marginBottom: "auto",
+                    },
+                    value: O,
+                    tintColors: {
+                      true: "white",
+                      false: "white",
+                    },
+                    onChange: function () {
+                      return E.onChangeCheck();
+                    },
+                  }),
+                  f.default.createElement(
+                    s.Text,
+                    {
+                      style: {
+                        color: "white",
+                        marginTop: "auto",
+                        marginBottom: "auto",
+                      },
+                    },
+                    B.lang("有劇透")
+                  )
+                ),
+              H &&
+                f.default.createElement(
+                  s.TouchableOpacity,
+                  {
+                    style: b.headerRight,
+                    onPress: function () {
+                      return H();
+                    },
+                  },
+                  J &&
+                    f.default.createElement(h.default, {
+                      size: 24,
+                      name: "" + J,
+                      style: [b.headerRightText, null != K ? K : {}],
+                    }),
+                  I &&
+                    f.default.createElement(
+                      s.Text,
+                      {
+                        style: b.headerRightText,
+                      },
+                      I
+                    )
+                )
+            );
+          },
+        },
+      ]),
+      D
+    );
+  })(f.Component);
+  e.default = C;
+  var b = s.StyleSheet.create({
+    header: {
+      zIndex: 2,
+      backgroundColor: v.colors.main,
+      width: p.default.window.width,
+      height: 45,
+      flexDirection: "row",
+      justifyContent: "space-between",
+      paddingLeft: 5,
+      paddingRight: 7,
+    },
+    headerLeft: {
+      paddingTop: 10,
+      paddingRight: 15,
+      paddingBottom: 10,
+      justifyContent: "center",
+      alignItems: "stretch",
+      alignSelf: "stretch",
+    },
+    headerTitle: {
+      justifyContent: "center",
+    },
+    headerRight: {
+      justifyContent: "center",
+      width: "15%",
+    },
+    headerRightText: {
+      color: v.colors.secondary,
+      paddingLeft: 15,
+      paddingTop: 10,
+      paddingRight: 5,
+      paddingBottom: 10,
+      justifyContent: "center",
+      alignItems: "stretch",
+      alignSelf: "stretch",
+      textAlign: "right",
+    },
+  });
 }

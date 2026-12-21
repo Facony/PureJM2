@@ -2,7 +2,252 @@
  * module 2112
  * deps: [1,155,156,157,159,162,55,2,2048,729,1653,1657,825,410,2102,650,651]
  */
-export default function __module_2112__(g,r,i,a,m,e,d) {
-var _0x3dc9b1=_0x4187;(function(_0x53f456,_0x3554a7){var _0x3b3343=_0x4187,_0x1ad4fc=_0x53f456();while(!![]){try{var _0x4eabfd=-parseInt(_0x3b3343(0x124))/1*(-parseInt(_0x3b3343(0xfc))/2)+parseInt(_0x3b3343(0xd8))/3*(parseInt(_0x3b3343(0x133))/4)+-parseInt(_0x3b3343(0xd5))/5+-parseInt(_0x3b3343(0x135))/6*(-parseInt(_0x3b3343(0xe5))/7)+parseInt(_0x3b3343(0x13b))/8*(parseInt(_0x3b3343(0x123))/9)+-parseInt(_0x3b3343(0x104))/10+parseInt(_0x3b3343(0xdf))/11*(parseInt(_0x3b3343(0xfb))/12);if(_0x4eabfd===_0x3554a7)break;else _0x1ad4fc['push'](_0x1ad4fc['shift']());}catch(_0x35a19a){_0x1ad4fc['push'](_0x1ad4fc['shift']());}}}(_0x2e2c,-0x4b*-0x2ed+-0x72bc7+-0x2185*-0x50));var t=r(d[0x2087+-0x1ba7+-0x4e0]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0x2*0xcd2+0x1ae9+-0x145);function _0x4187(_0x23b990,_0x3e9632){var _0x3b4f42=_0x2e2c();return _0x4187=function(_0x294951,_0x33dad5){_0x294951=_0x294951-200;var _0x2deb0f=_0x3b4f42[_0x294951];return _0x2deb0f;},_0x4187(_0x23b990,_0x3e9632);}var n=t(r(d[0x107*0x1e+0xb*0x2bf+-0x3d06])),o=t(r(d[-0xf*0x124+-0x579*-0x4+0x5e*-0xd])),c=t(r(d[-0x2e9*0xd+-0x346*0xa+0x11a5*0x4])),l=t(r(d[0x1dfd+-0x148a+-0x96f])),u=t(r(d[0x22fb+0x740+-0x709*0x6])),f=O(r(d[-0x2123*0x1+0x996+-0x1*-0x1793])),s=r(d[0x14c5+-0x214a*0x1+0xc8c]),p=t(r(d[-0x71*-0xb+-0x1e6c+-0x1999*-0x1])),h=r(d[0x1735+0x178b+-0x2eb7*0x1]),y=t(r(d[0x197*-0xc+0xb41+-0x3*-0x29f])),v=t(r(d[-0xc84*-0x1+-0x15*0x35+0x104*-0x8])),C=O(r(d[0x2e9+-0x4*0x693+0x176f*0x1])),b=r(d[0x14*0xb6+-0x1ffa+-0x11cf*-0x1]),w=r(d[0x381+0x110d+-0x1480]),D=r(d[0x24a8+-0x1*-0x11b3+-0x1b26*0x2]),x=r(d[0x1*-0x87d+0x1410+0x7*-0x1a5]);function E(_0x5472fe){var _0x722b97=_0x3dc9b1,_0x582aef={'LfyYZ':function(_0x250036,_0x2f237f){return _0x250036!=_0x2f237f;},'ravda':"function"};if(_0x582aef["LfyYZ"](_0x582aef["ravda"],typeof WeakMap))return null;var _0x4d5179=new WeakMap(),_0x156409=new WeakMap();return(E=function(_0x45f620){return _0x45f620?_0x156409:_0x4d5179;})(_0x5472fe);}function O(_0x1be757,_0x17a317){var _0x7a2806=_0x3dc9b1,_0x83cc83={'AsIum':"2|5|3|1|0|6|4",'TpeuV':function(_0x53156c,_0x432bbe){return _0x53156c&&_0x432bbe;},'aUpls':function(_0x291f61,_0x2feeb1){return _0x291f61(_0x2feeb1);},'emZnH':function(_0x3b48cc,_0x4d4343){return _0x3b48cc===_0x4d4343;},'DakhK':function(_0x51e92f,_0x193015){return _0x51e92f!=_0x193015;},'diHVr':"object",'HCFnw':"function",'KMEfX':function(_0x1982b7,_0x576cec){return _0x1982b7!==_0x576cec;},'nupFs':"default"},_0x3afdca=_0x83cc83["AsIum"]["split"]('|'),_0x43c331=-0x175b+0x2659*0x1+-0xefe;while(!![]){switch(_0x3afdca[_0x43c331++]){case'0':var _0x38bcfe={},_0x4acc9f=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'1':if(_0x464358&&_0x464358["has"](_0x1be757))return _0x464358["get"](_0x1be757);continue;case'2':if(_0x83cc83["TpeuV"](!_0x17a317,_0x1be757)&&_0x1be757["__esModule"])return _0x1be757;continue;case'3':var _0x464358=_0x83cc83["aUpls"](E,_0x17a317);continue;case'4':return _0x38bcfe["default"]=_0x1be757,_0x464358&&_0x464358["set"](_0x1be757,_0x38bcfe),_0x38bcfe;case'5':if(_0x83cc83["emZnH"](null,_0x1be757)||_0x83cc83["DakhK"](_0x83cc83["diHVr"],typeof _0x1be757)&&_0x83cc83["DakhK"](_0x83cc83["HCFnw"],typeof _0x1be757))return{'default':_0x1be757};continue;case'6':for(var _0x3dd41f in _0x1be757)if(_0x83cc83["KMEfX"](_0x83cc83["nupFs"],_0x3dd41f)&&Object["prototype"]["hasOwnProperty"]["call"](_0x1be757,_0x3dd41f)){var _0xdaca1f=_0x4acc9f?Object["getOwnPropertyDescri"+"ptor"](_0x1be757,_0x3dd41f):null;_0xdaca1f&&(_0xdaca1f["get"]||_0xdaca1f["set"])?Object["defineProperty"](_0x38bcfe,_0x3dd41f,_0xdaca1f):_0x38bcfe[_0x3dd41f]=_0x1be757[_0x3dd41f];}continue;}break;}}function R(){var _0x57ffdb=_0x3dc9b1,_0x3b784b={'jdPZh':function(_0x3ece53,_0x339026){return _0x3ece53==_0x339026;},'FgqBQ':"undefined",'vrdrw':"function"};if(_0x3b784b["jdPZh"](_0x3b784b["FgqBQ"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x3b784b["jdPZh"](_0x3b784b["vrdrw"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x5c9bc4){return!1;}}function _0x2e2c(){var _0x46589d=['diHVr','598566DfQbid','constructo','prototype','undefined','vrdrw','_DETAIL','16XYTRJI','AsIum','comicCardH','/media/alb','colors','Detail','Image','ertyDescri','comicCardA','row','lUjPp','HCFnw','Text','mage','JPWCx','comicCardB','params','een','TpeuV','der','lang','img_host','aid','觀看漫畫','uttonText','PfmlV','container','StyleSheet','componentD','jdPZh','2196640gaJsqR','default','object','3NoYYkS','RAsBC','ptor','author','ravda','sham','uthor','156211nXoIIN','ght','OfqmM','ighlight','has','EoFuW','21XTjLot','info','isLoading','6|4','comicCard','connect','detail','reply','FgqBQ','length','aUpls','ehNqx','2|5|3|1|0|','yGxTL','valueOf','get','construct','nupFs','.jpg','comicCardI','bvIwU','emZnH','384BzMCyr','682230xrdZXZ','hasOwnProp','name','set','KMEfX','secondary','View','Setting','5157260NSpjkq','split','DakhK','createElem','4|0|2|3|1','StatusBar','tgaSH','idMount','column','#7F7F7F','_renderHea','function','#212121','ent','navigate','eader','__esModule','space-betw','TouchableH','erty','defineProp','concat','lGVjn','DYzUQ','detailList','apply','nfo','props','white','route','回覆話題','157113fsGqOn','1Jiyfqb','API_COMBIC','utton','給個回覆','ums/','currentHei','call','dLVCr','qeLoW','quhfH','getOwnProp','create','LfyYZ','Component','render','392024VdWETn'];_0x2e2c=function(){return _0x46589d;};return _0x2e2c();}var T=function(_0x18a3f0){var _0x489edb=_0x3dc9b1,_0x2fa8d1={'OfqmM':function(_0x102de1,_0x24cb08){return _0x102de1+_0x24cb08;},'ehNqx':"/media/albums/",'dLVCr':".jpg",'qeLoW':"觀看漫畫",'tgaSH':"4|0|2|3|1",'quhfH':function(_0x1208c6,_0x1813bf){return _0x1208c6<_0x1813bf;},'JPWCx':"Detail",'RAsBC':function(_0x5be0e7,_0x578f39,_0x5d3d35,_0x43f0bc){return _0x5be0e7(_0x578f39,_0x5d3d35,_0x43f0bc);},'bvIwU':"回覆話題",'lGVjn':"給個回覆",'yGxTL':"reply",'lUjPp':function(_0x16488f){return _0x16488f();},'DYzUQ':"componentDidMount",'EoFuW':"render"};(0x713+0x23b0+0x29*-0x10b,c["default"])(_0x3f10f9,_0x18a3f0);var _0x4e517e,_0x4eed5a,_0x30bc92=(_0x4e517e=_0x3f10f9,_0x4eed5a=_0x2fa8d1["lUjPp"](R),function(){var _0x10794b=_0x489edb,_0x5679c1,_0x3ab494=(-0x6ee*0x5+0x2*0xdd9+0x164*0x5,u["default"])(_0x4e517e);if(_0x4eed5a){var _0x5779fb=(-0x1*0x1874+0x1*0x23f6+0x1eb*-0x6,u["default"])(this)["constructo"+'r'];_0x5679c1=Reflect["construct"](_0x3ab494,arguments,_0x5779fb);}else _0x5679c1=_0x3ab494["apply"](this,arguments);return(0x2*0x99b+-0x3f*-0x17+-0x18df*0x1,l["default"])(this,_0x5679c1);});function _0x3f10f9(){var _0x48e794=_0x489edb,_0x58bdd2=_0x2fa8d1["tgaSH"]["split"]('|'),_0x217667=0x1690+-0x1259+-0x437;while(!![]){switch(_0x58bdd2[_0x217667++]){case'0':var _0x5e0402;continue;case'1':return(_0x5e0402=_0x30bc92["call"]["apply"](_0x30bc92,[this]["concat"](_0x2094f7)))["_renderHeader"]=function(){var _0x41531f=_0x48e794,_0xe7bcb3=_0x5e0402["props"],_0x38bb3e=_0xe7bcb3["Detail"],_0x3a7e9f=_0xe7bcb3["Setting"],_0x17ecdb=_0x38bb3e["detailList"],_0x5113d2=_0x2fa8d1["OfqmM"](_0x2fa8d1["OfqmM"](_0x2fa8d1["OfqmM"](_0x3a7e9f["info"]["img_host"],_0x2fa8d1["ehNqx"]),_0x17ecdb['id']),_0x2fa8d1["dLVCr"]);return f["default"]["createElement"](s["View"],{'style':B["comicCard"]},!_0x38bb3e["isLoading"]&&f["default"]["createElement"](s["Image"],{'style':B["comicCardImage"],'source':{'uri':_0x5113d2}}),!_0x38bb3e["isLoading"]&&f["default"]["createElement"](s["View"],{'style':B["comicCardInfo"]},f["default"]["createElement"](s["Text"],{'style':B["comicCardHeader"],'numberOfLines':0x2},_0x17ecdb["name"]),f["default"]["createElement"](s["Text"],{'style':B["comicCardAuthor"]},_0x17ecdb["author"]),f["default"]["createElement"](s["TouchableHighlight"],{'style':B["comicCardButton"],'onPress':function(){var _0x561353=_0x41531f;return C["navigate"](_0xb478f9["PfmlV"],{'id':_0x17ecdb['id']});}},f["default"]["createElement"](s["Text"],{'style':B["comicCardButtonText"]},(0xa*0x17e+0x189e+-0x2a*0xf1,x["lang"])(_0x2fa8d1["qeLoW"])))));},_0x5e0402;case'2':(-0xc44+-0x1*0xf2b+0x1*0x1b6f,n["default"])(this,_0x3f10f9);continue;case'3':for(var _0x5a13b4=arguments["length"],_0x2094f7=new Array(_0x5a13b4),_0x18e3a=-0xa4*0xa+0x1*0xd0d+-0x237*0x3;_0x2fa8d1["quhfH"](_0x18e3a,_0x5a13b4);_0x18e3a++)_0x2094f7[_0x18e3a]=arguments[_0x18e3a];continue;case'4':var _0xb478f9={'PfmlV':_0x2fa8d1["JPWCx"]};continue;}break;}}return(0x1*-0x24a2+-0x2426+0x48c8,o["default"])(_0x3f10f9,[{'key':_0x2fa8d1["DYzUQ"],'value':function(){var _0x51d37b=_0x489edb,_0x1a561d=this["props"]["detail"],_0x2ce6b2={};_0x2ce6b2['id']=this["props"]["route"]["params"]["aid"],_0x2fa8d1["RAsBC"](_0x1a561d,D["API_COMBIC_DETAIL"],_0x2ce6b2,!0);}},{'key':_0x2fa8d1["EoFuW"],'value':function(){var _0x7addf2=_0x489edb,_0x3c296f=this["props"]["Detail"];return f["default"]["createElement"](s["View"],{'style':B["container"]},f["default"]["createElement"](p["default"],{'title':(-0x217c+0x9dc+0x17a0,x["lang"])(_0x2fa8d1["bvIwU"])}),f["default"]["createElement"](y["default"],{'listHeaderComponent':this["_renderHeader"],'comments':null,'hideReplyInput':!0,'hideFooter':!0}),!_0x3c296f["isLoading"]&&f["default"]["createElement"](v["default"],{'aid':_0x3c296f["detailList"]['id'],'placeholder':(0x1*-0x2531+0x7f*-0x4+0x272d,x["lang"])(_0x2fa8d1["lGVjn"]),'icon':_0x2fa8d1["yGxTL"]}));}}]),_0x3f10f9;}(f["Component"]),_=(0x2*-0x12cd+0x1bc4+0x1*0x9d6,b["connect"])(function(_0x222380){var _0x496810=_0x3dc9b1;return{'Detail':_0x222380["Detail"],'Setting':_0x222380["Setting"]};},{'detail':w["detail"]})(T);e["default"]=_;var B=s["StyleSheet"]["create"]({'container':{'flex':0x1,'flexDirection':"column",'paddingTop':0x1679+-0x27*-0x6d+-0x26f1+s["StatusBar"]["currentHeight"],'paddingBottom':0x32},'comicCard':{'padding':0x8,'backgroundColor':"white",'borderRadius':0x7,'flexDirection':"row",'marginLeft':0x5,'marginRight':0x5,'marginTop':0x5},'comicCardImage':{'width':0x64,'height':0x96,'borderRadius':0x5},'comicCardInfo':{'flex':0x1,'flexDirection':"column",'paddingLeft':0x8,'justifyContent':"space-between"},'comicCardHeader':{'fontSize':0xc,'color':"#212121",'paddingTop':0x5},'comicCardAuthor':{'fontSize':0xc,'color':"#7F7F7F"},'comicCardButton':{'flexDirection':"row"},'comicCardButtonText':{'paddingLeft':0xf,'paddingRight':0xf,'paddingTop':0xa,'paddingBottom':0xa,'borderRadius':0x5,'backgroundColor':h["colors"]["secondary"],'color':"white",'fontSize':0xd}});
-
+export default function __module_2112__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    c = t(r(d[3])),
+    l = t(r(d[4])),
+    u = t(r(d[5])),
+    f = O(r(d[6])),
+    s = r(d[7]),
+    p = t(r(d[8])),
+    h = r(d[9]),
+    y = t(r(d[10])),
+    v = t(r(d[11])),
+    C = O(r(d[12])),
+    b = r(d[13]),
+    w = r(d[14]),
+    D = r(d[15]),
+    x = r(d[16]);
+  function E(j) {
+    if ("function" != typeof WeakMap) return null;
+    var k = new WeakMap(),
+      q = new WeakMap();
+    return (E = function (z) {
+      return z ? q : k;
+    })(j);
+  }
+  function O(j, k) {
+    if (!k && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var q = E(k);
+    if (q && q.has(j)) return q.get(j);
+    var z = {},
+      A = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var F in j)
+      if ("default" !== F && Object.prototype.hasOwnProperty.call(j, F)) {
+        var G = A ? Object.getOwnPropertyDescriptor(j, F) : null;
+        G && (G.get || G.set) ? Object.defineProperty(z, F, G) : (z[F] = j[F]);
+      }
+    return (z.default = j), q && q.set(j, z), z;
+  }
+  function R() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var T = (function (j) {
+      c.default(A, j);
+      var k,
+        q,
+        z =
+          ((k = A),
+          (q = R()),
+          function () {
+            var F,
+              G = u.default(k);
+            if (q) {
+              var H = u.default(this).constructor;
+              F = Reflect.construct(G, arguments, H);
+            } else F = G.apply(this, arguments);
+            return l.default(this, F);
+          });
+      function A() {
+        var F;
+        n.default(this, A);
+        for (var G = arguments.length, H = new Array(G), I = 0; I < G; I++)
+          H[I] = arguments[I];
+        return (
+          ((F = z.call.apply(z, [this].concat(H)))._renderHeader = function () {
+            var J = F.props,
+              K = J.Detail,
+              L = J.Setting,
+              M = K.detailList,
+              N = L.info.img_host + "/media/albums/" + M.id + ".jpg";
+            return f.default.createElement(
+              s.View,
+              {
+                style: B.comicCard,
+              },
+              !K.isLoading &&
+                f.default.createElement(s.Image, {
+                  style: B.comicCardImage,
+                  source: {
+                    uri: N,
+                  },
+                }),
+              !K.isLoading &&
+                f.default.createElement(
+                  s.View,
+                  {
+                    style: B.comicCardInfo,
+                  },
+                  f.default.createElement(
+                    s.Text,
+                    {
+                      style: B.comicCardHeader,
+                      numberOfLines: 2,
+                    },
+                    M.name
+                  ),
+                  f.default.createElement(
+                    s.Text,
+                    {
+                      style: B.comicCardAuthor,
+                    },
+                    M.author
+                  ),
+                  f.default.createElement(
+                    s.TouchableHighlight,
+                    {
+                      style: B.comicCardButton,
+                      onPress: function () {
+                        return C.navigate("Detail", {
+                          id: M.id,
+                        });
+                      },
+                    },
+                    f.default.createElement(
+                      s.Text,
+                      {
+                        style: B.comicCardButtonText,
+                      },
+                      x.lang("觀看漫畫")
+                    )
+                  )
+                )
+            );
+          }),
+          F
+        );
+      }
+      return (
+        o.default(A, [
+          {
+            key: "componentDidMount",
+            value: function () {
+              var F = this.props.detail,
+                G = {};
+              (G.id = this.props.route.params.aid), F(D.API_COMBIC_DETAIL, G, true);
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var F = this.props.Detail;
+              return f.default.createElement(
+                s.View,
+                {
+                  style: B.container,
+                },
+                f.default.createElement(p.default, {
+                  title: x.lang("回覆話題"),
+                }),
+                f.default.createElement(y.default, {
+                  listHeaderComponent: this._renderHeader,
+                  comments: null,
+                  hideReplyInput: true,
+                  hideFooter: true,
+                }),
+                !F.isLoading &&
+                  f.default.createElement(v.default, {
+                    aid: F.detailList.id,
+                    placeholder: x.lang("給個回覆"),
+                    icon: "reply",
+                  })
+              );
+            },
+          },
+        ]),
+        A
+      );
+    })(f.Component),
+    _ = b.connect(
+      function (j) {
+        return {
+          Detail: j.Detail,
+          Setting: j.Setting,
+        };
+      },
+      {
+        detail: w.detail,
+      }
+    )(T);
+  e.default = _;
+  var B = s.StyleSheet.create({
+    container: {
+      flex: 1,
+      flexDirection: "column",
+      paddingTop: 35 + s.StatusBar.currentHeight,
+      paddingBottom: 50,
+    },
+    comicCard: {
+      padding: 8,
+      backgroundColor: "white",
+      borderRadius: 7,
+      flexDirection: "row",
+      marginLeft: 5,
+      marginRight: 5,
+      marginTop: 5,
+    },
+    comicCardImage: {
+      width: 100,
+      height: 150,
+      borderRadius: 5,
+    },
+    comicCardInfo: {
+      flex: 1,
+      flexDirection: "column",
+      paddingLeft: 8,
+      justifyContent: "space-between",
+    },
+    comicCardHeader: {
+      fontSize: 12,
+      color: "#212121",
+      paddingTop: 5,
+    },
+    comicCardAuthor: {
+      fontSize: 12,
+      color: "#7F7F7F",
+    },
+    comicCardButton: {
+      flexDirection: "row",
+    },
+    comicCardButtonText: {
+      paddingLeft: 15,
+      paddingRight: 15,
+      paddingTop: 10,
+      paddingBottom: 10,
+      borderRadius: 5,
+      backgroundColor: h.colors.secondary,
+      color: "white",
+      fontSize: 13,
+    },
+  });
 }

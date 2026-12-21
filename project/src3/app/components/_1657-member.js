@@ -2,7 +2,349 @@
  * module 1657
  * deps: [1,155,156,157,159,162,55,2,810,825,650,410,1655,1639,651,729]
  */
-export default function __module_1657__(g,r,i,a,m,e,d) {
-var _0x2d229e=_0x2d54;(function(_0x12e0cb,_0x457d02){var _0x24d799=_0x2d54,_0x4a1375=_0x12e0cb();while(!![]){try{var _0x1eb384=-parseInt(_0x24d799(0x170))/1*(parseInt(_0x24d799(0x196))/2)+-parseInt(_0x24d799(0x178))/3+-parseInt(_0x24d799(0x143))/4*(parseInt(_0x24d799(0x156))/5)+-parseInt(_0x24d799(0x1a6))/6+-parseInt(_0x24d799(0x1be))/7*(parseInt(_0x24d799(0x1ad))/8)+-parseInt(_0x24d799(0x12c))/9*(-parseInt(_0x24d799(0x186))/10)+parseInt(_0x24d799(0x12f))/11;if(_0x1eb384===_0x457d02)break;else _0x4a1375['push'](_0x4a1375['shift']());}catch(_0x11abb9){_0x4a1375['push'](_0x4a1375['shift']());}}}(_0x7cfd,0x10f48e*0x1+-0xcfb7*0xf+0x146*0x49f));var t=r(d[0x209d+0x311*0xa+-0x3f47]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0x26a*-0xd+0xb37+-0x1*-0x142b);function _0x2d54(_0x12ff38,_0x3c3381){var _0x87a8fd=_0x7cfd();return _0x2d54=function(_0x53662e,_0x1eed31){_0x53662e=_0x53662e-287;var _0x8f5890=_0x87a8fd[_0x53662e];return _0x8f5890;},_0x2d54(_0x12ff38,_0x3c3381);}function _0x7cfd(){var _0x3379ea=['cpYnS','footerInpu','DeviceEven','show','set','transparen','ertyDescri','aid','hnkLd','erty','createElem','TxfTa','wDlUO','gGBNU','aAFXF','1295460rJetVo','apply','props','alVisible','rkVEL','goBack','componentD','19056zRIGHP','TextInput','lqoZI','tEmitter','colors','OUCHN','LxpKw','FslUa','Member','ptor','newTheme','toggleLogi','T_SEND','placeholde','PUaro','msg','4|0','1022OBrsZF','constructo','ToGQF','xHMqu','Setting','center','87%','ighlight','IcnWu','Back','View','idUpdate','OLtOU','TouchableH','call','xJfAS','sZsPd','252ADREFB','concat','iGHMM','15351127AlwLTQ','nqEks','construct','nModal','MGzbm','OkWHb','icon','render','object','3|2|5|6|1|','length','getOwnProp','commentRes','XeDGC','hasOwnProp','isCommentR','evpsi','defineProp','sendCommen','data','4RCallI','has','ult','pKYVY','qWjXu','default','KezWU','TFavb','lnlur','bid','開啟新話題','SoVcu','tContainer','qWzOG','#ff7a00','absolute','success','dal','setState','596135icfEnk','sOOgT','NewThemeMo','code','split','Fragment','Forum','jxGEH','Component','initData','comment','lang','errorMsg','black','VmqSq','esultLoadi','entListene','sham','TouchableO','pMUzS','yKZNI','state','nGFnh','undefined','onNewTheme','tertiary','33596eIINGu','row','danger','Style','paper-plan','ent','XoevB','ZIoxx','2021283EUUvMv','4|2|3|1|0','navigate','PJSTx','FifzX','commentTex','valueOf','function','prototype','get','sNfGL','isLogin','isLoginMod','toastTop','415810QjJBYJ','idMount','DupqW','kfifC','AnWEF','addListene','Text','connect','white','__esModule','pacity','dJpZM','API_COMMEN','forum','IJGpq','removeCurr','30RooclM'];_0x7cfd=function(){return _0x3379ea;};return _0x7cfd();}var n=t(r(d[-0x1951+0xd*-0xee+-0x4ad*-0x8])),o=t(r(d[0x2434+0x1*-0x759+0x7*-0x41f])),l=t(r(d[0x7f0+-0xaf*-0x1d+-0x1bc0])),u=t(r(d[0x1*-0x2d7+-0x1938+-0x1c13*-0x1])),c=t(r(d[-0x2361+-0x5b+0x23c1])),s=R(r(d[-0x103*-0x8+0x182*-0xc+0xa06])),f=r(d[0xa5f+0xcf7*-0x2+0xa*0x18f]),p=t(r(d[-0x1*-0xb06+0x181*0x6+0xc*-0x1ab])),h=R(r(d[-0x86*0x3e+-0x5d2+0x264f])),b=R(r(d[0x179a*0x1+0x200b+-0x379b])),y=r(d[-0x919+0x1040+-0x71c]),v=r(d[0x5d3*-0x6+-0x2494+0x1*0x4792]),w=t(r(d[0xef*-0x29+-0x247b+0x4acf])),M=r(d[0x1*-0x1614+0x1f6a+-0x948]),C=r(d[0x1*-0x3c1+-0x6bf+0x9f*0x11]);function L(_0x383b51){var _0x1e7c84=_0x2d229e,_0x5b47bb={'pMUzS':function(_0x566815,_0x1aefd5){return _0x566815!=_0x1aefd5;},'KezWU':"function"};if(_0x5b47bb["pMUzS"](_0x5b47bb["KezWU"],typeof WeakMap))return null;var _0x4e7014=new WeakMap(),_0x185d35=new WeakMap();return(L=function(_0x5651e6){return _0x5651e6?_0x185d35:_0x4e7014;})(_0x383b51);}function R(_0x173368,_0x5408f7){var _0x429114=_0x2d229e,_0x2e67f0={'wDlUO':"3|2|5|6|1|4|0",'PUaro':function(_0x20e1e1,_0x3868d0){return _0x20e1e1===_0x3868d0;},'OUCHN':function(_0x5c8377,_0x294e54){return _0x5c8377!=_0x294e54;},'xJfAS':"object",'iGHMM':function(_0x403150,_0x58bac5){return _0x403150!=_0x58bac5;},'lnlur':"function",'cpYnS':function(_0x514d10,_0x135c17){return _0x514d10&&_0x135c17;},'IcnWu':function(_0x50fc7e,_0x54afc7){return _0x50fc7e!==_0x54afc7;},'ToGQF':"default",'pKYVY':function(_0x4f1ca3,_0xd1003){return _0x4f1ca3(_0xd1003);}},_0x2ae52c=_0x2e67f0["wDlUO"]["split"]('|'),_0x3f8a5c=0x3c4*0x2+0x1*0x11c7+-0x194f;while(!![]){switch(_0x2ae52c[_0x3f8a5c++]){case'0':return _0x1226dc["default"]=_0x173368,_0x5727c8&&_0x5727c8["set"](_0x173368,_0x1226dc),_0x1226dc;case'1':var _0x1226dc={},_0x11b1e1=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'2':if(_0x2e67f0["PUaro"](null,_0x173368)||_0x2e67f0["OUCHN"](_0x2e67f0["xJfAS"],typeof _0x173368)&&_0x2e67f0["iGHMM"](_0x2e67f0["lnlur"],typeof _0x173368))return{'default':_0x173368};continue;case'3':if(_0x2e67f0["cpYnS"](!_0x5408f7,_0x173368)&&_0x173368["__esModule"])return _0x173368;continue;case'4':for(var _0x2fcb43 in _0x173368)if(_0x2e67f0["IcnWu"](_0x2e67f0["ToGQF"],_0x2fcb43)&&Object["prototype"]["hasOwnProperty"]["call"](_0x173368,_0x2fcb43)){var _0x2531b3=_0x11b1e1?Object["getOwnPropertyDescri"+"ptor"](_0x173368,_0x2fcb43):null;_0x2531b3&&(_0x2531b3["get"]||_0x2531b3["set"])?Object["defineProperty"](_0x1226dc,_0x2fcb43,_0x2531b3):_0x1226dc[_0x2fcb43]=_0x173368[_0x2fcb43];}continue;case'5':var _0x5727c8=_0x2e67f0["pKYVY"](L,_0x5408f7);continue;case'6':if(_0x5727c8&&_0x5727c8["has"](_0x173368))return _0x5727c8["get"](_0x173368);continue;}break;}}function E(){var _0x292a18=_0x2d229e,_0x881b3c={'IJGpq':function(_0x123dee,_0x250d6d){return _0x123dee==_0x250d6d;},'qWjXu':"undefined",'TFavb':function(_0x2d58a1,_0x454ede){return _0x2d58a1==_0x454ede;},'sOOgT':"function"};if(_0x881b3c["IJGpq"](_0x881b3c["qWjXu"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x881b3c["TFavb"](_0x881b3c["sOOgT"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x193c4b){return!1;}}var T=function(_0x5caf8a){var _0x3e0fae=_0x2d229e,_0x5cf23e={'gGBNU':"4|2|3|1|0",'DupqW':function(_0x5a871d,_0x92eb62){return _0x5a871d<_0x92eb62;},'ZIoxx':function(_0x5f2c4d,_0x13fb62,_0x10f07a,_0x578606){return _0x5f2c4d(_0x13fb62,_0x10f07a,_0x578606);},'XoevB':function(_0x143978,_0x447395){return _0x143978===_0x447395;},'yKZNI':function(_0x28c067,_0x2b9557){return _0x28c067===_0x2b9557;},'FslUa':function(_0x2a3d5b,_0x21d519){return _0x2a3d5b!==_0x21d519;},'xHMqu':"danger",'kfifC':"success",'evpsi':"onNewThemeBack",'OkWHb':function(_0x473151,_0x2b3d4f){return _0x473151===_0x2b3d4f;},'FifzX':"NewThemeModal",'PJSTx':"absolute",'aAFXF':function(_0x143637,_0xcbc1b8){return _0x143637!=_0xcbc1b8;},'SoVcu':"row",'dJpZM':"black",'TxfTa':"87%",'AnWEF':"white",'OLtOU':"transparen"+'t','MGzbm':"center",'VmqSq':"開啟新話題",'XeDGC':function(_0x2aff2f,_0x826942){return _0x2aff2f+_0x826942;},'lqoZI':"paper-plan"+'e','jxGEH':"#ff7a00",'hnkLd':function(_0x2f1bc7,_0x52fcc6){return _0x2f1bc7+_0x52fcc6;},'sNfGL':function(_0x13d8e1,_0x58d1ab){return _0x13d8e1!=_0x58d1ab;},'LxpKw':function(_0x1bbebc,_0x2bf46e){return _0x1bbebc!=_0x2bf46e;},'nqEks':function(_0xb00fe6){return _0xb00fe6();},'rkVEL':"componentDidUpdate",'qWzOG':"componentDidMount",'sZsPd':"render"};(0x1a99+0x177c+-0x3215*0x1,l["default"])(_0x2a3488,_0x5caf8a);var _0x5a0c96,_0x20ede6,_0x47c76e=(_0x5a0c96=_0x2a3488,_0x20ede6=_0x5cf23e["nqEks"](E),function(){var _0x15d5d6=_0x3e0fae,_0x4a493f,_0x1650ca=(-0x1af4+0x29b*-0x4+0x2560,c["default"])(_0x5a0c96);if(_0x20ede6){var _0x59d725=(0x2162+-0x16f*-0x1+-0x22d1,c["default"])(this)["constructo"+'r'];_0x4a493f=Reflect["construct"](_0x1650ca,arguments,_0x59d725);}else _0x4a493f=_0x1650ca["apply"](this,arguments);return(-0xa*-0x212+0x1c3b+-0x30ef,u["default"])(this,_0x4a493f);});function _0x2a3488(){var _0x41de26=_0x3e0fae,_0x4e2d6f=_0x5cf23e["gGBNU"]["split"]('|'),_0x118504=0x62*-0x31+-0x23a2+0x1b32*0x2;while(!![]){switch(_0x4e2d6f[_0x118504++]){case'0':return(_0x3790b9=_0x47c76e["call"]["apply"](_0x47c76e,[this]["concat"](_0x30b68f)))["state"]={'commentText':'','isCommentResultLoading':!1,'isLoginModalVisible':!1},_0x3790b9["toggleLoginModal"]=function(){var _0x18b388=_0x41de26;_0x3790b9["setState"]({'isLoginModalVisible':!_0x3790b9["state"]["isLoginModalVisible"]});},_0x3790b9["sendCommen"+'t']=function(){var _0x137760=_0x41de26,_0x34adb6=_0x3790b9["props"],_0x1adb7c=_0x34adb6["comment"],_0x349697=_0x34adb6["aid"],_0x14c46f=_0x34adb6["bid"],_0x1b096f={'comment':_0x3790b9["state"]["commentTex"+'t']};_0x349697&&(_0x1b096f["aid"]=_0x349697),_0x14c46f&&(_0x1b096f["bid"]=_0x14c46f),_0x3790b9["setState"]({'commentText':'','isCommentResultLoading':!0}),_0x36df2e["nGFnh"](_0x1adb7c,b["API_COMMENT_SEND"],_0x1b096f,!0);},_0x3790b9;case'1':for(var _0x58b967=arguments["length"],_0x30b68f=new Array(_0x58b967),_0x46fd64=0x1aed*-0x1+-0x1f88*0x1+0xbb1*0x5;_0x5cf23e["DupqW"](_0x46fd64,_0x58b967);_0x46fd64++)_0x30b68f[_0x46fd64]=arguments[_0x46fd64];continue;case'2':var _0x3790b9;continue;case'3':(-0xee8+-0x4f5+0x13dd,n["default"])(this,_0x2a3488);continue;case'4':var _0x36df2e={'nGFnh':function(_0x7b5639,_0x18bb3d,_0x4ee837,_0x102c33){var _0x77709a=_0x41de26;return _0x5cf23e["ZIoxx"](_0x7b5639,_0x18bb3d,_0x4ee837,_0x102c33);}};continue;}break;}}return(-0x1b34+-0x3a*-0x8c+-0x484,o["default"])(_0x2a3488,[{'key':_0x5cf23e["rkVEL"],'value':function(_0x683993){var _0x3838c1=_0x3e0fae,_0x54d287=this["props"]["Forum"];if(_0x683993["Forum"]["isCommentResultLoadi"+'ng']&&!_0x54d287["isCommentResultLoadi"+'ng']&&_0x5cf23e["XoevB"](!0,this["state"]["isCommentResultLoadi"+'ng'])){var _0x2d2dad=_0x5cf23e["yKZNI"](-0x2*-0x85f+0x117a+-0x2170,_0x54d287["commentResult"]["code"])?_0x54d287["commentResult"]["data"]["msg"]:_0x54d287["commentResult"]["errorMsg"],_0xece252={'duration':0xbb8,'style':{'padding':0x0,'zIndex':0x270f},'textStyle':{'fontSize':0x10},'type':_0x5cf23e["FslUa"](-0x3*0x9eb+-0x1c4e+0x3ad7*0x1,_0x54d287["commentResult"]["code"])?_0x5cf23e["xHMqu"]:_0x5cf23e["kfifC"]};_0x5cf23e["XoevB"](-0x3b*-0xa6+0xc94+-0x3145,_0x54d287["commentResult"]["code"])&&this["toggleLoginModal"](),g["toastTop"]["show"](_0x2d2dad,_0xece252),_0x5cf23e["XoevB"](-0x1432+0x2630+-0x1136,_0x54d287["commentResult"]["code"])&&h["goBack"](),this["setState"]({'isCommentResultLoading':!1});}}},{'key':_0x5cf23e["qWzOG"],'value':function(){var _0x553df2=_0x3e0fae,_0x191db5=this;f["DeviceEventEmitter"]["addListene"+'r'](_0x5cf23e["evpsi"],function(_0x1226b2){var _0x2a03a3=_0x553df2;_0x191db5["props"]["initData"](),f["DeviceEventEmitter"]["removeCurrentListene"+'r']();});}},{'key':_0x5cf23e["sZsPd"],'value':function(){var _0xcc595=_0x3e0fae,_0x11cf0e=this,_0x13e374=this["props"],_0x5d4224=_0x13e374["placeholde"+'r'],_0x39e96d=_0x13e374["icon"],_0x18bddd=_0x13e374["newTheme"],_0x294f22=_0x13e374["aid"],_0x6a9670=_0x13e374["bid"],_0x13b45a=_0x13e374["Member"],_0x4e5a15=(_0x13e374["initData"],_0x13e374["footerInputContainer"+"Style"]);return s["default"]["createElement"](s["default"]["Fragment"],null,s["default"]["createElement"](w["default"],{'isModalVisible':this["state"]["isLoginModalVisible"],'toggleModal':this["toggleLoginModal"]}),_0x18bddd?s["default"]["createElement"](f["TouchableHighlight"],{'onPress':function(){var _0x672875=_0xcc595;_0x5cf23e["OkWHb"](!1,_0x13b45a["isLogin"])?_0x11cf0e["toggleLoginModal"]():h["navigate"](_0x5cf23e["FifzX"],{'aid':_0x294f22,'bid':_0x6a9670});},'style':[{'position':_0x5cf23e["PJSTx"],'bottom':0x0,'zIndex':0xa},_0x5cf23e["aAFXF"](null,_0x4e5a15)?_0x4e5a15:{}]},s["default"]["createElement"](f["View"],{'style':{'flexDirection':_0x5cf23e["SoVcu"],'backgroundColor':_0x5cf23e["dJpZM"],'padding':0xa,'paddingHorizontal':0xf}},s["default"]["createElement"](f["View"],{'style':{'width':_0x5cf23e["TxfTa"],'height':0x28,'borderRadius':0x5,'paddingLeft':0x5,'backgroundColor':_0x5cf23e["AnWEF"],'borderColor':_0x5cf23e["OLtOU"],'borderWidth':0x1,'justifyContent':_0x5cf23e["MGzbm"]}},s["default"]["createElement"](f["Text"],{'style':{'color':C["colors"]["tertiary"]}},_0x5cf23e["aAFXF"](null,_0x5d4224)?_0x5d4224:(-0x2485*0x1+0x2359*-0x1+0x47de,M["lang"])(_0x5cf23e["VmqSq"]))),s["default"]["createElement"](f["View"],{'style':{'padding':0x5,'paddingLeft':0xa,'paddingTop':0x3}},s["default"]["createElement"](p["default"],{'name':_0x5cf23e["XeDGC"]('',_0x5cf23e["aAFXF"](null,_0x39e96d)?_0x39e96d:_0x5cf23e["lqoZI"]),'size':0x14,'color':_0x5cf23e["AnWEF"],'style':{'backgroundColor':_0x5cf23e["jxGEH"],'borderRadius':0x14,'padding':0x7},'solid':!0})))):s["default"]["createElement"](f["View"],{'style':[{'position':_0x5cf23e["PJSTx"],'bottom':0x0,'zIndex':0xa},_0x5cf23e["aAFXF"](null,_0x4e5a15)?_0x4e5a15:{}]},s["default"]["createElement"](f["View"],{'style':{'flexDirection':_0x5cf23e["SoVcu"],'marginTop':0x5,'backgroundColor':_0x5cf23e["dJpZM"],'padding':0xa,'paddingLeft':0xf,'paddingRight':0xf,'paddingBottom':0x5}},s["default"]["createElement"](f["TextInput"],{'placeholder':_0x5cf23e["hnkLd"]('',_0x5cf23e["sNfGL"](null,_0x5d4224)?_0x5d4224:(0xc*0xa1+0xe*-0x1ed+0x136a,M["lang"])(_0x5cf23e["VmqSq"])),'onChangeText':function(_0xc1543){var _0x2b64b7=_0xcc595;return _0x11cf0e["setState"]({'commentText':_0xc1543});},'style':{'width':_0x5cf23e["TxfTa"],'height':0x28,'borderRadius':0x5,'paddingLeft':0x5,'backgroundColor':_0x5cf23e["AnWEF"],'borderColor':_0x5cf23e["OLtOU"],'borderWidth':0x1}}),s["default"]["createElement"](f["TouchableOpacity"],{'onPress':function(){var _0x27b35c=_0xcc595;return _0x11cf0e["sendCommen"+'t']();}},s["default"]["createElement"](f["View"],{'style':{'padding':0x5,'paddingLeft':0xa,'paddingTop':0x3}},s["default"]["createElement"](p["default"],{'name':_0x5cf23e["hnkLd"]('',_0x5cf23e["LxpKw"](null,_0x39e96d)?_0x39e96d:_0x5cf23e["lqoZI"]),'size':0x14,'color':_0x5cf23e["AnWEF"],'style':{'backgroundColor':_0x5cf23e["jxGEH"],'borderRadius':0x14,'padding':0x7},'solid':!0}))))));}}]),_0x2a3488;}(s["Component"]),k=(-0xc35+-0x107*0x11+0x1dac,y["connect"])(function(_0x3a93e9){var _0x552f60=_0x2d229e;return{'Forum':_0x3a93e9["Forum"],'Setting':_0x3a93e9["Setting"],'Member':_0x3a93e9["Member"]};},{'forum':v["forum"],'comment':v["comment"]})(T);e["default"]=k;
-
+export default function __module_1657__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    c = t(r(d[5])),
+    s = R(r(d[6])),
+    f = r(d[7]),
+    p = t(r(d[8])),
+    h = R(r(d[9])),
+    b = R(r(d[10])),
+    y = r(d[11]),
+    v = r(d[12]),
+    w = t(r(d[13])),
+    M = r(d[14]),
+    C = r(d[15]);
+  function L(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      x = new WeakMap();
+    return (L = function (z) {
+      return z ? x : q;
+    })(j);
+  }
+  function R(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var x = L(q);
+    if (x && x.has(j)) return x.get(j);
+    var z = {},
+      A = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var B in j)
+      if ("default" !== B && Object.prototype.hasOwnProperty.call(j, B)) {
+        var D = A ? Object.getOwnPropertyDescriptor(j, B) : null;
+        D && (D.get || D.set) ? Object.defineProperty(z, B, D) : (z[B] = j[B]);
+      }
+    return (z.default = j), x && x.set(j, z), z;
+  }
+  function E() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var T = (function (j) {
+      l.default(A, j);
+      var q,
+        x,
+        z =
+          ((q = A),
+          (x = E()),
+          function () {
+            var B,
+              D = c.default(q);
+            if (x) {
+              var F = c.default(this).constructor;
+              B = Reflect.construct(D, arguments, F);
+            } else B = D.apply(this, arguments);
+            return u.default(this, B);
+          });
+      function A() {
+        var B;
+        n.default(this, A);
+        for (var D = arguments.length, F = new Array(D), G = 0; G < D; G++)
+          F[G] = arguments[G];
+        return (
+          ((B = z.call.apply(z, [this].concat(F))).state = {
+            commentText: "",
+            isCommentResultLoading: false,
+            isLoginModalVisible: false,
+          }),
+          (B.toggleLoginModal = function () {
+            B.setState({
+              isLoginModalVisible: !B.state.isLoginModalVisible,
+            });
+          }),
+          (B.sendComment = function () {
+            var H = B.props,
+              I = H.comment,
+              J = H.aid,
+              K = H.bid,
+              N = {
+                comment: B.state.commentText,
+              };
+            J && (N.aid = J),
+              K && (N.bid = K),
+              B.setState({
+                commentText: "",
+                isCommentResultLoading: true,
+              }),
+              I(b.API_COMMENT_SEND, N, true);
+          }),
+          B
+        );
+      }
+      return (
+        o.default(A, [
+          {
+            key: "componentDidUpdate",
+            value: function (B) {
+              var D = this.props.Forum;
+              if (
+                B.Forum.isCommentResultLoading &&
+                !D.isCommentResultLoading &&
+                true === this.state.isCommentResultLoading
+              ) {
+                var F =
+                    200 === D.commentResult.code
+                      ? D.commentResult.data.msg
+                      : D.commentResult.errorMsg,
+                  G = {
+                    duration: 3000,
+                    style: {
+                      padding: 0,
+                      zIndex: 9999,
+                    },
+                    textStyle: {
+                      fontSize: 16,
+                    },
+                    type: 200 !== D.commentResult.code ? "danger" : "success",
+                  };
+                401 === D.commentResult.code && this.toggleLoginModal(),
+                  g.toastTop.show(F, G),
+                  200 === D.commentResult.code && h.goBack(),
+                  this.setState({
+                    isCommentResultLoading: false,
+                  });
+              }
+            },
+          },
+          {
+            key: "componentDidMount",
+            value: function () {
+              var B = this;
+              f.DeviceEventEmitter.addListener("onNewThemeBack", function (D) {
+                B.props.initData(), f.DeviceEventEmitter.removeCurrentListener();
+              });
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var B = this,
+                D = this.props,
+                F = D.placeholder,
+                G = D.icon,
+                H = D.newTheme,
+                I = D.aid,
+                J = D.bid,
+                K = D.Member,
+                N = (D.initData, D.footerInputContainerStyle);
+              return s.default.createElement(
+                s.default.Fragment,
+                null,
+                s.default.createElement(w.default, {
+                  isModalVisible: this.state.isLoginModalVisible,
+                  toggleModal: this.toggleLoginModal,
+                }),
+                H
+                  ? s.default.createElement(
+                      f.TouchableHighlight,
+                      {
+                        onPress: function () {
+                          false === K.isLogin
+                            ? B.toggleLoginModal()
+                            : h.navigate("NewThemeModal", {
+                                aid: I,
+                                bid: J,
+                              });
+                        },
+                        style: [
+                          {
+                            position: "absolute",
+                            bottom: 0,
+                            zIndex: 10,
+                          },
+                          null != N ? N : {},
+                        ],
+                      },
+                      s.default.createElement(
+                        f.View,
+                        {
+                          style: {
+                            flexDirection: "row",
+                            backgroundColor: "black",
+                            padding: 10,
+                            paddingHorizontal: 15,
+                          },
+                        },
+                        s.default.createElement(
+                          f.View,
+                          {
+                            style: {
+                              width: "87%",
+                              height: 40,
+                              borderRadius: 5,
+                              paddingLeft: 5,
+                              backgroundColor: "white",
+                              borderColor: "transparent",
+                              borderWidth: 1,
+                              justifyContent: "center",
+                            },
+                          },
+                          s.default.createElement(
+                            f.Text,
+                            {
+                              style: {
+                                color: C.colors.tertiary,
+                              },
+                            },
+                            null != F ? F : M.lang("開啟新話題")
+                          )
+                        ),
+                        s.default.createElement(
+                          f.View,
+                          {
+                            style: {
+                              padding: 5,
+                              paddingLeft: 10,
+                              paddingTop: 3,
+                            },
+                          },
+                          s.default.createElement(p.default, {
+                            name: "" + (null != G ? G : "paper-plane"),
+                            size: 20,
+                            color: "white",
+                            style: {
+                              backgroundColor: "#ff7a00",
+                              borderRadius: 20,
+                              padding: 7,
+                            },
+                            solid: true,
+                          })
+                        )
+                      )
+                    )
+                  : s.default.createElement(
+                      f.View,
+                      {
+                        style: [
+                          {
+                            position: "absolute",
+                            bottom: 0,
+                            zIndex: 10,
+                          },
+                          null != N ? N : {},
+                        ],
+                      },
+                      s.default.createElement(
+                        f.View,
+                        {
+                          style: {
+                            flexDirection: "row",
+                            marginTop: 5,
+                            backgroundColor: "black",
+                            padding: 10,
+                            paddingLeft: 15,
+                            paddingRight: 15,
+                            paddingBottom: 5,
+                          },
+                        },
+                        s.default.createElement(f.TextInput, {
+                          placeholder: "" + (null != F ? F : M.lang("開啟新話題")),
+                          onChangeText: function (O) {
+                            return B.setState({
+                              commentText: O,
+                            });
+                          },
+                          style: {
+                            width: "87%",
+                            height: 40,
+                            borderRadius: 5,
+                            paddingLeft: 5,
+                            backgroundColor: "white",
+                            borderColor: "transparent",
+                            borderWidth: 1,
+                          },
+                        }),
+                        s.default.createElement(
+                          f.TouchableOpacity,
+                          {
+                            onPress: function () {
+                              return B.sendComment();
+                            },
+                          },
+                          s.default.createElement(
+                            f.View,
+                            {
+                              style: {
+                                padding: 5,
+                                paddingLeft: 10,
+                                paddingTop: 3,
+                              },
+                            },
+                            s.default.createElement(p.default, {
+                              name: "" + (null != G ? G : "paper-plane"),
+                              size: 20,
+                              color: "white",
+                              style: {
+                                backgroundColor: "#ff7a00",
+                                borderRadius: 20,
+                                padding: 7,
+                              },
+                              solid: true,
+                            })
+                          )
+                        )
+                      )
+                    )
+              );
+            },
+          },
+        ]),
+        A
+      );
+    })(s.Component),
+    k = y.connect(
+      function (j) {
+        return {
+          Forum: j.Forum,
+          Setting: j.Setting,
+          Member: j.Member,
+        };
+      },
+      {
+        forum: v.forum,
+        comment: v.comment,
+      }
+    )(T);
+  e.default = k;
 }

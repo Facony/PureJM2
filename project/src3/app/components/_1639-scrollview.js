@@ -2,6 +2,891 @@
  * module 1639
  * deps: []
  */
-export default function __module_1639__(g,r,i,a,m,e,d) {
-var _0x1530bc=_0x5669;function _0x5669(_0x201606,_0x37c74e){var _0xc818be=_0x35a2();return _0x5669=function(_0x18f081,_0x2e9361){_0x18f081=_0x18f081-(0x3ef*0x5+0xc91+-0x2dd*0xb);var _0xe02aec=_0xc818be[_0x18f081];return _0xe02aec;},_0x5669(_0x201606,_0x37c74e);}(function(_0x4f8013,_0x3f4335){var _0x3b1b69=_0x5669,_0x49057f=_0x4f8013();while(!![]){try{var _0x304f2f=parseInt(_0x3b1b69(0x189))/(0x1*-0x6f2+0xc08+0x515*-0x1)*(parseInt(_0x3b1b69(0x169))/(-0x1168+-0x3d*-0xa1+-0x14f3))+parseInt(_0x3b1b69(0x180))/(0x521+-0x87*-0xe+-0xc80)+-parseInt(_0x3b1b69(0xdd))/(-0xe*-0x9e+0x1e3f+-0x26df)*(-parseInt(_0x3b1b69(0xf6))/(-0x1cc8+0x2*0x1051+-0x1*0x3d5))+parseInt(_0x3b1b69(0xd3))/(-0x477+-0x1401+-0x16*-0x11d)*(-parseInt(_0x3b1b69(0x14d))/(0x2531*0x1+0x1*0x1656+0x11*-0x380))+parseInt(_0x3b1b69(0xcd))/(-0x3f0+-0x1d32+-0xa*-0x351)*(parseInt(_0x3b1b69(0x11e))/(-0x2427+-0x10c6+0x34f6))+parseInt(_0x3b1b69(0x15e))/(0x36b+-0x1d90+0x1a2f*0x1)+-parseInt(_0x3b1b69(0xd5))/(-0xb5b+0x2*0xc8b+-0x92*0x18)*(parseInt(_0x3b1b69(0x194))/(0xcf*-0x2+-0x2120+0x1*0x22ca));if(_0x304f2f===_0x3f4335)break;else _0x49057f['push'](_0x49057f['shift']());}catch(_0x3ba28a){_0x49057f['push'](_0x49057f['shift']());}}}(_0x35a2,-0x162e3*0x3+0x54560+-0x1*-0x2003d));var t=r(d[-0x1*-0x1945+0x20e7+-0x3a2c]);Object[_0x1530bc(0x178)+_0x1530bc(0xe7)](e,_0x1530bc(0x18c),{'value':!(0xbd0+-0x1159*0x2+0x16e2)}),e[_0x1530bc(0x120)]=void(0x1*0x1f5b+0x3*0xed+-0x202*0x11);var n=t(r(d[0x5d2+0x1c3b+-0x1*0x220c])),o=t(r(d[0x9*0x30b+0x1edb+-0x3a3c])),l=t(r(d[0x131f+-0x1*-0x185+0x14a1*-0x1])),s=t(r(d[0x645+0x1*-0x1017+0x1*0x9d6])),u=t(r(d[0xe7a+0x1970+-0x1*0x27e5])),c=t(r(d[-0xeab+0x1bdf+0x1e2*-0x7])),f=t(r(d[-0xa*0x315+-0x639*-0x4+0x5f5])),y=t(r(d[0x2*0xf3f+-0x1*-0x8e7+-0x275d])),p=S(r(d[-0x727*0x4+0x151e+0x1*0x787])),h=r(d[-0x4b7+-0x197+0x3a*0x1c]),b=t(r(d[0x1aad+0x1*0x1009+-0x2aab*0x1])),w=t(r(d[-0x622*0x3+0xc1c+0x656])),E=r(d[0x1b32+0x12da*0x2+-0x40d9]),x=r(d[0x10e5+-0x8e2+-0x7f5]),T=r(d[0x1*-0x164c+0x119f+0x2*0x25e]),M=S(r(d[0x5*0x400+-0x1*0x179f+0x3af])),v=t(r(d[0x4*-0x4fe+-0x146f+0x2878])),I=r(d[0x6b*0x2a+0x6f5*-0x1+-0xa87]),k=t(r(d[-0x13d2+0xdab*-0x1+0x30*0xb3])),C=r(d[-0x1801+-0xa06+0x221b]);function _0x35a2(){var _0x634ecd=['prev','_REGISTER','80020rleiiQ','mainTitle','ScrollView','qmlME','btnText','age','close','FTiiw','zbkHm','\x200,\x200.1)','FuPDv','lostMode','Male','mEMjK','xuwJa','wCLiw','absolute','srpnG','saveAccoun','0|2','TouchableH','uCgVR','construct','bVGtb','data','UgWyI','gAqLt','RGQfA','center','colors','pMXnD','5|3|6|1|4|','oVjZa','auto','igfla','isLoading','right','async','oaiJP','undefined','54mdvMzB','重新輸入密碼','default','render','請輸入註冊時的EMA','times','fsvKB','InRxr','Component','loginInfo','idUpdate','deOnly','QppFy','tMHQj','VjVHt','constructo','primary','rightClose','AkPba','lhxhW','registerMo','toggleModa','IMseZ','idMount','tpAKk','terms','ible','transparen','DxcLN','ons','ActivityIn','TouchableO','stringify','KYOgL','toastTop','set','QVlSO','mjccf','prototype','secondary','isModalVis','LXooI','password_c','mainConten','EMAIL','View','請確認同意使用條款和','7xFYcOG','pPOoq','registerPa','0,\x2050,\x201)','end','getOwnProp','show','tzkEG','FwljA','wSTTU','uNfKr','apply','notificati','password','NKCIH','setItem','kXevQ','1419830VzUnRC','100%','create','政策。','隱私政策','awrap','object','dicator','nQjcp','SzEZu','會員登入','85142kWrMeS','lang','恢復密碼','ner','用戶名','我同意使用條款和隱私','valueOf','S_UNREAD','ighlight','large','KcJob','onfirm','yrFfn','RPpue','ptor','defineProp','NlZPq','GxWFX','ster','EPGpX','klAkg','rgba(0,\x200,','fetchPost','865989vHgWXd','_FORGOT','RUAED','XXWVD','DEoih','textInput','klqMS','connect','EKdpc','1sCIRAB','errorMsg','TIFICATION','__esModule','WRzZe','props','ertyDescri','Setting','klfpW','AsyncStora','createElem','2652vrCASA','註冊會員','_LOGIN','submitRegi','status','email','danger','登入成功!','ent','lostMail','Ytsqe','TextInput','setState','rgvPB','row','key','ername','ssword','left','pacity','AzAst','NOiVh','sham','ZGOge','eNtGz','has','split','etBFg','API_API_NO','msg','next','UjBJd','zMlmJ','componentD','registerUs','Member','login','StyleSheet','xaDRl','username','createRef','rgba(50,\x205','yziBR','rHQjv','top','Female','233256iwtgDz','call','XdQid','ubAfE','memberInfo','Puioo','1809780YFwfhf','BxPhE','15059MAEOag','map','success','請確認已滿１８歲','white','down','value','toast','40QpeLBA','black','quaij','我保證我已滿１８歲','btn','mainContai','itemText','function','Text','忘記密碼?','erty','xZDLz','忘記用戶名或密碼','API_MEMBER','submitLost','state','eYqWq','submitLogi','stop','hasOwnProp','gender','get','mINea'];_0x35a2=function(){return _0x634ecd;};return _0x35a2();}function R(_0x31bb9a){var _0x14e5b9=_0x1530bc,_0x52bb17={'tzkEG':function(_0x52569f,_0x4392f7){return _0x52569f!=_0x4392f7;},'tMHQj':_0x14e5b9(0xe4)};if(_0x52bb17[_0x14e5b9(0x154)](_0x52bb17[_0x14e5b9(0x12b)],typeof WeakMap))return null;var _0x14fbb8=new WeakMap(),_0x536902=new WeakMap();return(R=function(_0x58ca02){return _0x58ca02?_0x536902:_0x14fbb8;})(_0x31bb9a);}function S(_0x3ffc28,_0xf93a93){var _0x2178d3=_0x1530bc,_0x472314={'qmlME':_0x2178d3(0x115)+_0x2178d3(0x109),'mjccf':function(_0x4182e1,_0x327e3a){return _0x4182e1!==_0x327e3a;},'VjVHt':_0x2178d3(0x120),'kXevQ':function(_0x57ce56,_0x19df9a){return _0x57ce56===_0x19df9a;},'XXWVD':function(_0x20b1f9,_0x27fb4e){return _0x20b1f9!=_0x27fb4e;},'eYqWq':_0x2178d3(0x164),'EPGpX':_0x2178d3(0xe4),'srpnG':function(_0xf6ade5,_0x10f3b3){return _0xf6ade5&&_0x10f3b3;},'KYOgL':function(_0x14fefc,_0xca1903){return _0x14fefc(_0xca1903);}},_0x4ed62c=_0x472314[_0x2178d3(0xf9)][_0x2178d3(0x1ae)]('|'),_0x3bed96=0x1db6+0xd06+-0x2abc;while(!![]){switch(_0x4ed62c[_0x3bed96++]){case'0':for(var _0x50382f in _0x3ffc28)if(_0x472314[_0x2178d3(0x143)](_0x472314[_0x2178d3(0x12c)],_0x50382f)&&Object[_0x2178d3(0x144)][_0x2178d3(0xf0)+_0x2178d3(0xe7)][_0x2178d3(0xce)](_0x3ffc28,_0x50382f)){var _0x16f6fd=_0x505670?Object[_0x2178d3(0x152)+_0x2178d3(0x18f)+_0x2178d3(0x177)](_0x3ffc28,_0x50382f):null;_0x16f6fd&&(_0x16f6fd[_0x2178d3(0xf2)]||_0x16f6fd[_0x2178d3(0x141)])?Object[_0x2178d3(0x178)+_0x2178d3(0xe7)](_0x2eb053,_0x50382f,_0x16f6fd):_0x2eb053[_0x50382f]=_0x3ffc28[_0x50382f];}continue;case'1':if(_0x45e2a0&&_0x45e2a0[_0x2178d3(0x1ad)](_0x3ffc28))return _0x45e2a0[_0x2178d3(0xf2)](_0x3ffc28);continue;case'2':return _0x2eb053[_0x2178d3(0x120)]=_0x3ffc28,_0x45e2a0&&_0x45e2a0[_0x2178d3(0x141)](_0x3ffc28,_0x2eb053),_0x2eb053;case'3':if(_0x472314[_0x2178d3(0x15d)](null,_0x3ffc28)||_0x472314[_0x2178d3(0x183)](_0x472314[_0x2178d3(0xed)],typeof _0x3ffc28)&&_0x472314[_0x2178d3(0x183)](_0x472314[_0x2178d3(0x17c)],typeof _0x3ffc28))return{'default':_0x3ffc28};continue;case'4':var _0x2eb053={},_0x505670=Object[_0x2178d3(0x178)+_0x2178d3(0xe7)]&&Object[_0x2178d3(0x152)+_0x2178d3(0x18f)+_0x2178d3(0x177)];continue;case'5':if(_0x472314[_0x2178d3(0x107)](!_0xf93a93,_0x3ffc28)&&_0x3ffc28[_0x2178d3(0x18c)])return _0x3ffc28;continue;case'6':var _0x45e2a0=_0x472314[_0x2178d3(0x13f)](R,_0xf93a93);continue;}break;}}function P(){var _0x482177=_0x1530bc,_0x135be7={'Puioo':function(_0xfab26c,_0x1bd36a){return _0xfab26c==_0x1bd36a;},'klAkg':_0x482177(0x11d),'EKdpc':_0x482177(0xe4)};if(_0x135be7[_0x482177(0xd2)](_0x135be7[_0x482177(0x17d)],typeof Reflect)||!Reflect[_0x482177(0x10c)])return!(-0x1*0x25c+-0x5*0x6dc+0x24a9);if(Reflect[_0x482177(0x10c)][_0x482177(0x1aa)])return!(-0x213*0x6+0x460+0x813);if(_0x135be7[_0x482177(0xd2)](_0x135be7[_0x482177(0x188)],typeof Proxy))return!(0x1b1b+0x1265+-0x2d80);try{return Boolean[_0x482177(0x144)][_0x482177(0x16f)][_0x482177(0xce)](Reflect[_0x482177(0x10c)](Boolean,[],function(){})),!(0x17d7+-0x1b24+-0x5*-0xa9);}catch(_0x1b0a56){return!(-0x1*0x10d5+-0x1*0xe0b+0x1ee1);}}var O={},V=function(_0x4d715a){var _0x3505d7=_0x1530bc,_0x84d323={'xuwJa':_0x3505d7(0x127),'yziBR':_0x3505d7(0x151),'Ytsqe':function(_0x3bf1ff,_0xc8b764){return _0x3bf1ff===_0xc8b764;},'pPOoq':_0x3505d7(0xd7),'mINea':_0x3505d7(0x19a),'gAqLt':function(_0x3d03ab,_0x5bb659){return _0x3d03ab===_0x5bb659;},'zMlmJ':_0x3505d7(0x14c)+_0x3505d7(0x162),'ubAfE':_0x3505d7(0xd8),'oVjZa':function(_0x191f2e,_0x54678f){return _0x191f2e===_0x54678f;},'WRzZe':function(_0x1975ca,_0x5ccff0){return _0x1975ca!=_0x5ccff0;},'rHQjv':_0x3505d7(0x19b),'ZGOge':_0x3505d7(0xcb),'RGQfA':function(_0x19015d,_0x1474bc,_0x5b91de,_0x50b71a){return _0x19015d(_0x1474bc,_0x5b91de,_0x50b71a);},'DxcLN':function(_0x1b1253,_0x581246){return _0x1b1253+_0x581246;},'quaij':_0x3505d7(0x15f),'xZDLz':_0x3505d7(0x1a2),'NKCIH':_0x3505d7(0x112),'SzEZu':_0x3505d7(0xd9),'tpAKk':function(_0x3571bb,_0x4059e6){return _0x3571bb===_0x4059e6;},'eNtGz':_0x3505d7(0xde),'LXooI':_0x3505d7(0x16d),'lhxhW':_0x3505d7(0xc6),'uCgVR':_0x3505d7(0x15a),'fsvKB':_0x3505d7(0xc1)+_0x3505d7(0x1a4),'NOiVh':_0x3505d7(0x14f)+_0x3505d7(0x1a5),'NlZPq':_0x3505d7(0x11f),'wCLiw':_0x3505d7(0x148)+_0x3505d7(0x174),'zbkHm':_0x3505d7(0x14a),'AzAst':_0x3505d7(0x199),'klqMS':_0x3505d7(0x102),'uNfKr':_0x3505d7(0xcc),'BxPhE':_0x3505d7(0x1a6),'xaDRl':_0x3505d7(0x11a),'DEoih':_0x3505d7(0xda),'igfla':_0x3505d7(0x123),'klfpW':_0x3505d7(0x172),'GxWFX':_0x3505d7(0x106),'yrFfn':_0x3505d7(0xe9),'UjBJd':_0x3505d7(0x168),'UgWyI':_0x3505d7(0x122)+'IL','KcJob':_0x3505d7(0xe0),'FwljA':_0x3505d7(0x16e)+_0x3505d7(0x161),'QVlSO':_0x3505d7(0xe6),'bVGtb':_0x3505d7(0x117),'rgvPB':_0x3505d7(0x16b),'etBFg':function(_0x2ba22a,_0x1c97c6){return _0x2ba22a&&_0x1c97c6;},'RPpue':_0x3505d7(0x139)+'t','InRxr':_0x3505d7(0x195),'wSTTU':function(_0x386046){return _0x386046();},'FuPDv':_0x3505d7(0xc0)+_0x3505d7(0x135),'pMXnD':_0x3505d7(0xc0)+_0x3505d7(0x128),'FTiiw':_0x3505d7(0x121)};(0x216c+-0x2407+0x1*0x29b,c[_0x3505d7(0x120)])(_0x5f1911,_0x4d715a);var _0x51220e,_0x530db3,_0xf17dab=(_0x51220e=_0x5f1911,_0x530db3=_0x84d323[_0x3505d7(0x156)](P),function(){var _0x322a85=_0x3505d7,_0x37408f,_0x119dc6=(-0x46*0x2+-0x1*0x395+0x421,y[_0x322a85(0x120)])(_0x51220e);if(_0x530db3){var _0x14e1fd=(0x2439+-0x1*0x350+-0x20e9,y[_0x322a85(0x120)])(this)[_0x322a85(0x12d)+'r'];_0x37408f=Reflect[_0x322a85(0x10c)](_0x119dc6,arguments,_0x14e1fd);}else _0x37408f=_0x119dc6[_0x322a85(0x158)](this,arguments);return(0x2*-0x1383+0x17e1+0x1*0xf25,f[_0x322a85(0x120)])(this,_0x37408f);});function _0x5f1911(_0x3d80ba){var _0x3bc548=_0x3505d7,_0x498810={'IMseZ':_0x84d323[_0x3bc548(0x104)],'oaiJP':_0x84d323[_0x3bc548(0xc9)],'RUAED':function(_0x19f01e,_0xad7932){var _0x456e30=_0x3bc548;return _0x84d323[_0x456e30(0x19e)](_0x19f01e,_0xad7932);},'XdQid':_0x84d323[_0x3bc548(0x14e)],'mEMjK':_0x84d323[_0x3bc548(0xf3)],'nQjcp':function(_0x323e9d,_0x4d30d0){var _0x577153=_0x3bc548;return _0x84d323[_0x577153(0x110)](_0x323e9d,_0x4d30d0);},'AkPba':_0x84d323[_0x3bc548(0xbf)],'QppFy':_0x84d323[_0x3bc548(0xd0)]},_0x5c56ef;return(-0x2662+0x8c9*-0x3+-0x1*-0x40bd,s[_0x3bc548(0x120)])(this,_0x5f1911),(_0x5c56ef=_0xf17dab[_0x3bc548(0xce)](this,_0x3d80ba))[_0x3bc548(0x108)+'t']=function(){var _0x1cbaf6=_0x3bc548;return n[_0x1cbaf6(0x120)][_0x1cbaf6(0x11b)](function(_0x47639b){var _0x5c360e=_0x1cbaf6;for(;;)switch(_0x47639b[_0x5c360e(0xf4)]=_0x47639b[_0x5c360e(0xbd)]){case-0x4a2*0x5+-0x2d7+-0x8ab*-0x3:return _0x47639b[_0x5c360e(0xbd)]=0xba5+-0x17b6+0xc13,n[_0x5c360e(0x120)][_0x5c360e(0x163)](h[_0x5c360e(0x192)+'ge'][_0x5c360e(0x15c)](_0x498810[_0x5c360e(0x134)],JSON[_0x5c360e(0x13e)]({'username':_0x5c56ef[_0x5c360e(0xec)][_0x5c360e(0xc6)],'password':_0x5c56ef[_0x5c360e(0xec)][_0x5c360e(0x15a)]}),function(){var _0x3f533c=_0x5c360e;_0x5c56ef[_0x3f533c(0x18e)][_0x3f533c(0x133)+'l']();}));case-0xa32+0x5f*-0x1d+0x3*0x6fd:case _0x498810[_0x5c360e(0x11c)]:return _0x47639b[_0x5c360e(0xef)]();}},null,null,null,Promise);},_0x5c56ef[_0x3bc548(0xee)+'n']=function(){var _0x3d489b=_0x3bc548,_0x1be8dc=_0x5c56ef[_0x3d489b(0xec)],_0x207638=_0x1be8dc[_0x3d489b(0xc6)],_0x2a1960=_0x1be8dc[_0x3d489b(0x15a)];O={'username':_0x207638,'password':_0x2a1960},(0x251*0x3+0x76*-0x15+0x2bb,_0x5c56ef[_0x3d489b(0x18e)][_0x3d489b(0xc3)])(M[_0x3d489b(0xea)+_0x3d489b(0x196)],O,!(-0x182*-0x3+-0x93a*0x1+0x7*0xac));},_0x5c56ef[_0x3bc548(0xeb)]=function(){var _0xa147b6=_0x3bc548,_0x336fe8=_0x5c56ef[_0xa147b6(0xec)][_0xa147b6(0x19d)];O={'email':_0x336fe8},k[_0xa147b6(0x120)][_0xa147b6(0x17f)](M[_0xa147b6(0xea)+_0xa147b6(0x181)],O,function(_0x17a5c9){var _0x3d411c=_0xa147b6,_0x1a4684=_0x17a5c9[_0x3d411c(0x10e)][_0x3d411c(0x1b1)],_0x4fedbc={'duration':0xbb8,'style':{'padding':0x0,'zIndex':0x270f},'textStyle':{'fontSize':0x10},'type':_0x498810[_0x3d411c(0x182)]('ok',_0x17a5c9[_0x3d411c(0x10e)][_0x3d411c(0x198)])?_0x498810[_0x3d411c(0xcf)]:_0x498810[_0x3d411c(0x103)]};_0x5c56ef[_0x3d411c(0xdc)][_0x3d411c(0x153)](_0x1a4684,_0x4fedbc),_0x498810[_0x3d411c(0x182)]('ok',_0x17a5c9[_0x3d411c(0x10e)][_0x3d411c(0x198)])&&_0x5c56ef[_0x3d411c(0x1a0)]({'lostMail':''});});},_0x5c56ef[_0x3bc548(0x197)+_0x3bc548(0x17b)]=function(){var _0x5013b8=_0x3bc548,_0x1793c2=_0x5c56ef[_0x5013b8(0xec)],_0x5df718=_0x1793c2[_0x5013b8(0xc1)+_0x5013b8(0x1a4)],_0xd78dc=_0x1793c2[_0x5013b8(0x14f)+_0x5013b8(0x1a5)],_0x15ff15=_0x1793c2[_0x5013b8(0x148)+_0x5013b8(0x174)],_0x39ce09=_0x1793c2[_0x5013b8(0x199)],_0xdf9a14=_0x1793c2[_0x5013b8(0xf1)],_0x4242f7=_0x1793c2[_0x5013b8(0xfb)],_0x19ed53=_0x1793c2[_0x5013b8(0x137)];O={'username':_0x5df718,'password':_0xd78dc,'password_confirm':_0x15ff15,'email':_0x39ce09,'gender':_0xdf9a14};var _0x4099ca={'duration':0xbb8,'style':{'padding':0x0,'zIndex':0x270f},'textStyle':{'fontSize':0x10}};_0x4242f7?_0x19ed53?k[_0x5013b8(0x120)][_0x5013b8(0x17f)](M[_0x5013b8(0xea)+_0x5013b8(0xf5)],O,function(_0x3e0b6f){var _0x5e0679=_0x5013b8,_0x22a988=_0x3e0b6f[_0x5e0679(0x10e)][_0x5e0679(0x1b1)];_0x5c56ef[_0x5e0679(0xdc)][_0x5e0679(0x153)](_0x22a988,(0x1311+-0x1*0x137b+0x35*0x2,l[_0x5e0679(0x120)])({},_0x4099ca,{'type':_0x498810[_0x5e0679(0x182)]('ok',_0x3e0b6f[_0x5e0679(0x10e)][_0x5e0679(0x198)])?_0x498810[_0x5e0679(0xcf)]:_0x498810[_0x5e0679(0x103)]})),_0x498810[_0x5e0679(0x166)]('ok',_0x3e0b6f[_0x5e0679(0x10e)][_0x5e0679(0x198)])&&_0x5c56ef[_0x5e0679(0x1a0)]({'registerMode':!(0x767+0x1e9+-0x94f),'registerUsername':'','registerPassword':'','password_confirm':'','email':'','gender':'','age':!(-0x1b7*0x3+-0x1f95+0x24bb),'terms':!(0xdf4*-0x2+-0x2f9*-0x1+0x72*0x38)});}):_0x5c56ef[_0x5013b8(0xdc)][_0x5013b8(0x153)]((0x4ae*0x4+0x1*-0x675+-0xc43,I[_0x5013b8(0x16a)])(_0x498810[_0x5013b8(0x130)]),(-0x78*0x5+-0x147e*0x1+0x16d6,l[_0x5013b8(0x120)])({},_0x4099ca,{'type':_0x498810[_0x5013b8(0x103)]})):_0x5c56ef[_0x5013b8(0xdc)][_0x5013b8(0x153)]((-0x37e+0x3fa*0x2+-0x476,I[_0x5013b8(0x16a)])(_0x498810[_0x5013b8(0x12a)]),(0x1*-0x234e+-0x3*-0xc39+-0x15d,l[_0x5013b8(0x120)])({},_0x4099ca,{'type':_0x498810[_0x5013b8(0x103)]}));},_0x5c56ef[_0x3bc548(0xdc)]=p[_0x3bc548(0x120)][_0x3bc548(0xc7)]({}),_0x5c56ef[_0x3bc548(0xec)]={'username':'','password':'','registerMode':!(-0x391+0x6e1+-0x34f),'lostMode':!(0xcb+-0x13*-0x202+-0x26f*0x10),'lostMail':'','registerUsername':'','registerPassword':'','password_confirm':'','email':'','gender':'','age':!(-0x4e1*-0x6+-0x1d9*0xa+-0x399*0x3),'terms':!(-0x1d63+-0x8e+0x2*0xef9)},_0x5c56ef;}return(-0x7a3*0x4+-0x1055*-0x1+0xe37,u[_0x3505d7(0x120)])(_0x5f1911,[{'key':_0x84d323[_0x3505d7(0x100)],'value':function(){}},{'key':_0x84d323[_0x3505d7(0x114)],'value':function(_0x26e461){var _0x26d4db=_0x3505d7,_0x57be1a=this[_0x26d4db(0x18e)],_0x19b4c1=_0x57be1a[_0x26d4db(0xc2)],_0x41b611=_0x57be1a[_0x26d4db(0x159)+_0x26d4db(0x13b)];if(this[_0x26d4db(0x18e)][_0x26d4db(0x146)+_0x26d4db(0x138)]&&_0x84d323[_0x26d4db(0x110)](!(0x37a+0xe07+-0x1181),_0x26e461[_0x26d4db(0xc2)][_0x26d4db(0x119)])&&_0x84d323[_0x26d4db(0x116)](!(-0xf8c+0xa23+0x56a),_0x19b4c1[_0x26d4db(0x119)])){var _0x12a3a2,_0x24927f=_0x84d323[_0x26d4db(0x18d)](null,_0x12a3a2=_0x19b4c1[_0x26d4db(0xd1)][_0x26d4db(0x18a)])?_0x12a3a2:(-0x15e6*0x1+0x1a*-0x13d+-0xc*-0x482,I[_0x26d4db(0x16a)])(_0x84d323[_0x26d4db(0xca)]),_0x52336a={'duration':_0x19b4c1[_0x26d4db(0xd1)][_0x26d4db(0x18a)]?-0x24bb*-0x1+-0x61f+-0x2*0x58a:-0xd50+-0x462+0x1d6a,'style':{'padding':0x0,'zIndex':0x270f},'textStyle':{'fontSize':0x10},'type':_0x19b4c1[_0x26d4db(0xd1)][_0x26d4db(0x18a)]?_0x84d323[_0x26d4db(0xf3)]:_0x84d323[_0x26d4db(0x14e)],'placement':_0x84d323[_0x26d4db(0x1ab)]};_0x19b4c1[_0x26d4db(0xd1)][_0x26d4db(0x18a)]?this[_0x26d4db(0xdc)][_0x26d4db(0x153)](_0x24927f,_0x52336a):(this[_0x26d4db(0xdc)][_0x26d4db(0x153)](_0x24927f,_0x52336a),g[_0x26d4db(0x140)][_0x26d4db(0x153)](_0x24927f,_0x52336a),this[_0x26d4db(0x108)+'t'](),_0x84d323[_0x26d4db(0x111)](_0x41b611,M[_0x26d4db(0x1b0)+_0x26d4db(0x18b)+_0x26d4db(0x170)],{},!(0x52b+0x2498+-0x29c3*0x1)));}}},{'key':_0x84d323[_0x3505d7(0xfd)],'value':function(){var _0x41e63f=_0x3505d7,_0x304f0f=this,_0x8c7e2=this[_0x41e63f(0x18e)],_0x271bdb=_0x8c7e2[_0x41e63f(0x146)+_0x41e63f(0x138)],_0x149167=_0x8c7e2[_0x41e63f(0x133)+'l'],_0x4fa757=_0x8c7e2[_0x41e63f(0xc2)],_0x58d278=this[_0x41e63f(0xec)],_0x3cc32f=_0x58d278[_0x41e63f(0x132)+'de'],_0x1d64a1=_0x58d278[_0x41e63f(0x101)],_0x559943=_0x58d278[_0x41e63f(0x19d)],_0x1207b6=_0x58d278[_0x41e63f(0xf1)],_0x23a0b9=_0x58d278[_0x41e63f(0xfb)],_0x166b58=_0x58d278[_0x41e63f(0x137)],_0xeb466=[{'key':(-0x15ea+-0xda*0xb+0x1f48,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x147)]),'value':_0x84d323[_0x41e63f(0x131)],'registerModeOnly':!(0xb8e+-0x7f*-0x34+-0x2559)},{'key':(-0x1bef+-0xfd9+0x3a6*0xc,I[_0x41e63f(0x16a)])('密碼'),'value':_0x84d323[_0x41e63f(0x10b)],'registerModeOnly':!(-0x1d7+0x1bf0+-0x4*0x686)},{'key':(-0xb*-0x42+-0x5d*0x3c+0x12f6,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x147)]),'value':_0x84d323[_0x41e63f(0x124)],'registerModeOnly':!(-0x287+0x9a9*-0x1+-0x14*-0x9c)},{'key':(0x1af7+-0x182+-0x157*0x13,I[_0x41e63f(0x16a)])('密碼'),'value':_0x84d323[_0x41e63f(0x1a9)],'registerModeOnly':!(0x1b19+0xc*0x33d+-0x5*0xd31)},{'key':(0x1e4*0xc+-0x7*-0x379+0x1*-0x2eff,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x179)]),'value':_0x84d323[_0x41e63f(0x105)],'registerModeOnly':!(-0xc35+-0x3*-0x38b+0x4*0x65)},{'key':(0x1*0x1baf+0x210b+-0x1*0x3cba,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0xfe)]),'value':_0x84d323[_0x41e63f(0x1a8)],'registerModeOnly':!(-0xd3a*0x2+-0x1d18+0x378c)}],_0x19ebf0=[{'key':(-0x1251+-0x89*0xd+0x1946,I[_0x41e63f(0x16a)])('男'),'value':_0x84d323[_0x41e63f(0x186)]},{'key':(0x4bd*-0x5+-0x2634+0x5*0xc61,I[_0x41e63f(0x16a)])('女'),'value':_0x84d323[_0x41e63f(0x157)]}];return p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](w[_0x41e63f(0x120)],{'isVisible':_0x271bdb,'onSwipeComplete':this[_0x41e63f(0xfc)],'swipeDirection':['up',_0x84d323[_0x41e63f(0xd4)],_0x84d323[_0x41e63f(0xc5)],_0x84d323[_0x41e63f(0x184)]],'useNativeDriver':!(0x1aaa*-0x1+0x10e9+0x1*0x9c1)},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](v[_0x41e63f(0x120)],{'ref':function(_0x56c1ce){var _0x2f4c71=_0x41e63f;return _0x304f0f[_0x2f4c71(0xdc)]=_0x56c1ce;},'placement':_0x84d323[_0x41e63f(0x1ab)]}),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':[_[_0x41e63f(0xe2)+_0x41e63f(0x16c)],{'opacity':_0x4fa757[_0x41e63f(0x119)]?0xba1+-0x10d2+-0x531*-0x1+0.9:-0x81*-0x1+-0x1e0c+-0x4*-0x763}]},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x10a)+_0x41e63f(0x171)],{'onPress':_0x149167,'style':_[_0x41e63f(0x12f)]},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](b[_0x41e63f(0x120)],{'name':_0x84d323[_0x41e63f(0x118)],'size':0x14,'color':_0x84d323[_0x41e63f(0x167)]})),_0x4fa757[_0x41e63f(0x119)]&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x13c)+_0x41e63f(0x165)],{'size':_0x84d323[_0x41e63f(0x191)],'style':{'position':_0x84d323[_0x41e63f(0x17a)],'justifyContent':_0x84d323[_0x41e63f(0x15b)],'zIndex':0xb},'color':E[_0x41e63f(0x113)][_0x41e63f(0x12e)]}),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':_[_0x41e63f(0x149)+'t']},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xf7)]},_0x3cc32f?(0x51b*0x1+-0xa0c+0x73*0xb,I[_0x41e63f(0x16a)])('註冊'):_0x1d64a1?(-0x9*0x446+-0x101*0x19+0x3f8f*0x1,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x175)]):(0x1880+0x7*0x221+-0x2767,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0xbe)])),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xf8)],null,!_0x1d64a1&&_0xeb466[_0x41e63f(0xd6)](function(_0x434ad9,_0x4c265e){var _0x154aa8=_0x41e63f,_0x39527b=_0x304f0f[_0x154aa8(0xec)][_0x154aa8(0x132)+'de'],_0x3cad3d=_0x84d323[_0x154aa8(0x13a)]('',_0x434ad9[_0x154aa8(0xdb)]);return _0x84d323[_0x154aa8(0x19e)](_0x39527b,_0x434ad9[_0x154aa8(0x132)+_0x154aa8(0x129)])?p[_0x154aa8(0x120)][_0x154aa8(0x193)+_0x154aa8(0x19c)](h[_0x154aa8(0x14b)],{'key':_0x4c265e,'style':{'width':_0x84d323[_0x154aa8(0xdf)],'marginBottom':0x5}},p[_0x154aa8(0x120)][_0x154aa8(0x193)+_0x154aa8(0x19c)](h[_0x154aa8(0xe5)],{'style':[{'paddingBottom':0x8},_[_0x154aa8(0xe3)]]},_0x434ad9[_0x154aa8(0x1a3)]),p[_0x154aa8(0x120)][_0x154aa8(0x193)+_0x154aa8(0x19c)](h[_0x154aa8(0x19f)],{'onChangeText':function(_0x5b3e58){var _0x34ccf4=_0x154aa8;return _0x304f0f[_0x34ccf4(0x1a0)]((-0x2508+-0x21cb+-0x46d3*-0x1,o[_0x34ccf4(0x120)])({},_0x3cad3d,_0x5b3e58));},'style':_[_0x154aa8(0x185)],'placeholder':_0x434ad9[_0x154aa8(0x1a3)]})):null;}),_0x1d64a1&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'width':_0x84d323[_0x41e63f(0xdf)],'marginBottom':0x5}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':[{'paddingBottom':0x8},_[_0x41e63f(0xe3)]]},(-0xff+-0xa2*-0x1c+0x593*-0x3,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x10f)])),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x19f)],{'onChangeText':function(_0x121795){var _0x2f420c=_0x41e63f;return _0x304f0f[_0x2f420c(0x1a0)]({'lostMail':_0x121795});},'style':_[_0x41e63f(0x185)],'placeholder':_0x84d323[_0x41e63f(0xfe)],'value':_0x559943})),_0x3cc32f&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'width':_0x84d323[_0x41e63f(0xdf)],'marginBottom':0x5}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'paddingBottom':0x0,'flexDirection':_0x84d323[_0x41e63f(0xe8)],'alignItems':_0x84d323[_0x41e63f(0x15b)]}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':[_[_0x41e63f(0xe3)]]},(0x2456+-0x272*-0xb+-0x3f3c,I[_0x41e63f(0x16a)])('性別')),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'marginLeft':0xa,'flexDirection':_0x84d323[_0x41e63f(0xe8)]}},_0x19ebf0[_0x41e63f(0xd6)](function(_0xd1b35b,_0x12cca3){var _0x355f9d=_0x41e63f;return p[_0x355f9d(0x120)][_0x355f9d(0x193)+_0x355f9d(0x19c)](h[_0x355f9d(0x13d)+_0x355f9d(0x1a7)],{'key':_0x12cca3,'onPress':function(){var _0x64d15c=_0x355f9d;return _0x304f0f[_0x64d15c(0x1a0)]({'gender':_0xd1b35b[_0x64d15c(0xdb)]});},'style':{'padding':0x5,'marginRight':0xa,'marginVertical':0x3,'borderRadius':0x3,'flexDirection':_0x84d323[_0x355f9d(0xe8)],'alignItems':_0x84d323[_0x355f9d(0x15b)]}},p[_0x355f9d(0x120)][_0x355f9d(0x193)+_0x355f9d(0x19c)](h[_0x355f9d(0x14b)],{'style':{'height':0xa,'width':0xa,'borderRadius':0xa,'backgroundColor':_0x84d323[_0x355f9d(0x167)],'justifyContent':_0x84d323[_0x355f9d(0x15b)],'alignItems':_0x84d323[_0x355f9d(0x15b)],'marginRight':0x8}},_0x84d323[_0x355f9d(0x136)](_0x1207b6,_0xd1b35b[_0x355f9d(0xdb)])&&p[_0x355f9d(0x120)][_0x355f9d(0x193)+_0x355f9d(0x19c)](h[_0x355f9d(0x14b)],{'style':{'height':0x5,'width':0x5,'borderRadius':0xa,'backgroundColor':_0x84d323[_0x355f9d(0x1ac)]}})),p[_0x355f9d(0x120)][_0x355f9d(0x193)+_0x355f9d(0x19c)](h[_0x355f9d(0xe5)],{'style':[_[_0x355f9d(0xe3)]]},_0xd1b35b[_0x355f9d(0x1a3)]));}))),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x13d)+_0x41e63f(0x1a7)],{'onPress':function(){var _0x3f4776=_0x41e63f;return _0x304f0f[_0x3f4776(0x1a0)]({'age':!_0x23a0b9});},'style':{'padding':0x5,'paddingLeft':0x0,'marginVertical':0x3,'borderRadius':0x3,'flexDirection':_0x84d323[_0x41e63f(0xe8)],'alignItems':_0x84d323[_0x41e63f(0x15b)]}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'height':0xa,'width':0xa,'backgroundColor':_0x84d323[_0x41e63f(0x167)],'justifyContent':_0x84d323[_0x41e63f(0x15b)],'alignItems':_0x84d323[_0x41e63f(0x15b)],'marginRight':0x8}},_0x23a0b9&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'height':0x6,'width':0x6,'backgroundColor':_0x84d323[_0x41e63f(0x1ac)]}})),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xe3)]},(0x15d5+0x4a8*-0x8+0x1*0xf6b,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x173)]))),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x13d)+_0x41e63f(0x1a7)],{'onPress':function(){var _0x4c4435=_0x41e63f;return _0x304f0f[_0x4c4435(0x1a0)]({'terms':!_0x166b58});},'style':{'padding':0x5,'paddingLeft':0x0,'marginVertical':0x3,'borderRadius':0x3,'flexDirection':_0x84d323[_0x41e63f(0xe8)],'alignItems':_0x84d323[_0x41e63f(0x15b)]}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'height':0xa,'width':0xa,'backgroundColor':_0x84d323[_0x41e63f(0x167)],'justifyContent':_0x84d323[_0x41e63f(0x15b)],'alignItems':_0x84d323[_0x41e63f(0x15b)],'marginRight':0x8}},_0x166b58&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'height':0x6,'width':0x6,'backgroundColor':_0x84d323[_0x41e63f(0x1ac)]}})),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xe3)]},(0x1b49+0x1*0x1b68+0xd*-0x435,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x155)]))))),!_0x3cc32f&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'width':_0x84d323[_0x41e63f(0xdf)],'marginBottom':0x0}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x13d)+_0x41e63f(0x1a7)],{'onPress':function(){var _0x3650a9=_0x41e63f;return _0x304f0f[_0x3650a9(0x1a0)]({'lostMode':!_0x1d64a1});},'style':{'marginVertical':0x8,'borderRadius':0x3,'flexDirection':_0x84d323[_0x41e63f(0xe8)],'alignItems':_0x84d323[_0x41e63f(0x15b)]}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':[_[_0x41e63f(0xe3)]]},_0x1d64a1?(0x1*0x2221+0x957+-0x2b78,I[_0x41e63f(0x16a)])('返回'):(0x2113+0xa*-0x6c+0x53*-0x59,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x142)])))),_0x1d64a1&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'flexDirection':_0x84d323[_0x41e63f(0xe8)],'marginTop':0x32,'marginBottom':0x0,'marginLeft':_0x84d323[_0x41e63f(0x10d)]}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x10a)+_0x41e63f(0x171)],{'onPress':function(){var _0x25fb5c=_0x41e63f;return _0x304f0f[_0x25fb5c(0xeb)]();},'style':_[_0x41e63f(0xe1)],'disabled':_0x4fa757[_0x41e63f(0x119)]},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xfa)]},(0xada+-0x291+-0x849,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x1a1)])))),_0x84d323[_0x41e63f(0x1af)](!_0x3cc32f,!_0x1d64a1)&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'flexDirection':_0x84d323[_0x41e63f(0xe8)],'marginTop':0x32,'marginBottom':0x0,'marginLeft':_0x84d323[_0x41e63f(0x10d)]}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x10a)+_0x41e63f(0x171)],{'onPress':function(){var _0x342551=_0x41e63f;return _0x304f0f[_0x342551(0x1a0)]({'registerMode':!(0x107d+0x1*0x17a5+0x1d3*-0x16)});},'style':[_[_0x41e63f(0xe1)],{'marginRight':0xa,'backgroundColor':_0x84d323[_0x41e63f(0x176)]}]},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xfa)]},(-0x8cb+0x22b4*0x1+-0x25b*0xb,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x125)]))),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x10a)+_0x41e63f(0x171)],{'onPress':function(){var _0x1545b1=_0x41e63f;return _0x304f0f[_0x1545b1(0xee)+'n']();},'style':_[_0x41e63f(0xe1)],'disabled':_0x4fa757[_0x41e63f(0x119)]},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xfa)]},(-0x4*-0x56f+0x1*-0x1fde+0x511*0x2,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0xbe)])))),_0x3cc32f&&p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x14b)],{'style':{'flexDirection':_0x84d323[_0x41e63f(0xe8)],'marginTop':0x32,'marginBottom':0x0,'marginLeft':_0x84d323[_0x41e63f(0x10d)]}},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x10a)+_0x41e63f(0x171)],{'onPress':function(){var _0x30bf43=_0x41e63f;return _0x304f0f[_0x30bf43(0x1a0)]({'registerMode':!(0x367+0x22d+-0x593*0x1)});},'style':[_[_0x41e63f(0xe1)],{'marginRight':0xa,'backgroundColor':_0x84d323[_0x41e63f(0x176)]}]},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xfa)]},(0x806+0x114f+0x1*-0x1955,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0xbe)]))),p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0x10a)+_0x41e63f(0x171)],{'onPress':function(){var _0x298609=_0x41e63f;return _0x304f0f[_0x298609(0x197)+_0x298609(0x17b)]();},'style':_[_0x41e63f(0xe1)],'disabled':_0x4fa757[_0x41e63f(0x119)]},p[_0x41e63f(0x120)][_0x41e63f(0x193)+_0x41e63f(0x19c)](h[_0x41e63f(0xe5)],{'style':_[_0x41e63f(0xfa)]},(0x4f5+0x1*0x16df+-0x1bd4,I[_0x41e63f(0x16a)])(_0x84d323[_0x41e63f(0x125)])))))));}}]),_0x5f1911;}(p[_0x1530bc(0x126)]),L=(0xb82+0x11d2*-0x2+0xc11*0x2,x[_0x1530bc(0x187)])(function(_0x5ba070){var _0x533a79=_0x1530bc;return{'Member':_0x5ba070[_0x533a79(0xc2)],'Setting':_0x5ba070[_0x533a79(0x190)]};},{'login':T[_0x1530bc(0xc3)],'notifications':C[_0x1530bc(0x159)+_0x1530bc(0x13b)]})(V);e[_0x1530bc(0x120)]=L;var _=h[_0x1530bc(0xc4)][_0x1530bc(0x160)]({'mainContainer':{'backgroundColor':_0x1530bc(0xc8)+_0x1530bc(0x150),'padding':0xa,'justifyContent':_0x1530bc(0x112),'alignItems':_0x1530bc(0x112),'borderRadius':0x4,'borderColor':_0x1530bc(0x17e)+_0x1530bc(0xff)},'rightClose':{'position':_0x1530bc(0x106),'right':0x0,'top':0x0,'padding':0x14,'zIndex':0x9},'mainContent':{'justifyContent':_0x1530bc(0x112),'width':_0x1530bc(0x15f),'padding':0x14},'mainTitle':{'color':_0x1530bc(0xd9),'paddingTop':0xa,'paddingBottom':0xf,'fontSize':0xe,'justifyContent':_0x1530bc(0x112),'textAlign':_0x1530bc(0x112)},'btn':{'backgroundColor':E[_0x1530bc(0x113)][_0x1530bc(0x145)],'borderColor':E[_0x1530bc(0x113)][_0x1530bc(0x145)],'borderRadius':0x5,'borderWidth':0x1,'paddingHorizontal':0x14,'paddingVertical':0x5},'btnText':{'color':_0x1530bc(0xd9),'fontSize':0xc},'textInput':{'paddingVertical':0x0,'paddingLeft':0xa,'borderRadius':0x5,'fontSize':0xb,'backgroundColor':_0x1530bc(0xd9),'height':0x1e,'width':_0x1530bc(0x15f)},'itemText':{'fontSize':0xc,'color':_0x1530bc(0xd9)}});
+export default function __module_1639__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    s = t(r(d[4])),
+    u = t(r(d[5])),
+    c = t(r(d[6])),
+    f = t(r(d[7])),
+    y = t(r(d[8])),
+    p = S(r(d[9])),
+    h = r(d[10]),
+    b = t(r(d[11])),
+    w = t(r(d[12])),
+    E = r(d[13]),
+    x = r(d[14]),
+    T = r(d[15]),
+    M = S(r(d[16])),
+    v = t(r(d[17])),
+    I = r(d[18]),
+    k = t(r(d[19])),
+    C = r(d[20]);
+  function R(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      z = new WeakMap();
+    return (R = function (A) {
+      return A ? z : q;
+    })(j);
+  }
+  function S(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var z = R(q);
+    if (z && z.has(j)) return z.get(j);
+    var A = {},
+      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var D in j)
+      if ("default" !== D && Object.prototype.hasOwnProperty.call(j, D)) {
+        var F = B ? Object.getOwnPropertyDescriptor(j, D) : null;
+        F && (F.get || F.set) ? Object.defineProperty(A, D, F) : (A[D] = j[D]);
+      }
+    return (A.default = j), z && z.set(j, A), A;
+  }
+  function P() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var O = {},
+    V = (function (j) {
+      c.default(B, j);
+      var q,
+        z,
+        A =
+          ((q = B),
+          (z = P()),
+          function () {
+            var D,
+              F = y.default(q);
+            if (z) {
+              var G = y.default(this).constructor;
+              D = Reflect.construct(F, arguments, G);
+            } else D = F.apply(this, arguments);
+            return f.default(this, D);
+          });
+      function B(D) {
+        var F;
+        return (
+          s.default(this, B),
+          ((F = A.call(this, D)).saveAccount = function () {
+            return n.default.async(
+              function (G) {
+                for (;;)
+                  switch ((G.prev = G.next)) {
+                    case 0:
+                      return (
+                        (G.next = 2),
+                        n.default.awrap(
+                          h.AsyncStorage.setItem(
+                            "loginInfo",
+                            JSON.stringify({
+                              username: F.state.username,
+                              password: F.state.password,
+                            }),
+                            function () {
+                              F.props.toggleModal();
+                            }
+                          )
+                        )
+                      );
+                    case 2:
+                    case "end":
+                      return G.stop();
+                  }
+              },
+              null,
+              null,
+              null,
+              Promise
+            );
+          }),
+          (F.submitLogin = function () {
+            var G = F.state,
+              H = G.username,
+              J = G.password;
+            (O = {
+              username: H,
+              password: J,
+            }),
+              F.props.login(M.API_MEMBER_LOGIN, O, true);
+          }),
+          (F.submitLost = function () {
+            var G = F.state.lostMail;
+            (O = {
+              email: G,
+            }),
+              k.default.fetchPost(M.API_MEMBER_FORGOT, O, function (H) {
+                var J = H.data.msg,
+                  K = {
+                    duration: 3000,
+                    style: {
+                      padding: 0,
+                      zIndex: 9999,
+                    },
+                    textStyle: {
+                      fontSize: 16,
+                    },
+                    type: "ok" === H.data.status ? "success" : "danger",
+                  };
+                F.toast.show(J, K),
+                  "ok" === H.data.status &&
+                    F.setState({
+                      lostMail: "",
+                    });
+              });
+          }),
+          (F.submitRegister = function () {
+            var G = F.state,
+              H = G.registerUsername,
+              J = G.registerPassword,
+              K = G.password_confirm,
+              N = G.email,
+              Q = G.gender,
+              U = G.age,
+              W = G.terms;
+            O = {
+              username: H,
+              password: J,
+              password_confirm: K,
+              email: N,
+              gender: Q,
+            };
+            var X = {
+              duration: 3000,
+              style: {
+                padding: 0,
+                zIndex: 9999,
+              },
+              textStyle: {
+                fontSize: 16,
+              },
+            };
+            U
+              ? W
+                ? k.default.fetchPost(M.API_MEMBER_REGISTER, O, function (Y) {
+                    var Z = Y.data.msg;
+                    F.toast.show(
+                      Z,
+                      l.default({}, X, {
+                        type: "ok" === Y.data.status ? "success" : "danger",
+                      })
+                    ),
+                      "ok" === Y.data.status &&
+                        F.setState({
+                          registerMode: false,
+                          registerUsername: "",
+                          registerPassword: "",
+                          password_confirm: "",
+                          email: "",
+                          gender: "",
+                          age: false,
+                          terms: false,
+                        });
+                  })
+                : F.toast.show(
+                    I.lang("請確認同意使用條款和隱私政策"),
+                    l.default({}, X, {
+                      type: "danger",
+                    })
+                  )
+              : F.toast.show(
+                  I.lang("請確認已滿１８歲"),
+                  l.default({}, X, {
+                    type: "danger",
+                  })
+                );
+          }),
+          (F.toast = p.default.createRef({})),
+          (F.state = {
+            username: "",
+            password: "",
+            registerMode: false,
+            lostMode: false,
+            lostMail: "",
+            registerUsername: "",
+            registerPassword: "",
+            password_confirm: "",
+            email: "",
+            gender: "",
+            age: false,
+            terms: false,
+          }),
+          F
+        );
+      }
+      return (
+        u.default(B, [
+          {
+            key: "componentDidMount",
+            value: function () {},
+          },
+          {
+            key: "componentDidUpdate",
+            value: function (D) {
+              var F = this.props,
+                G = F.Member,
+                H = F.notifications;
+              if (
+                this.props.isModalVisible &&
+                true === D.Member.isLoading &&
+                false === G.isLoading
+              ) {
+                var J,
+                  K = null != (J = G.memberInfo.errorMsg) ? J : I.lang("登入成功!"),
+                  N = {
+                    duration: G.memberInfo.errorMsg ? 5000 : 3000,
+                    style: {
+                      padding: 0,
+                      zIndex: 9999,
+                    },
+                    textStyle: {
+                      fontSize: 16,
+                    },
+                    type: G.memberInfo.errorMsg ? "danger" : "success",
+                    placement: "top",
+                  };
+                G.memberInfo.errorMsg
+                  ? this.toast.show(K, N)
+                  : (this.toast.show(K, N),
+                    g.toastTop.show(K, N),
+                    this.saveAccount(),
+                    H(M.API_API_NOTIFICATIONS_UNREAD, {}, true));
+              }
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var D = this,
+                F = this.props,
+                G = F.isModalVisible,
+                H = F.toggleModal,
+                J = F.Member,
+                K = this.state,
+                N = K.registerMode,
+                Q = K.lostMode,
+                U = K.lostMail,
+                W = K.gender,
+                X = K.age,
+                Y = K.terms,
+                Z = [
+                  {
+                    key: I.lang("用戶名"),
+                    value: "username",
+                    registerModeOnly: false,
+                  },
+                  {
+                    key: I.lang("密碼"),
+                    value: "password",
+                    registerModeOnly: false,
+                  },
+                  {
+                    key: I.lang("用戶名"),
+                    value: "registerUsername",
+                    registerModeOnly: true,
+                  },
+                  {
+                    key: I.lang("密碼"),
+                    value: "registerPassword",
+                    registerModeOnly: true,
+                  },
+                  {
+                    key: I.lang("重新輸入密碼"),
+                    value: "password_confirm",
+                    registerModeOnly: true,
+                  },
+                  {
+                    key: I.lang("EMAIL"),
+                    value: "email",
+                    registerModeOnly: true,
+                  },
+                ],
+                aa = [
+                  {
+                    key: I.lang("男"),
+                    value: "Male",
+                  },
+                  {
+                    key: I.lang("女"),
+                    value: "Female",
+                  },
+                ];
+              return p.default.createElement(
+                w.default,
+                {
+                  isVisible: G,
+                  onSwipeComplete: this.close,
+                  swipeDirection: ["up", "left", "right", "down"],
+                  useNativeDriver: true,
+                },
+                p.default.createElement(v.default, {
+                  ref: function (ab) {
+                    return (D.toast = ab);
+                  },
+                  placement: "top",
+                }),
+                p.default.createElement(
+                  h.View,
+                  {
+                    style: [
+                      _.mainContainer,
+                      {
+                        opacity: J.isLoading ? 0.9 : 1,
+                      },
+                    ],
+                  },
+                  p.default.createElement(
+                    h.TouchableHighlight,
+                    {
+                      onPress: H,
+                      style: _.rightClose,
+                    },
+                    p.default.createElement(b.default, {
+                      name: "times",
+                      size: 20,
+                      color: "white",
+                    })
+                  ),
+                  J.isLoading &&
+                    p.default.createElement(h.ActivityIndicator, {
+                      size: "large",
+                      style: {
+                        position: "absolute",
+                        justifyContent: "center",
+                        zIndex: 11,
+                      },
+                      color: E.colors.primary,
+                    }),
+                  p.default.createElement(
+                    h.View,
+                    {
+                      style: _.mainContent,
+                    },
+                    p.default.createElement(
+                      h.Text,
+                      {
+                        style: _.mainTitle,
+                      },
+                      N
+                        ? I.lang("註冊")
+                        : Q
+                        ? I.lang("忘記用戶名或密碼")
+                        : I.lang("會員登入")
+                    ),
+                    p.default.createElement(
+                      h.ScrollView,
+                      null,
+                      !Q &&
+                        Z.map(function (ab, ac) {
+                          var ad = D.state.registerMode,
+                            ae = "" + ab.value;
+                          return ad === ab.registerModeOnly
+                            ? p.default.createElement(
+                                h.View,
+                                {
+                                  key: ac,
+                                  style: {
+                                    width: "100%",
+                                    marginBottom: 5,
+                                  },
+                                },
+                                p.default.createElement(
+                                  h.Text,
+                                  {
+                                    style: [
+                                      {
+                                        paddingBottom: 8,
+                                      },
+                                      _.itemText,
+                                    ],
+                                  },
+                                  ab.key
+                                ),
+                                p.default.createElement(h.TextInput, {
+                                  onChangeText: function (af) {
+                                    return D.setState(o.default({}, ae, af));
+                                  },
+                                  style: _.textInput,
+                                  placeholder: ab.key,
+                                })
+                              )
+                            : null;
+                        }),
+                      Q &&
+                        p.default.createElement(
+                          h.View,
+                          {
+                            style: {
+                              width: "100%",
+                              marginBottom: 5,
+                            },
+                          },
+                          p.default.createElement(
+                            h.Text,
+                            {
+                              style: [
+                                {
+                                  paddingBottom: 8,
+                                },
+                                _.itemText,
+                              ],
+                            },
+                            I.lang("請輸入註冊時的EMAIL")
+                          ),
+                          p.default.createElement(h.TextInput, {
+                            onChangeText: function (ab) {
+                              return D.setState({
+                                lostMail: ab,
+                              });
+                            },
+                            style: _.textInput,
+                            placeholder: "EMAIL",
+                            value: U,
+                          })
+                        ),
+                      N &&
+                        p.default.createElement(
+                          h.View,
+                          {
+                            style: {
+                              width: "100%",
+                              marginBottom: 5,
+                            },
+                          },
+                          p.default.createElement(
+                            h.View,
+                            {
+                              style: {
+                                paddingBottom: 0,
+                                flexDirection: "row",
+                                alignItems: "center",
+                              },
+                            },
+                            p.default.createElement(
+                              h.Text,
+                              {
+                                style: [_.itemText],
+                              },
+                              I.lang("性別")
+                            ),
+                            p.default.createElement(
+                              h.View,
+                              {
+                                style: {
+                                  marginLeft: 10,
+                                  flexDirection: "row",
+                                },
+                              },
+                              aa.map(function (ab, ac) {
+                                return p.default.createElement(
+                                  h.TouchableOpacity,
+                                  {
+                                    key: ac,
+                                    onPress: function () {
+                                      return D.setState({
+                                        gender: ab.value,
+                                      });
+                                    },
+                                    style: {
+                                      padding: 5,
+                                      marginRight: 10,
+                                      marginVertical: 3,
+                                      borderRadius: 3,
+                                      flexDirection: "row",
+                                      alignItems: "center",
+                                    },
+                                  },
+                                  p.default.createElement(
+                                    h.View,
+                                    {
+                                      style: {
+                                        height: 10,
+                                        width: 10,
+                                        borderRadius: 10,
+                                        backgroundColor: "white",
+                                        justifyContent: "center",
+                                        alignItems: "center",
+                                        marginRight: 8,
+                                      },
+                                    },
+                                    W === ab.value &&
+                                      p.default.createElement(h.View, {
+                                        style: {
+                                          height: 5,
+                                          width: 5,
+                                          borderRadius: 10,
+                                          backgroundColor: "black",
+                                        },
+                                      })
+                                  ),
+                                  p.default.createElement(
+                                    h.Text,
+                                    {
+                                      style: [_.itemText],
+                                    },
+                                    ab.key
+                                  )
+                                );
+                              })
+                            )
+                          ),
+                          p.default.createElement(
+                            h.TouchableOpacity,
+                            {
+                              onPress: function () {
+                                return D.setState({
+                                  age: !X,
+                                });
+                              },
+                              style: {
+                                padding: 5,
+                                paddingLeft: 0,
+                                marginVertical: 3,
+                                borderRadius: 3,
+                                flexDirection: "row",
+                                alignItems: "center",
+                              },
+                            },
+                            p.default.createElement(
+                              h.View,
+                              {
+                                style: {
+                                  height: 10,
+                                  width: 10,
+                                  backgroundColor: "white",
+                                  justifyContent: "center",
+                                  alignItems: "center",
+                                  marginRight: 8,
+                                },
+                              },
+                              X &&
+                                p.default.createElement(h.View, {
+                                  style: {
+                                    height: 6,
+                                    width: 6,
+                                    backgroundColor: "black",
+                                  },
+                                })
+                            ),
+                            p.default.createElement(
+                              h.Text,
+                              {
+                                style: _.itemText,
+                              },
+                              I.lang("我保證我已滿１８歲")
+                            )
+                          ),
+                          p.default.createElement(
+                            h.TouchableOpacity,
+                            {
+                              onPress: function () {
+                                return D.setState({
+                                  terms: !Y,
+                                });
+                              },
+                              style: {
+                                padding: 5,
+                                paddingLeft: 0,
+                                marginVertical: 3,
+                                borderRadius: 3,
+                                flexDirection: "row",
+                                alignItems: "center",
+                              },
+                            },
+                            p.default.createElement(
+                              h.View,
+                              {
+                                style: {
+                                  height: 10,
+                                  width: 10,
+                                  backgroundColor: "white",
+                                  justifyContent: "center",
+                                  alignItems: "center",
+                                  marginRight: 8,
+                                },
+                              },
+                              Y &&
+                                p.default.createElement(h.View, {
+                                  style: {
+                                    height: 6,
+                                    width: 6,
+                                    backgroundColor: "black",
+                                  },
+                                })
+                            ),
+                            p.default.createElement(
+                              h.Text,
+                              {
+                                style: _.itemText,
+                              },
+                              I.lang("我同意使用條款和隱私政策。")
+                            )
+                          )
+                        )
+                    ),
+                    !N &&
+                      p.default.createElement(
+                        h.View,
+                        {
+                          style: {
+                            width: "100%",
+                            marginBottom: 0,
+                          },
+                        },
+                        p.default.createElement(
+                          h.TouchableOpacity,
+                          {
+                            onPress: function () {
+                              return D.setState({
+                                lostMode: !Q,
+                              });
+                            },
+                            style: {
+                              marginVertical: 8,
+                              borderRadius: 3,
+                              flexDirection: "row",
+                              alignItems: "center",
+                            },
+                          },
+                          p.default.createElement(
+                            h.Text,
+                            {
+                              style: [_.itemText],
+                            },
+                            Q ? I.lang("返回") : I.lang("忘記密碼?")
+                          )
+                        )
+                      ),
+                    Q &&
+                      p.default.createElement(
+                        h.View,
+                        {
+                          style: {
+                            flexDirection: "row",
+                            marginTop: 50,
+                            marginBottom: 0,
+                            marginLeft: "auto",
+                          },
+                        },
+                        p.default.createElement(
+                          h.TouchableHighlight,
+                          {
+                            onPress: function () {
+                              return D.submitLost();
+                            },
+                            style: _.btn,
+                            disabled: J.isLoading,
+                          },
+                          p.default.createElement(
+                            h.Text,
+                            {
+                              style: _.btnText,
+                            },
+                            I.lang("恢復密碼")
+                          )
+                        )
+                      ),
+                    !N &&
+                      !Q &&
+                      p.default.createElement(
+                        h.View,
+                        {
+                          style: {
+                            flexDirection: "row",
+                            marginTop: 50,
+                            marginBottom: 0,
+                            marginLeft: "auto",
+                          },
+                        },
+                        p.default.createElement(
+                          h.TouchableHighlight,
+                          {
+                            onPress: function () {
+                              return D.setState({
+                                registerMode: true,
+                              });
+                            },
+                            style: [
+                              _.btn,
+                              {
+                                marginRight: 10,
+                                backgroundColor: "transparent",
+                              },
+                            ],
+                          },
+                          p.default.createElement(
+                            h.Text,
+                            {
+                              style: _.btnText,
+                            },
+                            I.lang("註冊會員")
+                          )
+                        ),
+                        p.default.createElement(
+                          h.TouchableHighlight,
+                          {
+                            onPress: function () {
+                              return D.submitLogin();
+                            },
+                            style: _.btn,
+                            disabled: J.isLoading,
+                          },
+                          p.default.createElement(
+                            h.Text,
+                            {
+                              style: _.btnText,
+                            },
+                            I.lang("會員登入")
+                          )
+                        )
+                      ),
+                    N &&
+                      p.default.createElement(
+                        h.View,
+                        {
+                          style: {
+                            flexDirection: "row",
+                            marginTop: 50,
+                            marginBottom: 0,
+                            marginLeft: "auto",
+                          },
+                        },
+                        p.default.createElement(
+                          h.TouchableHighlight,
+                          {
+                            onPress: function () {
+                              return D.setState({
+                                registerMode: false,
+                              });
+                            },
+                            style: [
+                              _.btn,
+                              {
+                                marginRight: 10,
+                                backgroundColor: "transparent",
+                              },
+                            ],
+                          },
+                          p.default.createElement(
+                            h.Text,
+                            {
+                              style: _.btnText,
+                            },
+                            I.lang("會員登入")
+                          )
+                        ),
+                        p.default.createElement(
+                          h.TouchableHighlight,
+                          {
+                            onPress: function () {
+                              return D.submitRegister();
+                            },
+                            style: _.btn,
+                            disabled: J.isLoading,
+                          },
+                          p.default.createElement(
+                            h.Text,
+                            {
+                              style: _.btnText,
+                            },
+                            I.lang("註冊會員")
+                          )
+                        )
+                      )
+                  )
+                )
+              );
+            },
+          },
+        ]),
+        B
+      );
+    })(p.Component),
+    L = x.connect(
+      function (j) {
+        return {
+          Member: j.Member,
+          Setting: j.Setting,
+        };
+      },
+      {
+        login: T.login,
+        notifications: C.notifications,
+      }
+    )(V);
+  e.default = L;
+  var _ = h.StyleSheet.create({
+    mainContainer: {
+      backgroundColor: "rgba(50, 50, 50, 1)",
+      padding: 10,
+      justifyContent: "center",
+      alignItems: "center",
+      borderRadius: 4,
+      borderColor: "rgba(0, 0, 0, 0.1)",
+    },
+    rightClose: {
+      position: "absolute",
+      right: 0,
+      top: 0,
+      padding: 20,
+      zIndex: 9,
+    },
+    mainContent: {
+      justifyContent: "center",
+      width: "100%",
+      padding: 20,
+    },
+    mainTitle: {
+      color: "white",
+      paddingTop: 10,
+      paddingBottom: 15,
+      fontSize: 14,
+      justifyContent: "center",
+      textAlign: "center",
+    },
+    btn: {
+      backgroundColor: E.colors.secondary,
+      borderColor: E.colors.secondary,
+      borderRadius: 5,
+      borderWidth: 1,
+      paddingHorizontal: 20,
+      paddingVertical: 5,
+    },
+    btnText: {
+      color: "white",
+      fontSize: 12,
+    },
+    textInput: {
+      paddingVertical: 0,
+      paddingLeft: 10,
+      borderRadius: 5,
+      fontSize: 11,
+      backgroundColor: "white",
+      height: 30,
+      width: "100%",
+    },
+    itemText: {
+      fontSize: 12,
+      color: "white",
+    },
+  });
 }

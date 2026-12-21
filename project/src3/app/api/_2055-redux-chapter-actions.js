@@ -2,7 +2,66 @@
  * module 2055
  * deps: [1,648,662]
  */
-export default function __module_2055__(g,r,i,a,m,e,d) {
-function _0x1b7d(){var _0x37cafe=['getOwnProp','AelBb','set','1|3|4|2|5|','erty','R_DATA','data','mtEoH','MmerV','function','HGsbs','SqcUq','6|7|0','ptor','defineProp','split','Ysgjz','fetchGet','ertyDescri','31887LKKiDw','fpfUD','gzPQu','864xfEFal','1333012tSQLZk','10mHUnvG','268484vsgJJj','dnsdK','100728OgBXJe','SbAMs','Fcapc','ER_DATA','LOAD_CHAPT','hasOwnProp','get','chapter','2874654LNrisH','__esModule','7180eYaOKP','NFisA','call','OjxyY','prototype','object','aeqEs','dUWtu','1239819cbqmWo','GET_CHAPTE','tKqYE','default','eFWKZ','zxODr','has'];_0x1b7d=function(){return _0x37cafe;};return _0x1b7d();}var _0x4e55ed=_0x29fc;(function(_0x2d183d,_0x40efeb){var _0x57420e=_0x29fc,_0x5bdb35=_0x2d183d();while(!![]){try{var _0x1ca3d3=-parseInt(_0x57420e(0x155))/1+parseInt(_0x57420e(0x154))/2*(parseInt(_0x57420e(0x14f))/3)+-parseInt(_0x57420e(0x153))/4+parseInt(_0x57420e(0x161))/5*(parseInt(_0x57420e(0x152))/6)+parseInt(_0x57420e(0x169))/7+parseInt(_0x57420e(0x157))/8+parseInt(_0x57420e(0x15f))/9;if(_0x1ca3d3===_0x40efeb)break;else _0x5bdb35['push'](_0x5bdb35['shift']());}catch(_0x9b07c4){_0x5bdb35['push'](_0x5bdb35['shift']());}}}(_0x1b7d,-0x2*0x23e55+-0x1543*0x27+0x57*0x1e3f));var t=r(d[0xba4+0x1817+0xbe9*-0x3]);function _0x29fc(_0x2b9daa,_0x19be79){var _0x1c8808=_0x1b7d();return _0x29fc=function(_0x49d4ee,_0x467bf3){_0x49d4ee=_0x49d4ee-325;var _0x59d557=_0x1c8808[_0x49d4ee];return _0x59d557;},_0x29fc(_0x2b9daa,_0x19be79);}Object["defineProperty"](e,"__esModule",{'value':!0}),e["chapter"]=void(-0x1675*-0x1+0x3cb*0x1+-0x1a40);var n=t(r(d[0x24af+-0x4*-0x613+-0xe*0x45b])),u=function(_0xed0a8e,_0x864500){var _0x6236a1=_0x4e55ed,_0x4522ad={'MmerV':"1|3|4|2|5|6|7|0",'OjxyY':function(_0x44f2b0,_0xb08c02){return _0x44f2b0&&_0xb08c02;},'SqcUq':function(_0x240072,_0x1f8b0c){return _0x240072===_0x1f8b0c;},'mtEoH':function(_0x355bb7,_0x107734){return _0x355bb7!=_0x107734;},'fpfUD':"object",'eFWKZ':function(_0x300815,_0x5cad4f){return _0x300815!=_0x5cad4f;},'gzPQu':"function",'Ysgjz':function(_0xfe982c,_0x350920){return _0xfe982c(_0x350920);},'NFisA':function(_0x2396ff,_0x5bec9f){return _0x2396ff!==_0x5bec9f;},'HGsbs':"default"},_0x4016e9=_0x4522ad["MmerV"]["split"]('|'),_0x524775=-0x25e8*-0x1+0x9eb*-0x1+-0x599*0x5;while(!![]){switch(_0x4016e9[_0x524775++]){case'0':return _0x1142cf;case'1':if(_0x4522ad["OjxyY"](!_0x864500,_0xed0a8e)&&_0xed0a8e["__esModule"])return _0xed0a8e;continue;case'2':if(_0x1d66cb&&_0x1d66cb["has"](_0xed0a8e))return _0x1d66cb["get"](_0xed0a8e);continue;case'3':if(_0x4522ad["SqcUq"](null,_0xed0a8e)||_0x4522ad["mtEoH"](_0x4522ad["fpfUD"],typeof _0xed0a8e)&&_0x4522ad["eFWKZ"](_0x4522ad["gzPQu"],typeof _0xed0a8e))return{'default':_0xed0a8e};continue;case'4':var _0x1d66cb=_0x4522ad["Ysgjz"](o,_0x864500);continue;case'5':var _0x1142cf={},_0x16f8df=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'6':for(var _0x4758db in _0xed0a8e)if(_0x4522ad["NFisA"](_0x4522ad["HGsbs"],_0x4758db)&&Object["prototype"]["hasOwnProperty"]["call"](_0xed0a8e,_0x4758db)){var _0x17eab1=_0x16f8df?Object["getOwnPropertyDescri"+"ptor"](_0xed0a8e,_0x4758db):null;_0x17eab1&&(_0x17eab1["get"]||_0x17eab1["set"])?Object["defineProperty"](_0x1142cf,_0x4758db,_0x17eab1):_0x1142cf[_0x4758db]=_0xed0a8e[_0x4758db];}continue;case'7':_0x1142cf["default"]=_0xed0a8e,_0x1d66cb&&_0x1d66cb["set"](_0xed0a8e,_0x1142cf);continue;}break;}}(r(d[0x36*0x6f+-0x2343+0xbdb]));function o(_0x1dab63){var _0x3c7a07=_0x4e55ed,_0x57501b={'dUWtu':function(_0x47dd4c,_0x5f51a1){return _0x47dd4c!=_0x5f51a1;},'zxODr':"function"};if(_0x57501b["dUWtu"](_0x57501b["zxODr"],typeof WeakMap))return null;var _0x371a3b=new WeakMap(),_0x3beb08=new WeakMap();return(o=function(_0x206705){return _0x206705?_0x3beb08:_0x371a3b;})(_0x1dab63);}e["chapter"]=function(_0x3fae4c,_0x1d252c,_0x12462d){var _0x4a6b6b={'aeqEs':function(_0x3a9831,_0x52edf2){return _0x3a9831(_0x52edf2);},'dnsdK':function(_0x53449a,_0x5f0296){return _0x53449a(_0x5f0296);},'tKqYE':function(_0x5cd95b,_0x5320d8){return _0x5cd95b(_0x5320d8);}};return function(_0x3fa2f3){var _0x3face6=_0x29fc,_0x129133={'AelBb':function(_0x5a380b,_0x352a13){var _0x3de559=_0x29fc;return _0x4a6b6b["aeqEs"](_0x5a380b,_0x352a13);},'Fcapc':function(_0xe37f3c,_0x4c4bd8){var _0x469c13=_0x29fc;return _0x4a6b6b["dnsdK"](_0xe37f3c,_0x4c4bd8);},'SbAMs':function(_0x2702d8,_0x5c835e){var _0x55ffff=_0x29fc;return _0x4a6b6b["tKqYE"](_0x2702d8,_0x5c835e);}};return _0x4a6b6b["tKqYE"](_0x3fa2f3,_0x4a6b6b["tKqYE"](f,_0x12462d)),n["default"]["fetchGet"](_0x3fae4c,_0x1d252c,function(_0x13843b){var _0x40cc93=_0x3face6;return _0x129133["AelBb"](_0x3fa2f3,_0x129133["Fcapc"](c,_0x13843b["data"]));},function(_0x368e22){var _0x55c7dc=_0x3face6;return _0x129133["SbAMs"](_0x3fa2f3,_0x129133["SbAMs"](c,[]));});};};var f=function(_0x5235cf){var _0x24d744=_0x4e55ed;return{'type':u["LOAD_CHAPTER_DATA"],'isLoading':_0x5235cf};},c=function(_0x56fa37){var _0x579a09=_0x4e55ed;return{'type':u["GET_CHAPTER_DATA"],'chapter':_0x56fa37};};
-
+export default function __module_2055__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.chapter = void 0);
+  var n = t(r(d[1])),
+    u = (function (b, h) {
+      if (!h && b && b.__esModule) return b;
+      if (null === b || ("object" != typeof b && "function" != typeof b))
+        return {
+          default: b,
+        };
+      var j = o(h);
+      if (j && j.has(b)) return j.get(b);
+      var k = {},
+        l = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var p in b)
+        if ("default" !== p && Object.prototype.hasOwnProperty.call(b, p)) {
+          var q = l ? Object.getOwnPropertyDescriptor(b, p) : null;
+          q && (q.get || q.set) ? Object.defineProperty(k, p, q) : (k[p] = b[p]);
+        }
+      (k.default = b), j && j.set(b, k);
+      return k;
+    })(r(d[2]));
+  function o(b) {
+    if ("function" != typeof WeakMap) return null;
+    var h = new WeakMap(),
+      j = new WeakMap();
+    return (o = function (k) {
+      return k ? j : h;
+    })(b);
+  }
+  e.chapter = function (b, h, j) {
+    return function (k) {
+      return (
+        k(f(j)),
+        n.default.fetchGet(
+          b,
+          h,
+          function (l) {
+            return k(c(l.data));
+          },
+          function (l) {
+            return k(c([]));
+          }
+        )
+      );
+    };
+  };
+  var f = function (b) {
+      return {
+        type: u.LOAD_CHAPTER_DATA,
+        isLoading: b,
+      };
+    },
+    c = function (b) {
+      return {
+        type: u.GET_CHAPTER_DATA,
+        chapter: b,
+      };
+    };
 }

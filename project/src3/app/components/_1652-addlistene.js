@@ -2,6 +2,332 @@
  * module 1652
  * deps: []
  */
-export default function __module_1652__(g,r,i,a,m,e,d) {
-var _0xe1d82=_0x39ef;(function(_0x2d0635,_0x3e6d2d){var _0x1b2ec3=_0x39ef,_0xcb2d8e=_0x2d0635();while(!![]){try{var _0x17c213=-parseInt(_0x1b2ec3(0xa1))/(0x24b*-0xf+-0x7*-0x587+0x7*-0x9d)+-parseInt(_0x1b2ec3(0x6b))/(0x1139*-0x1+0x1afd*0x1+-0x9c2)*(-parseInt(_0x1b2ec3(0x70))/(-0x22c+-0x64d*0x1+-0xb5*-0xc))+-parseInt(_0x1b2ec3(0xc5))/(-0x1edb+-0x204b+0x3f2a)+-parseInt(_0x1b2ec3(0xaa))/(0x3*-0x5e7+0x1eba+-0x1*0xd00)*(-parseInt(_0x1b2ec3(0x9a))/(0x641+-0x1287+0xc4c))+parseInt(_0x1b2ec3(0x85))/(0xc5a+0x13*0x191+-0x2a16)*(parseInt(_0x1b2ec3(0xca))/(-0xdee+0x2f*-0xc7+0x327f))+-parseInt(_0x1b2ec3(0xe1))/(-0x3*-0xb27+0x6*0x569+-0x752*0x9)*(-parseInt(_0x1b2ec3(0x96))/(-0x10b*0x21+-0x1dbd+0x4032))+parseInt(_0x1b2ec3(0x98))/(0xe06+-0x19*-0x113+-0x28d6)*(-parseInt(_0x1b2ec3(0xfc))/(-0x8ab+0xf24+0x149*-0x5));if(_0x17c213===_0x3e6d2d)break;else _0xcb2d8e['push'](_0xcb2d8e['shift']());}catch(_0x1418b6){_0xcb2d8e['push'](_0xcb2d8e['shift']());}}}(_0x2207,0x796fc+-0x1e*-0x739+0x3803d*0x1));var t=r(d[0x1a48*-0x1+0x710*0x1+0x1338]);Object[_0xe1d82(0xdc)+_0xe1d82(0x9b)](e,_0xe1d82(0xa7),{'value':!(0x702+-0x60a+-0x4*0x3e)}),e[_0xe1d82(0xf7)]=void(-0x1195+-0x1c57*-0x1+-0xac2);function _0x39ef(_0x4eb266,_0x536ed8){var _0x410b29=_0x2207();return _0x39ef=function(_0x86a5c1,_0x586dc1){_0x86a5c1=_0x86a5c1-(0x2ef+0x78c*0x1+0xa12*-0x1);var _0x39b752=_0x410b29[_0x86a5c1];return _0x39b752;},_0x39ef(_0x4eb266,_0x536ed8);}function _0x2207(){var _0x1cee74=['SyUcE','scroll','apply','XoJOg','LXMZO','bPIaU','View','Tabs','qiEDq','addListene','ZGkTj','3|0|1|4|2','main','darkMode','LzZYD','vGhFr','Text','Component','undefined','100%','idMount','口氣請注意(*重要)','bIDzB','2177420oTcOsx','Animated','componentD','sham','iOYqp','1864LUoErd','請遵守','ullJi','題\x0a2.禁止留個人聯','forum','createElem','componentW','get','state','論是自由的，但請互相','文不對題評論\x0a4.評','chat','\x0a1.禁止任何政治話','Lzzzp','getOwnProp','white','YXGdf','lang','defineProp','NFWvM','gtBdI','MIwlH','論管理員有權扣分/永','279XRrNCq','secondary','顯示全部','all','違規將永久刪除帳號。','ent','尊重\x0a5.催更可以但','xDbgZ','gssCB','Value','rqomZ','qJfkZ','constructo','valueOf','yDark','set','manhua','Dark','閒聊大廳',',666,每日刷分,','StatusBar','《社群規範》','default','UWaLY','cZUwI','FFYwM','jTiwa','36VMvEyQ','background','primaryDar','BAN\x0a※何謂\x20【無','30298HXLWaz','has','1|4|0|3|7|','ZFRBD','krKcT','75CiVWZE','idUpdate','light-cont','qPRXE','row','Tab','ptor','construct','gIeqM','OrASq','psaoE','colors','BFPBo','blur','euPRn','illUnmount','hasOwnProp','prototype','jhcrf','DQxsl','psoLN','46991NHNqOA','props','_unsubscri','focus','bCvlZ','HhAZe','gcDav','navigation','lvClR','isBlur','underline','，劇透請開屏蔽。多次','絡資訊\x0a3.無意義評','_onBlur','hyCxM','render','漫畫評論','346990PgCWOr','dnVBC','9090917eSfOZl','YLSkJ','9224526moWaYb','erty','rqpsM','2|5|6','_isMounted','call','XcHDh','749937nmUklJ','Bar','split','ertyDescri','function','object','__esModule','showStatus','setState','5IriByA','textPrimar','意義評論】？5555','VVBgu'];_0x2207=function(){return _0x1cee74;};return _0x2207();}var n=t(r(d[0x2*-0x797+-0xb5*0x1+0x71*0x24])),o=t(r(d[0x243*0xd+0x1*-0x164+-0x1c01])),l=t(r(d[0x2009+-0x272*0xe+0x1*0x236])),u=t(r(d[-0x1735+-0x65*-0x53+-0x986])),c=t(r(d[0x2*0xa3f+-0x1*-0x1cd0+-0x3149])),s=t(r(d[0x1c*0x13c+-0x1a8+-0x20e2])),f=function(_0x4319e0,_0x5c69fe){var _0x4e8585=_0xe1d82,_0x5d6e67={'qJfkZ':_0x4e8585(0x6d)+_0x4e8585(0x9d),'YLSkJ':function(_0x1ac20a,_0x80d219){return _0x1ac20a(_0x80d219);},'MIwlH':function(_0x4ccfcb,_0x2169f0){return _0x4ccfcb&&_0x2169f0;},'euPRn':function(_0x1da46c,_0x61e2e6){return _0x1da46c!==_0x61e2e6;},'hyCxM':_0x4e8585(0xf7),'rqomZ':function(_0x576387,_0x35f11d){return _0x576387===_0x35f11d;},'XoJOg':function(_0x313103,_0xa63917){return _0x313103!=_0xa63917;},'VVBgu':_0x4e8585(0xa6),'LzZYD':_0x4e8585(0xa5)},_0x496076=_0x5d6e67[_0x4e8585(0xec)][_0x4e8585(0xa3)]('|'),_0x9a2d68=-0x1fe7+0x2425+0x6*-0xb5;while(!![]){switch(_0x496076[_0x9a2d68++]){case'0':var _0x33f841=_0x5d6e67[_0x4e8585(0x99)](S,_0x5c69fe);continue;case'1':if(_0x5d6e67[_0x4e8585(0xdf)](!_0x5c69fe,_0x4319e0)&&_0x4319e0[_0x4e8585(0xa7)])return _0x4319e0;continue;case'2':for(var _0x5f293d in _0x4319e0)if(_0x5d6e67[_0x4e8585(0x7e)](_0x5d6e67[_0x4e8585(0x93)],_0x5f293d)&&Object[_0x4e8585(0x81)][_0x4e8585(0x80)+_0x4e8585(0x9b)][_0x4e8585(0x9f)](_0x4319e0,_0x5f293d)){var _0x315640=_0x4294a6?Object[_0x4e8585(0xd8)+_0x4e8585(0xa4)+_0x4e8585(0x76)](_0x4319e0,_0x5f293d):null;_0x315640&&(_0x315640[_0x4e8585(0xd1)]||_0x315640[_0x4e8585(0xf0)])?Object[_0x4e8585(0xdc)+_0x4e8585(0x9b)](_0x1719aa,_0x5f293d,_0x315640):_0x1719aa[_0x5f293d]=_0x4319e0[_0x5f293d];}continue;case'3':if(_0x33f841&&_0x33f841[_0x4e8585(0x6c)](_0x4319e0))return _0x33f841[_0x4e8585(0xd1)](_0x4319e0);continue;case'4':if(_0x5d6e67[_0x4e8585(0xeb)](null,_0x4319e0)||_0x5d6e67[_0x4e8585(0xb1)](_0x5d6e67[_0x4e8585(0xad)],typeof _0x4319e0)&&_0x5d6e67[_0x4e8585(0xb1)](_0x5d6e67[_0x4e8585(0xbc)],typeof _0x4319e0))return{'default':_0x4319e0};continue;case'5':_0x1719aa[_0x4e8585(0xf7)]=_0x4319e0,_0x33f841&&_0x33f841[_0x4e8585(0xf0)](_0x4319e0,_0x1719aa);continue;case'6':return _0x1719aa;case'7':var _0x1719aa={},_0x4294a6=Object[_0x4e8585(0xdc)+_0x4e8585(0x9b)]&&Object[_0x4e8585(0xd8)+_0x4e8585(0xa4)+_0x4e8585(0x76)];continue;}break;}}(r(d[-0x626+0x1864+-0x1237])),p=r(d[-0x1edd+0x11bf+0x1*0xd26]),h=t(r(d[0x95*-0x9+-0x45a+0x38*0x2c])),y=r(d[0x2028+0x4*-0x92c+-0x1*-0x492]),b=t(r(d[0x3*0x55e+-0x612+-0x9fd])),v=t(r(d[0x1c7*-0xe+0x7a+0x4e4*0x5])),k=r(d[-0x1d5c+0x8ad*-0x4+0x401d]),w=r(d[-0x1*-0x1654+-0x1*0x110f+-0x537]);function S(_0x508575){var _0x519f48=_0xe1d82,_0x2098cf={'SyUcE':function(_0xf2d67b,_0x48716a){return _0xf2d67b!=_0x48716a;},'rqpsM':_0x519f48(0xa5)};if(_0x2098cf[_0x519f48(0xae)](_0x2098cf[_0x519f48(0x9c)],typeof WeakMap))return null;var _0x5bbba9=new WeakMap(),_0x43e473=new WeakMap();return(S=function(_0x1ad483){return _0x1ad483?_0x43e473:_0x5bbba9;})(_0x508575);}function B(){var _0x3384d7=_0xe1d82,_0x51d192={'krKcT':function(_0x3b58fd,_0x23a395){return _0x3b58fd==_0x23a395;},'FFYwM':_0x3384d7(0xc0),'psoLN':_0x3384d7(0xa5)};if(_0x51d192[_0x3384d7(0x6f)](_0x51d192[_0x3384d7(0xfa)],typeof Reflect)||!Reflect[_0x3384d7(0x77)])return!(0x24e8+0xa*0x91+0x11*-0x281);if(Reflect[_0x3384d7(0x77)][_0x3384d7(0xc8)])return!(0xf*0x13d+0x1283*-0x1+-0x1*0xf);if(_0x51d192[_0x3384d7(0x6f)](_0x51d192[_0x3384d7(0x84)],typeof Proxy))return!(0x2*0xb73+-0x44f*-0x1+-0xc7*0x23);try{return Boolean[_0x3384d7(0x81)][_0x3384d7(0xee)][_0x3384d7(0x9f)](Reflect[_0x3384d7(0x77)](Boolean,[],function(){})),!(0x48+-0x98e+0x1*0x946);}catch(_0x1698d3){return!(0x3a6+-0x146a+0x3*0x597);}}var M={'tabStyle':{'paddingLeft':0xa,'paddingRight':0xa},'textStyle':{'color':_0xe1d82(0xd9)},'activeTextStyle':{'color':_0xe1d82(0xd9)}},T=function(_0x17d83d){var _0x1de2ee=_0xe1d82,_0xb572eb={'lvClR':function(_0x3dbe2c,_0x53df8d,_0x4b6ec4){return _0x3dbe2c(_0x53df8d,_0x4b6ec4);},'psaoE':_0x1de2ee(0xb9),'XcHDh':_0x1de2ee(0x88),'dnVBC':_0x1de2ee(0x7d),'jhcrf':_0x1de2ee(0xd9),'ullJi':_0x1de2ee(0x8f),'YXGdf':_0x1de2ee(0xc1),'qPRXE':_0x1de2ee(0x74),'gtBdI':_0x1de2ee(0x72)+_0x1de2ee(0xe6),'qiEDq':_0x1de2ee(0xe3),'DQxsl':function(_0x3d2601,_0x13b588){return _0x3d2601===_0x13b588;},'cZUwI':_0x1de2ee(0xe4),'ZFRBD':_0x1de2ee(0x95),'bIDzB':_0x1de2ee(0xf1),'gssCB':_0x1de2ee(0xf3),'xDbgZ':function(_0x1e99e2,_0x4382e4){return _0x1e99e2===_0x4382e4;},'ZGkTj':function(_0xd46801,_0x218450){return _0xd46801===_0x218450;},'HhAZe':_0x1de2ee(0xcb),'gIeqM':_0x1de2ee(0xf6),'jTiwa':_0x1de2ee(0x90)+_0x1de2ee(0xe5)+_0x1de2ee(0xd6)+_0x1de2ee(0xcd)+_0x1de2ee(0x91)+_0x1de2ee(0xe0)+_0x1de2ee(0x6a)+_0x1de2ee(0xac)+_0x1de2ee(0xf4)+_0x1de2ee(0xd4)+_0x1de2ee(0xd3)+_0x1de2ee(0xe7)+_0x1de2ee(0xc3),'BFPBo':_0x1de2ee(0xd5),'UWaLY':function(_0x59c36c){return _0x59c36c();},'LXMZO':_0x1de2ee(0xc7)+_0x1de2ee(0x71),'bPIaU':_0x1de2ee(0xc7)+_0x1de2ee(0xc2),'gcDav':_0x1de2ee(0xd0)+_0x1de2ee(0x7f),'NFWvM':_0x1de2ee(0x94)};(0x15fd+-0x588+-0x1075,u[_0x1de2ee(0xf7)])(_0xab2076,_0x17d83d);var _0xe52603,_0x429461,_0xbc6cc0=(_0xe52603=_0xab2076,_0x429461=_0xb572eb[_0x1de2ee(0xf8)](B),function(){var _0x190c05=_0x1de2ee,_0x1e22a3,_0x46db78=(-0x1a3c+0xab1+-0x17*-0xad,s[_0x190c05(0xf7)])(_0xe52603);if(_0x429461){var _0x4b8827=(0x2357+-0x2111*0x1+0x6*-0x61,s[_0x190c05(0xf7)])(this)[_0x190c05(0xed)+'r'];_0x1e22a3=Reflect[_0x190c05(0x77)](_0x46db78,arguments,_0x4b8827);}else _0x1e22a3=_0x46db78[_0x190c05(0xb0)](this,arguments);return(0x1f63+-0x1*0x121e+-0xd45,c[_0x190c05(0xf7)])(this,_0x1e22a3);});function _0xab2076(_0x314b9f){var _0x51dad9=_0x1de2ee,_0x4f89c3;return(-0xd*-0x23b+0x151f+-0x321e,o[_0x51dad9(0xf7)])(this,_0xab2076),(_0x4f89c3=_0xbc6cc0[_0x51dad9(0x9f)](this,_0x314b9f))[_0x51dad9(0xaf)]=new p[(_0x51dad9(0xc6))][(_0x51dad9(0xea))](-0x26c6+-0x2243+0xa6f*0x7),_0x4f89c3[_0x51dad9(0xd2)]={'showStatusBar':!(-0x1*0x665+-0xd*-0x112+-0x785),'showNewThemeModal':!(0x9ff+0x23a+0x30e*-0x4),'currentIndex':0x0,'isBlur':!(0xf1b+-0x1*0x191d+-0xb*-0xe9)},_0x4f89c3;}return(-0x5*0x7c9+0xcee+-0x533*-0x5,l[_0x1de2ee(0xf7)])(_0xab2076,[{'key':_0xb572eb[_0x1de2ee(0xb2)],'value':function(_0x35ddc2,_0x51feef){}},{'key':_0xb572eb[_0x1de2ee(0xb3)],'value':function(){var _0x8d7ea7=_0x1de2ee,_0x2862e5=_0xb572eb[_0x8d7ea7(0x7a)][_0x8d7ea7(0xa3)]('|'),_0x4f5c99=-0x706*0x4+-0xf49+0x2b61;while(!![]){switch(_0x2862e5[_0x4f5c99++]){case'0':this[_0x8d7ea7(0x9e)]=!(-0x19*0xdd+0xaf1+0xe3*0xc);continue;case'1':var _0xf90969=this[_0x8d7ea7(0x86)],_0x55466e=_0xf90969[_0x8d7ea7(0x8c)];continue;case'2':this[_0x8d7ea7(0x87)+'be']=_0x55466e[_0x8d7ea7(0xb7)+'r'](_0xb572eb[_0x8d7ea7(0xa0)],function(){var _0x3a9796=_0x8d7ea7,_0x33a378={'OrASq':function(_0x20b517,_0x59d236,_0x35ddf2){var _0x41d4df=_0x39ef;return _0xb572eb[_0x41d4df(0x8d)](_0x20b517,_0x59d236,_0x35ddf2);}};_0x428685[_0x3a9796(0xa9)]({'showStatusBar':!_0x428685[_0x3a9796(0xd2)][_0x3a9796(0xa8)+_0x3a9796(0xa2)],'isBlur':!(-0x12e7+0x533*-0x2+0x1d4e)},function(){var _0x47b1c4=_0x3a9796;_0x33a378[_0x47b1c4(0x79)](setTimeout,function(){var _0x90755e=_0x47b1c4;_0x428685[_0x90755e(0xa9)]({'showStatusBar':!_0x428685[_0x90755e(0xd2)][_0x90755e(0xa8)+_0x90755e(0xa2)]});},-0xa50+-0xb68+0x15ea);});}),this[_0x8d7ea7(0x92)]=_0x55466e[_0x8d7ea7(0xb7)+'r'](_0xb572eb[_0x8d7ea7(0x97)],function(){var _0x3b83b8=_0x8d7ea7;_0x428685[_0x3b83b8(0x9e)]&&_0x428685[_0x3b83b8(0xa9)]({'isBlur':!(0x1*-0xc84+-0x3*-0xc0e+-0x17a6)});});continue;case'3':var _0x428685=this;continue;case'4':_0xf90969[_0x8d7ea7(0xce)];continue;}break;}}},{'key':_0xb572eb[_0x1de2ee(0x8b)],'value':function(){var _0x4a0191=_0x1de2ee;this[_0x4a0191(0x87)+'be'](),this[_0x4a0191(0x92)](),this[_0x4a0191(0x9e)]=!(-0x1*-0xe36+0x1d2a+-0x2b5f);}},{'key':_0xb572eb[_0x1de2ee(0xdd)],'value':function(){var _0x3a378d=_0x1de2ee,_0xe60229={'vGhFr':_0xb572eb[_0x3a378d(0x82)],'Lzzzp':_0xb572eb[_0x3a378d(0xcc)],'iOYqp':_0xb572eb[_0x3a378d(0xda)],'bCvlZ':_0xb572eb[_0x3a378d(0x73)]},_0x133947=this,_0x515ba8=this[_0x3a378d(0xd2)],_0x8c5358=_0x515ba8[_0x3a378d(0xa8)+_0x3a378d(0xa2)];return!_0x515ba8[_0x3a378d(0x8e)]&&f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](p[_0x3a378d(0xb4)],{'style':{'flex':0x1}},_0x8c5358&&f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](p[_0x3a378d(0xf5)],{'backgroundColor':w[_0x3a378d(0x7b)][_0x3a378d(0xba)],'translucent':!(0x14d8+0x2*-0x548+-0xa48),'barStyle':_0xb572eb[_0x3a378d(0xde)],'hidden':!(-0x25bf+-0xf5b*0x1+-0x5*-0xa9f)}),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](b[_0x3a378d(0xf7)],{'backgroundOpacity':w[_0x3a378d(0x7b)][_0x3a378d(0xba)]}),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](y[_0x3a378d(0xb5)],{'locked':!(0x23*0xb3+-0x1*-0x1a4b+-0x32c4),'onChangeTab':function(_0x4cebc6){var _0x1ed7c6=_0x3a378d;_0x133947[_0x1ed7c6(0xa9)]({'currentIndex':_0x4cebc6['i']});},'renderTabBar':function(_0x5306c2){var _0x471e03=_0x3a378d;return f[_0x471e03(0xf7)][_0x471e03(0xcf)+_0x471e03(0xe6)](v[_0x471e03(0xf7)],{'textFontSize':0xe,'containerStyle':{'marginTop':0x2d,'height':0x2d},'inActiveColor':_0xe60229[_0x471e03(0xbd)],'activeType':_0xe60229[_0x471e03(0xd7)],'activeStyle':{'width':_0xe60229[_0x471e03(0xc9)],'height':0x3,'borderRadius':0x0},'tabsStyle':{'paddingTop':0x3,'paddingBottom':0x3,'flexDirection':_0xe60229[_0x471e03(0x89)]}});}},f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](y[_0x3a378d(0x75)],(-0x12b3*-0x1+0x237+-0x14ea,n[_0x3a378d(0xf7)])({'heading':(0xc9*-0xd+0x511+0x524*0x1,k[_0x3a378d(0xdb)])(_0xb572eb[_0x3a378d(0xb6)])},M,{'style':[{'flex':0x1,'paddingTop':0xa},_0xb572eb[_0x3a378d(0x83)]('1',g[_0x3a378d(0xbb)])?{'backgroundColor':w[_0x3a378d(0x7b)][_0x3a378d(0x69)+'k']}:{}]}),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](h[_0x3a378d(0xf7)],{'hideFooter':!(0x140f+-0x13e1+-0x2e),'mode':_0xb572eb[_0x3a378d(0xf9)],'commentOpenModal':!(-0x2*0xaaf+-0xf05+0x2464)})),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](y[_0x3a378d(0x75)],(-0x7*-0x407+0x1dc0+-0x39f1,n[_0x3a378d(0xf7)])({'heading':(-0x1a9a+0x1f9e+-0x1*0x504,k[_0x3a378d(0xdb)])(_0xb572eb[_0x3a378d(0x6e)])},M,{'style':[{'flex':0x1,'paddingTop':0xa},_0xb572eb[_0x3a378d(0x83)]('1',g[_0x3a378d(0xbb)])?{'backgroundColor':w[_0x3a378d(0x7b)][_0x3a378d(0x69)+'k']}:{}]}),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](h[_0x3a378d(0xf7)],{'hideFooter':!(-0x231a+-0x1a54+0x3d6e),'mode':_0xb572eb[_0x3a378d(0xc4)],'commentOpenModal':!(0x1b3d+-0x947+-0x11f5*0x1)})),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](y[_0x3a378d(0x75)],(0x12dc+0x14b+-0x1427,n[_0x3a378d(0xf7)])({'heading':(-0xdee+0x447*-0x9+0x346d*0x1,k[_0x3a378d(0xdb)])(_0xb572eb[_0x3a378d(0xe9)])},M,{'style':[{'flex':0x1,'paddingTop':0xa},_0xb572eb[_0x3a378d(0xe8)]('1',g[_0x3a378d(0xbb)])?{'backgroundColor':w[_0x3a378d(0x7b)][_0x3a378d(0x69)+'k']}:{}]}),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](h[_0x3a378d(0xf7)],{'listHeaderComponent':f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](p[_0x3a378d(0xb4)],{'style':[{'padding':0xa},_0xb572eb[_0x3a378d(0xb8)]('1',g[_0x3a378d(0xbb)])?{'backgroundColor':w[_0x3a378d(0x7b)][_0x3a378d(0xfd)+_0x3a378d(0xf2)]}:{}]},f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](p[_0x3a378d(0xbe)],{'style':_0xb572eb[_0x3a378d(0x83)]('1',g[_0x3a378d(0xbb)])?{'color':w[_0x3a378d(0x7b)][_0x3a378d(0xab)+_0x3a378d(0xef)]}:{}},(0x1956+-0x2353+0x9fd,k[_0x3a378d(0xdb)])(_0xb572eb[_0x3a378d(0x8a)]),f[_0x3a378d(0xf7)][_0x3a378d(0xcf)+_0x3a378d(0xe6)](p[_0x3a378d(0xbe)],{'style':{'color':w[_0x3a378d(0x7b)][_0x3a378d(0xe2)]}},(0x17ec*0x1+0x23c5+-0x7*0x887,k[_0x3a378d(0xdb)])(_0xb572eb[_0x3a378d(0x78)])),(-0x830*0x2+0x6f*0x13+0x823,k[_0x3a378d(0xdb)])(_0xb572eb[_0x3a378d(0xfb)]))),'hideFooter':!(0x3*0x14f+-0x9d*0x3e+0x221a),'mode':_0xb572eb[_0x3a378d(0x7c)]}))));}}]),_0xab2076;}(f[_0xe1d82(0xbf)]);e[_0xe1d82(0xf7)]=T;
+export default function __module_1652__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    c = t(r(d[5])),
+    s = t(r(d[6])),
+    f = (function (j, q) {
+      if (!q && j && j.__esModule) return j;
+      if (null === j || ("object" != typeof j && "function" != typeof j))
+        return {
+          default: j,
+        };
+      var x = S(q);
+      if (x && x.has(j)) return x.get(j);
+      var z = {},
+        A = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var C in j)
+        if ("default" !== C && Object.prototype.hasOwnProperty.call(j, C)) {
+          var D = A ? Object.getOwnPropertyDescriptor(j, C) : null;
+          D && (D.get || D.set) ? Object.defineProperty(z, C, D) : (z[C] = j[C]);
+        }
+      (z.default = j), x && x.set(j, z);
+      return z;
+    })(r(d[7])),
+    p = r(d[8]),
+    h = t(r(d[9])),
+    y = r(d[10]),
+    b = t(r(d[11])),
+    v = t(r(d[12])),
+    k = r(d[13]),
+    w = r(d[14]);
+  function S(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      x = new WeakMap();
+    return (S = function (z) {
+      return z ? x : q;
+    })(j);
+  }
+  function B() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var M = {
+      tabStyle: {
+        paddingLeft: 10,
+        paddingRight: 10,
+      },
+      textStyle: {
+        color: "white",
+      },
+      activeTextStyle: {
+        color: "white",
+      },
+    },
+    T = (function (j) {
+      u.default(A, j);
+      var q,
+        x,
+        z =
+          ((q = A),
+          (x = B()),
+          function () {
+            var C,
+              D = s.default(q);
+            if (x) {
+              var E = s.default(this).constructor;
+              C = Reflect.construct(D, arguments, E);
+            } else C = D.apply(this, arguments);
+            return c.default(this, C);
+          });
+      function A(C) {
+        var D;
+        return (
+          o.default(this, A),
+          ((D = z.call(this, C)).scroll = new p.Animated.Value(0)),
+          (D.state = {
+            showStatusBar: true,
+            showNewThemeModal: false,
+            currentIndex: 0,
+            isBlur: false,
+          }),
+          D
+        );
+      }
+      return (
+        l.default(A, [
+          {
+            key: "componentDidUpdate",
+            value: function (C, D) {},
+          },
+          {
+            key: "componentDidMount",
+            value: function () {
+              var C = this;
+              this._isMounted = true;
+              var D = this.props,
+                E = D.navigation;
+              D.forum;
+              (this._unsubscribe = E.addListener("focus", function () {
+                C.setState(
+                  {
+                    showStatusBar: !C.state.showStatusBar,
+                    isBlur: false,
+                  },
+                  function () {
+                    setTimeout(function () {
+                      C.setState({
+                        showStatusBar: !C.state.showStatusBar,
+                      });
+                    }, 50);
+                  }
+                );
+              })),
+                (this._onBlur = E.addListener("blur", function () {
+                  C._isMounted &&
+                    C.setState({
+                      isBlur: true,
+                    });
+                }));
+            },
+          },
+          {
+            key: "componentWillUnmount",
+            value: function () {
+              this._unsubscribe(), this._onBlur(), (this._isMounted = false);
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var C = this,
+                D = this.state,
+                E = D.showStatusBar;
+              return (
+                !D.isBlur &&
+                f.default.createElement(
+                  p.View,
+                  {
+                    style: {
+                      flex: 1,
+                    },
+                  },
+                  E &&
+                    f.default.createElement(p.StatusBar, {
+                      backgroundColor: w.colors.main,
+                      translucent: true,
+                      barStyle: "light-content",
+                      hidden: false,
+                    }),
+                  f.default.createElement(b.default, {
+                    backgroundOpacity: w.colors.main,
+                  }),
+                  f.default.createElement(
+                    y.Tabs,
+                    {
+                      locked: true,
+                      onChangeTab: function (F) {
+                        C.setState({
+                          currentIndex: F.i,
+                        });
+                      },
+                      renderTabBar: function (F) {
+                        return f.default.createElement(v.default, {
+                          textFontSize: 14,
+                          containerStyle: {
+                            marginTop: 45,
+                            height: 45,
+                          },
+                          inActiveColor: "white",
+                          activeType: "underline",
+                          activeStyle: {
+                            width: "100%",
+                            height: 3,
+                            borderRadius: 0,
+                          },
+                          tabsStyle: {
+                            paddingTop: 3,
+                            paddingBottom: 3,
+                            flexDirection: "row",
+                          },
+                        });
+                      },
+                    },
+                    f.default.createElement(
+                      y.Tab,
+                      n.default(
+                        {
+                          heading: k.lang("顯示全部"),
+                        },
+                        M,
+                        {
+                          style: [
+                            {
+                              flex: 1,
+                              paddingTop: 10,
+                            },
+                            "1" === g.darkMode
+                              ? {
+                                  backgroundColor: w.colors.primaryDark,
+                                }
+                              : {},
+                          ],
+                        }
+                      ),
+                      f.default.createElement(h.default, {
+                        hideFooter: true,
+                        mode: "all",
+                        commentOpenModal: false,
+                      })
+                    ),
+                    f.default.createElement(
+                      y.Tab,
+                      n.default(
+                        {
+                          heading: k.lang("漫畫評論"),
+                        },
+                        M,
+                        {
+                          style: [
+                            {
+                              flex: 1,
+                              paddingTop: 10,
+                            },
+                            "1" === g.darkMode
+                              ? {
+                                  backgroundColor: w.colors.primaryDark,
+                                }
+                              : {},
+                          ],
+                        }
+                      ),
+                      f.default.createElement(h.default, {
+                        hideFooter: true,
+                        mode: "manhua",
+                        commentOpenModal: false,
+                      })
+                    ),
+                    f.default.createElement(
+                      y.Tab,
+                      n.default(
+                        {
+                          heading: k.lang("閒聊大廳"),
+                        },
+                        M,
+                        {
+                          style: [
+                            {
+                              flex: 1,
+                              paddingTop: 10,
+                            },
+                            "1" === g.darkMode
+                              ? {
+                                  backgroundColor: w.colors.primaryDark,
+                                }
+                              : {},
+                          ],
+                        }
+                      ),
+                      f.default.createElement(h.default, {
+                        listHeaderComponent: f.default.createElement(
+                          p.View,
+                          {
+                            style: [
+                              {
+                                padding: 10,
+                              },
+                              "1" === g.darkMode
+                                ? {
+                                    backgroundColor: w.colors.backgroundDark,
+                                  }
+                                : {},
+                            ],
+                          },
+                          f.default.createElement(
+                            p.Text,
+                            {
+                              style:
+                                "1" === g.darkMode
+                                  ? {
+                                      color: w.colors.textPrimaryDark,
+                                    }
+                                  : {},
+                            },
+                            k.lang("請遵守"),
+                            f.default.createElement(
+                              p.Text,
+                              {
+                                style: {
+                                  color: w.colors.secondary,
+                                },
+                              },
+                              k.lang("《社群規範》")
+                            ),
+                            k.lang(
+                              "，劇透請開屏蔽。多次違規將永久刪除帳號。\n1.禁止任何政治話題\n2.禁止留個人聯絡資訊\n3.無意義評論管理員有權扣分/永BAN\n※何謂 【無意義評論】？5555,666,每日刷分,文不對題評論\n4.評論是自由的，但請互相尊重\n5.催更可以但口氣請注意(*重要)"
+                            )
+                          )
+                        ),
+                        hideFooter: false,
+                        mode: "chat",
+                      })
+                    )
+                  )
+                )
+              );
+            },
+          },
+        ]),
+        A
+      );
+    })(f.Component);
+  e.default = T;
 }

@@ -2,7 +2,202 @@
  * module 2143
  * deps: [1,155,156,157,159,162,55,2,730,1629,718,729,651]
  */
-export default function __module_2143__(g,r,i,a,m,e,d) {
-var _0x3acd53=_0x2968;(function(_0x4e84ed,_0x121c1f){var _0x5dcd96=_0x2968,_0x1dbd4d=_0x4e84ed();while(!![]){try{var _0x80822b=parseInt(_0x5dcd96(0x1c8))/1+parseInt(_0x5dcd96(0x1cb))/2+-parseInt(_0x5dcd96(0x196))/3+-parseInt(_0x5dcd96(0x1c0))/4+parseInt(_0x5dcd96(0x18d))/5*(parseInt(_0x5dcd96(0x193))/6)+-parseInt(_0x5dcd96(0x18c))/7+parseInt(_0x5dcd96(0x17e))/8;if(_0x80822b===_0x121c1f)break;else _0x1dbd4d['push'](_0x1dbd4d['shift']());}catch(_0x13411e){_0x1dbd4d['push'](_0x1dbd4d['shift']());}}}(_0x5d89,0x30*-0x6999+0x13*0x3490+0x1e943e));var t=r(d[0x53*-0x5b+-0x1f*-0xc1+0x1*0x622]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0x437+0x1274+-0xe3d);var n=t(r(d[-0x3e6*-0x1+0x15e5+0x19ca*-0x1])),o=t(r(d[-0x95*0x3d+0x11ac+-0x11d7*-0x1])),l=t(r(d[0xe5c+-0x8cd*-0x3+0x8*-0x518])),u=t(r(d[-0x2*-0x1272+0x1*0x970+-0x270*0x13])),f=t(r(d[0x17f3+0x22b0+0x138a*-0x3])),c=function(_0x16e028,_0x10cba1){var _0x3c254a=_0x3acd53,_0x546c94={'iECKa':"3|2|6|7|5|0|4|1",'FKAym':function(_0x2b5355,_0x3b6f6c){return _0x2b5355!==_0x3b6f6c;},'ELkaU':"default",'pagat':function(_0x579ec9,_0xc35fa3){return _0x579ec9===_0xc35fa3;},'IkqHE':function(_0x507f34,_0x500c58){return _0x507f34!=_0x500c58;},'CPeWw':"object",'LPlTM':"function",'QZazm':function(_0x6e9900,_0x13a3ba){return _0x6e9900&&_0x13a3ba;},'YXXnd':function(_0x2e6f1f,_0x32481e){return _0x2e6f1f(_0x32481e);}},_0x3988ef=_0x546c94["iECKa"]["split"]('|'),_0x1c6537=0x1652+-0x3a3*-0x9+-0x11*0x33d;while(!![]){switch(_0x3988ef[_0x1c6537++]){case'0':for(var _0x811614 in _0x16e028)if(_0x546c94["FKAym"](_0x546c94["ELkaU"],_0x811614)&&Object["prototype"]["hasOwnProperty"]["call"](_0x16e028,_0x811614)){var _0x3f89fc=_0x1b5d06?Object["getOwnPropertyDescri"+"ptor"](_0x16e028,_0x811614):null;_0x3f89fc&&(_0x3f89fc["get"]||_0x3f89fc["set"])?Object["defineProperty"](_0x5d1d8e,_0x811614,_0x3f89fc):_0x5d1d8e[_0x811614]=_0x16e028[_0x811614];}continue;case'1':return _0x5d1d8e;case'2':if(_0x546c94["pagat"](null,_0x16e028)||_0x546c94["IkqHE"](_0x546c94["CPeWw"],typeof _0x16e028)&&_0x546c94["IkqHE"](_0x546c94["LPlTM"],typeof _0x16e028))return{'default':_0x16e028};continue;case'3':if(_0x546c94["QZazm"](!_0x10cba1,_0x16e028)&&_0x16e028["__esModule"])return _0x16e028;continue;case'4':_0x5d1d8e["default"]=_0x16e028,_0x530f43&&_0x530f43["set"](_0x16e028,_0x5d1d8e);continue;case'5':var _0x5d1d8e={},_0x1b5d06=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'6':var _0x530f43=_0x546c94["YXXnd"](b,_0x10cba1);continue;case'7':if(_0x530f43&&_0x530f43["has"](_0x16e028))return _0x530f43["get"](_0x16e028);continue;}break;}}(r(d[0x1*0x834+0x1fea+0x503*-0x8])),s=r(d[0x211*0x3+0xa77+-0x10a3]),p=t(r(d[-0x1514+0x1*-0x795+0x1cb1])),y=t(r(d[-0x1f3*-0x2+-0xa03*-0x2+-0x17e3])),h=t(r(d[0x1bef*-0x1+-0x138*0x13+0x3321])),w=r(d[-0x3e+-0x1a9e+0x1ae7*0x1]),v=r(d[0x1ecb*0x1+-0x3*0x2cf+-0x1*0x1652]);function b(_0x323325){var _0x3ac249=_0x3acd53,_0x2e887c={'ZkNLL':function(_0x5c63cb,_0x24971b){return _0x5c63cb!=_0x24971b;},'ylEtz':"function"};if(_0x2e887c["ZkNLL"](_0x2e887c["ylEtz"],typeof WeakMap))return null;var _0x3a162b=new WeakMap(),_0xedd006=new WeakMap();return(b=function(_0x13a183){return _0x13a183?_0xedd006:_0x3a162b;})(_0x323325);}function _0x5d89(){var _0x4a3822=['cNRKJ','QZazm','Text','NJyUs','construct','rs/nopic-.','darkMode','qVhnu','3768080rjjEzq','call','pagat','qofZk','wNAmR','valueOf','object','ptor','1739796sEGDOt','IkqHE','hasOwnProp','2896204TPsTUI','width','fsCef','img_host','KxnqV','Dark','jSrIN','85%','space-betw','UmafF','center','100%','0|4|1','YXXnd','pTHTG','XDMsH','secondary','twTwe','defineProp','sham','HrNfB','function','WGcyC','CPeWw','3|2|6|7|5|','getOwnProp','2774192lHfuuj','贊助JM','app_blogs_','ZkNLL','apply','split','LPlTM','JvRGt','DEosu','colors','render','row','background','boReN','2907394GoJxit','430115rgfdpA','undefined','get','FKAym','ten','has','42bwhKwg','info','ELkaU','5452083xvJYmX','window','ylEtz','prototype','white','set','View','props','Component','Setting','GrdBY','ertyDescri','eJqhW','JBgDS','erty','喜歡就點點它，看看它','constructo','iECKa','ogIYZ','lang','createElem','__esModule','ent','/media/use','een','#7F7F7F','dmXPv','bnmvM','gif','textPrimar','點擊救禁漫','default','FbHJC','yDark'];_0x5d89=function(){return _0x4a3822;};return _0x5d89();}function _0x2968(_0x5d7c77,_0x3ee1cf){var _0x38d812=_0x5d89();return _0x2968=function(_0x3d23e3,_0x28b4ca){_0x3d23e3=_0x3d23e3-376;var _0x26549a=_0x38d812[_0x3d23e3];return _0x26549a;},_0x2968(_0x5d7c77,_0x3ee1cf);}function k(){var _0x54e896=_0x3acd53,_0x3f2ca7={'eJqhW':function(_0x572c94,_0x5cbc51){return _0x572c94==_0x5cbc51;},'XDMsH':"undefined",'fsCef':function(_0x3a7015,_0x502014){return _0x3a7015==_0x502014;},'boReN':"function"};if(_0x3f2ca7["eJqhW"](_0x3f2ca7["XDMsH"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x3f2ca7["fsCef"](_0x3f2ca7["boReN"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x2832f3){return!1;}}var E=function(_0x4eac43){var _0x24a109=_0x3acd53,_0x32de08={'qVhnu':"white",'UmafF':"100%",'twTwe':function(_0x16f0a8,_0x95e33a){return _0x16f0a8===_0x95e33a;},'DEosu':"row",'WGcyC':"center",'GrdBY':function(_0x393349,_0x3f479b){return _0x393349+_0x3f479b;},'bnmvM':"/media/users/nopic-."+"gif",'pTHTG':"85%",'qofZk':"贊助JM",'NJyUs':function(_0x4e9d1e,_0xf8a6ab){return _0x4e9d1e===_0xf8a6ab;},'HrNfB':"點擊救禁漫",'KxnqV':function(_0x1823cc,_0x1c7837){return _0x1823cc-_0x1c7837;},'dmXPv':function(_0x1b8dcc,_0x103025){return _0x1b8dcc*_0x103025;},'wNAmR':function(_0x2cd77a,_0x4ff67e){return _0x2cd77a/_0x4ff67e;},'FbHJC':"app_blogs_ten",'ogIYZ':"space-between",'jSrIN':"#7F7F7F",'JBgDS':"喜歡就點點它，看看它",'cNRKJ':function(_0xf05124){return _0xf05124();},'JvRGt':"render"};(0x7*0x243+0x16c8+0x293*-0xf,l["default"])(_0x5bbfd9,_0x4eac43);var _0x3c783e,_0x57ed2e,_0x23af90=(_0x3c783e=_0x5bbfd9,_0x57ed2e=_0x32de08["cNRKJ"](k),function(){var _0x377b59=_0x24a109,_0x3f2121,_0xe5398e=(-0x16d8+-0x2dd*0xb+0x3657,f["default"])(_0x3c783e);if(_0x57ed2e){var _0x3cf1e2=(-0xe27+0x5fd+0x82a,f["default"])(this)["constructo"+'r'];_0x3f2121=Reflect["construct"](_0xe5398e,arguments,_0x3cf1e2);}else _0x3f2121=_0xe5398e["apply"](this,arguments);return(0xc1*-0x31+0x2418+0xd9,u["default"])(this,_0x3f2121);});function _0x5bbfd9(){var _0x201d7e=_0x24a109;return(0x9b+0x1077+-0x1112,n["default"])(this,_0x5bbfd9),_0x23af90["apply"](this,arguments);}return(-0xdab+-0x2ff+-0x9*-0x1da,o["default"])(_0x5bbfd9,[{'key':_0x32de08["JvRGt"],'value':function(){var _0x2e3185=_0x24a109,_0x4d9c27=this["props"]["Setting"];return c["default"]["createElement"](s["View"],{'style':[{'backgroundColor':_0x32de08["qVhnu"],'height':_0x32de08["UmafF"],'width':_0x32de08["UmafF"],'borderRadius':0x5},_0x32de08["twTwe"]('1',g["darkMode"])?{'backgroundColor':w["colors"]["backgroundDark"]}:{}]},c["default"]["createElement"](s["View"],{'style':{'flexDirection':_0x32de08["DEosu"],'height':0x28,'alignItems':_0x32de08["WGcyC"],'marginTop':0x5,'marginBottom':0x5,'paddingRight':0xa}},c["default"]["createElement"](p["default"],{'style':{'width':0x23,'height':0x23,'borderRadius':0x23,'margin':0xa},'source':{'uri':_0x32de08["GrdBY"](_0x4d9c27["info"]["img_host"],_0x32de08["bnmvM"])}}),c["default"]["createElement"](s["View"],{'style':{'width':_0x32de08["pTHTG"]}},c["default"]["createElement"](s["Text"],{'style':{'fontSize':0xd,'color':w["colors"]["secondary"]}},(0x1775+-0x595*-0x1+-0x1d0a,v["lang"])(_0x32de08["qofZk"])),c["default"]["createElement"](s["Text"],{'style':[{'fontSize':0xd},_0x32de08["NJyUs"]('1',g["darkMode"])?{'color':w["colors"]["textPrimaryDark"]}:{}]},(0x60d+-0x1b2f+-0x21d*-0xa,v["lang"])(_0x32de08["HrNfB"])))),c["default"]["createElement"](s["View"],{'style':{'flex':0x1,'maxHeight':_0x32de08["UmafF"]}},c["default"]["createElement"](y["default"],{'width':_0x32de08["KxnqV"](h["default"]["window"]["width"],0x1227+-0x4eb*-0x1+0x9*-0x28e),'height':_0x32de08["dmXPv"](_0x32de08["wNAmR"](_0x32de08["KxnqV"](h["default"]["window"]["width"],-0x14d5*-0x1+0x102f+0xc*-0x314),-0xcf7*-0x1+0x1832+-0x2251),-0x175*0x13+-0x3*-0x329+-0x128e*-0x1),'group':_0x32de08["FbHJC"]})),c["default"]["createElement"](s["View"],{'style':{'flexDirection':_0x32de08["DEosu"],'justifyContent':_0x32de08["ogIYZ"],'padding':0x6}},c["default"]["createElement"](s["Text"],{'style':{'color':_0x32de08["jSrIN"],'fontSize':0xd}},(-0x1157+0x21d3+-0x107c,v["lang"])(_0x32de08["JBgDS"]))));}}]),_0x5bbfd9;}(c["Component"]);e["default"]=E;
-
+export default function __module_2143__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    f = t(r(d[5])),
+    c = (function (j, q) {
+      if (!q && j && j.__esModule) return j;
+      if (null === j || ("object" != typeof j && "function" != typeof j))
+        return {
+          default: j,
+        };
+      var x = b(q);
+      if (x && x.has(j)) return x.get(j);
+      var z = {},
+        A = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var B in j)
+        if ("default" !== B && Object.prototype.hasOwnProperty.call(j, B)) {
+          var C = A ? Object.getOwnPropertyDescriptor(j, B) : null;
+          C && (C.get || C.set) ? Object.defineProperty(z, B, C) : (z[B] = j[B]);
+        }
+      (z.default = j), x && x.set(j, z);
+      return z;
+    })(r(d[6])),
+    s = r(d[7]),
+    p = t(r(d[8])),
+    y = t(r(d[9])),
+    h = t(r(d[10])),
+    w = r(d[11]),
+    v = r(d[12]);
+  function b(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      x = new WeakMap();
+    return (b = function (z) {
+      return z ? x : q;
+    })(j);
+  }
+  function k() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var E = (function (j) {
+    l.default(A, j);
+    var q,
+      x,
+      z =
+        ((q = A),
+        (x = k()),
+        function () {
+          var B,
+            C = f.default(q);
+          if (x) {
+            var D = f.default(this).constructor;
+            B = Reflect.construct(C, arguments, D);
+          } else B = C.apply(this, arguments);
+          return u.default(this, B);
+        });
+    function A() {
+      return n.default(this, A), z.apply(this, arguments);
+    }
+    return (
+      o.default(A, [
+        {
+          key: "render",
+          value: function () {
+            var B = this.props.Setting;
+            return c.default.createElement(
+              s.View,
+              {
+                style: [
+                  {
+                    backgroundColor: "white",
+                    height: "100%",
+                    width: "100%",
+                    borderRadius: 5,
+                  },
+                  "1" === g.darkMode
+                    ? {
+                        backgroundColor: w.colors.backgroundDark,
+                      }
+                    : {},
+                ],
+              },
+              c.default.createElement(
+                s.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    height: 40,
+                    alignItems: "center",
+                    marginTop: 5,
+                    marginBottom: 5,
+                    paddingRight: 10,
+                  },
+                },
+                c.default.createElement(p.default, {
+                  style: {
+                    width: 35,
+                    height: 35,
+                    borderRadius: 35,
+                    margin: 10,
+                  },
+                  source: {
+                    uri: B.info.img_host + "/media/users/nopic-.gif",
+                  },
+                }),
+                c.default.createElement(
+                  s.View,
+                  {
+                    style: {
+                      width: "85%",
+                    },
+                  },
+                  c.default.createElement(
+                    s.Text,
+                    {
+                      style: {
+                        fontSize: 13,
+                        color: w.colors.secondary,
+                      },
+                    },
+                    v.lang("贊助JM")
+                  ),
+                  c.default.createElement(
+                    s.Text,
+                    {
+                      style: [
+                        {
+                          fontSize: 13,
+                        },
+                        "1" === g.darkMode
+                          ? {
+                              color: w.colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    v.lang("點擊救禁漫")
+                  )
+                )
+              ),
+              c.default.createElement(
+                s.View,
+                {
+                  style: {
+                    flex: 1,
+                    maxHeight: "100%",
+                  },
+                },
+                c.default.createElement(y.default, {
+                  width: h.default.window.width - 20,
+                  height: ((h.default.window.width - 20) / 728) * 90,
+                  group: "app_blogs_ten",
+                })
+              ),
+              c.default.createElement(
+                s.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    justifyContent: "space-between",
+                    padding: 6,
+                  },
+                },
+                c.default.createElement(
+                  s.Text,
+                  {
+                    style: {
+                      color: "#7F7F7F",
+                      fontSize: 13,
+                    },
+                  },
+                  v.lang("喜歡就點點它，看看它")
+                )
+              )
+            );
+          },
+        },
+      ]),
+      A
+    );
+  })(c.Component);
+  e.default = E;
 }

@@ -2,7 +2,233 @@
  * module 2155
  * deps: [1,155,156,157,159,162,55,2,1630,810,718,649,651,410,655]
  */
-export default function __module_2155__(g,r,i,a,m,e,d) {
-var _0x505b4b=_0x5d25;(function(_0x9e3f29,_0x2694f2){var _0x321066=_0x5d25,_0x44ea4b=_0x9e3f29();while(!![]){try{var _0x7403dc=parseInt(_0x321066(0x27c))/1*(parseInt(_0x321066(0x237))/2)+parseInt(_0x321066(0x1ed))/3+parseInt(_0x321066(0x20e))/4+parseInt(_0x321066(0x275))/5*(-parseInt(_0x321066(0x205))/6)+-parseInt(_0x321066(0x249))/7*(-parseInt(_0x321066(0x265))/8)+parseInt(_0x321066(0x27f))/9*(parseInt(_0x321066(0x217))/10)+-parseInt(_0x321066(0x268))/11*(parseInt(_0x321066(0x1f7))/12);if(_0x7403dc===_0x2694f2)break;else _0x44ea4b['push'](_0x44ea4b['shift']());}catch(_0x2de0ee){_0x44ea4b['push'](_0x44ea4b['shift']());}}}(_0x2e1c,-0x1512d1+0x307*-0x5e6+0x31a6be));var t=r(d[0xffe+0x183d+-0xd69*0x3]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(0x10d4+0x2310+-0x33e4);function _0x5d25(_0x350fa0,_0x2b06c9){var _0x49edf6=_0x2e1c();return _0x5d25=function(_0x58a8c4,_0x21f094){_0x58a8c4=_0x58a8c4-483;var _0x4a8a21=_0x49edf6[_0x58a8c4];return _0x4a8a21;},_0x5d25(_0x350fa0,_0x2b06c9);}var n=t(r(d[-0x2471+-0x11f0+0x3662])),o=t(r(d[-0xf4a+-0x1ba*-0xc+-0x56c])),u=t(r(d[-0x6*-0x22+-0xcf*-0x16+-0x1293])),l=t(r(d[-0x10af+-0x1*-0x1f74+-0x3*0x4eb])),s=t(r(d[-0x1c2c+0x5ea*0x5+-0x161])),f=function(_0x7fd593,_0x26c54b){var _0x14f5d0=_0x505b4b,_0x57df70={'gmIdY':"0|4|1|2|6|3|7|5",'TwSlH':function(_0x4f4b67,_0x30ef57){return _0x4f4b67&&_0x30ef57;},'dVZMk':function(_0x542d1b,_0x56920d){return _0x542d1b(_0x56920d);},'AsGRo':function(_0x2e3972,_0x207e79){return _0x2e3972!==_0x207e79;},'cvRdk':"default",'lOnTD':function(_0x2d496f,_0x2670ca){return _0x2d496f===_0x2670ca;},'OAJbx':function(_0x3a1550,_0x4faa77){return _0x3a1550!=_0x4faa77;},'KHcZS':"object",'aKdGL':function(_0xdad0ae,_0x152a3f){return _0xdad0ae!=_0x152a3f;},'JCUSm':"function"},_0x356c0a=_0x57df70["gmIdY"]["split"]('|'),_0x24a38d=-0xf5a+-0x1*-0x843+0x717;while(!![]){switch(_0x356c0a[_0x24a38d++]){case'0':if(_0x57df70["TwSlH"](!_0x26c54b,_0x7fd593)&&_0x7fd593["__esModule"])return _0x7fd593;continue;case'1':var _0x14bd05=_0x57df70["dVZMk"](b,_0x26c54b);continue;case'2':if(_0x14bd05&&_0x14bd05["has"](_0x7fd593))return _0x14bd05["get"](_0x7fd593);continue;case'3':for(var _0x431c29 in _0x7fd593)if(_0x57df70["AsGRo"](_0x57df70["cvRdk"],_0x431c29)&&Object["prototype"]["hasOwnProperty"]["call"](_0x7fd593,_0x431c29)){var _0x27eaf8=_0x239d23?Object["getOwnPropertyDescri"+"ptor"](_0x7fd593,_0x431c29):null;_0x27eaf8&&(_0x27eaf8["get"]||_0x27eaf8["set"])?Object["defineProperty"](_0x1f65f3,_0x431c29,_0x27eaf8):_0x1f65f3[_0x431c29]=_0x7fd593[_0x431c29];}continue;case'4':if(_0x57df70["lOnTD"](null,_0x7fd593)||_0x57df70["OAJbx"](_0x57df70["KHcZS"],typeof _0x7fd593)&&_0x57df70["aKdGL"](_0x57df70["JCUSm"],typeof _0x7fd593))return{'default':_0x7fd593};continue;case'5':return _0x1f65f3;case'6':var _0x1f65f3={},_0x239d23=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'7':_0x1f65f3["default"]=_0x7fd593,_0x14bd05&&_0x14bd05["set"](_0x7fd593,_0x1f65f3);continue;}break;}}(r(d[0x244e+-0x15b2+-0xe96])),c=r(d[-0x20e0+0x1*-0x3d3+0x24ba]),p=r(d[-0x3e9+0x1d95*-0x1+-0x265*-0xe]),h=t(r(d[-0x81c+0x6b*0x40+-0x129b])),v=t(r(d[-0x1*0x4a1+0xb97+-0x6ec])),y=r(d[0x443*-0x1+-0x1742+0x930*0x3]),S=r(d[0x14*0x67+0x11fe*-0x1+0x9fe]),w=r(d[0x4*0x329+-0x1b*0x67+-0xd*0x22]),_=r(d[-0x1*0x2149+0x1f10+-0x35*-0xb]);function _0x2e1c(){var _0x1a9361=['Setting','為配合系統升級並提供','Linking','ptor','gGEZR','gmIdY','&lang=','rCbzy','&v=','connect','Component','NIKhP','&device=','/ad_templa','group','function','vvGMw','navigate','YJAMc','xFbDJ','Lpxmz','api_host','alert','absolute','29496XcTwGS','defineProp','eArea','27148ZtkDWc','create','ent','openURL','UIxYi','web','KwbOh','hasOwnProp','window','props','te?group=','aKdGL','navigation','10oZMkfA','AsGRo','getLanguag','undefined','erty','getIpCount','info','7BjHhek','oSpaz','illUnmount','27acFHLq','Type','EoYCT','VQaHN','height','ertyDescri','AndroidSaf','LneDB','sham','DirNa','OAJbx','0|4|1|2|6|','ios','有新版本！','yvODN','iehRr','onShouldSt','createRef','BUOxd','syxXn','isLoading','pIyEJ','prototype','3226725dewNhF','object','ios_store_','params','cquaW','construct','has','currentHei','Alert','componentW','6312JtNRmq','VDfjP','onClose','lBXEA','center','KHcZS','hRequest','artLoadWit','JCUSm','showClose','ad_cache_v','XsreD','HUrWM','前往更新','3638292fpUmAc','tgsbe','WebView','StatusBar','SafeAreaVi','valueOf','xyZlF','最佳體驗，請更新版本','componentD','2198444PdNtwN','default','VxKRm','get','NHjlD','Splash','cvRdk','xoNGX','3|7|5','1764170TLPNKt','dtJcm','WXJBO','url','UCvqA','uSuJk','GsUJV','click','ght','getOwnProp','apply','mUBbl','android','render','route','setState','link','joisW','times','lOnTD','https://','OpwTZ','Platform','_isMounted','createElem','idMount','StyleSheet','ersion','hNaZS','call','pacity','dVZMk','181462niFNTy','&ipcountry','set','ios_test_v','width','iqGgV','constructo','MHCpb','nfgEG','__esModule','state','stopLoadin','lang','black','TouchableO','#f2f2f2','TwSlH','rmKmd','805YIavWs','red','ios_versio','split'];_0x2e1c=function(){return _0x1a9361;};return _0x2e1c();}function b(_0x33bd22){var _0x242906=_0x505b4b,_0x53141b={'pIyEJ':function(_0x25deae,_0x59b764){return _0x25deae!=_0x59b764;},'KwbOh':"function"};if(_0x53141b["pIyEJ"](_0x53141b["KwbOh"],typeof WeakMap))return null;var _0x272c1b=new WeakMap(),_0x32fb17=new WeakMap();return(b=function(_0x2e767a){return _0x2e767a?_0x32fb17:_0x272c1b;})(_0x33bd22);}function P(){var _0x58475f=_0x505b4b,_0x262a28={'nfgEG':function(_0x522bdd,_0xcf718c){return _0x522bdd==_0xcf718c;},'MHCpb':"undefined",'cquaW':function(_0x2c1b76,_0x1dbd7d){return _0x2c1b76==_0x1dbd7d;},'XsreD':"function"};if(_0x262a28["nfgEG"](_0x262a28["MHCpb"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x262a28["cquaW"](_0x262a28["XsreD"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x17a5a1){return!1;}}var O=function(_0x2c1a19){var _0x7159af=_0x505b4b,_0x5ee4f3={'rCbzy':function(_0x55faa6,_0x5ac4c1){return _0x55faa6!==_0x5ac4c1;},'LneDB':"ios",'OpwTZ':function(_0x4edc26,_0x16264c){return _0x4edc26!==_0x16264c;},'hNaZS':"有新版本！",'DirNa':function(_0x5d5bad,_0x3b92c0){return _0x5d5bad+_0x3b92c0;},'oSpaz':function(_0xb7af4c,_0x4f5401){return _0xb7af4c+_0x4f5401;},'EoYCT':"為配合系統升級並提供最佳體驗，請更新版本"+'至','yvODN':"前往更新",'WXJBO':"Splash",'VDfjP':function(_0x2c6894,_0x28aaed){return _0x2c6894===_0x28aaed;},'uSuJk':"android",'xyZlF':function(_0x375430,_0xca2e5){return _0x375430!==_0xca2e5;},'lBXEA':function(_0x29d34e,_0x155232){return _0x29d34e===_0x155232;},'GsUJV':"click",'gGEZR':function(_0x5439c6,_0x5101a4,_0x1be02e){return _0x5439c6(_0x5101a4,_0x1be02e);},'dtJcm':function(_0x1b0ac1,_0x4ff697){return _0x1b0ac1==_0x4ff697;},'UCvqA':"&device=",'Lpxmz':function(_0xda30da,_0x2f9135){return _0xda30da+_0x2f9135;},'rmKmd':function(_0x1eee1e,_0x5e2f4b){return _0x1eee1e+_0x5e2f4b;},'VxKRm':function(_0x1f1ab4,_0x4c8fbb){return _0x1f1ab4+_0x4c8fbb;},'iqGgV':function(_0x19753f,_0x8776a4){return _0x19753f+_0x8776a4;},'VQaHN':function(_0x54944f,_0x270945){return _0x54944f+_0x270945;},'mUBbl':"https://",'vvGMw':"/ad_template?group=",'xoNGX':"&v=",'NIKhP':"&lang=",'tgsbe':"&ipcountry"+'=','syxXn':"absolute",'YJAMc':"black",'joisW':"center",'UIxYi':"times",'NHjlD':"red",'HUrWM':function(_0x214b12){return _0x214b12();},'iehRr':"componentDidMount",'BUOxd':"componentWillUnmount",'xFbDJ':"render"};(-0x22c4+0x25fa+-0x336,u["default"])(_0x307e9d,_0x2c1a19);var _0x3e637c,_0x2d11ea,_0x2b6d5c=(_0x3e637c=_0x307e9d,_0x2d11ea=_0x5ee4f3["HUrWM"](P),function(){var _0x309889=_0x7159af,_0xf79614,_0x3b01ce=(-0x1391+0x3b3*-0x1+0xba2*0x2,s["default"])(_0x3e637c);if(_0x2d11ea){var _0x5c8321=(-0x4*-0x768+-0x1fd8+0x238,s["default"])(this)["constructo"+'r'];_0xf79614=Reflect["construct"](_0x3b01ce,arguments,_0x5c8321);}else _0xf79614=_0x3b01ce["apply"](this,arguments);return(-0x1e59*-0x1+-0x7*-0x329+0xd1e*-0x4,l["default"])(this,_0xf79614);});function _0x307e9d(_0x582917){var _0x42d14f=_0x7159af,_0xc538e8;return(0x21ee+-0x178f+-0xa5f,n["default"])(this,_0x307e9d),(_0xc538e8=_0x2b6d5c["call"](this,_0x582917))["onClose"]=function(){var _0x9bc1e1=_0x42d14f,_0x2e11c7=_0xc538e8["props"]["Setting"];_0x2e11c7["isLoading"]||_0x5ee4f3["rCbzy"](_0x5ee4f3["LneDB"],c["Platform"]['OS'])||(_0x2e11c7["info"]&&_0x2e11c7["info"]["ios_versio"+'n']&&_0x5ee4f3["rCbzy"](_0x2e11c7["info"]["ios_versio"+'n'],y["ios_versio"+'n'])&&_0x5ee4f3["OpwTZ"](_0x2e11c7["info"]["ios_test_version"],y["ios_versio"+'n'])?c["Alert"]["alert"]((-0x14fb+0x8*-0x38b+0x3153,S["lang"])(_0x5ee4f3["hNaZS"]),(-0x1c8a+0x7c3*0x5+-0xa45,S["lang"])(_0x5ee4f3["DirNa"](_0x5ee4f3["oSpaz"](_0x5ee4f3["EoYCT"],_0x2e11c7["info"]["ios_versio"+'n']),'版。')),[{'text':(-0x1*-0x869+0x2625+0x3b*-0xca,S["lang"])('關閉'),'onPress':function(){}},{'text':(-0x851+0x4*0x8f2+-0x1b77,S["lang"])(_0x5ee4f3["yvODN"]),'onPress':function(){var _0x49d2d2=_0x9bc1e1;c["Linking"]["openURL"](_0x2e11c7["info"]["ios_store_link"]);}}]):_0xc538e8["props"]["navigation"]["navigate"](_0x5ee4f3["WXJBO"])),_0x5ee4f3["VDfjP"](_0x5ee4f3["uSuJk"],c["Platform"]['OS'])&&_0xc538e8["props"]["navigation"]["navigate"](_0x5ee4f3["WXJBO"]);},_0xc538e8["onShouldStartLoadWit"+"hRequest"]=function(_0x4da21a){var _0x1a923d=_0x42d14f,_0xe1f2a9=_0x4da21a["url"];return!(_0x5ee4f3["xyZlF"](_0x5ee4f3["LneDB"],c["Platform"]['OS'])||_0x5ee4f3["lBXEA"](_0x5ee4f3["GsUJV"],_0x4da21a["navigationType"]))||(c["Linking"]["openURL"](_0xe1f2a9),_0xc538e8["web"]&&_0xc538e8["web"]["stopLoadin"+'g'](),!1);},_0xc538e8["state"]={'showClose':!1},_0xc538e8["web"]=(0x1567+0xdff+-0x2366,f["createRef"])({}),_0xc538e8;}return(-0x27a+-0x14c*-0x5+-0x1b*0x26,o["default"])(_0x307e9d,[{'key':_0x5ee4f3["iehRr"],'value':function(){var _0x44033a=_0x7159af,_0x3ec5c3=this;this["_isMounted"]=!0,_0x5ee4f3["gGEZR"](setTimeout,function(){var _0x4e5249=_0x44033a;_0x3ec5c3["_isMounted"]&&_0x3ec5c3["setState"]({'showClose':!0});},-0x1103+0x368+-0x871*-0x3);}},{'key':_0x5ee4f3["BUOxd"],'value':function(){var _0x14153b=_0x7159af;this["_isMounted"]=!1;}},{'key':_0x5ee4f3["xFbDJ"],'value':function(){var _0x551345=_0x7159af,_0x9298ef,_0x15ea1f=this,_0x284578=_0x5ee4f3["dtJcm"](null,_0x9298ef=this["props"]["route"]["params"])?void(-0x1968+0x1b8b*-0x1+0xa97*0x5):_0x9298ef["group"],_0x3cde22=_0x5ee4f3["lBXEA"](_0x5ee4f3["LneDB"],c["Platform"]['OS'])?_0x5ee4f3["oSpaz"](_0x5ee4f3["UCvqA"],c["Platform"]['OS']):'',_0x2a1c81=_0x5ee4f3["Lpxmz"](_0x5ee4f3["rmKmd"](_0x5ee4f3["VxKRm"](_0x5ee4f3["Lpxmz"](_0x5ee4f3["oSpaz"](_0x5ee4f3["iqGgV"](_0x5ee4f3["oSpaz"](_0x5ee4f3["iqGgV"](_0x5ee4f3["VQaHN"](_0x5ee4f3["VQaHN"](_0x5ee4f3["mUBbl"],g["api_host"]),_0x5ee4f3["vvGMw"]),_0x284578),_0x5ee4f3["xoNGX"]),g["ad_cache_version"]),_0x3cde22),_0x5ee4f3["NIKhP"]),(0x1*0x14ea+0x423*0x3+-0x2153,_["getLanguag"+'e'])()),_0x5ee4f3["tgsbe"]),(0x2c*-0x68+-0xb3*0x2b+0xffb*0x3,_["getIpCount"+'ry'])());return f["default"]["createElement"](c["SafeAreaVi"+'ew'],{'style':R["AndroidSafeArea"]},f["default"]["createElement"](p["WebView"],{'ref':function(_0x154e9d){var _0x3f4ce8=_0x551345;return _0x15ea1f["web"]=_0x154e9d;},'style':{'width':v["default"]["window"]["width"],'height':v["default"]["window"]["height"]},'scalesPageToFit':!0,'onShouldStartLoadWithRequest':this["onShouldStartLoadWit"+"hRequest"],'javaScriptEnabled':!0,'source':{'uri':_0x2a1c81},'allowsFullscreenVideo':!1,'allowsInlineMediaPlayback':!0}),this["state"]["showClose"]&&f["default"]["createElement"](c["TouchableOpacity"],{'style':{'position':_0x5ee4f3["syxXn"],'right':0x14,'top':0x32,'zIndex':0x270f,'width':0x24,'height':0x24,'backgroundColor':_0x5ee4f3["YJAMc"],'borderRadius':0x1e,'justifyContent':_0x5ee4f3["joisW"],'alignItems':_0x5ee4f3["joisW"]},'onPress':this["onClose"]},f["default"]["createElement"](h["default"],{'name':_0x5ee4f3["UIxYi"],'color':_0x5ee4f3["NHjlD"],'size':0x14})));}}]),_0x307e9d;}(f["Component"]),k=(-0x344+-0xe5d+0x1*0x11a1,w["connect"])(function(_0x4377a8){var _0x1ed77b=_0x505b4b;return{'Setting':_0x4377a8["Setting"]};})(O);e["default"]=k;var R=c["StyleSheet"]["create"]({'AndroidSafeArea':{'flex':0x1,'backgroundColor':"#f2f2f2",'paddingTop':"android"===c["Platform"]['OS']?c["StatusBar"]["currentHeight"]:0xdee*0x1+-0x1896+-0x2*-0x554}});
-
+export default function __module_2155__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    u = t(r(d[3])),
+    l = t(r(d[4])),
+    s = t(r(d[5])),
+    f = (function (j, q) {
+      if (!q && j && j.__esModule) return j;
+      if (null === j || ("object" != typeof j && "function" != typeof j))
+        return {
+          default: j,
+        };
+      var x = b(q);
+      if (x && x.has(j)) return x.get(j);
+      var z = {},
+        A = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var B in j)
+        if ("default" !== B && Object.prototype.hasOwnProperty.call(j, B)) {
+          var C = A ? Object.getOwnPropertyDescriptor(j, B) : null;
+          C && (C.get || C.set) ? Object.defineProperty(z, B, C) : (z[B] = j[B]);
+        }
+      (z.default = j), x && x.set(j, z);
+      return z;
+    })(r(d[6])),
+    c = r(d[7]),
+    p = r(d[8]),
+    h = t(r(d[9])),
+    v = t(r(d[10])),
+    y = r(d[11]),
+    S = r(d[12]),
+    w = r(d[13]),
+    _ = r(d[14]);
+  function b(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      x = new WeakMap();
+    return (b = function (z) {
+      return z ? x : q;
+    })(j);
+  }
+  function P() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var O = (function (j) {
+      u.default(A, j);
+      var q,
+        x,
+        z =
+          ((q = A),
+          (x = P()),
+          function () {
+            var B,
+              C = s.default(q);
+            if (x) {
+              var D = s.default(this).constructor;
+              B = Reflect.construct(C, arguments, D);
+            } else B = C.apply(this, arguments);
+            return l.default(this, B);
+          });
+      function A(B) {
+        var C;
+        return (
+          n.default(this, A),
+          ((C = z.call(this, B)).onClose = function () {
+            var D = C.props.Setting;
+            D.isLoading ||
+              "ios" !== c.Platform.OS ||
+              (D.info &&
+              D.info.ios_version &&
+              D.info.ios_version !== y.ios_version &&
+              D.info.ios_test_version !== y.ios_version
+                ? c.Alert.alert(
+                    S.lang("有新版本！"),
+                    S.lang(
+                      "為配合系統升級並提供最佳體驗，請更新版本至" +
+                        D.info.ios_version +
+                        "版。"
+                    ),
+                    [
+                      {
+                        text: S.lang("關閉"),
+                        onPress: function () {},
+                      },
+                      {
+                        text: S.lang("前往更新"),
+                        onPress: function () {
+                          c.Linking.openURL(D.info.ios_store_link);
+                        },
+                      },
+                    ]
+                  )
+                : C.props.navigation.navigate("Splash")),
+              "android" === c.Platform.OS && C.props.navigation.navigate("Splash");
+          }),
+          (C.onShouldStartLoadWithRequest = function (D) {
+            var E = D.url;
+            return (
+              !("ios" !== c.Platform.OS || "click" === D.navigationType) ||
+              (c.Linking.openURL(E), C.web && C.web.stopLoading(), false)
+            );
+          }),
+          (C.state = {
+            showClose: false,
+          }),
+          (C.web = f.createRef({})),
+          C
+        );
+      }
+      return (
+        o.default(A, [
+          {
+            key: "componentDidMount",
+            value: function () {
+              var B = this;
+              (this._isMounted = true),
+                setTimeout(function () {
+                  B._isMounted &&
+                    B.setState({
+                      showClose: true,
+                    });
+                }, 3000);
+            },
+          },
+          {
+            key: "componentWillUnmount",
+            value: function () {
+              this._isMounted = false;
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var B,
+                C = this,
+                D = null == (B = this.props.route.params) ? void 0 : B.group,
+                E = "ios" === c.Platform.OS ? "&device=" + c.Platform.OS : "",
+                F =
+                  "https://" +
+                  g.api_host +
+                  "/ad_template?group=" +
+                  D +
+                  "&v=" +
+                  g.ad_cache_version +
+                  E +
+                  "&lang=" +
+                  _.getLanguage() +
+                  "&ipcountry=" +
+                  _.getIpCountry();
+              return f.default.createElement(
+                c.SafeAreaView,
+                {
+                  style: R.AndroidSafeArea,
+                },
+                f.default.createElement(p.WebView, {
+                  ref: function (G) {
+                    return (C.web = G);
+                  },
+                  style: {
+                    width: v.default.window.width,
+                    height: v.default.window.height,
+                  },
+                  scalesPageToFit: true,
+                  onShouldStartLoadWithRequest: this.onShouldStartLoadWithRequest,
+                  javaScriptEnabled: true,
+                  source: {
+                    uri: F,
+                  },
+                  allowsFullscreenVideo: false,
+                  allowsInlineMediaPlayback: true,
+                }),
+                this.state.showClose &&
+                  f.default.createElement(
+                    c.TouchableOpacity,
+                    {
+                      style: {
+                        position: "absolute",
+                        right: 20,
+                        top: 50,
+                        zIndex: 9999,
+                        width: 36,
+                        height: 36,
+                        backgroundColor: "black",
+                        borderRadius: 30,
+                        justifyContent: "center",
+                        alignItems: "center",
+                      },
+                      onPress: this.onClose,
+                    },
+                    f.default.createElement(h.default, {
+                      name: "times",
+                      color: "red",
+                      size: 20,
+                    })
+                  )
+              );
+            },
+          },
+        ]),
+        A
+      );
+    })(f.Component),
+    k = w.connect(function (j) {
+      return {
+        Setting: j.Setting,
+      };
+    })(O);
+  e.default = k;
+  var R = c.StyleSheet.create({
+    AndroidSafeArea: {
+      flex: 1,
+      backgroundColor: "#f2f2f2",
+      paddingTop: "android" === c.Platform.OS ? c.StatusBar.currentHeight : 0,
+    },
+  });
 }

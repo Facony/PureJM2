@@ -2,7 +2,39 @@
  * module 1869
  * deps: [55]
  */
-export default function __module_1869__(g,r,i,a,m,e,d) {
-var _0x45f175=_0x27b4;(function(_0x1c5fb5,_0xe06d26){var _0x402b1b=_0x27b4,_0x23c96d=_0x1c5fb5();while(!![]){try{var _0x1937f2=parseInt(_0x402b1b(0x1c8))/1+-parseInt(_0x402b1b(0x1d3))/2+-parseInt(_0x402b1b(0x1ce))/3*(parseInt(_0x402b1b(0x1b6))/4)+parseInt(_0x402b1b(0x1cd))/5*(-parseInt(_0x402b1b(0x1d8))/6)+-parseInt(_0x402b1b(0x1b5))/7*(parseInt(_0x402b1b(0x1dc))/8)+-parseInt(_0x402b1b(0x1bf))/9*(parseInt(_0x402b1b(0x1c5))/10)+-parseInt(_0x402b1b(0x1b9))/11*(-parseInt(_0x402b1b(0x1cf))/12);if(_0x1937f2===_0xe06d26)break;else _0x23c96d['push'](_0x23c96d['shift']());}catch(_0x1bee36){_0x23c96d['push'](_0x23c96d['shift']());}}}(_0x301a,0x2b*0xe57+0x59006+-0x4970f));function t(_0x5e788a){var _0xeac33f=_0x27b4,_0x4b7e63={'CgrbQ':function(_0x356c60,_0x5518e4){return _0x356c60!=_0x5518e4;},'sAhjC':"function"};if(_0x4b7e63["CgrbQ"](_0x4b7e63["sAhjC"],typeof WeakMap))return null;var _0x585688=new WeakMap(),_0x3179fd=new WeakMap();return(t=function(_0x338ac9){return _0x338ac9?_0x3179fd:_0x585688;})(_0x5e788a);}function _0x27b4(_0x273a46,_0x40c5ed){var _0x28375b=_0x301a();return _0x27b4=function(_0x3884ba,_0x5653a5){_0x3884ba=_0x3884ba-434;var _0x112ccf=_0x28375b[_0x3884ba];return _0x112ccf;},_0x27b4(_0x273a46,_0x40c5ed);}Object["defineProperty"](e,"__esModule",{'value':!0}),e["setMainScrollHandler"]=function(_0x1012ce){var _0x5a69a=_0x45f175;n["current"]=_0x1012ce;},e["mainScrollHandler"]=void(0x49*0x5f+0x4*0x53a+-0x2fff);var n=function(_0x702312,_0x27c2e9){var _0x570499=_0x45f175,_0x53eca0={'OgCIG':"4|1|0|6|7|5|3|2",'saCPK':function(_0x306f3c,_0x7a5b16){return _0x306f3c(_0x7a5b16);},'XZtyF':function(_0x404db3,_0x1897c1){return _0x404db3===_0x1897c1;},'MIVrR':function(_0x30129c,_0x4a0d2a){return _0x30129c!=_0x4a0d2a;},'hkgyx':"object",'PlzHj':function(_0x56cc1c,_0x494f11){return _0x56cc1c!=_0x494f11;},'rrWKi':"function",'INLYs':function(_0x3f815b,_0x31b7f9){return _0x3f815b&&_0x31b7f9;},'gFrKz':function(_0x550f56,_0x3f441d){return _0x550f56!==_0x3f441d;},'MFpAI':"default"},_0x39f7a9=_0x53eca0["OgCIG"]["split"]('|'),_0x18d4b5=-0x16f0+0x43e+0x12b2;while(!![]){switch(_0x39f7a9[_0x18d4b5++]){case'0':var _0x22101d=_0x53eca0["saCPK"](t,_0x27c2e9);continue;case'1':if(_0x53eca0["XZtyF"](null,_0x702312)||_0x53eca0["MIVrR"](_0x53eca0["hkgyx"],typeof _0x702312)&&_0x53eca0["PlzHj"](_0x53eca0["rrWKi"],typeof _0x702312))return{'default':_0x702312};continue;case'2':return _0x451248;case'3':_0x451248["default"]=_0x702312,_0x22101d&&_0x22101d["set"](_0x702312,_0x451248);continue;case'4':if(_0x53eca0["INLYs"](!_0x27c2e9,_0x702312)&&_0x702312["__esModule"])return _0x702312;continue;case'5':for(var _0x4a6329 in _0x702312)if(_0x53eca0["gFrKz"](_0x53eca0["MFpAI"],_0x4a6329)&&Object["prototype"]["hasOwnProperty"]["call"](_0x702312,_0x4a6329)){var _0x4a80bc=_0x3e4c4c?Object["getOwnPropertyDescri"+"ptor"](_0x702312,_0x4a6329):null;_0x4a80bc&&(_0x4a80bc["get"]||_0x4a80bc["set"])?Object["defineProperty"](_0x451248,_0x4a6329,_0x4a80bc):_0x451248[_0x4a6329]=_0x702312[_0x4a6329];}continue;case'6':if(_0x22101d&&_0x22101d["has"](_0x702312))return _0x22101d["get"](_0x702312);continue;case'7':var _0x451248={},_0x3e4c4c=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;}break;}}(r(d[0xec2+-0x9d*0x24+0x752]))["createRef"]();e["mainScrollHandler"]=n;function _0x301a(){var _0x39d376=['createRef','defineProp','rrWKi','OgCIG','15DDkiJl','567852RYOtcO','823596CAanvu','ollHandler','mainScroll','__esModule','577070RacpkO','set','has','4|1|0|6|7|','object','446634XBrDAx','default','setMainScr','PlzHj','496DkSqbI','Handler','getOwnProp','ertyDescri','get','call','XZtyF','MFpAI','hkgyx','42931tpVxBv','4ORAcKi','prototype','hasOwnProp','209PtwkHn','split','MIVrR','INLYs','5|3|2','sAhjC','27nkublH','CgrbQ','gFrKz','saCPK','current','function','1402270SzZFqS','erty','ptor','419624ofyNZP'];_0x301a=function(){return _0x39d376;};return _0x301a();}
-
+export default function __module_1869__(g, r, i, a, m, e, d) {
+  function t(b) {
+    if ("function" != typeof WeakMap) return null;
+    var c = new WeakMap(),
+      f = new WeakMap();
+    return (t = function (h) {
+      return h ? f : c;
+    })(b);
+  }
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.setMainScrollHandler = function (b) {
+      n.current = b;
+    }),
+    (e.mainScrollHandler = void 0);
+  var n = (function (b, c) {
+    if (!c && b && b.__esModule) return b;
+    if (null === b || ("object" != typeof b && "function" != typeof b))
+      return {
+        default: b,
+      };
+    var f = t(c);
+    if (f && f.has(b)) return f.get(b);
+    var h = {},
+      j = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var k in b)
+      if ("default" !== k && Object.prototype.hasOwnProperty.call(b, k)) {
+        var l = j ? Object.getOwnPropertyDescriptor(b, k) : null;
+        l && (l.get || l.set) ? Object.defineProperty(h, k, l) : (h[k] = b[k]);
+      }
+    (h.default = b), f && f.set(b, h);
+    return h;
+  })(r(d[0])).createRef();
+  e.mainScrollHandler = n;
 }

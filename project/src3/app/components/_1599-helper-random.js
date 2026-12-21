@@ -2,7 +2,17 @@
  * module 1599
  * deps: []
  */
-export default function __module_1599__(g,r,i,a,m,e,d) {
-var _0x57f826=_0x183f;function _0x183f(_0x44c917,_0x418db9){var _0x5de9bb=_0x380c();return _0x183f=function(_0x4c2fa1,_0x174e9f){_0x4c2fa1=_0x4c2fa1-480;var _0x2df8eb=_0x5de9bb[_0x4c2fa1];return _0x2df8eb;},_0x183f(_0x44c917,_0x418db9);}(function(_0x1c831e,_0x32ec55){var _0x4a039b=_0x183f,_0xe54cfe=_0x1c831e();while(!![]){try{var _0x1526a8=-parseInt(_0x4a039b(0x1e3))/1+parseInt(_0x4a039b(0x1ee))/2*(-parseInt(_0x4a039b(0x1e2))/3)+-parseInt(_0x4a039b(0x1e6))/4*(parseInt(_0x4a039b(0x1e1))/5)+parseInt(_0x4a039b(0x1f1))/6*(-parseInt(_0x4a039b(0x1e5))/7)+-parseInt(_0x4a039b(0x1f0))/8+parseInt(_0x4a039b(0x1e4))/9+parseInt(_0x4a039b(0x1ed))/10;if(_0x1526a8===_0x32ec55)break;else _0xe54cfe['push'](_0xe54cfe['shift']());}catch(_0x136e41){_0xe54cfe['push'](_0xe54cfe['shift']());}}}(_0x380c,0x272*-0x33+0x3f9*-0x83+0x7f74b),(Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0x22ea+-0x10f*0x7+0x2a53)));function _0x380c(){var _0x7c86c=['42hYkEBl','random','5532040puwpji','78bfAosz','eOrda','wWdND','3567455yCqfuG','100731DqmIpz','544281CCHjeU','411021wkKEsL','149513IFkNlN','4bsKSCt','__esModule','default','erty','defineProp','round','YdXiD','32432980HDxnhH'];_0x380c=function(){return _0x7c86c;};return _0x380c();}var t={'getRandom':function(_0x1c6357,_0x1f3b3c){var _0x3a2e05=_0x57f826,_0x2b0149={'wWdND':function(_0x3e8932,_0x181f4a){return _0x3e8932-_0x181f4a;},'eOrda':function(_0x2c0cba,_0x30a0f0){return _0x2c0cba+_0x30a0f0;},'YdXiD':function(_0x517bc4,_0x1d2efd){return _0x517bc4*_0x1d2efd;}},_0xeb6d2d=_0x2b0149["wWdND"](_0x1f3b3c,_0x1c6357),_0x37a099=Math["random"]();return _0x2b0149["eOrda"](_0x1c6357,Math["round"](_0x2b0149["YdXiD"](_0xeb6d2d,_0x37a099)));}};e["default"]=t;
-
+export default function __module_1599__(g, r, i, a, m, e, d) {
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var t = {
+    getRandom: function (b, c) {
+      var f = c - b,
+        h = Math.random();
+      return b + Math.round(f * h);
+    },
+  };
+  e.default = t;
 }

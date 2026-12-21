@@ -2,7 +2,126 @@
  * module 650
  * deps: []
  */
-export default function __module_650__(g,r,i,a,m,e,d) {
-function _0x3e64(){var _0xb36c2b=['earch','aily_list/','AVORITE','PAPP7R','atest','lbum_sertr','eek','API_LIKE_D','roxy.xyz/t','199404OLdaqx','TE_FOLDER','API_BLOGS_','IZATION','ing','AIL','_HOT_TAGS','461048ajIYPy','lbum_track','_H_ANIME','roxy.xyz/g','BUY_LIST','te_update','ideos','roxy.xyz/b','API_DAILY','ideo','API_NOTIFI','arge','TIFICATION','omment','ike','acking','reator_wor','logs','API_TAGS_F','API_GAME_I','_LOOUT','dvertise','BASE_API','API_CATEGO','API_COIN_B','mics','R_WORK_DET','API_LATEST','llgames','INFO','filter','atch_list','API_COMMEN','API_MEMBER','API_APP_SE','roxy.xyz/d','API_SERIAL','egister','ames','w.cdnxxx-p','aily_chk','NFO','roxy.xyz/e','R_AUTHOR','roxy.xyz/u','https://ww','API_COMBIC','hor_work','mmend','DATE','_CHAPTER','erializati','API_USERED','__esModule','ISE','COMMEND','_LIST','roxy.xyz/r','roxy.xyz/s','roxy.xyz/c','LIST','AVORITE_UP','CHECK','300ZXFQof','_PROMOTE_L','API_VIDEO_','6865896WZUdXf','etting','IST','API_CREATO','defineProp','API_DAILY_','roxy.xyz/w','aily_list','DOWNLOAD','R_WORK_INF','d_free','API_BLOG_I','API_API_NO','API_AD_FRE','romote','romote_lis','CATIONS','LOG','ategories','hapter','ATA','roxy.xyz/n','hor','ount','_LOGIN','_SEARCH','MES_LIST','oin','avorite','lbum_downl','eek/filter','_PROMOTE','1674381lJnRRR','Y_LIST','token','TE_LIST','oad_2','API_ALL_GA','LIST_FILTE','API_ALBUM_','ame','TTING','S_UNREAD','3321066ZyuLwq','API_ERROR_','API_FORUM_','RIES_FILTE','lbum','reator_aut','roxy.xyz/a','R_LIST','ategories/','ns/unreadC','omment_vot','12692FgZLIw','API_ADVERT','andom_reco','orum','R_WORK','_REGISTER','_LATEST','oin_buy_ch','otificatio','API_VIDEOS','_FORGOT','ags_favori','log','T_VOTE','API_HISTOR','rror_log','FILTER_LIS','asks','aily','roxy.xyz/h','orgot','seredit','TRACKING','lder','API_WEEK','roxy.xyz/l','avorite_fo','roxy.xyz/v','oin_buy_co','API_FAVORI','ot_tags','_DETAIL','UY_CHARGE','UY_COMICS','180qNtata','atest_hani','ogin','roxy.xyz/f','roxy.xyz/p','_RANDOM_RE','1947085AEdaGS','k_info','185Hcomic3','roxy.xyz/','ogout','API_GAMES_','API_WEEK__','erty','RIES_LIST','T_SEND','SET_TRACKI','API_TASKS_'];_0x3e64=function(){return _0xb36c2b;};return _0x3e64();}function _0x41f3(_0x39c8e5,_0x37053a){var _0x1f5ec6=_0x3e64();return _0x41f3=function(_0x96a0f7,_0x272f9d){_0x96a0f7=_0x96a0f7-432;var _0xee6a1b=_0x1f5ec6[_0x96a0f7];return _0xee6a1b;},_0x41f3(_0x39c8e5,_0x37053a);}var _0x51ccc7=_0x41f3;(function(_0x383c5c,_0x24ce3a){var _0x463bd4=_0x41f3,_0x349752=_0x383c5c();while(!![]){try{var _0x57b4d2=-parseInt(_0x463bd4(0x1b5))/1+-parseInt(_0x463bd4(0x208))/2+parseInt(_0x463bd4(0x24e))/3*(parseInt(_0x463bd4(0x1cb))/4)+-parseInt(_0x463bd4(0x1f3))/5+parseInt(_0x463bd4(0x251))/6+parseInt(_0x463bd4(0x1c0))/7+parseInt(_0x463bd4(0x20f))/8*(parseInt(_0x463bd4(0x1ed))/9);if(_0x57b4d2===_0x24ce3a)break;else _0x349752['push'](_0x349752['shift']());}catch(_0x14d72a){_0x349752['push'](_0x349752['shift']());}}}(_0x3e64,-0x1f0fd+0xaa52d+0x2b4e3*0x2),(Object["defineProperty"](e,"__esModule",{'value':!0}),e["API_SERIALIZATION"]=e["API_ALBUM_TRACKING"]=e["API_ALBUM_SET_TRACKI"+'NG']=e["API_API_NOTIFICATION"+"S_UNREAD"]=e["API_NOTIFICATIONS"]=e["API_LATEST_H_ANIME"]=e["API_CREATOR_WORK_INF"+'O']=e["API_CREATOR_WORK_DET"+"AIL"]=e["API_CREATOR_WORK"]=e["API_CREATOR_AUTHOR"]=e["API_AD_FRE"+'E']=e["API_COIN_BUY_CHARGE"]=e["API_COIN_BUY_COMICS"]=e["API_TAGS_FAVORITE_UP"+"DATE"]=e["API_TAGS_FAVORITE"]=e["API_DAILY_LIST_FILTE"+'R']=e["API_DAILY_LIST"]=e["API_DAILY_CHECK"]=e["API_DAILY"]=e["token"]=e["API_ADVERTISE"]=e["API_USERED"+'IT']=e["API_ALBUM_DOWNLOAD"]=e["API_WEEK__FILTER_LIS"+'T']=e["API_WEEK"]=e["API_ERROR_LOG"]=e["API_TASKS_BUY_LIST"]=e["API_TASKS_LIST"]=e["API_FAVORITE_FOLDER"]=e["API_GAME_INFO"]=e["API_BLOG_INFO"]=e["API_BLOGS_LIST"]=e["API_VIDEO_INFO"]=e["API_VIDEOS_LIST"]=e["API_ALL_GAMES_LIST"]=e["API_GAMES_LIST"]=e["API_HISTORY_LIST"]=e["API_LIKE_DATA"]=e["API_FAVORITE_LIST"]=e["API_COMMENT_VOTE"]=e["API_COMMENT_SEND"]=e["API_FORUM_LIST"]=e["API_CATEGORIES_FILTE"+"R_LIST"]=e["API_CATEGORIES_LIST"]=e["API_MEMBER_FORGOT"]=e["API_MEMBER_REGISTER"]=e["API_MEMBER_LOOUT"]=e["API_MEMBER_LOGIN"]=e["API_COMBIC_DETAIL"]=e["API_COMBIC_CHAPTER"]=e["API_COMBIC_PROMOTE_L"+"IST"]=e["API_COMBIC_LATEST"]=e["API_COMBIC_PROMOTE"]=e["API_COMBIC_RANDOM_RE"+"COMMEND"]=e["API_COMBIC_HOT_TAGS"]=e["API_COMBIC_SEARCH"]=e["API_APP_SETTING"]=e["BASE_API"]=void(0x4d2*-0x1+0x1*-0x17e5+-0x1cb7*-0x1)),e["BASE_API"]="https://www.cdnxxx-p"+"roxy.xyz/",e["API_APP_SETTING"]="https://www.cdnxxx-p"+"roxy.xyz/setting",e["API_COMBIC_SEARCH"]="https://www.cdnxxx-p"+"roxy.xyz/search",e["API_COMBIC_HOT_TAGS"]="https://www.cdnxxx-p"+"roxy.xyz/hot_tags",e["API_COMBIC_RANDOM_RE"+"COMMEND"]="https://www.cdnxxx-p"+"roxy.xyz/random_reco"+"mmend",e["API_COMBIC_PROMOTE"]="https://www.cdnxxx-p"+"roxy.xyz/promote",e["API_COMBIC_LATEST"]="https://www.cdnxxx-p"+"roxy.xyz/latest",e["API_COMBIC_PROMOTE_L"+"IST"]="https://www.cdnxxx-p"+"roxy.xyz/promote_lis"+'t',e["API_COMBIC_CHAPTER"]="https://www.cdnxxx-p"+"roxy.xyz/chapter",e["API_COMBIC_DETAIL"]="https://www.cdnxxx-p"+"roxy.xyz/album",e["API_MEMBER_LOGIN"]="https://www.cdnxxx-p"+"roxy.xyz/login",e["API_MEMBER_LOOUT"]="https://www.cdnxxx-p"+"roxy.xyz/logout",e["API_MEMBER_REGISTER"]="https://www.cdnxxx-p"+"roxy.xyz/register",e["API_MEMBER_FORGOT"]="https://www.cdnxxx-p"+"roxy.xyz/forgot",e["API_CATEGORIES_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/categories",e["API_CATEGORIES_FILTE"+"R_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/categories/"+"filter",e["API_FORUM_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/forum",e["API_COMMENT_SEND"]="https://www.cdnxxx-p"+"roxy.xyz/comment",e["API_COMMENT_VOTE"]="https://www.cdnxxx-p"+"roxy.xyz/comment_vot"+'e',e["API_FAVORITE_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/favorite",e["API_LIKE_DATA"]="https://www.cdnxxx-p"+"roxy.xyz/like",e["API_HISTORY_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/watch_list",e["API_GAMES_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/games",e["API_ALL_GAMES_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/allgames",e["API_VIDEOS_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/videos",e["API_VIDEO_INFO"]="https://www.cdnxxx-p"+"roxy.xyz/video",e["API_BLOGS_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/blogs",e["API_BLOG_INFO"]="https://www.cdnxxx-p"+"roxy.xyz/blog",e["API_GAME_INFO"]="https://www.cdnxxx-p"+"roxy.xyz/game",e["API_FAVORITE_FOLDER"]="https://www.cdnxxx-p"+"roxy.xyz/favorite_fo"+"lder",e["API_TASKS_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/tasks",e["API_TASKS_BUY_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/coin",e["API_ERROR_LOG"]="https://www.cdnxxx-p"+"roxy.xyz/error_log",e["API_WEEK"]="https://www.cdnxxx-p"+"roxy.xyz/week",e["API_WEEK__FILTER_LIS"+'T']="https://www.cdnxxx-p"+"roxy.xyz/week/filter",e["API_ALBUM_DOWNLOAD"]="https://www.cdnxxx-p"+"roxy.xyz/album_downl"+"oad_2",e["API_USERED"+'IT']="https://www.cdnxxx-p"+"roxy.xyz/useredit",e["API_ADVERTISE"]="https://www.cdnxxx-p"+"roxy.xyz/advertise",e["token"]="185Hcomic3PAPP7R",e["API_DAILY"]="https://www.cdnxxx-p"+"roxy.xyz/daily",e["API_DAILY_CHECK"]="https://www.cdnxxx-p"+"roxy.xyz/daily_chk",e["API_DAILY_LIST"]="https://www.cdnxxx-p"+"roxy.xyz/daily_list",e["API_DAILY_LIST_FILTE"+'R']="https://www.cdnxxx-p"+"roxy.xyz/daily_list/"+"filter",e["API_TAGS_FAVORITE"]="https://www.cdnxxx-p"+"roxy.xyz/tags_favori"+'te',e["API_TAGS_FAVORITE_UP"+"DATE"]="https://www.cdnxxx-p"+"roxy.xyz/tags_favori"+"te_update",e["API_COIN_BUY_COMICS"]="https://www.cdnxxx-p"+"roxy.xyz/coin_buy_co"+"mics",e["API_COIN_BUY_CHARGE"]="https://www.cdnxxx-p"+"roxy.xyz/coin_buy_ch"+"arge",e["API_AD_FRE"+'E']="https://www.cdnxxx-p"+"roxy.xyz/ad_free",e["API_CREATOR_AUTHOR"]="https://www.cdnxxx-p"+"roxy.xyz/creator_aut"+"hor",e["API_CREATOR_WORK"]="https://www.cdnxxx-p"+"roxy.xyz/creator_wor"+'k',e["API_CREATOR_WORK_DET"+"AIL"]="https://www.cdnxxx-p"+"roxy.xyz/creator_aut"+"hor_work",e["API_CREATOR_WORK_INF"+'O']="https://www.cdnxxx-p"+"roxy.xyz/creator_wor"+"k_info",e["API_LATEST_H_ANIME"]="https://www.cdnxxx-p"+"roxy.xyz/latest_hani"+'me',e["API_NOTIFICATIONS"]="https://www.cdnxxx-p"+"roxy.xyz/notificatio"+'ns',e["API_API_NOTIFICATION"+"S_UNREAD"]="https://www.cdnxxx-p"+"roxy.xyz/notificatio"+"ns/unreadCount",e["API_ALBUM_SET_TRACKI"+'NG']="https://www.cdnxxx-p"+"roxy.xyz/album_sertr"+"acking",e["API_ALBUM_TRACKING"]="https://www.cdnxxx-p"+"roxy.xyz/album_track"+"ing",e["API_SERIALIZATION"]="https://www.cdnxxx-p"+"roxy.xyz/serializati"+'on');
-
+export default function __module_650__(g, r, i, a, m, e, d) {
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.API_SERIALIZATION =
+      e.API_ALBUM_TRACKING =
+      e.API_ALBUM_SET_TRACKING =
+      e.API_API_NOTIFICATIONS_UNREAD =
+      e.API_NOTIFICATIONS =
+      e.API_LATEST_H_ANIME =
+      e.API_CREATOR_WORK_INFO =
+      e.API_CREATOR_WORK_DETAIL =
+      e.API_CREATOR_WORK =
+      e.API_CREATOR_AUTHOR =
+      e.API_AD_FREE =
+      e.API_COIN_BUY_CHARGE =
+      e.API_COIN_BUY_COMICS =
+      e.API_TAGS_FAVORITE_UPDATE =
+      e.API_TAGS_FAVORITE =
+      e.API_DAILY_LIST_FILTER =
+      e.API_DAILY_LIST =
+      e.API_DAILY_CHECK =
+      e.API_DAILY =
+      e.token =
+      e.API_ADVERTISE =
+      e.API_USEREDIT =
+      e.API_ALBUM_DOWNLOAD =
+      e.API_WEEK__FILTER_LIST =
+      e.API_WEEK =
+      e.API_ERROR_LOG =
+      e.API_TASKS_BUY_LIST =
+      e.API_TASKS_LIST =
+      e.API_FAVORITE_FOLDER =
+      e.API_GAME_INFO =
+      e.API_BLOG_INFO =
+      e.API_BLOGS_LIST =
+      e.API_VIDEO_INFO =
+      e.API_VIDEOS_LIST =
+      e.API_ALL_GAMES_LIST =
+      e.API_GAMES_LIST =
+      e.API_HISTORY_LIST =
+      e.API_LIKE_DATA =
+      e.API_FAVORITE_LIST =
+      e.API_COMMENT_VOTE =
+      e.API_COMMENT_SEND =
+      e.API_FORUM_LIST =
+      e.API_CATEGORIES_FILTER_LIST =
+      e.API_CATEGORIES_LIST =
+      e.API_MEMBER_FORGOT =
+      e.API_MEMBER_REGISTER =
+      e.API_MEMBER_LOOUT =
+      e.API_MEMBER_LOGIN =
+      e.API_COMBIC_DETAIL =
+      e.API_COMBIC_CHAPTER =
+      e.API_COMBIC_PROMOTE_LIST =
+      e.API_COMBIC_LATEST =
+      e.API_COMBIC_PROMOTE =
+      e.API_COMBIC_RANDOM_RECOMMEND =
+      e.API_COMBIC_HOT_TAGS =
+      e.API_COMBIC_SEARCH =
+      e.API_APP_SETTING =
+      e.BASE_API =
+        void 0),
+    (e.BASE_API = "https://www.cdnxxx-proxy.xyz/"),
+    (e.API_APP_SETTING = "https://www.cdnxxx-proxy.xyz/setting"),
+    (e.API_COMBIC_SEARCH = "https://www.cdnxxx-proxy.xyz/search"),
+    (e.API_COMBIC_HOT_TAGS = "https://www.cdnxxx-proxy.xyz/hot_tags"),
+    (e.API_COMBIC_RANDOM_RECOMMEND = "https://www.cdnxxx-proxy.xyz/random_recommend"),
+    (e.API_COMBIC_PROMOTE = "https://www.cdnxxx-proxy.xyz/promote"),
+    (e.API_COMBIC_LATEST = "https://www.cdnxxx-proxy.xyz/latest"),
+    (e.API_COMBIC_PROMOTE_LIST = "https://www.cdnxxx-proxy.xyz/promote_list"),
+    (e.API_COMBIC_CHAPTER = "https://www.cdnxxx-proxy.xyz/chapter"),
+    (e.API_COMBIC_DETAIL = "https://www.cdnxxx-proxy.xyz/album"),
+    (e.API_MEMBER_LOGIN = "https://www.cdnxxx-proxy.xyz/login"),
+    (e.API_MEMBER_LOOUT = "https://www.cdnxxx-proxy.xyz/logout"),
+    (e.API_MEMBER_REGISTER = "https://www.cdnxxx-proxy.xyz/register"),
+    (e.API_MEMBER_FORGOT = "https://www.cdnxxx-proxy.xyz/forgot"),
+    (e.API_CATEGORIES_LIST = "https://www.cdnxxx-proxy.xyz/categories"),
+    (e.API_CATEGORIES_FILTER_LIST = "https://www.cdnxxx-proxy.xyz/categories/filter"),
+    (e.API_FORUM_LIST = "https://www.cdnxxx-proxy.xyz/forum"),
+    (e.API_COMMENT_SEND = "https://www.cdnxxx-proxy.xyz/comment"),
+    (e.API_COMMENT_VOTE = "https://www.cdnxxx-proxy.xyz/comment_vote"),
+    (e.API_FAVORITE_LIST = "https://www.cdnxxx-proxy.xyz/favorite"),
+    (e.API_LIKE_DATA = "https://www.cdnxxx-proxy.xyz/like"),
+    (e.API_HISTORY_LIST = "https://www.cdnxxx-proxy.xyz/watch_list"),
+    (e.API_GAMES_LIST = "https://www.cdnxxx-proxy.xyz/games"),
+    (e.API_ALL_GAMES_LIST = "https://www.cdnxxx-proxy.xyz/allgames"),
+    (e.API_VIDEOS_LIST = "https://www.cdnxxx-proxy.xyz/videos"),
+    (e.API_VIDEO_INFO = "https://www.cdnxxx-proxy.xyz/video"),
+    (e.API_BLOGS_LIST = "https://www.cdnxxx-proxy.xyz/blogs"),
+    (e.API_BLOG_INFO = "https://www.cdnxxx-proxy.xyz/blog"),
+    (e.API_GAME_INFO = "https://www.cdnxxx-proxy.xyz/game"),
+    (e.API_FAVORITE_FOLDER = "https://www.cdnxxx-proxy.xyz/favorite_folder"),
+    (e.API_TASKS_LIST = "https://www.cdnxxx-proxy.xyz/tasks"),
+    (e.API_TASKS_BUY_LIST = "https://www.cdnxxx-proxy.xyz/coin"),
+    (e.API_ERROR_LOG = "https://www.cdnxxx-proxy.xyz/error_log"),
+    (e.API_WEEK = "https://www.cdnxxx-proxy.xyz/week"),
+    (e.API_WEEK__FILTER_LIST = "https://www.cdnxxx-proxy.xyz/week/filter"),
+    (e.API_ALBUM_DOWNLOAD = "https://www.cdnxxx-proxy.xyz/album_download_2"),
+    (e.API_USEREDIT = "https://www.cdnxxx-proxy.xyz/useredit"),
+    (e.API_ADVERTISE = "https://www.cdnxxx-proxy.xyz/advertise"),
+    (e.token = "185Hcomic3PAPP7R"),
+    (e.API_DAILY = "https://www.cdnxxx-proxy.xyz/daily"),
+    (e.API_DAILY_CHECK = "https://www.cdnxxx-proxy.xyz/daily_chk"),
+    (e.API_DAILY_LIST = "https://www.cdnxxx-proxy.xyz/daily_list"),
+    (e.API_DAILY_LIST_FILTER = "https://www.cdnxxx-proxy.xyz/daily_list/filter"),
+    (e.API_TAGS_FAVORITE = "https://www.cdnxxx-proxy.xyz/tags_favorite"),
+    (e.API_TAGS_FAVORITE_UPDATE = "https://www.cdnxxx-proxy.xyz/tags_favorite_update"),
+    (e.API_COIN_BUY_COMICS = "https://www.cdnxxx-proxy.xyz/coin_buy_comics"),
+    (e.API_COIN_BUY_CHARGE = "https://www.cdnxxx-proxy.xyz/coin_buy_charge"),
+    (e.API_AD_FREE = "https://www.cdnxxx-proxy.xyz/ad_free"),
+    (e.API_CREATOR_AUTHOR = "https://www.cdnxxx-proxy.xyz/creator_author"),
+    (e.API_CREATOR_WORK = "https://www.cdnxxx-proxy.xyz/creator_work"),
+    (e.API_CREATOR_WORK_DETAIL = "https://www.cdnxxx-proxy.xyz/creator_author_work"),
+    (e.API_CREATOR_WORK_INFO = "https://www.cdnxxx-proxy.xyz/creator_work_info"),
+    (e.API_LATEST_H_ANIME = "https://www.cdnxxx-proxy.xyz/latest_hanime"),
+    (e.API_NOTIFICATIONS = "https://www.cdnxxx-proxy.xyz/notifications"),
+    (e.API_API_NOTIFICATIONS_UNREAD =
+      "https://www.cdnxxx-proxy.xyz/notifications/unreadCount"),
+    (e.API_ALBUM_SET_TRACKING = "https://www.cdnxxx-proxy.xyz/album_sertracking"),
+    (e.API_ALBUM_TRACKING = "https://www.cdnxxx-proxy.xyz/album_tracking"),
+    (e.API_SERIALIZATION = "https://www.cdnxxx-proxy.xyz/serialization");
 }

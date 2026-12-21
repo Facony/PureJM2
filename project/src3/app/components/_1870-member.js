@@ -2,7 +2,159 @@
  * module 1870
  * deps: [1,155,156,157,159,162,55,2,729,1639,651,410]
  */
-export default function __module_1870__(g,r,i,a,m,e,d) {
-var _0x3e01b8=_0x5751;function _0x5751(_0x5e923c,_0x3b6114){var _0x1de24c=_0x5a3d();return _0x5751=function(_0x42e02a,_0x19c5b5){_0x42e02a=_0x42e02a-164;var _0xd2434a=_0x1de24c[_0x42e02a];return _0xd2434a;},_0x5751(_0x5e923c,_0x3b6114);}(function(_0x284f3b,_0x4cf7c3){var _0x1aaff1=_0x5751,_0x463608=_0x284f3b();while(!![]){try{var _0x51f8f9=parseInt(_0x1aaff1(0xd6))/1+parseInt(_0x1aaff1(0xe0))/2+-parseInt(_0x1aaff1(0xa4))/3*(parseInt(_0x1aaff1(0xc7))/4)+parseInt(_0x1aaff1(0xce))/5+parseInt(_0x1aaff1(0xc4))/6*(parseInt(_0x1aaff1(0xe5))/7)+-parseInt(_0x1aaff1(0xb7))/8+-parseInt(_0x1aaff1(0xc5))/9;if(_0x51f8f9===_0x4cf7c3)break;else _0x463608['push'](_0x463608['shift']());}catch(_0x1c2976){_0x463608['push'](_0x463608['shift']());}}}(_0x5a3d,-0x9aa36*-0x1+0x9e767+-0x4f2*0x2a1));var t=r(d[0xe58+-0x8c3*-0x1+-0x5b*0x41]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0x641+-0x242a+0x1*0x2a6b);var n=t(r(d[0x17d8+-0x113*-0x2+-0x19fd])),o=t(r(d[-0x2f7*0x1+0xb9d+-0x8a4])),l=t(r(d[-0x864*0x1+0x1*-0xdaf+0x1616])),u=t(r(d[-0x75f+0x23da+-0x7*0x411])),f=t(r(d[-0x1*0x174d+0x70*0x25+0x722])),c=function(_0x576174,_0x1d572b){var _0x47181d=_0x3e01b8,_0x37a522={'EVNqO':"5|3|7|2|1|4|0|6",'HwNrP':function(_0x5a3972,_0x347e9e){return _0x5a3972===_0x347e9e;},'UifQP':function(_0x45c9ba,_0x52c075){return _0x45c9ba!=_0x52c075;},'shdjT':"object",'RUjxB':function(_0x260250,_0x6ddbc7){return _0x260250!=_0x6ddbc7;},'xKJov':"function",'gXfnJ':function(_0x500b4d,_0x1dfdbd){return _0x500b4d!==_0x1dfdbd;},'KcBJB':"default",'ncCTT':function(_0x5440f8,_0x5df305){return _0x5440f8&&_0x5df305;},'JeiMB':function(_0x427fd3,_0x20b23b){return _0x427fd3(_0x20b23b);}},_0x5631c4=_0x37a522["EVNqO"]["split"]('|'),_0xb4dbaf=-0xd5f*0x1+-0x2*0x5cb+0x18f5;while(!![]){switch(_0x5631c4[_0xb4dbaf++]){case'0':_0x653bab["default"]=_0x576174,_0x139f78&&_0x139f78["set"](_0x576174,_0x653bab);continue;case'1':var _0x653bab={},_0x3fbde3=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'2':if(_0x139f78&&_0x139f78["has"](_0x576174))return _0x139f78["get"](_0x576174);continue;case'3':if(_0x37a522["HwNrP"](null,_0x576174)||_0x37a522["UifQP"](_0x37a522["shdjT"],typeof _0x576174)&&_0x37a522["RUjxB"](_0x37a522["xKJov"],typeof _0x576174))return{'default':_0x576174};continue;case'4':for(var _0x597856 in _0x576174)if(_0x37a522["gXfnJ"](_0x37a522["KcBJB"],_0x597856)&&Object["prototype"]["hasOwnProperty"]["call"](_0x576174,_0x597856)){var _0x3a8377=_0x3fbde3?Object["getOwnPropertyDescri"+"ptor"](_0x576174,_0x597856):null;_0x3a8377&&(_0x3a8377["get"]||_0x3a8377["set"])?Object["defineProperty"](_0x653bab,_0x597856,_0x3a8377):_0x653bab[_0x597856]=_0x576174[_0x597856];}continue;case'5':if(_0x37a522["ncCTT"](!_0x1d572b,_0x576174)&&_0x576174["__esModule"])return _0x576174;continue;case'6':return _0x653bab;case'7':var _0x139f78=_0x37a522["JeiMB"](v,_0x1d572b);continue;}break;}}(r(d[0x101*0xc+0x1daa+-0x29b0])),s=r(d[-0x20c4+0x1*-0x1213+0x32de]),p=r(d[0xd43*-0x1+-0xed8+-0x1c23*-0x1]),y=t(r(d[0x2e6+0xe7e+0x1*-0x115b])),b=r(d[-0x1498+0x12b6+0x29*0xc]),h=r(d[-0x81*0x1e+-0x2*-0xa21+-0x519]);function v(_0x317a3b){var _0x1c26af=_0x3e01b8,_0x78f156={'RZVPI':function(_0x912e,_0x3483f9){return _0x912e!=_0x3483f9;},'SciZe':"function"};if(_0x78f156["RZVPI"](_0x78f156["SciZe"],typeof WeakMap))return null;var _0x3fc747=new WeakMap(),_0x30af17=new WeakMap();return(v=function(_0x57e57d){return _0x57e57d?_0x30af17:_0x3fc747;})(_0x317a3b);}function _0x5a3d(){var _0x1699ae=['hidden','SciZe','defineProp','getOwnProp','get','connect','function','ncCTT','hasOwnProp','HwNrP','nXOoi','Member','gXfnJ','38223NgPxFh','RZVPI','JeiMB','render','Component','setState','StyleSheet','TouchableH','ptor','call','LelsC','EVNqO','colors','prototype','none','center','Text','split','會員登入/註冊','1787912gMekLZ','RNZBt','ertyDescri','row','white','UifQP','secondary','props','xKJov','KRjCw','toggleModa','View','5|3|7|2|1|','6186tSGEEE','4998960QSpBWh','VAJyT','216qeEJij','isLogin','__esModule','RUjxB','construct','isModalVis','title','1847185XqrDpS','tpFJj','PNqxb','set','ent','shdjT','createElem','LauLe','537597GESkzx','sham','button','ighlight','valueOf','KcBJB','lang','4|0|6','apply','undefined','333166IIwzEB','object','state','default','create','5593WPQhiz','ible','erty','has','constructo','container'];_0x5a3d=function(){return _0x1699ae;};return _0x5a3d();}function M(){var _0x359b40=_0x3e01b8,_0x7e1f8b={'RNZBt':function(_0x33fa8b,_0x1e39eb){return _0x33fa8b==_0x1e39eb;},'tpFJj':"undefined",'VAJyT':"function"};if(_0x7e1f8b["RNZBt"](_0x7e1f8b["tpFJj"],typeof Reflect)||!Reflect["construct"])return!1;if(Reflect["construct"]["sham"])return!1;if(_0x7e1f8b["RNZBt"](_0x7e1f8b["VAJyT"],typeof Proxy))return!0;try{return Boolean["prototype"]["valueOf"]["call"](Reflect["construct"](Boolean,[],function(){})),!0;}catch(_0x2ec0ba){return!1;}}var O=function(_0x5f08e){var _0x17f1dd=_0x3e01b8,_0x3d037f={'nXOoi':"none",'LauLe':function(_0x1196a3,_0x4b74e5){return _0x1196a3!=_0x4b74e5;},'LelsC':"會員登入/註冊",'KRjCw':function(_0x20437d){return _0x20437d();},'PNqxb':"render"};(0xe47+-0x1b8c+0x1*0xd45,l["default"])(_0x5695e7,_0x5f08e);var _0x4d3790,_0x26d04e,_0x14ccb9=(_0x4d3790=_0x5695e7,_0x26d04e=_0x3d037f["KRjCw"](M),function(){var _0x577701=_0x17f1dd,_0x241710,_0x58eb02=(0x37*0x1e+0x1*0x9b+-0x169*0x5,f["default"])(_0x4d3790);if(_0x26d04e){var _0x92882d=(-0x1b27+0x14b*-0x1+0x1c72,f["default"])(this)["constructo"+'r'];_0x241710=Reflect["construct"](_0x58eb02,arguments,_0x92882d);}else _0x241710=_0x58eb02["apply"](this,arguments);return(0x11fc+0x24b5+-0x36b1,u["default"])(this,_0x241710);});function _0x5695e7(_0x187dff){var _0x2042cf=_0x17f1dd,_0x469c27;return(0x226c+0x2bb*0x9+-0x3aff,n["default"])(this,_0x5695e7),(_0x469c27=_0x14ccb9["call"](this,_0x187dff))["state"]={'isModalVisible':!1},_0x469c27["toggleModa"+'l']=function(){var _0x194794=_0x2042cf;_0x469c27["setState"]({'isModalVisible':!_0x469c27["state"]["isModalVisible"]});},_0x469c27;}return(-0x1*-0x262d+-0x1942+-0xceb,o["default"])(_0x5695e7,[{'key':_0x3d037f["PNqxb"],'value':function(){var _0x4ddf1c=_0x17f1dd,_0x28f2d0=this["state"]["isModalVisible"],_0x1c5c1=this["props"],_0x126c43=_0x1c5c1["title"],_0x13c722=_0x1c5c1["Member"];return c["default"]["createElement"](s["View"],{'style':[j["container"],_0x13c722["isLogin"]?{'display':_0x3d037f["nXOoi"]}:{}]},c["default"]["createElement"](y["default"],{'isModalVisible':_0x28f2d0,'toggleModal':this["toggleModa"+'l']}),c["default"]["createElement"](s["TouchableHighlight"],{'onPress':this["toggleModa"+'l']},c["default"]["createElement"](s["Text"],{'style':j["button"]},_0x3d037f["LauLe"](null,_0x126c43)?_0x126c43:(0xb4f+0x6d8+0x60d*-0x3,b["lang"])(_0x3d037f["LelsC"]))));}}]),_0x5695e7;}(c["Component"]),w=(-0x895+-0x8db*0x1+0x1170,h["connect"])(function(_0x1c57ec){var _0x5d746e=_0x3e01b8;return{'Member':_0x1c57ec["Member"]};},{})(O);e["default"]=w;var j=s["StyleSheet"]["create"]({'container':{'flex':0x1,'flexDirection':"row",'justifyContent':"center"},'button':{'paddingTop':0x8,'paddingBottom':0x8,'paddingLeft':0xf,'paddingRight':0xf,'backgroundColor':p["colors"]["secondary"],'color':"white",'borderRadius':0x6,'overflow':"hidden",'borderWidth':1.1}});
-
+export default function __module_1870__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = t(r(d[2])),
+    l = t(r(d[3])),
+    u = t(r(d[4])),
+    f = t(r(d[5])),
+    c = (function (k, q) {
+      if (!q && k && k.__esModule) return k;
+      if (null === k || ("object" != typeof k && "function" != typeof k))
+        return {
+          default: k,
+        };
+      var x = v(q);
+      if (x && x.has(k)) return x.get(k);
+      var z = {},
+        A = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var B in k)
+        if ("default" !== B && Object.prototype.hasOwnProperty.call(k, B)) {
+          var C = A ? Object.getOwnPropertyDescriptor(k, B) : null;
+          C && (C.get || C.set) ? Object.defineProperty(z, B, C) : (z[B] = k[B]);
+        }
+      (z.default = k), x && x.set(k, z);
+      return z;
+    })(r(d[6])),
+    s = r(d[7]),
+    p = r(d[8]),
+    y = t(r(d[9])),
+    b = r(d[10]),
+    h = r(d[11]);
+  function v(k) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      x = new WeakMap();
+    return (v = function (z) {
+      return z ? x : q;
+    })(k);
+  }
+  function M() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (k) {
+      return false;
+    }
+  }
+  var O = (function (k) {
+      l.default(A, k);
+      var q,
+        x,
+        z =
+          ((q = A),
+          (x = M()),
+          function () {
+            var B,
+              C = f.default(q);
+            if (x) {
+              var D = f.default(this).constructor;
+              B = Reflect.construct(C, arguments, D);
+            } else B = C.apply(this, arguments);
+            return u.default(this, B);
+          });
+      function A(B) {
+        var C;
+        return (
+          n.default(this, A),
+          ((C = z.call(this, B)).state = {
+            isModalVisible: false,
+          }),
+          (C.toggleModal = function () {
+            C.setState({
+              isModalVisible: !C.state.isModalVisible,
+            });
+          }),
+          C
+        );
+      }
+      return (
+        o.default(A, [
+          {
+            key: "render",
+            value: function () {
+              var B = this.state.isModalVisible,
+                C = this.props,
+                D = C.title,
+                E = C.Member;
+              return c.default.createElement(
+                s.View,
+                {
+                  style: [
+                    j.container,
+                    E.isLogin
+                      ? {
+                          display: "none",
+                        }
+                      : {},
+                  ],
+                },
+                c.default.createElement(y.default, {
+                  isModalVisible: B,
+                  toggleModal: this.toggleModal,
+                }),
+                c.default.createElement(
+                  s.TouchableHighlight,
+                  {
+                    onPress: this.toggleModal,
+                  },
+                  c.default.createElement(
+                    s.Text,
+                    {
+                      style: j.button,
+                    },
+                    null != D ? D : b.lang("會員登入/註冊")
+                  )
+                )
+              );
+            },
+          },
+        ]),
+        A
+      );
+    })(c.Component),
+    w = h.connect(function (k) {
+      return {
+        Member: k.Member,
+      };
+    }, {})(O);
+  e.default = w;
+  var j = s.StyleSheet.create({
+    container: {
+      flex: 1,
+      flexDirection: "row",
+      justifyContent: "center",
+    },
+    button: {
+      paddingTop: 8,
+      paddingBottom: 8,
+      paddingLeft: 15,
+      paddingRight: 15,
+      backgroundColor: p.colors.secondary,
+      color: "white",
+      borderRadius: 6,
+      overflow: "hidden",
+      borderWidth: 1.1,
+    },
+  });
 }

@@ -2,7 +2,37 @@
  * module 1620
  * deps: [1,2,718,729]
  */
-export default function __module_1620__(g,r,i,a,m,e,d) {
-var _0x3a0054=_0x1e81;(function(_0x486680,_0x9edd6b){var _0x1154aa=_0x1e81,_0x304521=_0x486680();while(!![]){try{var _0x433ddd=-parseInt(_0x1154aa(0x1bd))/1*(parseInt(_0x1154aa(0x1b7))/2)+parseInt(_0x1154aa(0x1b2))/3*(-parseInt(_0x1154aa(0x1c0))/4)+parseInt(_0x1154aa(0x1b6))/5+parseInt(_0x1154aa(0x1bf))/6+-parseInt(_0x1154aa(0x1af))/7*(-parseInt(_0x1154aa(0x1c3))/8)+parseInt(_0x1154aa(0x1bb))/9*(-parseInt(_0x1154aa(0x1c1))/10)+-parseInt(_0x1154aa(0x1b4))/11;if(_0x433ddd===_0x9edd6b)break;else _0x304521['push'](_0x304521['shift']());}catch(_0x1b1aa2){_0x304521['push'](_0x304521['shift']());}}}(_0x4e34,0x10d6cd+0x19b*0xb9d+-0x18ac06));var t=r(d[-0x1*-0x175d+0x97b+-0x20d8]);function _0x1e81(_0x512f8c,_0x4bff82){var _0x4c34ca=_0x4e34();return _0x1e81=function(_0x3b425d,_0x52a359){_0x3b425d=_0x3b425d-429;var _0x18d18f=_0x4c34ca[_0x3b425d];return _0x18d18f;},_0x1e81(_0x512f8c,_0x4bff82);}Object["defineProperty"](e,"__esModule",{'value':!0}),e["comicVerticalListSty"+'le']=void(0x71c+-0x66a*0x2+0x5b8);function _0x4e34(){var _0x2c0f10=['45zslrLg','defineProp','5IyLpvd','calListSty','7705452erDnhR','228452hhPrjX','2462050LzAzjc','__esModule','5400600wMdqRC','hidden','comicVerti','7fTaZYk','white','create','3WPznJv','window','4718351UVrJdH','width','4338290aJkbwQ','160532OKsWFa','default','StyleSheet','erty'];_0x4e34=function(){return _0x2c0f10;};return _0x4e34();}var o=r(d[-0x867+-0x24cd+-0x47*-0xa3]),l=t(r(d[-0xad*-0xa+-0x133e+-0x215*-0x6])),n=(r(d[-0xfc2+-0x17cd+-0x5*-0x7ea]),o["StyleSheet"]["create"]({'listBlock':{'backgroundColor':"white",'overflow':"hidden",'marginBottom':0xa},'listTitle':{'paddingLeft':0x5},'list':{'backgroundColor':"white",'marginBottom':0x14},'listCategory':{'right':0xa,'top':0xc},'listCardContainer':{'width':(0x1*-0x17d8+-0x1a35+0x10af*0x3+0.32)*l["default"]["window"]["width"],'padding':0x3}}));e["comicVerticalListSty"+'le']=n;
-
+export default function __module_1620__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.comicVerticalListStyle = void 0);
+  var o = r(d[1]),
+    l = t(r(d[2])),
+    n =
+      (r(d[3]),
+      o.StyleSheet.create({
+        listBlock: {
+          backgroundColor: "white",
+          overflow: "hidden",
+          marginBottom: 10,
+        },
+        listTitle: {
+          paddingLeft: 5,
+        },
+        list: {
+          backgroundColor: "white",
+          marginBottom: 20,
+        },
+        listCategory: {
+          right: 10,
+          top: 12,
+        },
+        listCardContainer: {
+          width: 0.32 * l.default.window.width,
+          padding: 3,
+        },
+      }));
+  e.comicVerticalListStyle = n;
 }

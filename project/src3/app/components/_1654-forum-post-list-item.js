@@ -2,6 +2,574 @@
  * module 1654
  * deps: []
  */
-export default function __module_1654__(g,r,i,a,m,e,d) {
-var _0x132cb2=_0x163b;(function(_0x4bd686,_0x112b9b){var _0x56b206=_0x163b,_0xc0136e=_0x4bd686();while(!![]){try{var _0x2c8b61=parseInt(_0x56b206(0x249))/(-0x2265+-0x7b4+-0x13d*-0x22)*(-parseInt(_0x56b206(0x22e))/(0xab8+0x13cb*0x1+-0x1e81))+parseInt(_0x56b206(0x289))/(-0x15*0x1cf+-0x1c47+0x4245)*(parseInt(_0x56b206(0x22b))/(-0xbd2+-0x1*-0x2169+-0x1593))+-parseInt(_0x56b206(0x1dc))/(0x471*-0x6+-0x466+-0xf1*-0x21)*(parseInt(_0x56b206(0x231))/(0x2581+0x3*-0x81a+0x1*-0xd2d))+-parseInt(_0x56b206(0x280))/(0x853+0xda*-0x2+-0x1*0x698)*(parseInt(_0x56b206(0x29d))/(0x5fa+-0x6a9+0xb7))+-parseInt(_0x56b206(0x282))/(-0xb77*0x1+0x18ca+0x12*-0xbd)+-parseInt(_0x56b206(0x246))/(0x220f+0x859+-0x2a5e)*(parseInt(_0x56b206(0x283))/(-0x1*0x1818+-0x1a25+0x4*0xc92))+-parseInt(_0x56b206(0x235))/(-0x128b+0x3f5+0xea2)*(-parseInt(_0x56b206(0x1d1))/(-0x7d3+0x2557+0x13*-0x18d));if(_0x2c8b61===_0x112b9b)break;else _0xc0136e['push'](_0xc0136e['shift']());}catch(_0x365348){_0xc0136e['push'](_0xc0136e['shift']());}}}(_0x4680,-0x8a876*0x1+-0xbdf29+-0xfb34b*-0x2));var t=r(d[-0xaf3+0x7dc+0x71*0x7]);Object[_0x132cb2(0x260)+_0x132cb2(0x240)](e,_0x132cb2(0x234),{'value':!(0x1*0x122d+0x1add*0x1+-0x2d0a*0x1)}),e[_0x132cb2(0x29e)]=void(-0x1d2*0x5+0x1*0x2351+-0x1a37);var o=t(r(d[-0x330*-0x2+0xb*-0x268+0x1419])),n=t(r(d[-0x8*0x151+0x6a7+0x3e3])),l=t(r(d[-0x9*-0x371+0x3*-0xa59+0x15])),c=t(r(d[-0x3*0x24+-0x25e0+0x265*0x10])),s=t(r(d[-0x1*-0x2cf+-0x1b19+0x184f*0x1])),u=L(r(d[-0x197b+-0x2d7*0x3+-0x5*-0x6ce])),f=r(d[-0x1b4d+-0x154a+0x2*0x184f]),p=t(r(d[0x38*-0x12+0x1013+0x409*-0x3])),h=t(r(d[0x268f*0x1+-0x1dcf+-0x1*0x8b7])),y=r(d[0xbb5+0x2*0x493+-0x14d1]),v=L(r(d[0x31c*-0x4+-0x2557+0x31d2])),b=L(r(d[-0x17b*0x17+-0x2311*0x1+0x452a])),k=r(d[0x16bc+-0x1ed9+0x82a]),w=r(d[-0x9*0x10d+0x17*-0xfe+0x2055]),x=t(r(d[0x2018+-0x4a4*0x6+-0x431])),E=r(d[-0x2422+0x1*-0x270e+-0x560*-0xe]),T=t(r(d[-0x1e27+0x1978+-0x1*-0x4c0]));function D(_0x59b192){var _0x18a0c3=_0x132cb2,_0x1b7e90={'fMNgu':function(_0x4cc2dc,_0x7f208d){return _0x4cc2dc!=_0x7f208d;},'zcTge':_0x18a0c3(0x1c9)};if(_0x1b7e90[_0x18a0c3(0x20c)](_0x1b7e90[_0x18a0c3(0x22a)],typeof WeakMap))return null;var _0x15c3d1=new WeakMap(),_0x29725d=new WeakMap();return(D=function(_0x470cc4){return _0x470cc4?_0x29725d:_0x15c3d1;})(_0x59b192);}function L(_0x1df992,_0xd3e8bf){var _0x23fd4c=_0x132cb2,_0x524a95={'DcQib':_0x23fd4c(0x1c6)+_0x23fd4c(0x21d),'ZfMBb':function(_0x466097,_0x2f8c5a){return _0x466097===_0x2f8c5a;},'NaQIG':function(_0x504d72,_0x1f9096){return _0x504d72!=_0x1f9096;},'IaqQO':_0x23fd4c(0x1ce),'WSfev':_0x23fd4c(0x1c9),'rFwaZ':function(_0x43ae7a,_0x57b6c8){return _0x43ae7a&&_0x57b6c8;},'GdUXr':function(_0x179579,_0x3fc084){return _0x179579(_0x3fc084);},'eqqzf':function(_0x2d983c,_0x2150ee){return _0x2d983c!==_0x2150ee;},'JpRYL':_0x23fd4c(0x29e)},_0x339ecf=_0x524a95[_0x23fd4c(0x284)][_0x23fd4c(0x1c5)]('|'),_0x7a5756=0xbe3+-0x1d1c+0x1*0x1139;while(!![]){switch(_0x339ecf[_0x7a5756++]){case'0':return _0x10288b[_0x23fd4c(0x29e)]=_0x1df992,_0x2c089b&&_0x2c089b[_0x23fd4c(0x1f1)](_0x1df992,_0x10288b),_0x10288b;case'1':var _0x10288b={},_0x1a40ba=Object[_0x23fd4c(0x260)+_0x23fd4c(0x240)]&&Object[_0x23fd4c(0x1f7)+_0x23fd4c(0x1d9)+_0x23fd4c(0x26c)];continue;case'2':if(_0x2c089b&&_0x2c089b[_0x23fd4c(0x23b)](_0x1df992))return _0x2c089b[_0x23fd4c(0x268)](_0x1df992);continue;case'3':if(_0x524a95[_0x23fd4c(0x27a)](null,_0x1df992)||_0x524a95[_0x23fd4c(0x256)](_0x524a95[_0x23fd4c(0x1f2)],typeof _0x1df992)&&_0x524a95[_0x23fd4c(0x256)](_0x524a95[_0x23fd4c(0x1f0)],typeof _0x1df992))return{'default':_0x1df992};continue;case'4':if(_0x524a95[_0x23fd4c(0x277)](!_0xd3e8bf,_0x1df992)&&_0x1df992[_0x23fd4c(0x234)])return _0x1df992;continue;case'5':var _0x2c089b=_0x524a95[_0x23fd4c(0x209)](D,_0xd3e8bf);continue;case'6':for(var _0x2aa1f8 in _0x1df992)if(_0x524a95[_0x23fd4c(0x247)](_0x524a95[_0x23fd4c(0x243)],_0x2aa1f8)&&Object[_0x23fd4c(0x232)][_0x23fd4c(0x251)+_0x23fd4c(0x240)][_0x23fd4c(0x28f)](_0x1df992,_0x2aa1f8)){var _0x49b228=_0x1a40ba?Object[_0x23fd4c(0x1f7)+_0x23fd4c(0x1d9)+_0x23fd4c(0x26c)](_0x1df992,_0x2aa1f8):null;_0x49b228&&(_0x49b228[_0x23fd4c(0x268)]||_0x49b228[_0x23fd4c(0x1f1)])?Object[_0x23fd4c(0x260)+_0x23fd4c(0x240)](_0x10288b,_0x2aa1f8,_0x49b228):_0x10288b[_0x2aa1f8]=_0x1df992[_0x2aa1f8];}continue;}break;}}function S(){var _0x40c4fe=_0x132cb2,_0x14b64b={'ypimV':function(_0x5efbe4,_0x1d159c){return _0x5efbe4==_0x1d159c;},'szzmx':_0x40c4fe(0x23a),'aQTmm':_0x40c4fe(0x1c9)};if(_0x14b64b[_0x40c4fe(0x230)](_0x14b64b[_0x40c4fe(0x1e3)],typeof Reflect)||!Reflect[_0x40c4fe(0x242)])return!(-0x1e7b+-0x22ff*0x1+0x417b);if(Reflect[_0x40c4fe(0x242)][_0x40c4fe(0x1e8)])return!(0x7*0x125+-0x171c+0xf1a);if(_0x14b64b[_0x40c4fe(0x230)](_0x14b64b[_0x40c4fe(0x28c)],typeof Proxy))return!(0x329*-0x1+-0x220e+-0x7*-0x551);try{return Boolean[_0x40c4fe(0x232)][_0x40c4fe(0x27f)][_0x40c4fe(0x28f)](Reflect[_0x40c4fe(0x242)](Boolean,[],function(){})),!(-0x1055+0xee3*-0x2+0x431*0xb);}catch(_0x1d0729){return!(0x14b8+-0x307+-0x11b0);}}var V=function(_0x4a80fa){var _0x5bda67=_0x132cb2,_0x126108={'mtbKF':_0x5bda67(0x218),'mpaXb':function(_0x342f2c,_0x1b3455){return _0x342f2c<_0x1b3455;},'JnmkR':function(_0x21e453,_0x2bd442,_0x16c287,_0x5de869){return _0x21e453(_0x2bd442,_0x16c287,_0x5de869);},'AZcxU':function(_0xec795b,_0x53b94f){return _0xec795b!=_0x53b94f;},'ukAzP':function(_0x3fe612,_0x2b637b){return _0x3fe612!=_0x2b637b;},'KUXnM':function(_0x366c25,_0x51015e){return _0x366c25===_0x51015e;},'BCWsg':function(_0x334833,_0x3fe1d3){return _0x334833===_0x3fe1d3;},'iwRvN':function(_0x253a15,_0x4e7493){return _0x253a15!==_0x4e7493;},'vkhDn':_0x5bda67(0x1cb),'pbbGs':_0x5bda67(0x228),'KnHMd':function(_0x3b193b,_0x42be7a){return _0x3b193b===_0x42be7a;},'vErHY':function(_0x48967f,_0x3750eb){return _0x48967f+_0x3750eb;},'QQqIb':function(_0x255bec,_0x1d4b56){return _0x255bec(_0x1d4b56);},'tGnPH':_0x5bda67(0x207),'yToAG':function(_0x43241c,_0x11ea01){return _0x43241c+_0x11ea01;},'HUBGt':_0x5bda67(0x25e),'dtFOI':_0x5bda67(0x297),'dRcJo':_0x5bda67(0x1e6),'KTYuB':_0x5bda67(0x1cd),'SWnuM':_0x5bda67(0x238),'tQoSS':_0x5bda67(0x1de),'tiGvE':_0x5bda67(0x1bd),'kCGUI':_0x5bda67(0x1e1),'SXJKU':_0x5bda67(0x278),'mnNNq':function(_0x1334cd,_0x463518){return _0x1334cd===_0x463518;},'DZRhH':_0x5bda67(0x255),'NxRJc':function(_0x36b13c,_0x2af62b){return _0x36b13c+_0x2af62b;},'ScXrd':function(_0x291d9a,_0x553f9d){return _0x291d9a===_0x553f9d;},'DHCJy':_0x5bda67(0x21f),'lnpzQ':function(_0x5a820c,_0x52a5f0){return _0x5a820c===_0x52a5f0;},'RSyBi':_0x5bda67(0x271),'KZVNr':_0x5bda67(0x264),'vzrel':_0x5bda67(0x24e),'wUddX':function(_0x3c2064,_0x33707b){return _0x3c2064+_0x33707b;},'oEBsb':_0x5bda67(0x291),'KpfHo':_0x5bda67(0x1ed),'mJpuq':function(_0x577894,_0x1d533d){return _0x577894===_0x1d533d;},'rhxDk':_0x5bda67(0x224),'Pgvei':_0x5bda67(0x21a),'hQPhA':_0x5bda67(0x1d4),'KTUbP':_0x5bda67(0x21b),'lYNeI':_0x5bda67(0x22d),'FWiTA':_0x5bda67(0x269),'ebomW':function(_0x16318e,_0x3b8846){return _0x16318e!==_0x3b8846;},'DCdUb':function(_0x54bfda,_0x4a2d71){return _0x54bfda*_0x4a2d71;},'mGjoj':function(_0x1489a6){return _0x1489a6();},'weuJA':_0x5bda67(0x273)+_0x5bda67(0x28a),'LXqbQ':_0x5bda67(0x287)};(-0xb13+0x3*-0x161+0xf36,l[_0x5bda67(0x29e)])(_0x2a62e7,_0x4a80fa);var _0x3a7d86,_0x2c550f,_0x2fd03e=(_0x3a7d86=_0x2a62e7,_0x2c550f=_0x126108[_0x5bda67(0x20a)](S),function(){var _0x3518ab=_0x5bda67,_0x1b8102,_0x8d638a=(0xf0e+0x16cf*-0x1+0x5*0x18d,s[_0x3518ab(0x29e)])(_0x3a7d86);if(_0x2c550f){var _0x13de8e=(-0x15fb*-0x1+-0xbbd+0x2e*-0x39,s[_0x3518ab(0x29e)])(this)[_0x3518ab(0x276)+'r'];_0x1b8102=Reflect[_0x3518ab(0x242)](_0x8d638a,arguments,_0x13de8e);}else _0x1b8102=_0x8d638a[_0x3518ab(0x229)](this,arguments);return(-0x26e*0x2+0x1c04+-0x39*0x68,c[_0x3518ab(0x29e)])(this,_0x1b8102);});function _0x2a62e7(){var _0x51e859=_0x5bda67,_0x2098da=_0x126108[_0x51e859(0x204)][_0x51e859(0x1c5)]('|'),_0x2f4a39=-0x3c7*-0x9+-0x12e5+-0x2*0x78d;while(!![]){switch(_0x2098da[_0x2f4a39++]){case'0':(0x47b*0x1+-0x1*-0x171+0x1*-0x5ec,o[_0x51e859(0x29e)])(this,_0x2a62e7);continue;case'1':for(var _0x4cb258=arguments[_0x51e859(0x272)],_0x128e17=new Array(_0x4cb258),_0x33527e=-0x583+-0x235+0x68*0x13;_0x126108[_0x51e859(0x25b)](_0x33527e,_0x4cb258);_0x33527e++)_0x128e17[_0x33527e]=arguments[_0x33527e];continue;case'2':var _0x1559bf,_0x4d0578,_0x2823c6;continue;case'3':var _0x3ba5cf={'LKVwv':function(_0x563d5e,_0xa737fc,_0x347615,_0x100ed0){var _0x3dcc67=_0x51e859;return _0x126108[_0x3dcc67(0x1be)](_0x563d5e,_0xa737fc,_0x347615,_0x100ed0);}};continue;case'4':return(_0x2823c6=_0x2fd03e[_0x51e859(0x28f)][_0x51e859(0x229)](_0x2fd03e,[this][_0x51e859(0x213)](_0x128e17)))[_0x51e859(0x1df)]={'voteLoading':!(-0x890+0x24a1+0x382*-0x8),'isLiked':_0x126108[_0x51e859(0x227)](null,_0x1559bf=_0x2823c6[_0x51e859(0x24c)][_0x51e859(0x25d)][_0x51e859(0x214)])&&_0x1559bf,'likeCount':_0x126108[_0x51e859(0x1db)](null,_0x4d0578=_0x2823c6[_0x51e859(0x24c)][_0x51e859(0x25d)][_0x51e859(0x1c2)])?_0x4d0578:-0x261d+0x109e+0x157f*0x1,'isVisible':!(0x3*-0x125+0x1*-0x1f15+0x2285*0x1),'spoiled':_0x2823c6[_0x51e859(0x24c)][_0x51e859(0x25d)][_0x51e859(0x1c7)]},_0x2823c6[_0x51e859(0x267)+_0x51e859(0x208)]=function(){var _0x48d3a7=_0x51e859,_0x58165b=_0x2823c6[_0x48d3a7(0x24c)],_0x17875f=_0x58165b[_0x48d3a7(0x26e)],_0x14ce89=_0x58165b[_0x48d3a7(0x25d)];_0x2823c6[_0x48d3a7(0x217)]({'voteLoading':!(-0x15d0+-0x15d6+-0x4a*-0x97)},function(){var _0x331f99=_0x48d3a7;_0x3ba5cf[_0x331f99(0x26f)](_0x17875f,b[_0x331f99(0x20d)+_0x331f99(0x26d)],{'c_id':_0x14ce89[_0x331f99(0x281)]},!(-0x1d00+0x1791*-0x1+0x3491));});},_0x2823c6;}break;}}return(0x1*0xa6d+-0x203+0x435*-0x2,n[_0x5bda67(0x29e)])(_0x2a62e7,[{'key':_0x126108[_0x5bda67(0x1d5)],'value':function(_0x45a356,_0x23950e){var _0x1bf4ed=_0x5bda67;if(_0x126108[_0x1bf4ed(0x236)](!(-0x155b+0x5ad*0x1+-0x7d7*-0x2),_0x45a356[_0x1bf4ed(0x28d)][_0x1bf4ed(0x203)+_0x1bf4ed(0x295)])&&_0x126108[_0x1bf4ed(0x236)](!(0x7*0x2f6+-0xb28+-0x991*0x1),this[_0x1bf4ed(0x24c)][_0x1bf4ed(0x28d)][_0x1bf4ed(0x203)+_0x1bf4ed(0x295)])&&_0x126108[_0x1bf4ed(0x1d8)](!(-0x183f*0x1+0x2ba*0xb+-0x5bf),this[_0x1bf4ed(0x1df)][_0x1bf4ed(0x241)+'g'])){var _0x40ac16=this[_0x1bf4ed(0x24c)][_0x1bf4ed(0x28d)],_0x93eb1d=_0x126108[_0x1bf4ed(0x236)](-0xbcc+0x1613+0xbb*-0xd,_0x40ac16[_0x1bf4ed(0x21c)][_0x1bf4ed(0x265)])?_0x40ac16[_0x1bf4ed(0x21c)][_0x1bf4ed(0x1dd)][_0x1bf4ed(0x29a)]:_0x40ac16[_0x1bf4ed(0x21c)][_0x1bf4ed(0x239)],_0xc530de=_0x126108[_0x1bf4ed(0x24b)](0xb3*-0x1+-0x8aa+-0xa25*-0x1,_0x40ac16[_0x1bf4ed(0x21c)][_0x1bf4ed(0x265)])?_0x126108[_0x1bf4ed(0x270)]:_0x126108[_0x1bf4ed(0x1d3)],_0x8304a6={'duration':0xbb8,'style':{'padding':0x0,'zIndex':0x270f},'textStyle':{'fontSize':0x10},'type':_0xc530de},_0x5064f6={'voteLoading':!(0xe7*0x2b+-0xc4+-0x2608),'isLiked':_0x126108[_0x1bf4ed(0x1d8)](_0x126108[_0x1bf4ed(0x1d3)],_0xc530de)};_0x126108[_0x1bf4ed(0x233)]('1',_0x40ac16[_0x1bf4ed(0x21c)][_0x1bf4ed(0x1dd)][_0x1bf4ed(0x1f4)])&&(_0x5064f6[_0x1bf4ed(0x250)]=_0x126108[_0x1bf4ed(0x1e2)](_0x126108[_0x1bf4ed(0x29b)](parseInt,this[_0x1bf4ed(0x1df)][_0x1bf4ed(0x250)]),-0x1*-0x1200+0x1fa5*0x1+-0x31a4)),this[_0x1bf4ed(0x217)](_0x5064f6),g[_0x1bf4ed(0x27d)][_0x1bf4ed(0x266)](_0x93eb1d,_0x8304a6);}}},{'key':_0x126108[_0x5bda67(0x1d0)],'value':function(){var _0x41f427=_0x5bda67,_0x1d6ba7={'JphJu':_0x126108[_0x41f427(0x26a)]},_0x3cb7ec=this,_0x3e7625=this[_0x41f427(0x24c)],_0x24190f=_0x3e7625[_0x41f427(0x25d)],_0x24e0dd=_0x3e7625[_0x41f427(0x25f)],_0x2c0506=_0x3e7625[_0x41f427(0x253)],_0x3fa479=_0x3e7625[_0x41f427(0x215)+_0x41f427(0x1bf)],_0x1b54fc=_0x3e7625[_0x41f427(0x244)],_0x5329c9=this[_0x41f427(0x1df)],_0x28ef70=_0x5329c9[_0x41f427(0x23e)],_0x3f61d2=_0x5329c9[_0x41f427(0x1eb)],_0x2de5ec=_0x126108[_0x41f427(0x1f3)]('1',g[_0x41f427(0x202)])?y[_0x41f427(0x28b)][_0x41f427(0x1ea)+_0x41f427(0x258)]:_0x126108[_0x41f427(0x248)],_0x551306={'img':{'height':_0x126108[_0x41f427(0x23c)]},'p':{'color':_0x126108[_0x41f427(0x1fe)]('',_0x2de5ec)},'span':{'color':_0x126108[_0x41f427(0x1fe)]('',_0x2de5ec)},'body':{'backgroundColor':_0x126108[_0x41f427(0x216)]('',_0x126108[_0x41f427(0x212)]('1',g[_0x41f427(0x202)])?y[_0x41f427(0x28b)][_0x41f427(0x24f)+_0x41f427(0x23d)]:_0x126108[_0x41f427(0x257)])}};return u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':[R[_0x41f427(0x225)],_0x126108[_0x41f427(0x233)]('1',g[_0x41f427(0x202)])?{'backgroundColor':y[_0x41f427(0x28b)][_0x41f427(0x24f)+_0x41f427(0x23d)]}:{}]},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':{'flexDirection':_0x126108[_0x41f427(0x290)]}},_0x2c0506&&_0x126108[_0x41f427(0x1f9)](!(-0x7fb+-0x6*0x21+0x1*0x8c1),_0x2c0506)?u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](u[_0x41f427(0x29e)][_0x41f427(0x1ef)],null):u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':{'marginRight':0xa}},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f8)],{'style':_0x24e0dd?R[_0x41f427(0x210)+'r']:R[_0x41f427(0x1ec)],'source':{'uri':_0x126108[_0x41f427(0x216)](_0x3fa479,_0x24190f[_0x41f427(0x294)])}}),u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':R[_0x41f427(0x201)+_0x41f427(0x1f5)]},_0x126108[_0x41f427(0x1e4)],_0x24190f[_0x41f427(0x275)][_0x41f427(0x20b)])),u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':R[_0x41f427(0x1da)]},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':R[_0x41f427(0x201)+'r']},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':R[_0x41f427(0x201)+_0x41f427(0x1c0)]},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':{'flexDirection':_0x126108[_0x41f427(0x290)],'marginBottom':0x5}},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':R[_0x41f427(0x201)+_0x41f427(0x26b)]},_0x24190f[_0x41f427(0x286)]),u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':R[_0x41f427(0x201)+_0x41f427(0x1c1)]},_0x126108[_0x41f427(0x1fe)](_0x126108[_0x41f427(0x27e)],_0x24190f[_0x41f427(0x275)][_0x41f427(0x263)]))),u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':{'width':_0x126108[_0x41f427(0x279)],'flexDirection':_0x126108[_0x41f427(0x290)],'marginBottom':0x5,'alignItems':_0x126108[_0x41f427(0x237)]}},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':{'flexDirection':_0x126108[_0x41f427(0x290)],'marginRight':_0x126108[_0x41f427(0x23c)]}},_0x24190f[_0x41f427(0x275)][_0x41f427(0x259)]&&_0x24190f[_0x41f427(0x275)][_0x41f427(0x259)][_0x41f427(0x1fd)](0x2376+0x1454+-0x182*0x25,-0x1*-0x31d+0x1f8+-0x6*0xd8)[_0x41f427(0x205)](function(_0x21776e,_0x45eb42){var _0x3c5c3a=_0x41f427;return u[_0x3c5c3a(0x29e)][_0x3c5c3a(0x1fc)+_0x3c5c3a(0x208)](f[_0x3c5c3a(0x1f6)],{'key':_0x45eb42,'style':{'position':_0x126108[_0x3c5c3a(0x293)]}},u[_0x3c5c3a(0x29e)][_0x3c5c3a(0x1fc)+_0x3c5c3a(0x208)](f[_0x3c5c3a(0x1d2)+_0x3c5c3a(0x1e5)+_0x3c5c3a(0x20e)],{'onPress':function(){var _0x26b9f7=_0x3c5c3a;_0x3cb7ec[_0x26b9f7(0x217)]({'isVisible':!(0xb1a+-0x23e5+0x18cb),'active':_0x21776e['id']});}},u[_0x3c5c3a(0x29e)][_0x3c5c3a(0x1fc)+_0x3c5c3a(0x208)](h[_0x3c5c3a(0x29e)],{'source':{'uri':_0x126108[_0x3c5c3a(0x1fe)](_0x1b54fc[_0x3c5c3a(0x261)][_0x3c5c3a(0x292)],_0x21776e[_0x3c5c3a(0x299)])},'style':{'width':0x19,'height':0x19,'alignSelf':_0x126108[_0x3c5c3a(0x237)],'marginRight':0xa}})),u[_0x3c5c3a(0x29e)][_0x3c5c3a(0x1fc)+_0x3c5c3a(0x208)](f[_0x3c5c3a(0x1f6)],{'style':{'position':_0x126108[_0x3c5c3a(0x1cc)],'left':0x1a,'top':0x1a}},_0x28ef70&&_0x126108[_0x3c5c3a(0x233)](_0x3f61d2,_0x21776e['id'])&&u[_0x3c5c3a(0x29e)][_0x3c5c3a(0x1fc)+_0x3c5c3a(0x208)](f[_0x3c5c3a(0x226)],{'style':{'width':_0x126108[_0x3c5c3a(0x279)],'paddingHorizontal':0x7,'fontSize':0xe,'height':0x19,'color':_0x126108[_0x3c5c3a(0x257)],'borderWidth':0x1,'borderColor':_0x126108[_0x3c5c3a(0x248)],'borderRadius':0x7,'borderTopLeftRadius':0x0,'backgroundColor':_0x126108[_0x3c5c3a(0x21e)],'overflow':_0x126108[_0x3c5c3a(0x252)],'fontWeight':_0x126108[_0x3c5c3a(0x1fa)]}},_0x21776e[_0x3c5c3a(0x285)])));})),u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':{'color':_0x126108[_0x41f427(0x298)],'marginLeft':_0x126108[_0x41f427(0x23c)],'fontSize':0xc,'fontWeight':_0x126108[_0x41f427(0x1fa)]}},_0x24190f[_0x41f427(0x27c)])))),_0x126108[_0x41f427(0x236)]('1',this[_0x41f427(0x1df)][_0x41f427(0x288)])&&u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](T[_0x41f427(0x29e)],{'source':{'html':_0x126108[_0x41f427(0x28e)](_0x126108[_0x41f427(0x1fe)](_0x126108[_0x41f427(0x1c4)],_0x24190f[_0x41f427(0x299)]),_0x126108[_0x41f427(0x22f)])},'contentWidth':x[_0x41f427(0x29e)][_0x41f427(0x245)][_0x41f427(0x296)],'tagsStyles':_0x551306}),_0x126108[_0x41f427(0x212)]('2',this[_0x41f427(0x1df)][_0x41f427(0x288)])&&u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':[R[_0x41f427(0x27b)+'nt'],_0x126108[_0x41f427(0x211)]('1',g[_0x41f427(0x202)])?{'color':y[_0x41f427(0x28b)][_0x41f427(0x1ca)]}:{}]},(-0x26e8+-0x80*0x42+0x27*0x1d8,E[_0x41f427(0x221)])(_0x126108[_0x41f427(0x200)])),u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':{'flexDirection':_0x126108[_0x41f427(0x290)],'marginTop':0xa}},_0x126108[_0x41f427(0x212)]('2',this[_0x41f427(0x1df)][_0x41f427(0x288)])&&u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':{'zIndex':0x0,'color':y[_0x41f427(0x28b)][_0x41f427(0x1e9)]},'onPress':function(){var _0xff0735=_0x41f427;_0x3cb7ec[_0xff0735(0x217)]({'spoiled':'1'});}},(0x521+-0x1*0x26f1+0x4*0x874,E[_0x41f427(0x221)])(_0x126108[_0x41f427(0x274)])),_0x126108[_0x41f427(0x212)]('1',this[_0x41f427(0x1df)][_0x41f427(0x288)])&&u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1ff)+_0x41f427(0x1d6)],{'onPress':this[_0x41f427(0x267)+_0x41f427(0x208)]},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1f6)],{'style':{'flexDirection':_0x126108[_0x41f427(0x290)],'top':0x4}},this[_0x41f427(0x1df)][_0x41f427(0x1e0)]?u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](p[_0x41f427(0x29e)],{'name':_0x126108[_0x41f427(0x1ee)],'solid':!(0x7*-0x549+-0x473+-0x425*-0xa),'color':_0x126108[_0x41f427(0x25c)]}):u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](p[_0x41f427(0x29e)],{'name':_0x126108[_0x41f427(0x1ee)],'solid':!(0x595*-0x3+0x3*0xa97+-0x502*0x3),'color':y[_0x41f427(0x28b)][_0x41f427(0x1e9)]}),u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':{'color':this[_0x41f427(0x1df)][_0x41f427(0x241)+'g']?y[_0x41f427(0x28b)][_0x41f427(0x1ca)]:_0x126108[_0x41f427(0x24d)],'paddingLeft':0x5,'position':_0x126108[_0x41f427(0x293)],'top':-(-0x1*-0x1866+-0x6b*-0x1+-0x18cd),'marginRight':_0x126108[_0x41f427(0x23c)]}},this[_0x41f427(0x1df)][_0x41f427(0x250)]),this[_0x41f427(0x1df)][_0x41f427(0x241)+'g']&&u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x29c)+_0x41f427(0x1e7)],{'size':_0x126108[_0x41f427(0x219)],'color':y[_0x41f427(0x28b)][_0x41f427(0x1e9)]}))),_0x126108[_0x41f427(0x223)]('',_0x24190f[_0x41f427(0x285)])&&_0x24190f[_0x41f427(0x285)]&&u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x1ff)+_0x41f427(0x1d6)],{'style':{'marginLeft':_0x126108[_0x41f427(0x23c)],'maxWidth':_0x126108[_0x41f427(0x1d7)](-0x1816+-0x2*0x93+0x11*0x17c+0.5,x[_0x41f427(0x29e)][_0x41f427(0x245)][_0x41f427(0x296)])},'onPress':function(){var _0xa3f508=_0x41f427;return v[_0xa3f508(0x24a)](_0x1d6ba7[_0xa3f508(0x220)],{'id':_0x24190f[_0xa3f508(0x1c3)]});}},u[_0x41f427(0x29e)][_0x41f427(0x1fc)+_0x41f427(0x208)](f[_0x41f427(0x226)],{'style':R[_0x41f427(0x222)],'numberOfLines':0x1},_0x24190f[_0x41f427(0x285)]))))));}}]),_0x2a62e7;}(u[_0x132cb2(0x254)]),C=(-0x1c76+0x2*0x71e+0xe3a,k[_0x132cb2(0x1fb)])(function(_0x17044c){var _0x4cd5e3=_0x132cb2,_0xb8e351=_0x17044c[_0x4cd5e3(0x244)];return{'Forum':_0x17044c[_0x4cd5e3(0x28d)],'Setting':_0xb8e351};},{'vote':w[_0x132cb2(0x26e)]})(V);function _0x163b(_0x4b627f,_0x46fe70){var _0x4ec3da=_0x4680();return _0x163b=function(_0x4b5f77,_0x3f7d1a){_0x4b5f77=_0x4b5f77-(-0x1159*0x2+0x1*-0x6f1+0xad8*0x4);var _0x461c82=_0x4ec3da[_0x4b5f77];return _0x461c82;},_0x163b(_0x4b627f,_0x46fe70);}e[_0x132cb2(0x29e)]=C;var R=f[_0x132cb2(0x22c)][_0x132cb2(0x20f)]({'container':{'paddingTop':0xa,'paddingBottom':0xa,'paddingLeft':0xf,'paddingRight':0x5,'backgroundColor':_0x132cb2(0x1cd)},'comicTitle':{'fontSize':0xc,'paddingRight':0xa,'color':_0x132cb2(0x206),'textAlign':_0x132cb2(0x1cf)},'replyAvatar':{'width':0x1e,'height':0x1e,'borderRadius':0x1e,'marginRight':0xa,'marginTop':0xa,'marginLeft':0x1e,'position':_0x132cb2(0x207),'top':-(0x1a13+-0x419*-0x3+-0x2654)},'avatar':{'width':0x32,'height':0x32,'borderRadius':0x32,'marginTop':0xa,'position':_0x132cb2(0x207),'backgroundColor':_0x132cb2(0x1cd),'top':-(0x10b*-0x1d+-0x3b*0x16+0x235b)},'block':{'flex':0x1,'flexDirection':_0x132cb2(0x25a)},'blockHeader':{'flex':0x1,'flexDirection':_0x132cb2(0x21f),'justifyContent':_0x132cb2(0x262)+_0x132cb2(0x23f),'paddingRight':0xa,'zIndex':0xa},'blockHeaderInfo':{'flexDirection':_0x132cb2(0x25a)},'blockHeaderUsername':{'fontSize':0xd,'color':y[_0x132cb2(0x28b)][_0x132cb2(0x1e9)],'fontWeight':_0x132cb2(0x1e1)},'blockHeaderTitle':{'fontSize':0xd,'color':_0x132cb2(0x24e)},'blockHeaderLevel':{'fontSize':0xd,'textAlign':_0x132cb2(0x25e),'color':_0x132cb2(0x24e)},'blockHeaderDate':{'fontSize':0xd,'color':_0x132cb2(0x206)},'blockContent':{'fontSize':0xd,'color':_0x132cb2(0x1c8),'marginTop':0x5,'zIndex':0x0}});function _0x4680(){var _0x74b11f=['GdUXr','mGjoj','level','fMNgu','API_COMMEN','back','create','replyAvata','mJpuq','ScXrd','concat','liked','avatarBase','NxRJc','setState','3|2|0|1|4','FWiTA','我還是想看','red','voteData','6|0','tQoSS','row','JphJu','lang','comicTitle','ebomW','此篇評論有劇透','container','Text','AZcxU','success','apply','zcTge','4849864getdwi','StyleSheet','#6d6d6d','13676aSePOV','KpfHo','ypimV','23586qnKcxp','prototype','KnHMd','__esModule','1428kDEasg','KUXnM','HUBGt','black','errorMsg','undefined','has','DZRhH','Dark','isVisible','een','erty','voteLoadin','construct','JpRYL','Setting','window','5035630bWsfnd','eqqzf','SWnuM','15HCcbPD','navigate','iwRvN','props','lYNeI','#777','background','likeCount','hasOwnProp','tiGvE','hideAvatar','Component','auto','NaQIG','KTYuB','yDark','badges','column','mpaXb','KTUbP','item','center','isReply','defineProp','info','space-betw','level_name','\x20·\x20','code','show','votingComm','get','small','SXJKU','rUsername','ptor','T_VOTE','vote','LKVwv','vkhDn','Lv.','length','componentD','Pgvei','expinfo','constructo','rFwaZ','Detail','dRcJo','ZfMBb','blockConte','addtime','toastTop','KZVNr','valueOf','3951619mjtDOq','CID','10340127dOFxgv','11rjNAYy','DcQib','name','username','render','spoiled','3VqVrDh','idUpdate','colors','aQTmm','Forum','wUddX','call','DHCJy','<span>','img_host','tGnPH','photo','ing','width','absolute','vzrel','content','msg','QQqIb','ActivityIn','8zCalVD','default','hidden','JnmkR','Path','rInfo','rTitle','likes','AID','oEBsb','split','4|3|5|2|1|','spoiler','#000','function','primary','danger','dtFOI','white','object','right','LXqbQ','350363jkJaqm','TouchableW','pbbGs','heart','weuJA','pacity','DCdUb','BCWsg','ertyDescri','block','ukAzP','1765TEjJcN','data','#232323','state','isLiked','bold','vErHY','szzmx','RSyBi','ithoutFeed','100%','dicator','sham','secondary','textPrimar','active','avatar','</span>','hQPhA','Fragment','WSfev','set','IaqQO','mnNNq','status','rLevel','View','getOwnProp','Image','lnpzQ','kCGUI','connect','createElem','slice','yToAG','TouchableO','rhxDk','blockHeade','darkMode','isVoteLoad','mtbKF','map','#7F7F7F','relative','ent'];_0x4680=function(){return _0x74b11f;};return _0x4680();}
+export default function __module_1654__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var o = t(r(d[1])),
+    n = t(r(d[2])),
+    l = t(r(d[3])),
+    c = t(r(d[4])),
+    s = t(r(d[5])),
+    u = L(r(d[6])),
+    f = r(d[7]),
+    p = t(r(d[8])),
+    h = t(r(d[9])),
+    y = r(d[10]),
+    v = L(r(d[11])),
+    b = L(r(d[12])),
+    k = r(d[13]),
+    w = r(d[14]),
+    x = t(r(d[15])),
+    E = r(d[16]),
+    T = t(r(d[17]));
+  function D(j) {
+    if ("function" != typeof WeakMap) return null;
+    var q = new WeakMap(),
+      z = new WeakMap();
+    return (D = function (A) {
+      return A ? z : q;
+    })(j);
+  }
+  function L(j, q) {
+    if (!q && j && j.__esModule) return j;
+    if (null === j || ("object" != typeof j && "function" != typeof j))
+      return {
+        default: j,
+      };
+    var z = D(q);
+    if (z && z.has(j)) return z.get(j);
+    var A = {},
+      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (var F in j)
+      if ("default" !== F && Object.prototype.hasOwnProperty.call(j, F)) {
+        var G = B ? Object.getOwnPropertyDescriptor(j, F) : null;
+        G && (G.get || G.set) ? Object.defineProperty(A, F, G) : (A[F] = j[F]);
+      }
+    return (A.default = j), z && z.set(j, A), A;
+  }
+  function S() {
+    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
+    if (Reflect.construct.sham) return false;
+    if ("function" == typeof Proxy) return true;
+    try {
+      return (
+        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
+        true
+      );
+    } catch (j) {
+      return false;
+    }
+  }
+  var V = (function (j) {
+      l.default(B, j);
+      var q,
+        z,
+        A =
+          ((q = B),
+          (z = S()),
+          function () {
+            var F,
+              G = s.default(q);
+            if (z) {
+              var H = s.default(this).constructor;
+              F = Reflect.construct(G, arguments, H);
+            } else F = G.apply(this, arguments);
+            return c.default(this, F);
+          });
+      function B() {
+        var F, G, H;
+        o.default(this, B);
+        for (var I = arguments.length, J = new Array(I), K = 0; K < I; K++)
+          J[K] = arguments[K];
+        return (
+          ((H = A.call.apply(A, [this].concat(J))).state = {
+            voteLoading: false,
+            isLiked: null != (F = H.props.item.liked) && F,
+            likeCount: null != (G = H.props.item.likes) ? G : 0,
+            isVisible: false,
+            spoiled: H.props.item.spoiler,
+          }),
+          (H.votingComment = function () {
+            var M = H.props,
+              N = M.vote,
+              O = M.item;
+            H.setState(
+              {
+                voteLoading: true,
+              },
+              function () {
+                N(
+                  b.API_COMMENT_VOTE,
+                  {
+                    c_id: O.CID,
+                  },
+                  true
+                );
+              }
+            );
+          }),
+          H
+        );
+      }
+      return (
+        n.default(B, [
+          {
+            key: "componentDidUpdate",
+            value: function (F, G) {
+              if (
+                true === F.Forum.isVoteLoading &&
+                false === this.props.Forum.isVoteLoading &&
+                true === this.state.voteLoading
+              ) {
+                var H = this.props.Forum,
+                  I = 200 === H.voteData.code ? H.voteData.data.msg : H.voteData.errorMsg,
+                  J = 200 !== H.voteData.code ? "danger" : "success",
+                  K = {
+                    duration: 3000,
+                    style: {
+                      padding: 0,
+                      zIndex: 9999,
+                    },
+                    textStyle: {
+                      fontSize: 16,
+                    },
+                    type: J,
+                  },
+                  M = {
+                    voteLoading: false,
+                    isLiked: "success" === J,
+                  };
+                "1" === H.voteData.data.status &&
+                  (M.likeCount = parseInt(this.state.likeCount) + 1),
+                  this.setState(M),
+                  g.toastTop.show(I, K);
+              }
+            },
+          },
+          {
+            key: "render",
+            value: function () {
+              var F = this,
+                G = this.props,
+                H = G.item,
+                I = G.isReply,
+                J = G.hideAvatar,
+                K = G.avatarBasePath,
+                M = G.Setting,
+                N = this.state,
+                O = N.isVisible,
+                P = N.active,
+                Q = "1" === g.darkMode ? y.colors.textPrimaryDark : "black",
+                U = {
+                  img: {
+                    height: "auto",
+                  },
+                  p: {
+                    color: "" + Q,
+                  },
+                  span: {
+                    color: "" + Q,
+                  },
+                  body: {
+                    backgroundColor:
+                      "" + ("1" === g.darkMode ? y.colors.backgroundDark : "white"),
+                  },
+                };
+              return u.default.createElement(
+                f.View,
+                {
+                  style: [
+                    R.container,
+                    "1" === g.darkMode
+                      ? {
+                          backgroundColor: y.colors.backgroundDark,
+                        }
+                      : {},
+                  ],
+                },
+                u.default.createElement(
+                  f.View,
+                  {
+                    style: {
+                      flexDirection: "row",
+                    },
+                  },
+                  J && true === J
+                    ? u.default.createElement(u.default.Fragment, null)
+                    : u.default.createElement(
+                        f.View,
+                        {
+                          style: {
+                            marginRight: 10,
+                          },
+                        },
+                        u.default.createElement(f.Image, {
+                          style: I ? R.replyAvatar : R.avatar,
+                          source: {
+                            uri: K + H.photo,
+                          },
+                        }),
+                        u.default.createElement(
+                          f.Text,
+                          {
+                            style: R.blockHeaderLevel,
+                          },
+                          "Lv.",
+                          H.expinfo.level
+                        )
+                      ),
+                  u.default.createElement(
+                    f.View,
+                    {
+                      style: R.block,
+                    },
+                    u.default.createElement(
+                      f.View,
+                      {
+                        style: R.blockHeader,
+                      },
+                      u.default.createElement(
+                        f.View,
+                        {
+                          style: R.blockHeaderInfo,
+                        },
+                        u.default.createElement(
+                          f.View,
+                          {
+                            style: {
+                              flexDirection: "row",
+                              marginBottom: 5,
+                            },
+                          },
+                          u.default.createElement(
+                            f.Text,
+                            {
+                              style: R.blockHeaderUsername,
+                            },
+                            H.username
+                          ),
+                          u.default.createElement(
+                            f.Text,
+                            {
+                              style: R.blockHeaderTitle,
+                            },
+                            " · " + H.expinfo.level_name
+                          )
+                        ),
+                        u.default.createElement(
+                          f.View,
+                          {
+                            style: {
+                              width: "100%",
+                              flexDirection: "row",
+                              marginBottom: 5,
+                              alignItems: "center",
+                            },
+                          },
+                          u.default.createElement(
+                            f.View,
+                            {
+                              style: {
+                                flexDirection: "row",
+                                marginRight: "auto",
+                              },
+                            },
+                            H.expinfo.badges &&
+                              H.expinfo.badges.slice(0, 5).map(function (W, X) {
+                                return u.default.createElement(
+                                  f.View,
+                                  {
+                                    key: X,
+                                    style: {
+                                      position: "relative",
+                                    },
+                                  },
+                                  u.default.createElement(
+                                    f.TouchableWithoutFeedback,
+                                    {
+                                      onPress: function () {
+                                        F.setState({
+                                          isVisible: true,
+                                          active: W.id,
+                                        });
+                                      },
+                                    },
+                                    u.default.createElement(h.default, {
+                                      source: {
+                                        uri: M.info.img_host + W.content,
+                                      },
+                                      style: {
+                                        width: 25,
+                                        height: 25,
+                                        alignSelf: "center",
+                                        marginRight: 10,
+                                      },
+                                    })
+                                  ),
+                                  u.default.createElement(
+                                    f.View,
+                                    {
+                                      style: {
+                                        position: "absolute",
+                                        left: 26,
+                                        top: 26,
+                                      },
+                                    },
+                                    O &&
+                                      P === W.id &&
+                                      u.default.createElement(
+                                        f.Text,
+                                        {
+                                          style: {
+                                            width: "100%",
+                                            paddingHorizontal: 7,
+                                            fontSize: 14,
+                                            height: 25,
+                                            color: "white",
+                                            borderWidth: 1,
+                                            borderColor: "black",
+                                            borderRadius: 7,
+                                            borderTopLeftRadius: 0,
+                                            backgroundColor: "#232323",
+                                            overflow: "hidden",
+                                            fontWeight: "bold",
+                                          },
+                                        },
+                                        W.name
+                                      )
+                                  )
+                                );
+                              })
+                          ),
+                          u.default.createElement(
+                            f.Text,
+                            {
+                              style: {
+                                color: "#777",
+                                marginLeft: "auto",
+                                fontSize: 12,
+                                fontWeight: "bold",
+                              },
+                            },
+                            H.addtime
+                          )
+                        )
+                      )
+                    ),
+                    "1" === this.state.spoiled &&
+                      u.default.createElement(T.default, {
+                        source: {
+                          html: "<span>" + H.content + "</span>",
+                        },
+                        contentWidth: x.default.window.width,
+                        tagsStyles: U,
+                      }),
+                    "2" === this.state.spoiled &&
+                      u.default.createElement(
+                        f.Text,
+                        {
+                          style: [
+                            R.blockContent,
+                            "1" === g.darkMode
+                              ? {
+                                  color: y.colors.primary,
+                                }
+                              : {},
+                          ],
+                        },
+                        E.lang("此篇評論有劇透")
+                      ),
+                    u.default.createElement(
+                      f.View,
+                      {
+                        style: {
+                          flexDirection: "row",
+                          marginTop: 10,
+                        },
+                      },
+                      "2" === this.state.spoiled &&
+                        u.default.createElement(
+                          f.Text,
+                          {
+                            style: {
+                              zIndex: 0,
+                              color: y.colors.secondary,
+                            },
+                            onPress: function () {
+                              F.setState({
+                                spoiled: "1",
+                              });
+                            },
+                          },
+                          E.lang("我還是想看")
+                        ),
+                      "1" === this.state.spoiled &&
+                        u.default.createElement(
+                          f.TouchableOpacity,
+                          {
+                            onPress: this.votingComment,
+                          },
+                          u.default.createElement(
+                            f.View,
+                            {
+                              style: {
+                                flexDirection: "row",
+                                top: 4,
+                              },
+                            },
+                            this.state.isLiked
+                              ? u.default.createElement(p.default, {
+                                  name: "heart",
+                                  solid: true,
+                                  color: "red",
+                                })
+                              : u.default.createElement(p.default, {
+                                  name: "heart",
+                                  solid: true,
+                                  color: y.colors.secondary,
+                                }),
+                            u.default.createElement(
+                              f.Text,
+                              {
+                                style: {
+                                  color: this.state.voteLoading
+                                    ? y.colors.primary
+                                    : "#6d6d6d",
+                                  paddingLeft: 5,
+                                  position: "relative",
+                                  top: -4,
+                                  marginRight: "auto",
+                                },
+                              },
+                              this.state.likeCount
+                            ),
+                            this.state.voteLoading &&
+                              u.default.createElement(f.ActivityIndicator, {
+                                size: "small",
+                                color: y.colors.secondary,
+                              })
+                          )
+                        ),
+                      "" !== H.name &&
+                        H.name &&
+                        u.default.createElement(
+                          f.TouchableOpacity,
+                          {
+                            style: {
+                              marginLeft: "auto",
+                              maxWidth: 0.5 * x.default.window.width,
+                            },
+                            onPress: function () {
+                              return v.navigate("Detail", {
+                                id: H.AID,
+                              });
+                            },
+                          },
+                          u.default.createElement(
+                            f.Text,
+                            {
+                              style: R.comicTitle,
+                              numberOfLines: 1,
+                            },
+                            H.name
+                          )
+                        )
+                    )
+                  )
+                )
+              );
+            },
+          },
+        ]),
+        B
+      );
+    })(u.Component),
+    C = k.connect(
+      function (j) {
+        var q = j.Setting;
+        return {
+          Forum: j.Forum,
+          Setting: q,
+        };
+      },
+      {
+        vote: w.vote,
+      }
+    )(V);
+  e.default = C;
+  var R = f.StyleSheet.create({
+    container: {
+      paddingTop: 10,
+      paddingBottom: 10,
+      paddingLeft: 15,
+      paddingRight: 5,
+      backgroundColor: "white",
+    },
+    comicTitle: {
+      fontSize: 12,
+      paddingRight: 10,
+      color: "#7F7F7F",
+      textAlign: "right",
+    },
+    replyAvatar: {
+      width: 30,
+      height: 30,
+      borderRadius: 30,
+      marginRight: 10,
+      marginTop: 10,
+      marginLeft: 30,
+      position: "relative",
+      top: -10,
+    },
+    avatar: {
+      width: 50,
+      height: 50,
+      borderRadius: 50,
+      marginTop: 10,
+      position: "relative",
+      backgroundColor: "white",
+      top: -10,
+    },
+    block: {
+      flex: 1,
+      flexDirection: "column",
+    },
+    blockHeader: {
+      flex: 1,
+      flexDirection: "row",
+      justifyContent: "space-between",
+      paddingRight: 10,
+      zIndex: 10,
+    },
+    blockHeaderInfo: {
+      flexDirection: "column",
+    },
+    blockHeaderUsername: {
+      fontSize: 13,
+      color: y.colors.secondary,
+      fontWeight: "bold",
+    },
+    blockHeaderTitle: {
+      fontSize: 13,
+      color: "#777",
+    },
+    blockHeaderLevel: {
+      fontSize: 13,
+      textAlign: "center",
+      color: "#777",
+    },
+    blockHeaderDate: {
+      fontSize: 13,
+      color: "#7F7F7F",
+    },
+    blockContent: {
+      fontSize: 13,
+      color: "#000",
+      marginTop: 5,
+      zIndex: 0,
+    },
+  });
 }

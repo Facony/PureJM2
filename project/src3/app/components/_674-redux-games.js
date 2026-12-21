@@ -2,7 +2,66 @@
  * module 674
  * deps: [1,58,662]
  */
-export default function __module_674__(g,r,i,a,m,e,d) {
-function _0x3563(_0x1c5483,_0x240650){var _0xf28b62=_0x2311();return _0x3563=function(_0x541ccb,_0x2b2fee){_0x541ccb=_0x541ccb-186;var _0x241a09=_0xf28b62[_0x541ccb];return _0x241a09;},_0x3563(_0x1c5483,_0x240650);}var _0x3b1337=_0x3563;(function(_0x508e1e,_0x2e2a15){var _0x6e8833=_0x3563,_0x5b9fd7=_0x508e1e();while(!![]){try{var _0x2d89e3=-parseInt(_0x6e8833(0xba))/1+parseInt(_0x6e8833(0xcc))/2+-parseInt(_0x6e8833(0xc1))/3+parseInt(_0x6e8833(0xbc))/4+parseInt(_0x6e8833(0xc2))/5+parseInt(_0x6e8833(0xcf))/6+-parseInt(_0x6e8833(0xe0))/7*(parseInt(_0x6e8833(0xd8))/8);if(_0x2d89e3===_0x2e2a15)break;else _0x5b9fd7['push'](_0x5b9fd7['shift']());}catch(_0x24990e){_0x5b9fd7['push'](_0x5b9fd7['shift']());}}}(_0x2311,-0x1d39e*0x7+0x1*0x15fc3b+0x2476e));var t=r(d[0xa02+0xdc6*0x1+-0x17c8*0x1]);Object["defineProperty"](e,"__esModule",{'value':!0}),e["default"]=void(-0x549+-0x1e95+0x23de*0x1);var n=t(r(d[-0x23ea+0x299*-0x1+0x2684])),o=function(_0x238e41,_0x1c3c8b){var _0x2176ff=_0x3b1337,_0x3be044={'drLRm':"0|3|6|5|4|2|1|7",'ERjzp':function(_0x3ce421,_0x568988){return _0x3ce421&&_0x568988;},'KuvtA':function(_0xf45491,_0x5553d1){return _0xf45491!==_0x5553d1;},'IxpOT':"default",'Fosnx':function(_0x4727f6,_0x9773d7){return _0x4727f6===_0x9773d7;},'QOzsU':function(_0x26e9c2,_0x5f2634){return _0x26e9c2!=_0x5f2634;},'jbBws':"object",'KAcaT':"function",'mtoiN':function(_0x3b3e54,_0x2b073e){return _0x3b3e54(_0x2b073e);}},_0x36ff85=_0x3be044["drLRm"]["split"]('|'),_0xce3699=-0x14d*-0x6+-0xcb*-0x13+-0x493*0x5;while(!![]){switch(_0x36ff85[_0xce3699++]){case'0':if(_0x3be044["ERjzp"](!_0x1c3c8b,_0x238e41)&&_0x238e41["__esModule"])return _0x238e41;continue;case'1':_0x3d4846["default"]=_0x238e41,_0x31164b&&_0x31164b["set"](_0x238e41,_0x3d4846);continue;case'2':for(var _0xf3ad7c in _0x238e41)if(_0x3be044["KuvtA"](_0x3be044["IxpOT"],_0xf3ad7c)&&Object["prototype"]["hasOwnProperty"]["call"](_0x238e41,_0xf3ad7c)){var _0x5cf83a=_0x507e90?Object["getOwnPropertyDescri"+"ptor"](_0x238e41,_0xf3ad7c):null;_0x5cf83a&&(_0x5cf83a["get"]||_0x5cf83a["set"])?Object["defineProperty"](_0x3d4846,_0xf3ad7c,_0x5cf83a):_0x3d4846[_0xf3ad7c]=_0x238e41[_0xf3ad7c];}continue;case'3':if(_0x3be044["Fosnx"](null,_0x238e41)||_0x3be044["QOzsU"](_0x3be044["jbBws"],typeof _0x238e41)&&_0x3be044["QOzsU"](_0x3be044["KAcaT"],typeof _0x238e41))return{'default':_0x238e41};continue;case'4':var _0x3d4846={},_0x507e90=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'5':if(_0x31164b&&_0x31164b["has"](_0x238e41))return _0x31164b["get"](_0x238e41);continue;case'6':var _0x31164b=_0x3be044["mtoiN"](f,_0x1c3c8b);continue;case'7':return _0x3d4846;}break;}}(r(d[0x20c8+-0x2685+0x5bf]));function f(_0x187479){var _0x19d388=_0x3b1337,_0x1cb8ac={'XwfSQ':function(_0x1e8be7,_0x44ebf2){return _0x1e8be7!=_0x44ebf2;},'sYYvJ':"function"};if(_0x1cb8ac["XwfSQ"](_0x1cb8ac["sYYvJ"],typeof WeakMap))return null;var _0x205148=new WeakMap(),_0xda42cf=new WeakMap();return(f=function(_0x334b48){return _0x334b48?_0xda42cf:_0x205148;})(_0x187479);}var u={'info':[],'isLoading':!1,'isLoadMore':!1},c=function(){var _0x1fe987=_0x3b1337,_0xd5d5f3={'hjSMN':function(_0x1b0fa2,_0x69051c){return _0x1b0fa2>_0x69051c;},'sShhT':function(_0x460dcb,_0x597d78){return _0x460dcb!==_0x597d78;}},_0x102db7=_0xd5d5f3["hjSMN"](arguments["length"],-0x1*0x65+-0x2144+-0x4cf*-0x7)&&_0xd5d5f3["sShhT"](void(-0x5*-0x3c5+-0x2a5*0xb+0xa3e),arguments[-0x112*0xa+-0x32*-0xa3+0xa91*-0x2])?arguments[-0x7ab*-0x2+0x5ef*-0x6+0x1444]:u,_0x20936d=_0xd5d5f3["hjSMN"](arguments["length"],-0x992+-0x393+0xd26)?arguments[-0x61*-0x55+0x2013+-0x4047]:void(0x16b8+0x1813+-0x2ecb);switch(_0x20936d["type"]){case o["LOAD_GAMES_LIST"]:return(-0xcba+0xd03+0x1*-0x49,n["default"])({},_0x102db7,{'isLoading':_0x20936d["isLoading"],'isLoadMore':_0x20936d["isLoadMore"]});case o["GET_GAMES_LIST"]:var _0x2ca6e1=_0x20936d["info"],_0x312cc3=(0x719+0x13*-0x98+0x42f,n["default"])({},_0x102db7["info"]);return _0x102db7["isLoadMore"]?_0x312cc3["games"]=_0x312cc3["games"]["concat"](_0x2ca6e1["games"]):_0x312cc3=_0x2ca6e1,(-0x1b6d+-0x2*0x447+0x23fb,n["default"])({},_0x102db7,{'isLoading':!1,'info':_0x312cc3});default:return _0x102db7;}};e["default"]=c;function _0x2311(){var _0x1adf91=['5373244WDkZvL','sYYvJ','isLoading','XwfSQ','defineProp','1154865zAKWSz','2114195zVwCfT','object','isLoadMore','KAcaT','drLRm','QOzsU','__esModule','erty','getOwnProp','function','1377036lSqZNK','Fosnx','set','4873248NxJDqg','KuvtA','info','GET_GAMES_','hjSMN','ptor','games','0|3|6|5|4|','LIST','2718112BZCnNB','has','IxpOT','LOAD_GAMES','split','prototype','default','get','21Trevrb','ertyDescri','mtoiN','_LIST','concat','jbBws','call','ERjzp','hasOwnProp','2|1|7','type','length','1110414eAAKaB','sShhT'];_0x2311=function(){return _0x1adf91;};return _0x2311();}
-
+export default function __module_674__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.default = void 0);
+  var n = t(r(d[1])),
+    o = (function (b, h) {
+      if (!h && b && b.__esModule) return b;
+      if (null === b || ("object" != typeof b && "function" != typeof b))
+        return {
+          default: b,
+        };
+      var j = f(h);
+      if (j && j.has(b)) return j.get(b);
+      var k = {},
+        l = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var p in b)
+        if ("default" !== p && Object.prototype.hasOwnProperty.call(b, p)) {
+          var q = l ? Object.getOwnPropertyDescriptor(b, p) : null;
+          q && (q.get || q.set) ? Object.defineProperty(k, p, q) : (k[p] = b[p]);
+        }
+      (k.default = b), j && j.set(b, k);
+      return k;
+    })(r(d[2]));
+  function f(b) {
+    if ("function" != typeof WeakMap) return null;
+    var h = new WeakMap(),
+      j = new WeakMap();
+    return (f = function (k) {
+      return k ? j : h;
+    })(b);
+  }
+  var u = {
+      info: [],
+      isLoading: false,
+      isLoadMore: false,
+    },
+    c = function () {
+      var b = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : u,
+        h = arguments.length > 1 ? arguments[1] : void 0;
+      switch (h.type) {
+        case o.LOAD_GAMES_LIST:
+          return n.default({}, b, {
+            isLoading: h.isLoading,
+            isLoadMore: h.isLoadMore,
+          });
+        case o.GET_GAMES_LIST:
+          var j = h.info,
+            k = n.default({}, b.info);
+          return (
+            b.isLoadMore ? (k.games = k.games.concat(j.games)) : (k = j),
+            n.default({}, b, {
+              isLoading: false,
+              info: k,
+            })
+          );
+        default:
+          return b;
+      }
+    };
+  e.default = c;
 }

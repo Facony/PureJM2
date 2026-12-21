@@ -2,7 +2,124 @@
  * module 2020
  * deps: [1,648,662]
  */
-export default function __module_2020__(g,r,i,a,m,e,d) {
-var _0x584fb0=_0x2c3e;(function(_0x59c62e,_0x4b17d4){var _0xcf9652=_0x2c3e,_0x5c4aed=_0x59c62e();while(!![]){try{var _0x2c0794=-parseInt(_0xcf9652(0x10d))/1*(-parseInt(_0xcf9652(0x124))/2)+-parseInt(_0xcf9652(0x136))/3+-parseInt(_0xcf9652(0x130))/4+parseInt(_0xcf9652(0x11b))/5+-parseInt(_0xcf9652(0x101))/6*(parseInt(_0xcf9652(0x119))/7)+-parseInt(_0xcf9652(0x112))/8+-parseInt(_0xcf9652(0x103))/9*(-parseInt(_0xcf9652(0x12a))/10);if(_0x2c0794===_0x4b17d4)break;else _0x5c4aed['push'](_0x5c4aed['shift']());}catch(_0x48384a){_0x5c4aed['push'](_0x5c4aed['shift']());}}}(_0x5d0d,0x11*0x1e82+0xb*0x21b0f+0x6*-0x2049d));var t=r(d[0x2*-0x37+-0x1*-0x19a9+-0x193b]);function _0x5d0d(){var _0x599356=['GET_SET_TI','omfkb','TjCbS','220OOTqHA','JnCwc','OPeVc','LOAD_BUY_T','LOAD_ACHIE','achievemen','50EyVguA','buyTitle','data','CAWsG','set','tECYx','939880ZOVkTw','ITLE','qrQxv','call','fetchGet','TLE','2177751UrvMUT','getOwnProp','ecUck','VEMENT_LIS','jWyHW','OthLw','split','EMENT_LIST','sVDOh','Mlkda','object','ptor','YtRvy','OeYkT','GET_ACHIEV','iPmVt','JtNfP','MBYiR','3928278hRJcis','erty','2172501yFPxux','PArfp','bbDhD','GcVOV','VzQsr','ertyDescri','iAkFv','setTitle','__esModule','defineProp','12984kapbvT','GET_BUY_TI','hFRwX','prototype','gAnKq','9615368iTQvXe','fetchPost','LOAD_SET_T','MuMyH','1|3|4','2|6|7|5|0|','has','14WcBwhY','hasOwnProp','8471450gUhdzB','HNRNg','get','vccsT','default','function'];_0x5d0d=function(){return _0x599356;};return _0x5d0d();}Object["defineProperty"](e,"__esModule",{'value':!0}),e["buyTitle"]=e["setTitle"]=e["achievemen"+'t']=void(0x653+-0x81d*0x1+-0x1ca*-0x1);var n=t(r(d[-0x257+-0xacd+0x1*0xd25])),u=function(_0x38a8ca,_0x571b37){var _0x5d5bf2=_0x584fb0,_0x4dfef7={'jWyHW':"2|6|7|5|0|1|3|4",'JtNfP':function(_0x457333,_0x59a7b1){return _0x457333!==_0x59a7b1;},'omfkb':"default",'CAWsG':function(_0x54cc99,_0x3b6c65){return _0x54cc99&&_0x3b6c65;},'iAkFv':function(_0x53dfcb,_0x5a5e38){return _0x53dfcb===_0x5a5e38;},'Mlkda':function(_0x469e85,_0x5e66b6){return _0x469e85!=_0x5e66b6;},'MuMyH':"object",'iPmVt':"function",'sVDOh':function(_0x189ddc,_0x2cf31a){return _0x189ddc(_0x2cf31a);}},_0x71e64e=_0x4dfef7["jWyHW"]["split"]('|'),_0x438ea7=0x3*0x67e+-0x1*-0x819+-0x27*0xb5;while(!![]){switch(_0x71e64e[_0x438ea7++]){case'0':var _0x4c5b34={},_0x38ef43=Object["defineProperty"]&&Object["getOwnPropertyDescri"+"ptor"];continue;case'1':for(var _0x1ec8d3 in _0x38a8ca)if(_0x4dfef7["JtNfP"](_0x4dfef7["omfkb"],_0x1ec8d3)&&Object["prototype"]["hasOwnProperty"]["call"](_0x38a8ca,_0x1ec8d3)){var _0x161b86=_0x38ef43?Object["getOwnPropertyDescri"+"ptor"](_0x38a8ca,_0x1ec8d3):null;_0x161b86&&(_0x161b86["get"]||_0x161b86["set"])?Object["defineProperty"](_0x4c5b34,_0x1ec8d3,_0x161b86):_0x4c5b34[_0x1ec8d3]=_0x38a8ca[_0x1ec8d3];}continue;case'2':if(_0x4dfef7["CAWsG"](!_0x571b37,_0x38a8ca)&&_0x38a8ca["__esModule"])return _0x38a8ca;continue;case'3':_0x4c5b34["default"]=_0x38a8ca,_0x24df40&&_0x24df40["set"](_0x38a8ca,_0x4c5b34);continue;case'4':return _0x4c5b34;case'5':if(_0x24df40&&_0x24df40["has"](_0x38a8ca))return _0x24df40["get"](_0x38a8ca);continue;case'6':if(_0x4dfef7["iAkFv"](null,_0x38a8ca)||_0x4dfef7["Mlkda"](_0x4dfef7["MuMyH"],typeof _0x38a8ca)&&_0x4dfef7["Mlkda"](_0x4dfef7["iPmVt"],typeof _0x38a8ca))return{'default':_0x38a8ca};continue;case'7':var _0x24df40=_0x4dfef7["sVDOh"](o,_0x571b37);continue;}break;}}(r(d[-0x14b2+0x1a02+-0x54e]));function o(_0x104ae0){var _0x5a84fa=_0x584fb0,_0x23b0bc={'OeYkT':function(_0x3e8e7b,_0x3bbe26){return _0x3e8e7b!=_0x3bbe26;},'vccsT':"function"};if(_0x23b0bc["OeYkT"](_0x23b0bc["vccsT"],typeof WeakMap))return null;var _0x50cf4e=new WeakMap(),_0x5e785e=new WeakMap();return(o=function(_0x37f31e){return _0x37f31e?_0x5e785e:_0x50cf4e;})(_0x104ae0);}e["achievemen"+'t']=function(_0x4b9aaf,_0x37ab8c,_0x143302){var _0x25dd92={'HNRNg':function(_0x57abbd,_0x29f0b0){return _0x57abbd(_0x29f0b0);},'VzQsr':function(_0x27251d,_0x1e8982){return _0x27251d(_0x1e8982);}};return function(_0x4bf323){var _0x21cf48=_0x2c3e,_0x232829={'qrQxv':function(_0x21bec1,_0x4bd58a){var _0x1e0108=_0x2c3e;return _0x25dd92["HNRNg"](_0x21bec1,_0x4bd58a);}};return _0x25dd92["HNRNg"](_0x4bf323,_0x25dd92["VzQsr"](f,_0x143302)),n["default"]["fetchGet"](_0x4b9aaf,_0x37ab8c,function(_0x3b00f0){var _0x54a6b9=_0x21cf48;return _0x25dd92["HNRNg"](_0x4bf323,_0x25dd92["HNRNg"](c,_0x3b00f0["data"]));},function(_0x17efaa){var _0xb8bc22=_0x21cf48;return _0x232829["qrQxv"](_0x4bf323,_0x232829["qrQxv"](c,[]));});};};var f=function(_0x562e73){var _0x4bb00d=_0x584fb0;return{'type':u["LOAD_ACHIEVEMENT_LIS"+'T'],'isLoading':_0x562e73};},c=function(_0x436e20){var _0x39f302=_0x584fb0;return{'type':u["GET_ACHIEVEMENT_LIST"],'achievementList':_0x436e20};};e["setTitle"]=function(_0x464359,_0xc61e59,_0xd19202){var _0x528b12={'ecUck':function(_0x181bef,_0x579ac0){return _0x181bef(_0x579ac0);},'JnCwc':function(_0x53f976,_0x547b55){return _0x53f976(_0x547b55);},'PArfp':function(_0x432df9,_0x2212db){return _0x432df9(_0x2212db);},'TjCbS':function(_0x2b0a5a,_0x292952){return _0x2b0a5a(_0x292952);}};return function(_0xb81de2){var _0x4fd845=_0x2c3e,_0x1e44fd={'gAnKq':function(_0x2bd719,_0x4a9c67){var _0x42fbe4=_0x2c3e;return _0x528b12["PArfp"](_0x2bd719,_0x4a9c67);},'hFRwX':function(_0x4648ff,_0x1e3d73){var _0x134fb3=_0x2c3e;return _0x528b12["JnCwc"](_0x4648ff,_0x1e3d73);}};return _0x528b12["TjCbS"](_0xb81de2,_0x528b12["PArfp"](l,_0xd19202)),n["default"]["fetchPost"](_0x464359,_0xc61e59,function(_0x20a5f9){var _0xaa4520=_0x4fd845;return _0x1e44fd["gAnKq"](_0xb81de2,_0x1e44fd["hFRwX"](T,_0x20a5f9));},function(_0x138547){var _0x3e59d5=_0x4fd845;return _0x528b12["ecUck"](_0xb81de2,_0x528b12["JnCwc"](T,[]));});};};function _0x2c3e(_0x34faa8,_0x2d6151){var _0x482f99=_0x5d0d();return _0x2c3e=function(_0x1a4946,_0xf553e9){_0x1a4946=_0x1a4946-246;var _0x200b39=_0x482f99[_0x1a4946];return _0x200b39;},_0x2c3e(_0x34faa8,_0x2d6151);}var l=function(_0x2bd984){var _0x2ff72b=_0x584fb0;return{'type':u["LOAD_SET_TITLE"],'isSetTitleLoading':_0x2bd984};},T=function(_0x348e1a){var _0x157f1b=_0x584fb0;return{'type':u["GET_SET_TITLE"],'setTitleInfo':_0x348e1a};};e["buyTitle"]=function(_0x9d3f87,_0x5f1299,_0x36b15e){var _0x3bf071={'tECYx':function(_0x3d0af1,_0x1c1ea2){return _0x3d0af1(_0x1c1ea2);},'MBYiR':function(_0x41e85b,_0x18ddf8){return _0x41e85b(_0x18ddf8);},'OPeVc':function(_0x51462f,_0x50d1c4){return _0x51462f(_0x50d1c4);}};return function(_0x1bfdd5){var _0x589b36=_0x2c3e,_0x51318b={'GcVOV':function(_0x56cf40,_0x5cbb92){var _0x56cac5=_0x2c3e;return _0x3bf071["tECYx"](_0x56cf40,_0x5cbb92);},'bbDhD':function(_0x260e93,_0x409dfd){var _0x5bba5d=_0x2c3e;return _0x3bf071["tECYx"](_0x260e93,_0x409dfd);},'OthLw':function(_0x5e07a7,_0x3cd8f1){var _0x3e852b=_0x2c3e;return _0x3bf071["MBYiR"](_0x5e07a7,_0x3cd8f1);},'YtRvy':function(_0x31dd67,_0x338333){var _0x46bba6=_0x2c3e;return _0x3bf071["tECYx"](_0x31dd67,_0x338333);}};return _0x3bf071["tECYx"](_0x1bfdd5,_0x3bf071["OPeVc"](p,_0x36b15e)),n["default"]["fetchPost"](_0x9d3f87,_0x5f1299,function(_0xdb342){var _0x467950=_0x589b36;return _0x51318b["GcVOV"](_0x1bfdd5,_0x51318b["bbDhD"](y,_0xdb342));},function(_0x508e66){var _0x514d43=_0x589b36;return _0x51318b["OthLw"](_0x1bfdd5,_0x51318b["YtRvy"](y,[]));});};};var p=function(_0xb7430a){var _0x4dc4b1=_0x584fb0;return{'type':u["LOAD_BUY_TITLE"],'isBuyTitleLoading':_0xb7430a};},y=function(_0x2fd054){var _0x2305e8=_0x584fb0;return{'type':u["GET_BUY_TITLE"],'buyTitleInfo':_0x2fd054};};
-
+export default function __module_2020__(g, r, i, a, m, e, d) {
+  var t = r(d[0]);
+  Object.defineProperty(e, "__esModule", {
+    value: true,
+  }),
+    (e.buyTitle = e.setTitle = e.achievement = void 0);
+  var n = t(r(d[1])),
+    u = (function (b, h) {
+      if (!h && b && b.__esModule) return b;
+      if (null === b || ("object" != typeof b && "function" != typeof b))
+        return {
+          default: b,
+        };
+      var j = o(h);
+      if (j && j.has(b)) return j.get(b);
+      var k = {},
+        q = Object.defineProperty && Object.getOwnPropertyDescriptor;
+      for (var s in b)
+        if ("default" !== s && Object.prototype.hasOwnProperty.call(b, s)) {
+          var v = q ? Object.getOwnPropertyDescriptor(b, s) : null;
+          v && (v.get || v.set) ? Object.defineProperty(k, s, v) : (k[s] = b[s]);
+        }
+      (k.default = b), j && j.set(b, k);
+      return k;
+    })(r(d[2]));
+  function o(b) {
+    if ("function" != typeof WeakMap) return null;
+    var h = new WeakMap(),
+      j = new WeakMap();
+    return (o = function (k) {
+      return k ? j : h;
+    })(b);
+  }
+  e.achievement = function (b, h, j) {
+    return function (k) {
+      return (
+        k(f(j)),
+        n.default.fetchGet(
+          b,
+          h,
+          function (q) {
+            return k(c(q.data));
+          },
+          function (q) {
+            return k(c([]));
+          }
+        )
+      );
+    };
+  };
+  var f = function (b) {
+      return {
+        type: u.LOAD_ACHIEVEMENT_LIST,
+        isLoading: b,
+      };
+    },
+    c = function (b) {
+      return {
+        type: u.GET_ACHIEVEMENT_LIST,
+        achievementList: b,
+      };
+    };
+  e.setTitle = function (b, h, j) {
+    return function (k) {
+      return (
+        k(l(j)),
+        n.default.fetchPost(
+          b,
+          h,
+          function (q) {
+            return k(T(q));
+          },
+          function (q) {
+            return k(T([]));
+          }
+        )
+      );
+    };
+  };
+  var l = function (b) {
+      return {
+        type: u.LOAD_SET_TITLE,
+        isSetTitleLoading: b,
+      };
+    },
+    T = function (b) {
+      return {
+        type: u.GET_SET_TITLE,
+        setTitleInfo: b,
+      };
+    };
+  e.buyTitle = function (b, h, j) {
+    return function (k) {
+      return (
+        k(p(j)),
+        n.default.fetchPost(
+          b,
+          h,
+          function (q) {
+            return k(y(q));
+          },
+          function (q) {
+            return k(y([]));
+          }
+        )
+      );
+    };
+  };
+  var p = function (b) {
+      return {
+        type: u.LOAD_BUY_TITLE,
+        isBuyTitleLoading: b,
+      };
+    },
+    y = function (b) {
+      return {
+        type: u.GET_BUY_TITLE,
+        buyTitleInfo: b,
+      };
+    };
 }
