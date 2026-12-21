@@ -3,85 +3,61 @@
  * deps: [1,58,662]
  */
 export default function __module_671__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    o = (function (b, c) {
-      if (!c && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
+  });
+  var actionTypes = r(d[2]);
+  var initialState = {
+    forumList: [],
+    isLoading: true,
+    isLoadMore: false,
+    isRefreshing: false,
+    isCommentResultLoading: false,
+    commentResult: null,
+    voteData: null,
+    isVoteLoading: false,
+  };
+  // 论坛列表、评论与投票数据 reducer。
+  e.default = function (state = initialState, action) {
+    switch (action.type) {
+      case actionTypes.LOAD_FORUM_LIST:
         return {
-          default: b,
+          ...state,
+          isLoading: action.isLoading,
+          isLoadMore: action.isLoadMore,
+          isRefreshing: action.isRefreshing,
         };
-      var h = u(c);
-      if (h && h.has(b)) return h.get(b);
-      var j = {},
-        k = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var l in b)
-        if ("default" !== l && Object.prototype.hasOwnProperty.call(b, l)) {
-          var p = k ? Object.getOwnPropertyDescriptor(b, l) : null;
-          p && (p.get || p.set) ? Object.defineProperty(j, l, p) : (j[l] = b[l]);
-        }
-      (j.default = b), h && h.set(b, j);
-      return j;
-    })(r(d[2]));
-  function u(b) {
-    if ("function" != typeof WeakMap) return null;
-    var c = new WeakMap(),
-      h = new WeakMap();
-    return (u = function (j) {
-      return j ? h : c;
-    })(b);
-  }
-  var s = {
-      forumList: [],
-      isLoading: true,
-      isLoadMore: false,
-      isRefreshing: false,
-      isCommentResultLoading: false,
-      commentResult: null,
-      voteData: null,
-      isVoteLoading: false,
-    },
-    f = function () {
-      var b = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : s,
-        c = arguments.length > 1 ? arguments[1] : void 0;
-      switch (c.type) {
-        case o.LOAD_FORUM_LIST:
-          return n.default({}, b, {
-            isLoading: c.isLoading,
-            isLoadMore: c.isLoadMore,
-            isRefreshing: c.isRefreshing,
-          });
-        case o.GET_FORUM_LIST:
-          return n.default({}, b, {
-            isLoading: false,
-            isRefreshing: false,
-            forumList: c.forumList,
-          });
-        case o.LOAD_COMMENT_DATA:
-          return n.default({}, b, {
-            isCommentResultLoading: c.isCommentResultLoading,
-          });
-        case o.GET_COMMENT_DATA:
-          return n.default({}, b, {
-            isCommentResultLoading: false,
-            commentResult: c.commentResult,
-          });
-        case o.LOAD_FORUM_VOTE_DATA:
-          return n.default({}, b, {
-            isVoteLoading: c.isVoteLoading,
-          });
-        case o.GET_FORUM_VOTE_DATA:
-          return n.default({}, b, {
-            isVoteLoading: false,
-            voteData: c.voteData,
-          });
-        default:
-          return b;
-      }
-    };
-  e.default = f;
+      case actionTypes.GET_FORUM_LIST:
+        return {
+          ...state,
+          isLoading: false,
+          isRefreshing: false,
+          forumList: action.forumList,
+        };
+      case actionTypes.LOAD_COMMENT_DATA:
+        return {
+          ...state,
+          isCommentResultLoading: action.isCommentResultLoading,
+        };
+      case actionTypes.GET_COMMENT_DATA:
+        return {
+          ...state,
+          isCommentResultLoading: false,
+          commentResult: action.commentResult,
+        };
+      case actionTypes.LOAD_FORUM_VOTE_DATA:
+        return {
+          ...state,
+          isVoteLoading: action.isVoteLoading,
+        };
+      case actionTypes.GET_FORUM_VOTE_DATA:
+        return {
+          ...state,
+          isVoteLoading: false,
+          voteData: action.voteData,
+        };
+      default:
+        return state;
+    }
+  };
 }

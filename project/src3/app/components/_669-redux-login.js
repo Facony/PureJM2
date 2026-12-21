@@ -3,58 +3,30 @@
  * deps: [1,58,662]
  */
 export default function __module_669__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    o = (function (b, c) {
-      if (!c && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
+  });
+  var actionTypes = r(d[2]);
+  var initialState = {
+    info: [],
+    isLoading: false,
+  };
+  // 登录信息 reducer。
+  e.default = function (state = initialState, action) {
+    switch (action.type) {
+      case actionTypes.LOAD_LOGIN_INFO:
         return {
-          default: b,
+          ...state,
+          isLoading: action.isLoading,
         };
-      var h = u(c);
-      if (h && h.has(b)) return h.get(b);
-      var j = {},
-        k = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var p in b)
-        if ("default" !== p && Object.prototype.hasOwnProperty.call(b, p)) {
-          var q = k ? Object.getOwnPropertyDescriptor(b, p) : null;
-          q && (q.get || q.set) ? Object.defineProperty(j, p, q) : (j[p] = b[p]);
-        }
-      (j.default = b), h && h.set(b, j);
-      return j;
-    })(r(d[2]));
-  function u(b) {
-    if ("function" != typeof WeakMap) return null;
-    var c = new WeakMap(),
-      h = new WeakMap();
-    return (u = function (j) {
-      return j ? h : c;
-    })(b);
-  }
-  var f = {
-      info: [],
-      isLoading: false,
-    },
-    l = function () {
-      var b = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : f,
-        c = arguments.length > 1 ? arguments[1] : void 0;
-      switch (c.type) {
-        case o.LOAD_LOGIN_INFO:
-          return n.default({}, b, {
-            isLoading: c.isLoading,
-          });
-        case o.GET_LOGIN_INFO:
-          return n.default({}, b, {
-            isLoading: false,
-            info: c.info,
-          });
-        default:
-          return b;
-      }
-    };
-  e.default = l;
+      case actionTypes.GET_LOGIN_INFO:
+        return {
+          ...state,
+          isLoading: false,
+          info: action.info,
+        };
+      default:
+        return state;
+    }
+  };
 }

@@ -5,9 +5,10 @@
 export default function __module_1421__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.topBarStyle = void 0);
-  var t = r(d[0]).StyleSheet.create({
+  });
+  var ReactNative = r(d[0]);
+  // 首页快捷入口栏样式（卡片背景 + 阴影）。
+  e.topBarStyle = ReactNative.StyleSheet.create({
     topBar: {
       flex: 1,
       flexDirection: "row",
@@ -38,5 +39,4 @@ export default function __module_1421__(g, r, i, a, m, e, d) {
       color: "black",
     },
   });
-  e.topBarStyle = t;
 }
