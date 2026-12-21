@@ -3,199 +3,170 @@
  * deps: [1,648,662]
  */
 export default function __module_731__(g, r, i, a, m, e, d) {
-  var n = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.moveFolder =
-      e.deleteFolder =
-      e.editFolder =
-      e.addFolder =
-      e.setMemberInfo =
-      e.login =
-        void 0);
-  var t = n(r(d[1])),
-    o = (function (b, h) {
-      if (!h && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
-        return {
-          default: b,
-        };
-      var j = u(h);
-      if (j && j.has(b)) return j.get(b);
-      var k = {},
-        q = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var v in b)
-        if ("default" !== v && Object.prototype.hasOwnProperty.call(b, v)) {
-          var w = q ? Object.getOwnPropertyDescriptor(b, v) : null;
-          w && (w.get || w.set) ? Object.defineProperty(k, v, w) : (k[v] = b[v]);
-        }
-      (k.default = b), j && j.set(b, k);
-      return k;
-    })(r(d[2]));
-  function u(b) {
-    if ("function" != typeof WeakMap) return null;
-    var h = new WeakMap(),
-      j = new WeakMap();
-    return (u = function (k) {
-      return k ? j : h;
-    })(b);
-  }
-  (e.login = function (b, h, j) {
-    return function (k) {
-      return (
-        k(f(j)),
-        new Promise(function (q, v) {
-          t.default.fetchPost(
-            b,
-            h,
-            function (w) {
-              k(c(w)), q(w);
-            },
-            function (w) {
-              k(c([])), v(w);
-            }
-          );
-        })
-      );
+  });
+  var interopDefault = r(d[0]),
+    apiClient = interopDefault(r(d[1])),
+    actionTypes = r(d[2]);
+
+  var loadMemberInfo = function (isLoading) {
+    return {
+      type: actionTypes.LOAD_MEMBER_INFO,
+      isLoading,
     };
-  }),
-    (e.setMemberInfo = function (b) {
-      return function (h) {
-        return (
-          h(f(true)),
-          setTimeout(function () {
-            return h(c(b));
-          }, 500)
+  };
+  var memberInfoLoaded = function (memberInfo) {
+    return {
+      type: actionTypes.GET_MEMBER_INFO,
+      memberInfo,
+    };
+  };
+  var loadAddFolder = function (isAddFolderLoading) {
+    return {
+      type: actionTypes.LOAD_ADD_FOLDER,
+      isAddFolderLoading,
+    };
+  };
+  var addFolderDone = function (addFolderInfo) {
+    return {
+      type: actionTypes.GET_ADD_FOLDER,
+      addFolderInfo,
+    };
+  };
+  var loadEditFolder = function (isEditFolderLoading) {
+    return {
+      type: actionTypes.LOAD_EDIT_FOLDER,
+      isEditFolderLoading,
+    };
+  };
+  var editFolderDone = function (editFolderInfo) {
+    return {
+      type: actionTypes.GET_EDIT_FOLDER,
+      editFolderInfo,
+    };
+  };
+  var loadDeleteFolder = function (isDeleteFolderLoading) {
+    return {
+      type: actionTypes.LOAD_DELETE_FOLDER,
+      isDeleteFolderLoading,
+    };
+  };
+  var deleteFolderDone = function (deleteFolderInfo) {
+    return {
+      type: actionTypes.GET_DELETE_FOLDER,
+      deleteFolderInfo,
+    };
+  };
+  var loadMoveFolder = function (isMoveFolderLoading) {
+    return {
+      type: actionTypes.LOAD_MOVE_FOLDER,
+      isMoveFolderLoading,
+    };
+  };
+  var moveFolderDone = function (moveFolderInfo) {
+    return {
+      type: actionTypes.GET_MOVE_FOLDER,
+      moveFolderInfo,
+    };
+  };
+
+  // 登录：返回 Promise，成功 resolve 完整响应，失败 reject 错误对象。
+  e.login = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadMemberInfo(isLoading));
+      return new Promise(function (resolve, reject) {
+        apiClient.default.fetchPost(
+          url,
+          params,
+          function (response) {
+            dispatch(memberInfoLoaded(response));
+            resolve(response);
+          },
+          function (error) {
+            dispatch(memberInfoLoaded([]));
+            reject(error);
+          }
         );
-      };
-    });
-  var f = function (b) {
-      return {
-        type: o.LOAD_MEMBER_INFO,
-        isLoading: b,
-      };
-    },
-    c = function (b) {
-      return {
-        type: o.GET_MEMBER_INFO,
-        memberInfo: b,
-      };
+      });
     };
-  e.addFolder = function (b, h, j) {
-    return function (k) {
-      return (
-        k(l(j)),
-        t.default.fetchPost(
-          b,
-          h,
-          function (q) {
-            return k(E(q));
-          },
-          function (q) {
-            return k(E([]));
-          }
-        )
+  };
+
+  // 本地写入会员信息，延迟 500ms 以配合过渡动画。
+  e.setMemberInfo = function (memberInfo) {
+    return function (dispatch) {
+      dispatch(loadMemberInfo(true));
+      return setTimeout(function () {
+        return dispatch(memberInfoLoaded(memberInfo));
+      }, 500);
+    };
+  };
+
+  // 新建收藏夹。
+  e.addFolder = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadAddFolder(isLoading));
+      return apiClient.default.fetchPost(
+        url,
+        params,
+        function (response) {
+          return dispatch(addFolderDone(response));
+        },
+        function () {
+          return dispatch(addFolderDone([]));
+        }
       );
     };
   };
-  var l = function (b) {
-      return {
-        type: o.LOAD_ADD_FOLDER,
-        isAddFolderLoading: b,
-      };
-    },
-    E = function (b) {
-      return {
-        type: o.GET_ADD_FOLDER,
-        addFolderInfo: b,
-      };
-    };
-  e.editFolder = function (b, h, j) {
-    return function (k) {
-      return (
-        k(p(j)),
-        t.default.fetchPost(
-          b,
-          h,
-          function (q) {
-            return k(F(q));
-          },
-          function (q) {
-            return k(F([]));
-          }
-        )
+
+  // 编辑收藏夹。
+  e.editFolder = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadEditFolder(isLoading));
+      return apiClient.default.fetchPost(
+        url,
+        params,
+        function (response) {
+          return dispatch(editFolderDone(response));
+        },
+        function () {
+          return dispatch(editFolderDone([]));
+        }
       );
     };
   };
-  var p = function (b) {
-      return {
-        type: o.LOAD_EDIT_FOLDER,
-        isEditFolderLoading: b,
-      };
-    },
-    F = function (b) {
-      return {
-        type: o.GET_EDIT_FOLDER,
-        editFolderInfo: b,
-      };
-    };
-  e.deleteFolder = function (b, h, j) {
-    return function (k) {
-      return (
-        k(O(j)),
-        t.default.fetchPost(
-          b,
-          h,
-          function (q) {
-            return k(_(q));
-          },
-          function (q) {
-            return k(_([]));
-          }
-        )
+
+  // 删除收藏夹。
+  e.deleteFolder = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadDeleteFolder(isLoading));
+      return apiClient.default.fetchPost(
+        url,
+        params,
+        function (response) {
+          return dispatch(deleteFolderDone(response));
+        },
+        function () {
+          return dispatch(deleteFolderDone([]));
+        }
       );
     };
   };
-  var O = function (b) {
-      return {
-        type: o.LOAD_DELETE_FOLDER,
-        isDeleteFolderLoading: b,
-      };
-    },
-    _ = function (b) {
-      return {
-        type: o.GET_DELETE_FOLDER,
-        deleteFolderInfo: b,
-      };
-    };
-  e.moveFolder = function (b, h, j) {
-    return function (k) {
-      return (
-        k(D(j)),
-        t.default.fetchPost(
-          b,
-          h,
-          function (q) {
-            return k(s(q));
-          },
-          function (q) {
-            return k(s([]));
-          }
-        )
+
+  // 移动收藏夹。
+  e.moveFolder = function (url, params, isLoading) {
+    return function (dispatch) {
+      dispatch(loadMoveFolder(isLoading));
+      return apiClient.default.fetchPost(
+        url,
+        params,
+        function (response) {
+          return dispatch(moveFolderDone(response));
+        },
+        function () {
+          return dispatch(moveFolderDone([]));
+        }
       );
     };
   };
-  var D = function (b) {
-      return {
-        type: o.LOAD_MOVE_FOLDER,
-        isMoveFolderLoading: b,
-      };
-    },
-    s = function (b) {
-      return {
-        type: o.GET_MOVE_FOLDER,
-        moveFolderInfo: b,
-      };
-    };
 }

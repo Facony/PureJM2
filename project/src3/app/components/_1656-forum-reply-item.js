@@ -3,174 +3,19 @@
  * deps: []
  */
 export default function __module_1656__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var o = t(r(d[1])),
-    n = t(r(d[2])),
-    l = t(r(d[3])),
-    c = t(r(d[4])),
-    f = t(r(d[5])),
-    u = (function (j, q) {
-      if (!q && j && j.__esModule) return j;
-      if (null === j || ("object" != typeof j && "function" != typeof j))
-        return {
-          default: j,
-        };
-      var x = v(q);
-      if (x && x.has(j)) return x.get(j);
-      var z = {},
-        A = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var B in j)
-        if ("default" !== B && Object.prototype.hasOwnProperty.call(j, B)) {
-          var C = A ? Object.getOwnPropertyDescriptor(j, B) : null;
-          C && (C.get || C.set) ? Object.defineProperty(z, B, C) : (z[B] = j[B]);
-        }
-      (z.default = j), x && x.set(j, z);
-      return z;
-    })(r(d[6])),
-    p = r(d[7]),
-    s = t(r(d[8])),
-    y = r(d[9]),
-    h = t(r(d[10])),
-    b = r(d[11]);
-  function v(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      x = new WeakMap();
-    return (v = function (z) {
-      return z ? x : q;
-    })(j);
-  }
-  function k() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (j) {
-      return false;
-    }
-  }
-  var w = (function (j) {
-    l.default(A, j);
-    var q,
-      x,
-      z =
-        ((q = A),
-        (x = k()),
-        function () {
-          var B,
-            C = f.default(q);
-          if (x) {
-            var D = f.default(this).constructor;
-            B = Reflect.construct(C, arguments, D);
-          } else B = C.apply(this, arguments);
-          return c.default(this, B);
-        });
-    function A() {
-      return o.default(this, A), z.apply(this, arguments);
-    }
-    return (
-      n.default(A, [
-        {
-          key: "render",
-          value: function () {
-            var B = this.props,
-              C = B.isReply,
-              D = B.avatarBasePath;
-            return u.default.createElement(
-              p.View,
-              {
-                style: [
-                  R.container,
-                  "1" === g.darkMode
-                    ? {
-                        backgroundColor: y.colors.backgroundDark,
-                      }
-                    : {},
-                ],
-              },
-              u.default.createElement(
-                p.View,
-                {
-                  style: {
-                    flexDirection: "row",
-                  },
-                },
-                u.default.createElement(s.default, {
-                  style: C ? R.replyAvatar : R.avatar,
-                  source: {
-                    uri: D + "nopic-Male.gif",
-                  },
-                }),
-                u.default.createElement(
-                  p.View,
-                  {
-                    style: R.block,
-                  },
-                  u.default.createElement(
-                    p.View,
-                    {
-                      style: R.blockHeader,
-                    },
-                    u.default.createElement(
-                      p.View,
-                      {
-                        style: R.blockHeaderInfo,
-                      },
-                      u.default.createElement(
-                        p.Text,
-                        {
-                          style: R.blockHeaderUsername,
-                        },
-                        b.lang("贊助JM")
-                      ),
-                      u.default.createElement(
-                        p.Text,
-                        {
-                          style: [
-                            R.blockHeaderLevel,
-                            "1" === g.darkMode
-                              ? {
-                                  color: y.colors.textPrimaryDark,
-                                }
-                              : {},
-                          ],
-                        },
-                        b.lang("LV100 點擊救禁漫")
-                      )
-                    )
-                  ),
-                  u.default.createElement(
-                    p.View,
-                    {
-                      style: {
-                        marginTop: 5,
-                      },
-                    },
-                    u.default.createElement(h.default, {
-                      width: 300,
-                      height: 250,
-                      group: "app_forum_middle",
-                    })
-                  )
-                )
-              )
-            );
-          },
-        },
-      ]),
-      A
-    );
-  })(u.Component);
-  e.default = w;
-  var R = p.StyleSheet.create({
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[6]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[7]),
+    FastImage = interopDefault(r(d[8])).default,
+    colors = r(d[9]).colors,
+    AdBanner = interopDefault(r(d[10])).default,
+    lang = r(d[11]).lang;
+
+  var styles = ReactNative.StyleSheet.create({
     container: {
       paddingTop: 5,
       paddingBottom: 10,
@@ -224,7 +69,7 @@ export default function __module_1656__(g, r, i, a, m, e, d) {
     },
     blockHeaderUsername: {
       fontSize: 13,
-      color: y.colors.secondary,
+      color: colors.secondary,
     },
     blockHeaderLevel: {
       fontSize: 12,
@@ -238,4 +83,92 @@ export default function __module_1656__(g, r, i, a, m, e, d) {
       color: "#7F7F7F",
     },
   });
+
+  // 论坛回复列表中的赞助广告卡片。
+  function ForumReplyAdItem(props) {
+    var isReply = props.isReply;
+    var avatarBasePath = props.avatarBasePath;
+    var isDarkMode = g.darkMode === "1";
+    return React.createElement(
+      ReactNative.View,
+      {
+        style: [
+          styles.container,
+          isDarkMode
+            ? {
+                backgroundColor: colors.backgroundDark,
+              }
+            : {},
+        ],
+      },
+      React.createElement(
+        ReactNative.View,
+        {
+          style: {
+            flexDirection: "row",
+          },
+        },
+        React.createElement(FastImage, {
+          style: isReply ? styles.replyAvatar : styles.avatar,
+          source: {
+            uri: avatarBasePath + "nopic-Male.gif",
+          },
+        }),
+        React.createElement(
+          ReactNative.View,
+          {
+            style: styles.block,
+          },
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.blockHeader,
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.blockHeaderInfo,
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.blockHeaderUsername,
+                },
+                lang("贊助JM")
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: [
+                    styles.blockHeaderLevel,
+                    isDarkMode
+                      ? {
+                          color: colors.textPrimaryDark,
+                        }
+                      : {},
+                  ],
+                },
+                lang("LV100 點擊救禁漫")
+              )
+            )
+          ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: {
+                marginTop: 5,
+              },
+            },
+            React.createElement(AdBanner, {
+              width: 300,
+              height: 250,
+              group: "app_forum_middle",
+            })
+          )
+        )
+      )
+    );
+  }
+
+  e.default = ForumReplyAdItem;
 }

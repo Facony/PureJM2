@@ -3,225 +3,123 @@
  * deps: [1,440,155,156,157,159,162,55,1630,2,825,410,536]
  */
 export default function __module_2152__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    o = t(r(d[2])),
-    u = t(r(d[3])),
-    c = t(r(d[4])),
-    l = t(r(d[5])),
-    f = t(r(d[6])),
-    s = k(r(d[7])),
-    p = r(d[8]),
-    h = r(d[9]),
-    v = k(r(d[10])),
-    w = r(d[11]),
-    y = t(r(d[12]));
-  function b(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      x = new WeakMap();
-    return (b = function (z) {
-      return z ? x : q;
-    })(j);
-  }
-  function k(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[7]),
+    React = ReactModule.default || ReactModule,
+    WebView = r(d[8]).WebView,
+    ReactNative = r(d[9]),
+    navigation = r(d[10]),
+    reactRedux = r(d[11]),
+    analytics = interopDefault(r(d[12])).default;
+
+  // 游戏横幅广告 WebView 页：接收网页消息、拦截外链、记录点击并按返回键关闭广告。
+  class GameAdWebViewScreen extends React.Component {
+    constructor(props) {
+      super(props);
+      this.state = {
+        loaded: false,
       };
-    var x = b(q);
-    if (x && x.has(j)) return x.get(j);
-    var z = {},
-      A = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var B in j)
-      if ("default" !== B && Object.prototype.hasOwnProperty.call(j, B)) {
-        var C = A ? Object.getOwnPropertyDescriptor(j, B) : null;
-        C && (C.get || C.set) ? Object.defineProperty(z, B, C) : (z[B] = j[B]);
-      }
-    return (z.default = j), x && x.set(j, z), z;
-  }
-  function S() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
+      this.web = React.createRef({});
+      this.backAction = () => {
+        this.web.injectJavaScript("checkCloseAd();");
+        return true;
+      };
+      this.viewedFinished = async () => {
+        var now = new Date();
+        var utcDate = new Date(now.toUTCString());
+        var timestamp = Math.floor(utcDate.getTime() / 1000);
+        await ReactNative.AsyncStorage.setItem(
+          this.props.route.params.ad_idzone,
+          String(timestamp)
+        ).then(function () {
+          navigation.goBack();
+        });
+      };
+      this.addEvent = async (url) => {
+        await analytics().logEvent("GameAdClick", {
+          url,
+        });
+      };
+      this.onShouldStartLoadWithRequest = (request) => {
+        var url = request.url;
+        if (ReactNative.Platform.OS === "ios" && request.navigationType !== "click") {
+          return true;
+        }
+        ReactNative.Linking.openURL(url);
+        this.addEvent(url);
+        if (this.web) {
+          this.web.stopLoading();
+        }
+        return false;
+      };
+      this.onWebViewMessage = (event) => {
+        var message = JSON.parse(event.nativeEvent.data);
+        switch (message.type) {
+          case "link":
+            if (message.href) {
+              this.addEvent(message.href);
+            }
+            break;
+          case "close":
+            if (message.viewed && 1 == message.viewed) {
+              this.viewedFinished();
+            } else {
+              navigation.goBack();
+            }
+        }
+      };
+    }
+
+    componentDidMount() {
+      ReactNative.BackHandler.addEventListener("hardwareBackPress", this.backAction);
+    }
+
+    componentWillUnmount() {
+      ReactNative.BackHandler.removeEventListener("hardwareBackPress", this.backAction);
+    }
+
+    render() {
+      var self = this;
+      var windowSize = ReactNative.Dimensions.get("window");
+      var height = windowSize.height;
+      var width = windowSize.width;
+      var Setting = this.props.Setting;
+      return React.createElement(
+        ReactNative.View,
+        {
+          style: {
+            flex: 1,
+            paddingTop: ReactNative.StatusBar.currentHeight,
+          },
+        },
+        React.createElement(WebView, {
+          ref: function (webView) {
+            return (self.web = webView);
+          },
+          style: {
+            width,
+            height,
+          },
+          scalesPageToFit: false,
+          onMessage: this.onWebViewMessage,
+          onShouldStartLoadWithRequest: this.onShouldStartLoadWithRequest,
+          javaScriptEnabled: true,
+          injectedJavaScript: "\n\n",
+          source: {
+            uri: Setting.info.base_url + "/game-ad-iframe.php",
+          },
+        })
       );
-    } catch (j) {
-      return false;
     }
   }
-  var P = (function (j) {
-      c.default(A, j);
-      var q,
-        x,
-        z =
-          ((q = A),
-          (x = S()),
-          function () {
-            var B,
-              C = f.default(q);
-            if (x) {
-              var D = f.default(this).constructor;
-              B = Reflect.construct(C, arguments, D);
-            } else B = C.apply(this, arguments);
-            return l.default(this, B);
-          });
-      function A() {
-        var B;
-        o.default(this, A);
-        for (var C = arguments.length, D = new Array(C), E = 0; E < C; E++)
-          D[E] = arguments[E];
-        return (
-          ((B = z.call.apply(z, [this].concat(D))).state = {
-            loaded: false,
-          }),
-          (B.web = s.default.createRef({})),
-          (B.backAction = function () {
-            return B.web.injectJavaScript("checkCloseAd();"), true;
-          }),
-          (B.viewedFinished = function () {
-            var F, G, H;
-            return n.default.async(
-              function (I) {
-                for (;;)
-                  switch ((I.prev = I.next)) {
-                    case 0:
-                      return (
-                        (F = new Date()),
-                        (G = new Date(F.toUTCString())),
-                        (H = Math.floor(G.getTime() / 1000)),
-                        (I.next = 5),
-                        n.default.awrap(
-                          h.AsyncStorage.setItem(
-                            B.props.route.params.ad_idzone,
-                            String(H)
-                          ).then(function () {
-                            v.goBack();
-                          })
-                        )
-                      );
-                    case 5:
-                    case "end":
-                      return I.stop();
-                  }
-              },
-              null,
-              null,
-              null,
-              Promise
-            );
-          }),
-          (B.addEvent = function (F) {
-            return n.default.async(
-              function (G) {
-                for (;;)
-                  switch ((G.prev = G.next)) {
-                    case 0:
-                      return (
-                        (G.next = 2),
-                        n.default.awrap(
-                          y.default().logEvent("GameAdClick", {
-                            url: F,
-                          })
-                        )
-                      );
-                    case 2:
-                    case "end":
-                      return G.stop();
-                  }
-              },
-              null,
-              null,
-              null,
-              Promise
-            );
-          }),
-          (B.onShouldStartLoadWithRequest = function (F) {
-            var G = F.url;
-            return (
-              !("ios" !== h.Platform.OS || "click" === F.navigationType) ||
-              (h.Linking.openURL(G), B.addEvent(G), B.web && B.web.stopLoading(), false)
-            );
-          }),
-          (B.onWebViewMessage = function (F) {
-            var G = JSON.parse(F.nativeEvent.data);
-            switch (G.type) {
-              case "link":
-                G.href && B.addEvent(G.href);
-                break;
-              case "close":
-                G.viewed && 1 == G.viewed ? B.viewedFinished() : v.goBack();
-            }
-          }),
-          B
-        );
-      }
-      return (
-        u.default(A, [
-          {
-            key: "componentDidMount",
-            value: function () {
-              h.BackHandler.addEventListener("hardwareBackPress", this.backAction);
-            },
-          },
-          {
-            key: "componentWillUnmount",
-            value: function () {
-              h.BackHandler.removeEventListener("hardwareBackPress", this.backAction);
-            },
-          },
-          {
-            key: "render",
-            value: function () {
-              var B = this,
-                C = h.Dimensions.get("window"),
-                D = C.height,
-                E = C.width,
-                F = this.props.Setting;
-              return s.default.createElement(
-                h.View,
-                {
-                  style: {
-                    flex: 1,
-                    paddingTop: h.StatusBar.currentHeight,
-                  },
-                },
-                s.default.createElement(p.WebView, {
-                  ref: function (G) {
-                    return (B.web = G);
-                  },
-                  style: {
-                    width: E,
-                    height: D,
-                  },
-                  scalesPageToFit: false,
-                  onMessage: this.onWebViewMessage,
-                  onShouldStartLoadWithRequest: this.onShouldStartLoadWithRequest,
-                  javaScriptEnabled: true,
-                  injectedJavaScript: "\x0a\x0a",
-                  source: {
-                    uri: F.info.base_url + "/game-ad-iframe.php",
-                  },
-                })
-              );
-            },
-          },
-        ]),
-        A
-      );
-    })(s.Component),
-    O = w.connect(function (j) {
-      return {
-        Setting: j.Setting,
-      };
-    }, {})(P);
-  e.default = O;
+
+  var ConnectedGameAdWebViewScreen = reactRedux.connect(function (state) {
+    return {
+      Setting: state.Setting,
+    };
+  }, {})(GameAdWebViewScreen);
+  e.default = ConnectedGameAdWebViewScreen;
 }

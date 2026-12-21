@@ -3,169 +3,21 @@
  * deps: [1,55,2,825,651,729,730,655,410,718]
  */
 export default function __module_1598__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var o = t(r(d[1])),
-    n = r(d[2]),
-    l = (function (b, h) {
-      if (!h && b && b.__esModule) return b;
-      if (null === b || ("object" != typeof b && "function" != typeof b))
-        return {
-          default: b,
-        };
-      var j = p(h);
-      if (j && j.has(b)) return j.get(b);
-      var q = {},
-        x = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var z in b)
-        if ("default" !== z && Object.prototype.hasOwnProperty.call(b, z)) {
-          var A = x ? Object.getOwnPropertyDescriptor(b, z) : null;
-          A && (A.get || A.set) ? Object.defineProperty(q, z, A) : (q[z] = b[z]);
-        }
-      (q.default = b), j && j.set(b, q);
-      return q;
-    })(r(d[3])),
-    c = r(d[4]),
-    u = r(d[5]),
-    f = t(r(d[6])),
-    s = r(d[7]),
-    k = r(d[8]),
-    y = t(r(d[9]));
-  function p(b) {
-    if ("function" != typeof WeakMap) return null;
-    var h = new WeakMap(),
-      j = new WeakMap();
-    return (p = function (q) {
-      return q ? j : h;
-    })(b);
-  }
-  var w = k.connect(function (b) {
-    return {
-      Setting: b.Setting,
-    };
-  })(function (b) {
-    var h = b.Setting,
-      j = b.item,
-      q = function (x) {
-        var z = x.item;
-        return o.default.createElement(
-          n.Pressable,
-          {
-            onPress: function () {
-              return (
-                (A = z.id),
-                void l.navigate("CreatorView", {
-                  workId: A,
-                })
-              );
-              var A;
-            },
-            key: z.id,
-            style: [
-              v.workCard,
-              s.isDarkMode() && {
-                backgroundColor: u.colors.backgroundDark,
-              },
-            ],
-          },
-          o.default.createElement(f.default, {
-            source: {
-              uri: h.info.img_host + "" + z.image,
-            },
-            style: v.workImage,
-          }),
-          o.default.createElement(
-            n.Text,
-            {
-              numberOfLines: 1,
-              style: [
-                v.workTitle,
-                s.isDarkMode() && {
-                  color: u.colors.textPrimaryDark,
-                },
-              ],
-            },
-            z.name
-          ),
-          o.default.createElement(
-            n.Text,
-            {
-              style: v.author,
-            },
-            z.author
-          )
-        );
-      };
-    return o.default.createElement(
-      n.View,
-      {
-        style: [
-          v.listBlock,
-          "1" === g.darkMode
-            ? {
-                backgroundColor: u.colors.backgroundDark,
-              }
-            : {},
-        ],
-      },
-      o.default.createElement(
-        n.View,
-        {
-          style: {
-            flexDirection: "row",
-          },
-        },
-        o.default.createElement(
-          n.Text,
-          {
-            style: [
-              v.listTitle,
-              "1" === g.darkMode
-                ? {
-                    color: u.colors.textPrimaryDark,
-                  }
-                : {},
-            ],
-          },
-          j.title
-        ),
-        o.default.createElement(
-          n.Text,
-          {
-            onPress: function () {
-              return j.type, void l.navigate("Creator");
-            },
-            style: {
-              marginLeft: "auto",
-              marginRight: 10,
-              color: u.colors.secondary,
-            },
-          },
-          c.lang("查看更多")
-        )
-      ),
-      o.default.createElement(n.FlatList, {
-        nestedScrollEnabled: true,
-        data: j.content,
-        renderItem: function (x) {
-          var z = x.item;
-          return q({
-            item: z,
-          });
-        },
-        horizontal: true,
-        keyExtractor: function (x) {
-          return x.id;
-        },
-        showsHorizontalScrollIndicator: false,
-      })
-    );
   });
-  e.default = w;
-  var v = n.StyleSheet.create({
+  var interopDefault = r(d[0]),
+    React = interopDefault(r(d[1])).default,
+    ReactNative = r(d[2]),
+    navigation = r(d[3]),
+    lang = r(d[4]).lang,
+    colors = r(d[5]).colors,
+    FastImage = interopDefault(r(d[6])).default,
+    theme = r(d[7]),
+    reactRedux = r(d[8]),
+    windowDimensions = interopDefault(r(d[9])).default;
+
+  var styles = ReactNative.StyleSheet.create({
     listBlock: {
       padding: 8,
       backgroundColor: "white",
@@ -176,7 +28,7 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
       paddingLeft: 10,
     },
     workCard: {
-      width: 0.32 * y.default.window.width,
+      width: 0.32 * windowDimensions.window.width,
       height: "auto",
       paddingTop: 5,
       padding: 3,
@@ -189,13 +41,134 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
     workTitle: {
       padding: 8,
       fontSize: 16,
-      color: u.colors.tertiary,
+      color: colors.tertiary,
     },
     author: {
       padding: 8,
       fontSize: 14,
-      color: u.colors.tertiary,
+      color: colors.tertiary,
       textDecorationLine: "underline",
     },
   });
+
+  // 创作者作品区块：标题栏“查看更多”跳转创作者列表，横向展示作品卡片。
+  var CreatorWorksBlock = function (props) {
+    var Setting = props.Setting;
+    var section = props.item;
+    var isGlobalDarkMode = g.darkMode === "1";
+
+    var handleMorePress = function () {
+      navigation.navigate("Creator");
+    };
+
+    return React.createElement(
+      ReactNative.View,
+      {
+        style: [
+          styles.listBlock,
+          isGlobalDarkMode
+            ? {
+                backgroundColor: colors.backgroundDark,
+              }
+            : {},
+        ],
+      },
+      React.createElement(
+        ReactNative.View,
+        {
+          style: {
+            flexDirection: "row",
+          },
+        },
+        React.createElement(
+          ReactNative.Text,
+          {
+            style: [
+              styles.listTitle,
+              isGlobalDarkMode
+                ? {
+                    color: colors.textPrimaryDark,
+                  }
+                : {},
+            ],
+          },
+          section.title
+        ),
+        React.createElement(
+          ReactNative.Text,
+          {
+            onPress: handleMorePress,
+            style: {
+              marginLeft: "auto",
+              marginRight: 10,
+              color: colors.secondary,
+            },
+          },
+          lang("查看更多")
+        )
+      ),
+      React.createElement(ReactNative.FlatList, {
+        nestedScrollEnabled: true,
+        data: section.content,
+        renderItem: function (renderProps) {
+          var work = renderProps.item;
+          return React.createElement(
+            ReactNative.Pressable,
+            {
+              onPress: function () {
+                navigation.navigate("CreatorView", {
+                  workId: work.id,
+                });
+              },
+              key: work.id,
+              style: [
+                styles.workCard,
+                theme.isDarkMode() && {
+                  backgroundColor: colors.backgroundDark,
+                },
+              ],
+            },
+            React.createElement(FastImage, {
+              source: {
+                uri: Setting.info.img_host + "" + work.image,
+              },
+              style: styles.workImage,
+            }),
+            React.createElement(
+              ReactNative.Text,
+              {
+                numberOfLines: 1,
+                style: [
+                  styles.workTitle,
+                  theme.isDarkMode() && {
+                    color: colors.textPrimaryDark,
+                  },
+                ],
+              },
+              work.name
+            ),
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: styles.author,
+              },
+              work.author
+            )
+          );
+        },
+        horizontal: true,
+        keyExtractor: function (item) {
+          return item.id;
+        },
+        showsHorizontalScrollIndicator: false,
+      })
+    );
+  };
+
+  var ConnectedCreatorWorksBlock = reactRedux.connect(function (state) {
+    return {
+      Setting: state.Setting,
+    };
+  })(CreatorWorksBlock);
+  e.default = ConnectedCreatorWorksBlock;
 }

@@ -3,348 +3,288 @@
  * deps: [1,155,156,157,159,162,55,2,810,825,650,410,1655,1639,651,729]
  */
 export default function __module_1657__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    o = t(r(d[2])),
-    l = t(r(d[3])),
-    u = t(r(d[4])),
-    c = t(r(d[5])),
-    s = R(r(d[6])),
-    f = r(d[7]),
-    p = t(r(d[8])),
-    h = R(r(d[9])),
-    b = R(r(d[10])),
-    y = r(d[11]),
-    v = r(d[12]),
-    w = t(r(d[13])),
-    M = r(d[14]),
-    C = r(d[15]);
-  function L(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      x = new WeakMap();
-    return (L = function (z) {
-      return z ? x : q;
-    })(j);
-  }
-  function R(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[6]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[7]),
+    Icon = interopDefault(r(d[8])).default,
+    navigation = r(d[9]),
+    endpoints = r(d[10]),
+    reactRedux = r(d[11]),
+    forumActions = r(d[12]),
+    LoginModal = interopDefault(r(d[13])).default,
+    lang = r(d[14]).lang,
+    colors = r(d[15]).colors;
+
+  // 讨论区底部评论输入栏：支持普通输入发送或显示“开启新话题”入口，未登录时弹出登录框。
+  class CommentFooterInput extends React.Component {
+    constructor(props) {
+      super(props);
+      this.state = {
+        commentText: "",
+        isCommentResultLoading: false,
+        isLoginModalVisible: false,
       };
-    var x = L(q);
-    if (x && x.has(j)) return x.get(j);
-    var z = {},
-      A = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var B in j)
-      if ("default" !== B && Object.prototype.hasOwnProperty.call(j, B)) {
-        var D = A ? Object.getOwnPropertyDescriptor(j, B) : null;
-        D && (D.get || D.set) ? Object.defineProperty(z, B, D) : (z[B] = j[B]);
+      this.toggleLoginModal = () => {
+        this.setState({
+          isLoginModalVisible: !this.state.isLoginModalVisible,
+        });
+      };
+      this.sendComment = () => {
+        var props = this.props;
+        var aid = props.aid;
+        var bid = props.bid;
+        var payload = {
+          comment: this.state.commentText,
+        };
+        if (aid) {
+          payload.aid = aid;
+        }
+        if (bid) {
+          payload.bid = bid;
+        }
+        this.setState({
+          commentText: "",
+          isCommentResultLoading: true,
+        });
+        props.comment(endpoints.API_COMMENT_SEND, payload, true);
+      };
+    }
+
+    componentDidUpdate(prevProps) {
+      var Forum = this.props.Forum;
+      if (
+        prevProps.Forum.isCommentResultLoading &&
+        !Forum.isCommentResultLoading &&
+        this.state.isCommentResultLoading === true
+      ) {
+        var message =
+          Forum.commentResult.code === 200
+            ? Forum.commentResult.data.msg
+            : Forum.commentResult.errorMsg;
+        var toastOptions = {
+          duration: 3000,
+          style: {
+            padding: 0,
+            zIndex: 9999,
+          },
+          textStyle: {
+            fontSize: 16,
+          },
+          type: Forum.commentResult.code !== 200 ? "danger" : "success",
+        };
+        if (Forum.commentResult.code === 401) {
+          this.toggleLoginModal();
+        }
+        g.toastTop.show(message, toastOptions);
+        if (Forum.commentResult.code === 200) {
+          navigation.goBack();
+        }
+        this.setState({
+          isCommentResultLoading: false,
+        });
       }
-    return (z.default = j), x && x.set(j, z), z;
-  }
-  function E() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
+    }
+
+    componentDidMount() {
+      var self = this;
+      ReactNative.DeviceEventEmitter.addListener("onNewThemeBack", function () {
+        self.props.initData();
+        ReactNative.DeviceEventEmitter.removeCurrentListener();
+      });
+    }
+
+    render() {
+      var self = this;
+      var props = this.props;
+      var placeholder = props.placeholder;
+      var icon = props.icon;
+      var newTheme = props.newTheme;
+      var aid = props.aid;
+      var bid = props.bid;
+      var Member = props.Member;
+      var footerInputContainerStyle = props.footerInputContainerStyle;
+      var iconName = "" + (icon != null ? icon : "paper-plane");
+      var hint = placeholder != null ? placeholder : lang("開啟新話題");
+      return React.createElement(
+        React.Fragment,
+        null,
+        React.createElement(LoginModal, {
+          isModalVisible: this.state.isLoginModalVisible,
+          toggleModal: this.toggleLoginModal,
+        }),
+        newTheme
+          ? React.createElement(
+              ReactNative.TouchableHighlight,
+              {
+                onPress: function () {
+                  if (Member.isLogin === false) {
+                    self.toggleLoginModal();
+                  } else {
+                    navigation.navigate("NewThemeModal", {
+                      aid,
+                      bid,
+                    });
+                  }
+                },
+                style: [
+                  {
+                    position: "absolute",
+                    bottom: 0,
+                    zIndex: 10,
+                  },
+                  footerInputContainerStyle != null ? footerInputContainerStyle : {},
+                ],
+              },
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    backgroundColor: "black",
+                    padding: 10,
+                    paddingHorizontal: 15,
+                  },
+                },
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: {
+                      width: "87%",
+                      height: 40,
+                      borderRadius: 5,
+                      paddingLeft: 5,
+                      backgroundColor: "white",
+                      borderColor: "transparent",
+                      borderWidth: 1,
+                      justifyContent: "center",
+                    },
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: {
+                        color: colors.tertiary,
+                      },
+                    },
+                    hint
+                  )
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: {
+                      padding: 5,
+                      paddingLeft: 10,
+                      paddingTop: 3,
+                    },
+                  },
+                  React.createElement(Icon, {
+                    name: iconName,
+                    size: 20,
+                    color: "white",
+                    style: {
+                      backgroundColor: "#ff7a00",
+                      borderRadius: 20,
+                      padding: 7,
+                    },
+                    solid: true,
+                  })
+                )
+              )
+            )
+          : React.createElement(
+              ReactNative.View,
+              {
+                style: [
+                  {
+                    position: "absolute",
+                    bottom: 0,
+                    zIndex: 10,
+                  },
+                  footerInputContainerStyle != null ? footerInputContainerStyle : {},
+                ],
+              },
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    marginTop: 5,
+                    backgroundColor: "black",
+                    padding: 10,
+                    paddingLeft: 15,
+                    paddingRight: 15,
+                    paddingBottom: 5,
+                  },
+                },
+                React.createElement(ReactNative.TextInput, {
+                  placeholder: hint,
+                  onChangeText: function (text) {
+                    return self.setState({
+                      commentText: text,
+                    });
+                  },
+                  style: {
+                    width: "87%",
+                    height: 40,
+                    borderRadius: 5,
+                    paddingLeft: 5,
+                    backgroundColor: "white",
+                    borderColor: "transparent",
+                    borderWidth: 1,
+                  },
+                }),
+                React.createElement(
+                  ReactNative.TouchableOpacity,
+                  {
+                    onPress: function () {
+                      return self.sendComment();
+                    },
+                  },
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: {
+                        padding: 5,
+                        paddingLeft: 10,
+                        paddingTop: 3,
+                      },
+                    },
+                    React.createElement(Icon, {
+                      name: iconName,
+                      size: 20,
+                      color: "white",
+                      style: {
+                        backgroundColor: "#ff7a00",
+                        borderRadius: 20,
+                        padding: 7,
+                      },
+                      solid: true,
+                    })
+                  )
+                )
+              )
+            )
       );
-    } catch (j) {
-      return false;
     }
   }
-  var T = (function (j) {
-      l.default(A, j);
-      var q,
-        x,
-        z =
-          ((q = A),
-          (x = E()),
-          function () {
-            var B,
-              D = c.default(q);
-            if (x) {
-              var F = c.default(this).constructor;
-              B = Reflect.construct(D, arguments, F);
-            } else B = D.apply(this, arguments);
-            return u.default(this, B);
-          });
-      function A() {
-        var B;
-        n.default(this, A);
-        for (var D = arguments.length, F = new Array(D), G = 0; G < D; G++)
-          F[G] = arguments[G];
-        return (
-          ((B = z.call.apply(z, [this].concat(F))).state = {
-            commentText: "",
-            isCommentResultLoading: false,
-            isLoginModalVisible: false,
-          }),
-          (B.toggleLoginModal = function () {
-            B.setState({
-              isLoginModalVisible: !B.state.isLoginModalVisible,
-            });
-          }),
-          (B.sendComment = function () {
-            var H = B.props,
-              I = H.comment,
-              J = H.aid,
-              K = H.bid,
-              N = {
-                comment: B.state.commentText,
-              };
-            J && (N.aid = J),
-              K && (N.bid = K),
-              B.setState({
-                commentText: "",
-                isCommentResultLoading: true,
-              }),
-              I(b.API_COMMENT_SEND, N, true);
-          }),
-          B
-        );
-      }
-      return (
-        o.default(A, [
-          {
-            key: "componentDidUpdate",
-            value: function (B) {
-              var D = this.props.Forum;
-              if (
-                B.Forum.isCommentResultLoading &&
-                !D.isCommentResultLoading &&
-                true === this.state.isCommentResultLoading
-              ) {
-                var F =
-                    200 === D.commentResult.code
-                      ? D.commentResult.data.msg
-                      : D.commentResult.errorMsg,
-                  G = {
-                    duration: 3000,
-                    style: {
-                      padding: 0,
-                      zIndex: 9999,
-                    },
-                    textStyle: {
-                      fontSize: 16,
-                    },
-                    type: 200 !== D.commentResult.code ? "danger" : "success",
-                  };
-                401 === D.commentResult.code && this.toggleLoginModal(),
-                  g.toastTop.show(F, G),
-                  200 === D.commentResult.code && h.goBack(),
-                  this.setState({
-                    isCommentResultLoading: false,
-                  });
-              }
-            },
-          },
-          {
-            key: "componentDidMount",
-            value: function () {
-              var B = this;
-              f.DeviceEventEmitter.addListener("onNewThemeBack", function (D) {
-                B.props.initData(), f.DeviceEventEmitter.removeCurrentListener();
-              });
-            },
-          },
-          {
-            key: "render",
-            value: function () {
-              var B = this,
-                D = this.props,
-                F = D.placeholder,
-                G = D.icon,
-                H = D.newTheme,
-                I = D.aid,
-                J = D.bid,
-                K = D.Member,
-                N = (D.initData, D.footerInputContainerStyle);
-              return s.default.createElement(
-                s.default.Fragment,
-                null,
-                s.default.createElement(w.default, {
-                  isModalVisible: this.state.isLoginModalVisible,
-                  toggleModal: this.toggleLoginModal,
-                }),
-                H
-                  ? s.default.createElement(
-                      f.TouchableHighlight,
-                      {
-                        onPress: function () {
-                          false === K.isLogin
-                            ? B.toggleLoginModal()
-                            : h.navigate("NewThemeModal", {
-                                aid: I,
-                                bid: J,
-                              });
-                        },
-                        style: [
-                          {
-                            position: "absolute",
-                            bottom: 0,
-                            zIndex: 10,
-                          },
-                          null != N ? N : {},
-                        ],
-                      },
-                      s.default.createElement(
-                        f.View,
-                        {
-                          style: {
-                            flexDirection: "row",
-                            backgroundColor: "black",
-                            padding: 10,
-                            paddingHorizontal: 15,
-                          },
-                        },
-                        s.default.createElement(
-                          f.View,
-                          {
-                            style: {
-                              width: "87%",
-                              height: 40,
-                              borderRadius: 5,
-                              paddingLeft: 5,
-                              backgroundColor: "white",
-                              borderColor: "transparent",
-                              borderWidth: 1,
-                              justifyContent: "center",
-                            },
-                          },
-                          s.default.createElement(
-                            f.Text,
-                            {
-                              style: {
-                                color: C.colors.tertiary,
-                              },
-                            },
-                            null != F ? F : M.lang("開啟新話題")
-                          )
-                        ),
-                        s.default.createElement(
-                          f.View,
-                          {
-                            style: {
-                              padding: 5,
-                              paddingLeft: 10,
-                              paddingTop: 3,
-                            },
-                          },
-                          s.default.createElement(p.default, {
-                            name: "" + (null != G ? G : "paper-plane"),
-                            size: 20,
-                            color: "white",
-                            style: {
-                              backgroundColor: "#ff7a00",
-                              borderRadius: 20,
-                              padding: 7,
-                            },
-                            solid: true,
-                          })
-                        )
-                      )
-                    )
-                  : s.default.createElement(
-                      f.View,
-                      {
-                        style: [
-                          {
-                            position: "absolute",
-                            bottom: 0,
-                            zIndex: 10,
-                          },
-                          null != N ? N : {},
-                        ],
-                      },
-                      s.default.createElement(
-                        f.View,
-                        {
-                          style: {
-                            flexDirection: "row",
-                            marginTop: 5,
-                            backgroundColor: "black",
-                            padding: 10,
-                            paddingLeft: 15,
-                            paddingRight: 15,
-                            paddingBottom: 5,
-                          },
-                        },
-                        s.default.createElement(f.TextInput, {
-                          placeholder: "" + (null != F ? F : M.lang("開啟新話題")),
-                          onChangeText: function (O) {
-                            return B.setState({
-                              commentText: O,
-                            });
-                          },
-                          style: {
-                            width: "87%",
-                            height: 40,
-                            borderRadius: 5,
-                            paddingLeft: 5,
-                            backgroundColor: "white",
-                            borderColor: "transparent",
-                            borderWidth: 1,
-                          },
-                        }),
-                        s.default.createElement(
-                          f.TouchableOpacity,
-                          {
-                            onPress: function () {
-                              return B.sendComment();
-                            },
-                          },
-                          s.default.createElement(
-                            f.View,
-                            {
-                              style: {
-                                padding: 5,
-                                paddingLeft: 10,
-                                paddingTop: 3,
-                              },
-                            },
-                            s.default.createElement(p.default, {
-                              name: "" + (null != G ? G : "paper-plane"),
-                              size: 20,
-                              color: "white",
-                              style: {
-                                backgroundColor: "#ff7a00",
-                                borderRadius: 20,
-                                padding: 7,
-                              },
-                              solid: true,
-                            })
-                          )
-                        )
-                      )
-                    )
-              );
-            },
-          },
-        ]),
-        A
-      );
-    })(s.Component),
-    k = y.connect(
-      function (j) {
-        return {
-          Forum: j.Forum,
-          Setting: j.Setting,
-          Member: j.Member,
-        };
-      },
-      {
-        forum: v.forum,
-        comment: v.comment,
-      }
-    )(T);
-  e.default = k;
+
+  var ConnectedCommentFooterInput = reactRedux.connect(
+    function (state) {
+      return {
+        Forum: state.Forum,
+        Setting: state.Setting,
+        Member: state.Member,
+      };
+    },
+    {
+      forum: forumActions.forum,
+      comment: forumActions.comment,
+    }
+  )(CommentFooterInput);
+  e.default = ConnectedCommentFooterInput;
 }

@@ -3,428 +3,43 @@
  * deps: [1,448,459,55,2,2048,650,805,809,1424,729,1620,651,648,718,655]
  */
 export default function __module_2049__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    l = t(r(d[2])),
-    o = C(r(d[3])),
-    c = r(d[4]),
-    u = t(r(d[5])),
-    f = C(r(d[6])),
-    s = t(r(d[7])),
-    y = r(d[8]),
-    p = t(r(d[9])),
-    v = r(d[10]),
-    S = r(d[11]),
-    w = r(d[12]),
-    E = t(r(d[13])),
-    b = t(r(d[14])),
-    h = r(d[15]);
-  function k(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      z = new WeakMap();
-    return (k = function (A) {
-      return A ? z : q;
-    })(j);
-  }
-  function C(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
-      };
-    var z = k(q);
-    if (z && z.has(j)) return z.get(j);
-    var A = {},
-      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var F in j)
-      if ("default" !== F && Object.prototype.hasOwnProperty.call(j, F)) {
-        var G = B ? Object.getOwnPropertyDescriptor(j, F) : null;
-        G && (G.get || G.set) ? Object.defineProperty(A, F, G) : (A[F] = j[F]);
-      }
-    return (A.default = j), z && z.set(j, A), A;
-  }
-  var x = function () {
-    var j,
-      q = o.useState(0 === (j = new Date().getDay()) ? "7" : j.toString()),
-      z = l.default(q, 2),
-      A = z[0],
-      B = z[1],
-      F = o.useState("all"),
-      G = l.default(F, 2),
-      H = G[0],
-      I = G[1],
-      J = o.useState([]),
-      K = l.default(J, 2),
-      L = K[0],
-      M = K[1],
-      N = o.useState(true),
-      O = l.default(N, 2),
-      P = O[0],
-      Q = O[1],
-      R = o.useState(false),
-      T = l.default(R, 2),
-      U = T[0],
-      V = T[1],
-      W = o.useState(true),
-      X = l.default(W, 2),
-      Y = X[0],
-      Z = X[1],
-      aa = o.useState(false),
-      ab = l.default(aa, 2),
-      ac = ab[0],
-      ad = ab[1],
-      ae = o.useRef([
-        {
-          id: "1",
-          title: w.lang("週一"),
-        },
-        {
-          id: "2",
-          title: w.lang("週二"),
-        },
-        {
-          id: "3",
-          title: w.lang("週三"),
-        },
-        {
-          id: "4",
-          title: w.lang("週四"),
-        },
-        {
-          id: "5",
-          title: w.lang("週五"),
-        },
-        {
-          id: "6",
-          title: w.lang("週六"),
-        },
-        {
-          id: "7",
-          title: w.lang("週日"),
-        },
-        {
-          id: "0",
-          title: w.lang("已完結"),
-        },
-      ]),
-      af = o.useRef([
-        {
-          id: "all",
-          title: w.lang("全部"),
-        },
-        {
-          id: "manga",
-          title: w.lang("日漫"),
-        },
-        {
-          id: "hanman",
-          title: w.lang("韓漫"),
-        },
-      ]),
-      ag = o.useRef(1),
-      ah = o.useRef({}),
-      ai = o.useRef({}),
-      aj = o.useCallback(
-        function () {
-          var al = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-            am = A + "_" + H;
-          if (!al && ah.current[am])
-            return (
-              M(ah.current[am]),
-              Q(false),
-              V(false),
-              Z(true),
-              void (ag.current = ai.current[am] || 1)
-            );
-          al ? ad(true) : (Q(true), (ag.current = 1), Z(true));
-          var an = {
-            date: A,
-            type: H,
-            page: al ? ag.current + 1 : 1,
-          };
-          E.default.fetchGet(f.API_SERIALIZATION, an, function (ao) {
-            var ap,
-              aq =
-                (null == ao ? void 0 : null == (ap = ao.data) ? void 0 : ap.list) || [];
-            al
-              ? M(function (ar) {
-                  var as = [].concat(n.default(ar), n.default(aq));
-                  return (
-                    (ah.current[am] = as),
-                    aq.length > 0
-                      ? ((ag.current += 1), (ai.current[am] = ag.current))
-                      : Z(false),
-                    as
-                  );
-                })
-              : (M(aq), (ah.current[am] = aq), (ai.current[am] = 1)),
-              Q(false),
-              V(false),
-              ad(false);
-          });
-        },
-        [A, H]
-      ),
-      ak = function () {
-        P || ac || !Y || aj(true);
-      };
-    return (
-      o.useEffect(
-        function () {
-          aj();
-        },
-        [aj]
-      ),
-      o.default.createElement(
-        c.SafeAreaView,
-        {
-          style: D.AndroidSafeArea,
-        },
-        o.default.createElement(
-          c.View,
-          {
-            style: [
-              y.mainStyle.container,
-              h.isDarkMode() && {
-                backgroundColor: v.colors.backgroundDark,
-              },
-            ],
-          },
-          o.default.createElement(
-            c.View,
-            {
-              style: h.isDarkMode()
-                ? y.mainStyle.contentContainerDark
-                : y.mainStyle.contentContainer,
-            },
-            o.default.createElement(u.default, {
-              title: o.default.createElement(
-                c.View,
-                {
-                  style: {
-                    flexDirection: "row",
-                    alignItems: "flex-end",
-                  },
-                },
-                o.default.createElement(
-                  c.Text,
-                  {
-                    style: D.headerTitle,
-                  },
-                  w.lang("每週連載更新")
-                )
-              ),
-            }),
-            o.default.createElement(
-              c.View,
-              {
-                style: [
-                  D.typeBox,
-                  {
-                    justifyContent: "space-between",
-                  },
-                ],
-              },
-              ae.current.map(function (al) {
-                return o.default.createElement(
-                  c.TouchableOpacity,
-                  {
-                    key: al.id,
-                    onPress: function () {
-                      return (am = al.id), void B(am);
-                      var am;
-                    },
-                  },
-                  o.default.createElement(
-                    c.Text,
-                    {
-                      style: [
-                        D.type,
-                        al.id === A
-                          ? {
-                              color: v.colors.secondary,
-                            }
-                          : {
-                              color: "white",
-                            },
-                      ],
-                    },
-                    al.title
-                  )
-                );
-              })
-            ),
-            o.default.createElement(
-              c.View,
-              {
-                style: D.typeBox,
-              },
-              af.current.map(function (al) {
-                return o.default.createElement(
-                  c.TouchableOpacity,
-                  {
-                    key: al.id,
-                    onPress: function () {
-                      return (am = al.id), void I(am);
-                      var am;
-                    },
-                  },
-                  o.default.createElement(
-                    c.Text,
-                    {
-                      style: [
-                        D.type,
-                        al.id === H
-                          ? {
-                              color: v.colors.secondary,
-                            }
-                          : {
-                              color: "white",
-                            },
-                      ],
-                    },
-                    al.title
-                  )
-                );
-              })
-            ),
-            P && !U
-              ? o.default.createElement(s.default, null)
-              : o.default.createElement(c.FlatList, {
-                  data: L,
-                  style: [
-                    {
-                      paddingLeft: (0.040000000000000036 * b.default.window.width) / 2,
-                    },
-                    h.isDarkMode() && {
-                      backgroundColor: v.colors.backgroundDark,
-                    },
-                  ],
-                  keyExtractor: function (al) {
-                    return al.id.toString();
-                  },
-                  numColumns: 3,
-                  renderItem: function (al) {
-                    var am = al.item;
-                    return o.default.createElement(p.default, {
-                      showUpdate: true,
-                      item: am,
-                      categoryStyle: S.comicVerticalListStyle.listCategory,
-                      containerStyle: S.comicVerticalListStyle.listCardContainer,
-                    });
-                  },
-                  ListEmptyComponent: function () {
-                    return o.default.createElement(
-                      c.View,
-                      {
-                        style: {
-                          padding: 20,
-                          alignItems: "center",
-                        },
-                      },
-                      o.default.createElement(
-                        c.Text,
-                        {
-                          style: {
-                            color: "gray",
-                          },
-                        },
-                        w.lang("暫無內容")
-                      )
-                    );
-                  },
-                  ListFooterComponent: function () {
-                    return Y
-                      ? o.default.createElement(
-                          c.TouchableOpacity,
-                          {
-                            onPress: ak,
-                            disabled: ac,
-                            style: [
-                              D.loadMoreButton,
-                              ac && {
-                                opacity: 0.5,
-                              },
-                            ],
-                          },
-                          ac
-                            ? o.default.createElement(c.ActivityIndicator, {
-                                color: v.colors.secondary,
-                              })
-                            : o.default.createElement(
-                                c.Text,
-                                {
-                                  style: {
-                                    color: "white",
-                                  },
-                                },
-                                w.lang("加載更多")
-                              )
-                        )
-                      : o.default.createElement(
-                          c.View,
-                          {
-                            style: {
-                              padding: 15,
-                              alignItems: "center",
-                            },
-                          },
-                          o.default.createElement(
-                            c.Text,
-                            {
-                              style: {
-                                color: "gray",
-                              },
-                            },
-                            w.lang("已經到底啦")
-                          )
-                        );
-                  },
-                  refreshControl: o.default.createElement(c.RefreshControl, {
-                    refreshing: U,
-                    onRefresh: function () {
-                      var al = A + "_" + H;
-                      V(true), delete ah.current[al], delete ai.current[al], aj();
-                    },
-                    colors: [v.colors.secondary],
-                  }),
-                  contentContainerStyle: [
-                    D.scrollViewContainer,
-                    h.isDarkMode() && {
-                      backgroundColor: v.colors.primaryDark,
-                    },
-                  ],
-                  removeClippedSubviews: true,
-                })
-          )
-        )
-      )
-    );
-  };
-  e.default = x;
-  var D = c.StyleSheet.create({
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[3]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[4]),
+    PageHeaderBar = interopDefault(r(d[5])).default,
+    endpoints = r(d[6]),
+    LoadingSpinner = interopDefault(r(d[7])).default,
+    mainStyle = r(d[8]).mainStyle,
+    ComicListItem = interopDefault(r(d[9])).default,
+    colors = r(d[10]).colors,
+    verticalListStyle = r(d[11]).comicVerticalListStyle,
+    lang = r(d[12]).lang,
+    apiClient = interopDefault(r(d[13])).default,
+    windowDimensions = interopDefault(r(d[14])).default,
+    theme = r(d[15]);
+
+  var styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
-      backgroundColor: v.colors.main,
-      paddingTop: "android" === c.Platform.OS ? c.StatusBar.currentHeight : 0,
+      backgroundColor: colors.main,
+      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
     },
     headerTitle: {
-      color: v.colors.secondary,
+      color: colors.secondary,
       fontSize: 20,
     },
     scrollViewContainer: {
-      backgroundColor: v.colors.primary,
+      backgroundColor: colors.primary,
       paddingBottom: 20,
     },
     typeBox: {
       backgroundColor: "#323232",
       flexDirection: "row",
-      borderBottomColor: v.colors.main,
+      borderBottomColor: colors.main,
       borderBottomWidth: 0.2,
       height: 35,
       alignItems: "center",
@@ -436,10 +51,349 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
     },
     loadMoreButton: {
       padding: 10,
-      backgroundColor: v.colors.secondary,
+      backgroundColor: colors.secondary,
       borderRadius: 8,
       margin: 10,
       alignSelf: "center",
     },
   });
+
+  // 每周连载更新页：按星期与类型筛选，列表带分页缓存、加载更多和下拉刷新。
+  function WeeklySerializationScreen() {
+    var now = new Date();
+    var today = now.getDay();
+    var dayState = React.useState(today === 0 ? "7" : today.toString());
+    var selectedDay = dayState[0];
+    var setSelectedDay = dayState[1];
+    var typeState = React.useState("all");
+    var selectedType = typeState[0];
+    var setSelectedType = typeState[1];
+    var listState = React.useState([]);
+    var list = listState[0];
+    var setList = listState[1];
+    var loadingState = React.useState(true);
+    var isLoading = loadingState[0];
+    var setLoading = loadingState[1];
+    var refreshingState = React.useState(false);
+    var isRefreshing = refreshingState[0];
+    var setRefreshing = refreshingState[1];
+    var hasMoreState = React.useState(true);
+    var hasMore = hasMoreState[0];
+    var setHasMore = hasMoreState[1];
+    var loadingMoreState = React.useState(false);
+    var isLoadingMore = loadingMoreState[0];
+    var setLoadingMore = loadingMoreState[1];
+
+    var daysRef = React.useRef([
+      { id: "1", title: lang("週一") },
+      { id: "2", title: lang("週二") },
+      { id: "3", title: lang("週三") },
+      { id: "4", title: lang("週四") },
+      { id: "5", title: lang("週五") },
+      { id: "6", title: lang("週六") },
+      { id: "7", title: lang("週日") },
+      { id: "0", title: lang("已完結") },
+    ]);
+    var typesRef = React.useRef([
+      { id: "all", title: lang("全部") },
+      { id: "manga", title: lang("日漫") },
+      { id: "hanman", title: lang("韓漫") },
+    ]);
+    var pageRef = React.useRef(1);
+    var cacheRef = React.useRef({});
+    var lastPageCacheRef = React.useRef({});
+
+    var fetchList = React.useCallback(
+      function (loadMore = false) {
+        var cacheKey = selectedDay + "_" + selectedType;
+        if (!loadMore && cacheRef.current[cacheKey]) {
+          setList(cacheRef.current[cacheKey]);
+          setLoading(false);
+          setRefreshing(false);
+          setHasMore(true);
+          pageRef.current = lastPageCacheRef.current[cacheKey] || 1;
+          return;
+        }
+        if (loadMore) {
+          setLoadingMore(true);
+        } else {
+          setLoading(true);
+          pageRef.current = 1;
+          setHasMore(true);
+        }
+        var params = {
+          date: selectedDay,
+          type: selectedType,
+          page: loadMore ? pageRef.current + 1 : 1,
+        };
+        apiClient.fetchGet(endpoints.API_SERIALIZATION, params, function (response) {
+          var newItems =
+            (response == null || response.data == null ? undefined : response.data.list) || [];
+          if (loadMore) {
+            setList(function (previousList) {
+              var merged = [...previousList, ...newItems];
+              cacheRef.current[cacheKey] = merged;
+              if (newItems.length > 0) {
+                pageRef.current += 1;
+                lastPageCacheRef.current[cacheKey] = pageRef.current;
+              } else {
+                setHasMore(false);
+              }
+              return merged;
+            });
+          } else {
+            setList(newItems);
+            cacheRef.current[cacheKey] = newItems;
+            lastPageCacheRef.current[cacheKey] = 1;
+          }
+          setLoading(false);
+          setRefreshing(false);
+          setLoadingMore(false);
+        });
+      },
+      [selectedDay, selectedType]
+    );
+
+    var handleLoadMore = function () {
+      if (!isLoading && !isLoadingMore && hasMore) {
+        fetchList(true);
+      }
+    };
+
+    React.useEffect(
+      function () {
+        fetchList();
+      },
+      [fetchList]
+    );
+
+    var isDarkMode = theme.isDarkMode();
+    return React.createElement(
+      ReactNative.SafeAreaView,
+      {
+        style: styles.AndroidSafeArea,
+      },
+      React.createElement(
+        ReactNative.View,
+        {
+          style: [
+            mainStyle.container,
+            isDarkMode && {
+              backgroundColor: colors.backgroundDark,
+            },
+          ],
+        },
+        React.createElement(
+          ReactNative.View,
+          {
+            style: isDarkMode
+              ? mainStyle.contentContainerDark
+              : mainStyle.contentContainer,
+          },
+          React.createElement(PageHeaderBar, {
+            title: React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  flexDirection: "row",
+                  alignItems: "flex-end",
+                },
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerTitle,
+                },
+                lang("每週連載更新")
+              )
+            ),
+          }),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: [
+                styles.typeBox,
+                {
+                  justifyContent: "space-between",
+                },
+              ],
+            },
+            daysRef.current.map(function (day) {
+              return React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  key: day.id,
+                  onPress: function () {
+                    return setSelectedDay(day.id);
+                  },
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      styles.type,
+                      day.id === selectedDay
+                        ? {
+                            color: colors.secondary,
+                          }
+                        : {
+                            color: "white",
+                          },
+                    ],
+                  },
+                  day.title
+                )
+              );
+            })
+          ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.typeBox,
+            },
+            typesRef.current.map(function (type) {
+              return React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  key: type.id,
+                  onPress: function () {
+                    return setSelectedType(type.id);
+                  },
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      styles.type,
+                      type.id === selectedType
+                        ? {
+                            color: colors.secondary,
+                          }
+                        : {
+                            color: "white",
+                          },
+                    ],
+                  },
+                  type.title
+                )
+              );
+            })
+          ),
+          isLoading && !isRefreshing
+            ? React.createElement(LoadingSpinner, null)
+            : React.createElement(ReactNative.FlatList, {
+                data: list,
+                style: [
+                  {
+                    paddingLeft: (0.040000000000000036 * windowDimensions.window.width) / 2,
+                  },
+                  isDarkMode && {
+                    backgroundColor: colors.backgroundDark,
+                  },
+                ],
+                keyExtractor: function (item) {
+                  return item.id.toString();
+                },
+                numColumns: 3,
+                renderItem: function (renderProps) {
+                  var item = renderProps.item;
+                  return React.createElement(ComicListItem, {
+                    showUpdate: true,
+                    item,
+                    categoryStyle: verticalListStyle.listCategory,
+                    containerStyle: verticalListStyle.listCardContainer,
+                  });
+                },
+                ListEmptyComponent: function () {
+                  return React.createElement(
+                    ReactNative.View,
+                    {
+                      style: {
+                        padding: 20,
+                        alignItems: "center",
+                      },
+                    },
+                    React.createElement(
+                      ReactNative.Text,
+                      {
+                        style: {
+                          color: "gray",
+                        },
+                      },
+                      lang("暫無內容")
+                    )
+                  );
+                },
+                ListFooterComponent: function () {
+                  return hasMore
+                    ? React.createElement(
+                        ReactNative.TouchableOpacity,
+                        {
+                          onPress: handleLoadMore,
+                          disabled: isLoadingMore,
+                          style: [
+                            styles.loadMoreButton,
+                            isLoadingMore && {
+                              opacity: 0.5,
+                            },
+                          ],
+                        },
+                        isLoadingMore
+                          ? React.createElement(ReactNative.ActivityIndicator, {
+                              color: colors.secondary,
+                            })
+                          : React.createElement(
+                              ReactNative.Text,
+                              {
+                                style: {
+                                  color: "white",
+                                },
+                              },
+                              lang("加載更多")
+                            )
+                      )
+                    : React.createElement(
+                        ReactNative.View,
+                        {
+                          style: {
+                            padding: 15,
+                            alignItems: "center",
+                          },
+                        },
+                        React.createElement(
+                          ReactNative.Text,
+                          {
+                            style: {
+                              color: "gray",
+                            },
+                          },
+                          lang("已經到底啦")
+                        )
+                      );
+                },
+                refreshControl: React.createElement(ReactNative.RefreshControl, {
+                  refreshing: isRefreshing,
+                  onRefresh: function () {
+                    var cacheKey = selectedDay + "_" + selectedType;
+                    setRefreshing(true);
+                    delete cacheRef.current[cacheKey];
+                    delete lastPageCacheRef.current[cacheKey];
+                    fetchList();
+                  },
+                  colors: [colors.secondary],
+                }),
+                contentContainerStyle: [
+                  styles.scrollViewContainer,
+                  isDarkMode && {
+                    backgroundColor: colors.primaryDark,
+                  },
+                ],
+                removeClippedSubviews: true,
+              })
+        )
+      )
+    );
+  }
+
+  e.default = WeeklySerializationScreen;
 }
