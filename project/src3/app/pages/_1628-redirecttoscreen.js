@@ -5,82 +5,65 @@
 export default function __module_1628__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var t = (function (b, c) {
-    if (!c && b && b.__esModule) return b;
-    if (null === b || ("object" != typeof b && "function" != typeof b))
-      return {
-        default: b,
-      };
-    var f = n(c);
-    if (f && f.has(b)) return f.get(b);
-    var h = {},
-      j = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var k in b)
-      if ("default" !== k && Object.prototype.hasOwnProperty.call(b, k)) {
-        var l = j ? Object.getOwnPropertyDescriptor(b, k) : null;
-        l && (l.get || l.set) ? Object.defineProperty(h, k, l) : (h[k] = b[k]);
-      }
-    (h.default = b), f && f.set(b, h);
-    return h;
-  })(r(d[0]));
-  function n(b) {
-    if ("function" != typeof WeakMap) return null;
-    var c = new WeakMap(),
-      f = new WeakMap();
-    return (n = function (h) {
-      return h ? f : c;
-    })(b);
+  });
+  var navigation = r(d[0]);
+
+  // 将数字格式化为带 K/M 单位的字符串。
+  function formatNumber(value, decimals) {
+    var unit = "";
+    if (value < 1000) {
+      return value;
+    }
+    unit = "K";
+    value /= 1000;
+    if (value > 100) {
+      value /= 100;
+      unit = "M";
+    }
+    return Math.round(value * Math.pow(10, decimals)) / Math.pow(10, decimals) + unit;
   }
-  r(d[1]).exp;
-  var o = {
-    fomatFloat: function (b, c) {
-      var f = "";
-      return b < 1000
-        ? b
-        : ((f = "K"),
-          (b /= 1000) > 100 && ((b /= 100), (f = "M")),
-          Math.round(b * Math.pow(10, c)) / Math.pow(10, c) + f);
-    },
-    modifyData: function (b) {
-      var c = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3,
-        f = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 6,
-        h = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [],
-        j = c,
-        k = f,
-        l = [],
-        p = [];
-      return (
-        b &&
-          b.forEach(function (q, s) {
-            s % j == 0 && 0 != s && (l.push(p), (p = [])),
-              h.length > 0 &&
-                s % k == 0 &&
-                0 != s &&
-                (l.push({
-                  type: "banner",
-                  info: h,
-                }),
-                (p = [])),
-              p.push(q);
-          }),
-        l.push(p),
-        l
-      );
-    },
-    redirectToScreen: function (b) {
-      var c = b.split("/");
-      c.length;
-      var f = c[2],
-        h = {};
-      c.splice(0, 3);
-      var j = c;
-      j.forEach(function (k, l) {
-        k && j[l + 1] && (h[k] = j[l + 1]);
-      }),
-        t.navigate(f, h);
-    },
+
+  // 将列表按组切分，可按固定间隔插入横幅对象。
+  function modifyData(data, groupSize = 3, bannerInterval = 6, banners = []) {
+    var groups = [],
+      currentGroup = [];
+    if (data) {
+      data.forEach(function (item, index) {
+        if (index % groupSize === 0 && index !== 0) {
+          groups.push(currentGroup);
+          currentGroup = [];
+        }
+        if (banners.length > 0 && index % bannerInterval === 0 && index !== 0) {
+          groups.push({
+            type: "banner",
+            info: banners,
+          });
+          currentGroup = [];
+        }
+        currentGroup.push(item);
+      });
+    }
+    groups.push(currentGroup);
+    return groups;
+  }
+
+  // 解析形如 a/b/路由名/key/value... 的路径并跳转。
+  function redirectToScreen(path) {
+    var segments = path.split("/");
+    var screenName = segments[2];
+    var params = {};
+    segments.splice(0, 3);
+    segments.forEach(function (segment, index) {
+      if (segment && segments[index + 1]) {
+        params[segment] = segments[index + 1];
+      }
+    });
+    navigation.navigate(screenName, params);
+  }
+
+  e.default = {
+    fomatFloat: formatNumber,
+    modifyData: modifyData,
+    redirectToScreen: redirectToScreen,
   };
-  e.default = o;
 }
