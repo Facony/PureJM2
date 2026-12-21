@@ -6,9 +6,9 @@ export default function __module_806__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactNative = r(d[1]),
-    windowDimensions = interopDefault(r(d[2]));
+  const interopDefault = r(d[0]);
+  const ReactNative = r(d[1]);
+  const windowDimensions = interopDefault(r(d[2]));
   // 全屏加载指示器样式（基于窗口尺寸居中）。
   e.loadingStyle = ReactNative.StyleSheet.create({
     container: {

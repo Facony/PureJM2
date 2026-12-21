@@ -6,13 +6,13 @@ export default function __module_678__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     notifications: {},
     isLoading: true,
   };
   // 未读通知数量 reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_UNREAD_NOTIFICATION:
         return {

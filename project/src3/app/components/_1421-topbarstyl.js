@@ -6,7 +6,7 @@ export default function __module_1421__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var ReactNative = r(d[0]);
+  const ReactNative = r(d[0]);
   // 首页快捷入口栏样式（卡片背景 + 阴影）。
   e.topBarStyle = ReactNative.StyleSheet.create({
     topBar: {

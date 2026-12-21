@@ -6,7 +6,7 @@ export default function __module_1423__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var ReactNative = r(d[0]);
+  const ReactNative = r(d[0]);
   // 横向漫画列表区块样式。
   e.comicHorizontalListStyle = ReactNative.StyleSheet.create({
     listBlock: {

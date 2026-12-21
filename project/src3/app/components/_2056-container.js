@@ -6,9 +6,9 @@ export default function __module_2056__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactNative = r(d[1]),
-    windowDimensions = interopDefault(r(d[2]));
+  const interopDefault = r(d[0]);
+  const ReactNative = r(d[1]);
+  const windowDimensions = interopDefault(r(d[2]));
   // 章节/阅读列表样式。
   e.chapterStyle = ReactNative.StyleSheet.create({
     container: {

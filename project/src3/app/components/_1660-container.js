@@ -6,8 +6,8 @@ export default function __module_1660__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var ReactNative = r(d[0]),
-    colors = r(d[1]).colors;
+  const ReactNative = r(d[0]);
+  const colors = r(d[1]).colors;
   // 底部/顶部 Tab 栏样式。
   e.tabBarStyle = ReactNative.StyleSheet.create({
     container: {

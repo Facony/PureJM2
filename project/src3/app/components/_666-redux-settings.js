@@ -6,15 +6,15 @@ export default function __module_666__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     info: {},
     isLoading: true,
     lang: "zh_TW",
     darkMode: "0",
   };
   // 应用设置 reducer：设置信息、语言与深色模式。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_SETTING_INFO:
         return {

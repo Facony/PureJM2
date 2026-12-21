@@ -7,19 +7,14 @@ export default function __module_1629__(g, r, i, a, m, e, d) {
     value: true,
   });
   // 横幅广告已下线（1.8.2-r7）：保留占位组件与 Redux 包装供现有调用点使用，始终不渲染内容。
-  var ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    reactRedux = r(d[14]);
-
-  function AdBannerPlaceholder() {
-    return null;
-  }
-
-  var ConnectedAdBannerPlaceholder = reactRedux.connect(function (state) {
-    return {
+  const reactRedux = r(d[14]);
+  const AdBannerPlaceholder = () => null;
+  const ConnectedAdBannerPlaceholder = reactRedux.connect(
+    (state) => ({
       Member: state.Member,
       Setting: state.Setting,
-    };
-  }, {})(AdBannerPlaceholder);
+    }),
+    {}
+  )(AdBannerPlaceholder);
   e.default = ConnectedAdBannerPlaceholder;
 }

@@ -3,27 +3,22 @@
  * deps: [1,155,156,157,159,162,55,2,808,1424,729,1662,810,825,1868,410,650,1620,1621,1628,1600,805,1629,718,809,651,1869,1630,1870,648]
  */
 export default function __module_1661__(g, r, i, a, m, e, d) {
-  var interopDefault = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var classCallCheck = interopDefault(r(d[1])),
-    createClass = interopDefault(r(d[2])),
-    inherits = interopDefault(r(d[3])),
-    possibleConstructorReturn = interopDefault(r(d[4])),
-    getPrototypeOf = interopDefault(r(d[5])),
-    React = interopNamespace(r(d[6])),
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[6]),
+    React = ReactModule.default || ReactModule,
     ReactNative = r(d[7]),
     HeaderBar = interopDefault(r(d[8])),
     ComicListItem = interopDefault(r(d[9])),
     colors = r(d[10]),
     shadowStyles = r(d[11]),
     Icon = interopDefault(r(d[12])),
-    navigation = interopNamespace(r(d[13])),
+    navigation = r(d[13]),
     categoryActions = r(d[14]),
     reactRedux = r(d[15]),
-    apiEndpoints = interopNamespace(r(d[16])),
+    apiEndpoints = r(d[16]),
     comicListStyles = r(d[17]),
     listIndicators = r(d[18]),
     utils = interopDefault(r(d[19])),
@@ -33,48 +28,11 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
     windowDimensions = interopDefault(r(d[23])),
     commonStyles = r(d[24]),
     lang = r(d[25]),
-    mainScrollHandler = interopNamespace(r(d[26])),
+    mainScrollHandler = r(d[26]),
     webView = r(d[27]),
     MemberWidget = interopDefault(r(d[28])),
     apiClient = interopDefault(r(d[29]));
-  function getWeakMapCache(J) {
-    if ("function" != typeof WeakMap) return null;
-    var K = new WeakMap(),
-      N = new WeakMap();
-    return (getWeakMapCache = function (Q) {
-      return Q ? N : K;
-    })(J);
-  }
-  function interopNamespace(J, K) {
-    if (!K && J && J.__esModule) return J;
-    if (null === J || ("object" != typeof J && "function" != typeof J))
-      return {
-        default: J,
-      };
-    var N = getWeakMapCache(K);
-    if (N && N.has(J)) return N.get(J);
-    var Q = {},
-      U = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var X in J)
-      if ("default" !== X && Object.prototype.hasOwnProperty.call(J, X)) {
-        var Y = U ? Object.getOwnPropertyDescriptor(J, X) : null;
-        Y && (Y.get || Y.set) ? Object.defineProperty(Q, X, Y) : (Q[X] = J[X]);
-      }
-    return (Q.default = J), N && N.set(J, Q), Q;
-  }
-  function canReflectConstruct() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (J) {
-      return false;
-    }
-  }
+
   // 分类页：展示分类筛选列表，支持排序、收藏标签管理、分页加载与底部广告位。
   // 加载指示器配置与当前列表筛选状态（跨实例共享分页参数）。
   var indicatorConfig = {
@@ -91,39 +49,25 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
     queryState = {
       page: 1,
       order: "",
-    },
-    CategoriesScreen = (function (J) {
-      inherits.default(U, J);
-      var K,
-        N,
-        Q =
-          ((K = U),
-          (N = canReflectConstruct()),
-          function () {
-            var X,
-              Y = getPrototypeOf.default(K);
-            if (N) {
-              var Z = getPrototypeOf.default(this).constructor;
-              X = Reflect.construct(Y, arguments, Z);
-            } else X = Y.apply(this, arguments);
-            return possibleConstructorReturn.default(this, X);
-          });
-      function U(X) {
-        var Y;
-        return (
-          classCallCheck.default(this, U),
-          ((Y = Q.call(this, X)).scroll = new ReactNative.Animated.Value(0)),
-          (Y.state = {
-            showStatusBar: true,
-            isAllLoaded: false,
-            showBanner: true,
-            sub_categories: [],
-            showList: true,
-            headerHeight: 0,
-            myTags: [],
-          }),
-          // 登录后加载「我的收藏标签」，用于顶部标签快捷筛选。
-          (Y.initMyTags = function () {
+    };
+
+  class CategoriesScreen extends React.Component {
+    constructor(X) {
+      super(X);
+      var Y = this;
+      return (
+        (Y.scroll = new ReactNative.Animated.Value(0)),
+        (Y.state = {
+          showStatusBar: true,
+          isAllLoaded: false,
+          showBanner: true,
+          sub_categories: [],
+          showList: true,
+          headerHeight: 0,
+          myTags: [],
+        }),
+        // 登录后加载「我的收藏标签」，用于顶部标签快捷筛选。
+        (Y.initMyTags = function () {
             Y.setState({
               isLoading: true,
             }),
@@ -156,7 +100,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
               aa(apiEndpoints.API_CATEGORIES_LIST, {}, true);
           }),
           (Y.renderEngSite = function () {
-            return React.default.createElement(
+            return React.createElement(
               ReactNative.View,
               {
                 style:
@@ -168,7 +112,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                         backgroundColor: "white",
                       },
               },
-              React.default.createElement(webView.WebView, {
+              React.createElement(webView.WebView, {
                 ref: function (Z) {
                   return (Y.web = Z);
                 },
@@ -198,7 +142,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                 (ac = utils.default.modifyData(ac)) &&
                 ac[aa] &&
                 ac[aa].map(function (ae, af) {
-                  return React.default.createElement(ComicListItem.default, {
+                  return React.createElement(ComicListItem.default, {
                     key: af,
                     item: ae,
                     categoryStyle: comicListStyles.comicVerticalListStyle.listCategory,
@@ -206,7 +150,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       comicListStyles.comicVerticalListStyle.listCardContainer,
                   });
                 });
-            return React.default.createElement(
+            return React.createElement(
               ReactNative.View,
               {
                 style:
@@ -218,7 +162,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
             );
           }),
           (Y._renderHeader = function () {
-            return React.default.createElement(ReactNative.View, {
+            return React.createElement(ReactNative.View, {
               style: {
                 width: windowDimensions.default.window.width,
               },
@@ -264,7 +208,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   : "",
               at = ak.categoriesFilterList.tags || [],
               au = (null == ar ? void 0 : ar.slice(0, 5)) || [];
-            return React.default.createElement(
+            return React.createElement(
               ReactNative.View,
               {
                 onLayout: Y.onLayout,
@@ -278,12 +222,12 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       },
               },
               !ak.isLoading &&
-                React.default.createElement(
+                React.createElement(
                   ReactNative.View,
                   {
                     style: styles.filterList,
                   },
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.ScrollView,
                     {
                       horizontal: true,
@@ -295,19 +239,19 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                     ak.categoriesList &&
                       ak.categoriesList.categories.map(function (av, aw) {
                         return "doujin" === av.slug
-                          ? React.default.createElement(
-                              React.default.Fragment,
+                          ? React.createElement(
+                              React.Fragment,
                               {
                                 key: aw,
                               },
-                              React.default.createElement(
+                              React.createElement(
                                 ReactNative.TouchableOpacity,
                                 {
                                   onPress: function () {
                                     Y.props.navigation.navigate("Creator");
                                   },
                                 },
-                                React.default.createElement(
+                                React.createElement(
                                   ReactNative.Text,
                                   {
                                     style: styles.filterListItem,
@@ -315,7 +259,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                   lang.lang("禁漫書庫")
                                 )
                               ),
-                              React.default.createElement(
+                              React.createElement(
                                 ReactNative.TouchableOpacity,
                                 {
                                   onPress: function () {
@@ -332,7 +276,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                       });
                                   },
                                 },
-                                React.default.createElement(
+                                React.createElement(
                                   ReactNative.Text,
                                   {
                                     style: [
@@ -348,7 +292,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                 )
                               )
                             )
-                          : React.default.createElement(
+                          : React.createElement(
                               ReactNative.TouchableOpacity,
                               {
                                 key: aw,
@@ -366,7 +310,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                     });
                                 },
                               },
-                              React.default.createElement(
+                              React.createElement(
                                 ReactNative.Text,
                                 {
                                   style: [
@@ -383,24 +327,24 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                             );
                       })
                   ),
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.View,
                     {
                       style: styles.filterListRight,
                     },
-                    React.default.createElement(
+                    React.createElement(
                       ReactNative.TouchableHighlight,
                       {
                         onPress: function () {
                           return navigation.navigate("MoreCategories");
                         },
                       },
-                      React.default.createElement(
+                      React.createElement(
                         shadowStyles.BoxShadow,
                         {
                           setting: indicatorConfig,
                         },
-                        React.default.createElement(Icon.default, {
+                        React.createElement(Icon.default, {
                           name: "ellipsis-h",
                           color: colors.colors.secondary,
                           size: 20,
@@ -411,12 +355,12 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   )
                 ),
               "english_site" !== as &&
-                React.default.createElement(
+                React.createElement(
                   ReactNative.View,
                   {
                     style: styles.filterList,
                   },
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.TouchableHighlight,
                     {
                       onPress: function () {
@@ -425,7 +369,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                         });
                       },
                     },
-                    React.default.createElement(
+                    React.createElement(
                       ReactNative.Text,
                       {
                         style: [
@@ -444,7 +388,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       lang.lang("最新")
                     )
                   ),
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.TouchableHighlight,
                     {
                       onPress: function () {
@@ -453,7 +397,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                         });
                       },
                     },
-                    React.default.createElement(
+                    React.createElement(
                       ReactNative.Text,
                       {
                         style: [
@@ -469,7 +413,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       lang.lang("最多愛心")
                     )
                   ),
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.TouchableHighlight,
                     {
                       onPress: function () {
@@ -478,7 +422,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                         });
                       },
                     },
-                    React.default.createElement(
+                    React.createElement(
                       ReactNative.Text,
                       {
                         style: [
@@ -495,10 +439,10 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                     )
                   ),
                   "hanman" !== as &&
-                    React.default.createElement(
-                      React.default.Fragment,
+                    React.createElement(
+                      React.Fragment,
                       null,
-                      React.default.createElement(
+                      React.createElement(
                         ReactNative.TouchableHighlight,
                         {
                           onPress: function () {
@@ -507,7 +451,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                             });
                           },
                         },
-                        React.default.createElement(
+                        React.createElement(
                           ReactNative.Text,
                           {
                             style: [
@@ -523,7 +467,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                           lang.lang("月排行")
                         )
                       ),
-                      React.default.createElement(
+                      React.createElement(
                         ReactNative.TouchableHighlight,
                         {
                           onPress: function () {
@@ -532,7 +476,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                             });
                           },
                         },
-                        React.default.createElement(
+                        React.createElement(
                           ReactNative.Text,
                           {
                             style: [
@@ -548,7 +492,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                           lang.lang("週排行")
                         )
                       ),
-                      React.default.createElement(
+                      React.createElement(
                         ReactNative.TouchableHighlight,
                         {
                           onPress: function () {
@@ -557,7 +501,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                             });
                           },
                         },
-                        React.default.createElement(
+                        React.createElement(
                           ReactNative.Text,
                           {
                             style: [
@@ -577,12 +521,12 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                 ),
               0 !== (null == (ai = Y.state.sub_categories) ? void 0 : ai.length) &&
                 !ak.isLoading &&
-                React.default.createElement(
+                React.createElement(
                   ReactNative.View,
                   {
                     style: styles.filterList,
                   },
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.ScrollView,
                     {
                       horizontal: true,
@@ -592,7 +536,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       },
                     },
                     Y.state.sub_categories.map(function (av, aw) {
-                      return React.default.createElement(
+                      return React.createElement(
                         ReactNative.TouchableOpacity,
                         {
                           key: aw,
@@ -605,7 +549,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                               });
                           },
                         },
-                        React.default.createElement(
+                        React.createElement(
                           ReactNative.Text,
                           {
                             style: [
@@ -623,7 +567,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                     })
                   )
                 ),
-              React.default.createElement(
+              React.createElement(
                 ReactNative.View,
                 {
                   style: [
@@ -642,7 +586,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                         },
                   ],
                 },
-                React.default.createElement(
+                React.createElement(
                   ReactNative.Text,
                   {
                     style:
@@ -654,13 +598,13 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   },
                   lang.lang("熱門標籤")
                 ),
-                React.default.createElement(
+                React.createElement(
                   ReactNative.ScrollView,
                   {
                     horizontal: true,
                     showsHorizontalScrollIndicator: false,
                   },
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.View,
                     {
                       style: {
@@ -669,7 +613,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       },
                     },
                     at.map(function (av, aw) {
-                      return React.default.createElement(
+                      return React.createElement(
                         ReactNative.TouchableOpacity,
                         {
                           key: aw,
@@ -692,7 +636,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                             });
                           },
                         },
-                        React.default.createElement(
+                        React.createElement(
                           ReactNative.Text,
                           {
                             style: [
@@ -710,7 +654,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   )
                 )
               ),
-              React.default.createElement(
+              React.createElement(
                 ReactNative.View,
                 {
                   style: [
@@ -727,7 +671,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                         },
                   ],
                 },
-                React.default.createElement(
+                React.createElement(
                   ReactNative.TouchableOpacity,
                   {
                     style: {
@@ -739,7 +683,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       });
                     },
                   },
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.Text,
                     {
                       style:
@@ -751,7 +695,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                     },
                     lang.lang("我的收藏標籤")
                   ),
-                  React.default.createElement(Icon.default, {
+                  React.createElement(Icon.default, {
                     name: aq ? "caret-up" : "caret-down",
                     color: colors.colors.secondary,
                     size: 20,
@@ -761,7 +705,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   })
                 ),
                 aq &&
-                  React.default.createElement(
+                  React.createElement(
                     ReactNative.View,
                     {
                       style: {
@@ -770,13 +714,13 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                         flexWrap: "wrap",
                       },
                     },
-                    React.default.createElement(MemberWidget.default, null),
+                    React.createElement(MemberWidget.default, null),
                     am.isLogin &&
                       (0 !== au.length
                         ? au.map(function (av, aw) {
                             var ax = av.updated_at,
                               ay = av.tag;
-                            return React.default.createElement(
+                            return React.createElement(
                               ReactNative.View,
                               {
                                 key: aw,
@@ -785,7 +729,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                   marginBottom: 10,
                                 },
                               },
-                              React.default.createElement(
+                              React.createElement(
                                 ReactNative.TouchableOpacity,
                                 {
                                   style: [
@@ -804,7 +748,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                     });
                                   },
                                 },
-                                React.default.createElement(
+                                React.createElement(
                                   ReactNative.Text,
                                   {
                                     style: [
@@ -821,7 +765,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                   "#" + ay
                                 )
                               ),
-                              React.default.createElement(
+                              React.createElement(
                                 ReactNative.Text,
                                 {
                                   style: {
@@ -835,7 +779,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                               )
                             );
                           })
-                        : React.default.createElement(
+                        : React.createElement(
                             ReactNative.Text,
                             {
                               style: {
@@ -877,19 +821,16 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
             }, 2000);
           }),
           (Y.onEndReachedCalledDuringMomentum = true),
-          (Y.FlatListRef = React.default.createRef()),
+          (Y.FlatListRef = React.createRef()),
           (Y.headerY = ReactNative.Animated.multiply(
             ReactNative.Animated.diffClamp(Y.scroll, 0, 45),
             -1
           )),
           Y
         );
-      }
-      return (
-        createClass.default(U, [
-          {
-            key: "componentDidUpdate",
-            value: function (X) {
+    }
+
+    componentDidUpdate(X) {
               var Y = this.props.Member;
               if (X.route) {
                 var Z = X.route.params && X.route.params.slug ? X.route.params.slug : 0,
@@ -919,12 +860,10 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   });
               }
               !X.Member.isLogin && Y.isLogin && this.initMyTags();
-            },
-          },
-          // 挂载：监听页面 focus 事件切换状态栏/广告位显示，并加载列表与收藏标签。
-          {
-            key: "componentDidMount",
-            value: function () {
+    }
+
+    // 挂载：监听页面 focus 事件切换状态栏/广告位显示，并加载列表与收藏标签。
+    componentDidMount() {
               var X = this,
                 Y = this.props.Member;
               (this._unsubscribe = this.props.navigation.addListener(
@@ -948,17 +887,13 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
               )),
                 this.initData(),
                 Y.isLogin && this.initMyTags();
-            },
-          },
-          {
-            key: "componentWillUnmount",
-            value: function () {
-              this._unsubscribe();
-            },
-          },
-          {
-            key: "render",
-            value: function () {
+    }
+
+    componentWillUnmount() {
+      this._unsubscribe();
+    }
+
+    render() {
               var X,
                 Y,
                 Z = this,
@@ -987,7 +922,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       ? void 0
                       : Y.slug
                     : "";
-              return React.default.createElement(
+              return React.createElement(
                 ReactNative.View,
                 {
                   style: [
@@ -999,19 +934,19 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       : {},
                   ],
                 },
-                React.default.createElement(HeaderBar.default, {
+                React.createElement(HeaderBar.default, {
                   backgroundOpacity: colors.colors.main,
                 }),
                 ab &&
-                  React.default.createElement(ReactNative.StatusBar, {
+                  React.createElement(ReactNative.StatusBar, {
                     backgroundColor: colors.colors.main,
                     translucent: true,
                     barStyle: "light-content",
                     hidden: false,
                   }),
                 af.isLoading
-                  ? React.default.createElement(LoadingSpinner.default, null)
-                  : React.default.createElement(largeList.LargeList, {
+                  ? React.createElement(LoadingSpinner.default, null)
+                  : React.createElement(largeList.LargeList, {
                       scrollEnabled: "english_site" !== aj,
                       style: {
                         flex: 1,
@@ -1062,8 +997,8 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       loadingFooter:
                         "english_site" === aj
                           ? function () {
-                              return React.default.createElement(
-                                React.default.Fragment,
+                              return React.createElement(
+                                React.Fragment,
                                 null
                               );
                             }
@@ -1092,22 +1027,19 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                       ),
                     }),
                 af.isCategoriesFilterLoading &&
-                  React.default.createElement(LoadingSpinner.default, null),
+                  React.createElement(LoadingSpinner.default, null),
                 this.state.showBanner &&
-                  React.default.createElement(AdBanner.default, {
+                  React.createElement(AdBanner.default, {
                     width: windowDimensions.default.window.width,
                     height: (windowDimensions.default.window.width / 728) * 90,
                     group: "app_categories_bottom",
                     isCanClose: true,
                   })
               );
-            },
-          },
-        ]),
-        U
-      );
-    })(React.Component),
-    ConnectedCategoriesScreen = reactRedux.connect(
+    }
+  }
+
+  var ConnectedCategoriesScreen = reactRedux.connect(
       function (J) {
         return {
           CategoriesState: J.CategoriesState,

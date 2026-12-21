@@ -6,13 +6,13 @@ export default function __module_664__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     detailList: [],
     isLoading: true,
   };
   // 漫画详情列表 reducer：加载更多时拼接旧数据，否则替换。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_COMBICK_DETIAL_LIST:
         return {
