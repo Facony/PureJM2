@@ -3,523 +3,55 @@
  * deps: []
  */
 export default function __module_2101__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    o = t(r(d[2])),
-    l = t(r(d[3])),
-    u = t(r(d[4])),
-    c = t(r(d[5])),
-    s = t(r(d[6])),
-    f = A(r(d[7])),
-    p = r(d[8]),
-    h = t(r(d[9])),
-    b = r(d[10]),
-    w = A(r(d[11])),
-    y = r(d[12]),
-    v = t(r(d[13])),
-    k = t(r(d[14])),
-    S = t(r(d[15])),
-    E = t(r(d[16])),
-    x = t(r(d[17])),
-    _ = t(r(d[18])),
-    T = t(r(d[19])),
-    D = t(r(d[20])),
-    C = r(d[21]),
-    M = r(d[22]),
-    O = A(r(d[23])),
-    P = t(r(d[24]));
-  function V(q) {
-    if ("function" != typeof WeakMap) return null;
-    var z = new WeakMap(),
-      F = new WeakMap();
-    return (V = function (G) {
-      return G ? F : z;
-    })(q);
-  }
-  function A(q, z) {
-    if (!z && q && q.__esModule) return q;
-    if (null === q || ("object" != typeof q && "function" != typeof q))
-      return {
-        default: q,
-      };
-    var F = V(z);
-    if (F && F.has(q)) return F.get(q);
-    var G = {},
-      H = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var J in q)
-      if ("default" !== J && Object.prototype.hasOwnProperty.call(q, J)) {
-        var K = H ? Object.getOwnPropertyDescriptor(q, J) : null;
-        K && (K.get || K.set) ? Object.defineProperty(G, J, K) : (G[J] = q[J]);
-      }
-    return (G.default = q), F && F.set(q, G), G;
-  }
-  function L() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (q) {
-      return false;
-    }
-  }
-  var R = {
-      id: 0,
-    },
-    B = (function (q) {
-      u.default(H, q);
-      var z,
-        F,
-        G =
-          ((z = H),
-          (F = L()),
-          function () {
-            var J,
-              K = s.default(z);
-            if (F) {
-              var N = s.default(this).constructor;
-              J = Reflect.construct(K, arguments, N);
-            } else J = K.apply(this, arguments);
-            return c.default(this, J);
-          });
-      function H(J) {
-        var K;
-        return (
-          o.default(this, H),
-          ((K = G.call(this, J)).addEvent = function () {
-            var N, Q, U;
-            return n.default.async(
-              function (W) {
-                for (;;)
-                  switch ((W.prev = W.next)) {
-                    case 0:
-                      return (
-                        (N = K.props),
-                        (Q = N.route),
-                        (U = N.Detail),
-                        (W.next = 3),
-                        n.default.awrap(
-                          T.default().logEvent("ComicDetail", {
-                            id: Q.params.id,
-                            name: U.detailList.name,
-                          })
-                        )
-                      );
-                    case 3:
-                    case "end":
-                      return W.stop();
-                  }
-              },
-              null,
-              null,
-              null,
-              Promise
-            );
-          }),
-          (K.renderIntro = function () {
-            var N = K.props.Detail.detailList;
-            return f.default.createElement(
-              p.View,
-              {
-                style: j.container,
-              },
-              f.default.createElement(D.default, {
-                width: _.default.window.width,
-                height: (_.default.window.width / 728) * 90,
-                group: "app_detail_tab_bottom",
-              }),
-              f.default.createElement(k.default, {
-                goToPage: function () {
-                  return K.parallax.goToPage(2);
-                },
-                data: N || [],
-                handleModal: K.handleModal,
-              }),
-              f.default.createElement(D.default, {
-                width: _.default.window.width,
-                height: (_.default.window.width / 728) * 90,
-                group: "app_detail_introduction_bottom",
-              })
-            );
-          }),
-          (K.renderList = function () {
-            var N = K.props.Detail.detailList,
-              Q = K.state.reload;
-            return f.default.createElement(
-              p.View,
-              {
-                style: [j.container, "1" === g.darkMode ? j.darkBackground : {}],
-              },
-              f.default.createElement(D.default, {
-                width: _.default.window.width,
-                height: (_.default.window.width / 728) * 90,
-                group: "app_detail_tab_bottom",
-              }),
-              !Q &&
-                f.default.createElement(S.default, {
-                  navigation: K.props.navigation,
-                  data: N,
-                  showDefault: true,
-                }),
-              f.default.createElement(D.default, {
-                width: _.default.window.width,
-                height: (_.default.window.width / 728) * 90,
-                group: "app_detail_introduction_bottom",
-              })
-            );
-          }),
-          (K.renderComment = function () {
-            var N = K.props.Detail,
-              Q = K.state.commentOnEnd,
-              U = N.detailList;
-            return f.default.createElement(
-              p.View,
-              {
-                style: j.container,
-              },
-              f.default.createElement(D.default, {
-                width: _.default.window.width,
-                height: (_.default.window.width / 728) * 90,
-                group: "app_detail_tab_bottom",
-              }),
-              f.default.createElement(
-                p.View,
-                {
-                  style: [j.commentContainer, "1" === g.darkMode ? j.darkBackground : {}],
-                },
-                f.default.createElement(
-                  p.Text,
-                  {
-                    style: "1" === g.darkMode ? j.darkText : {},
-                  },
-                  C.lang("請遵守"),
-                  f.default.createElement(
-                    p.Text,
-                    {
-                      style: j.secondaryText,
-                    },
-                    C.lang("《社群規範》")
-                  ),
-                  C.lang(
-                    "，劇透請開屏蔽。多次違規將永久刪除帳號。\n1.禁止任何政治話題\n2.禁止留個人聯絡資訊\n3.無意義評論管理員有權扣分/永BAN\n※何謂 【無意義評論】？5555,666,每日刷分,文不對題評論\n4.評論是自由的，但請互相尊重\n5.催更可以但口氣請注意(*重要)"
-                  )
-                )
-              ),
-              f.default.createElement(E.default, {
-                commentOnEnd: Q,
-                bounces: false,
-                mode: "manhua",
-                aid: U.id,
-                scrollEnabled: false,
-                footerInputContainerStyle: j.footerInputContainerStyle,
-              }),
-              f.default.createElement(D.default, {
-                width: _.default.window.width,
-                height: (_.default.window.width / 728) * 90,
-                group: "app_detail_introduction_bottom",
-              })
-            );
-          }),
-          (K.renderForeground = function () {
-            var N,
-              Q = K.props,
-              U = Q.Detail,
-              W = Q.Setting,
-              X = Q.Member,
-              Y = K.state.reload,
-              Z = U.detailList,
-              aa = Math.floor(0.45 * _.default.window.height),
-              ab = W.info.img_host + "/media/albums/" + Z.id + ".jpg?v=" + Z.addtime;
-            return (
-              !Y &&
-              f.default.createElement(x.default, {
-                navigation: K.props.navigation,
-                backgroundHeight: aa,
-                preview_image: ab,
-                data: Z,
-                Setting: W,
-                refreshData: K.initData,
-                memberCoin:
-                  null == X ? void 0 : null == (N = X.memberInfo) ? void 0 : N.coin,
-                handleModal: K.handleModal,
-              })
-            );
-          }),
-          (K.renderHeader = function () {
-            return f.default.createElement(f.default.Fragment, null);
-          }),
-          (K.handleModal = function () {
-            K.setState({
-              modalVisible: !K.state.modalVisible,
-            });
-          }),
-          (K.initData = function () {
-            var N = K.props.detail;
-            (R.id = K.props.route.params.id), N(w.API_COMBIC_DETAIL, R, true);
-          }),
-          (K.state = {
-            dataSource: {},
-            positionY: 0,
-            reload: false,
-            scroll: new p.Animated.Value(0),
-            commentOnEnd: false,
-            isReady: false,
-            modalVisible: false,
-          }),
-          (K.scrollTabViewRef = f.default.createRef({})),
-          K
-        );
-      }
-      return (
-        l.default(H, [
-          {
-            key: "componentDidMount",
-            value: function () {
-              var J = this;
-              this.state.scroll.addListener(function (N) {
-                var Q = N.value;
-                return (J._value = Q);
-              });
-              var K = this.props.navigation;
-              (R.id = this.props.route.params.id),
-                this.initData(),
-                (this._unsubscribe = K.addListener("focus", function () {
-                  J.setState(
-                    {
-                      reload: true,
-                    },
-                    function () {
-                      setTimeout(function () {
-                        J.setState({
-                          reload: false,
-                        });
-                      }, 100);
-                    }
-                  );
-                })),
-                setTimeout(function () {
-                  return J.setState({
-                    isReady: true,
-                  });
-                }, 1000);
-            },
-          },
-          {
-            key: "componentWillUnmount",
-            value: function () {
-              this._unsubscribe && this._unsubscribe();
-            },
-          },
-          {
-            key: "componentDidUpdate",
-            value: function (J, K) {
-              var N,
-                Q,
-                U,
-                W = this,
-                X = this.props.Detail,
-                Y = this.state.isReady;
-              J.route.params.id !== this.props.route.params.id &&
-                (this.initData(), this.addEvent()),
-                (null == (N = J.Detail)
-                  ? void 0
-                  : null == (Q = N.detailList)
-                  ? void 0
-                  : Q.id) !==
-                  (null == X ? void 0 : null == (U = X.detailList) ? void 0 : U.id) &&
-                  this.setState(
-                    {
-                      reload: true,
-                    },
-                    function () {
-                      setTimeout(function () {
-                        W.setState({
-                          reload: false,
-                        });
-                      }, 100);
-                    }
-                  ),
-                K.isReady ||
-                  !Y ||
-                  X.detailList ||
-                  p.Alert.alert(
-                    C.lang("提示"),
-                    C.lang("查無此漫畫"),
-                    [
-                      {
-                        text: "OK",
-                        onPress: function () {
-                          return O.goBack();
-                        },
-                      },
-                    ],
-                    {
-                      cancelable: false,
-                    }
-                  );
-            },
-          },
-          {
-            key: "render",
-            value: function () {
-              var J,
-                K = this,
-                N = this.props,
-                Q = N.Detail,
-                U = N.Member,
-                W = this.state,
-                X = W.scroll,
-                Y = W.commentOnEnd,
-                Z = W.isReady,
-                aa = W.modalVisible,
-                ab = Math.floor(0.35 * _.default.window.height);
-              return f.default.createElement(
-                p.SafeAreaView,
-                {
-                  style: j.AndroidSafeArea,
-                },
-                f.default.createElement(P.default, {
-                  modalVisible: aa,
-                  data: Q.detailList,
-                  memberCoin:
-                    null == U ? void 0 : null == (J = U.memberInfo) ? void 0 : J.coin,
-                  handleModal: this.handleModal,
-                  refreshData: this.initData,
-                }),
-                f.default.createElement(
-                  p.View,
-                  {
-                    style: [j.flex, "1" === g.darkMode ? j.darkBackground : {}],
-                  },
-                  f.default.createElement(p.StatusBar, {
-                    backgroundColor:
-                      this.state.positionY >= ab
-                        ? "rgba(35, 35, 35, 1)"
-                        : "rgba(35, 35, 35, 0)",
-                    translucent: true,
-                    barStyle: "light-content",
-                    hidden: false,
-                  }),
-                  !Z || Q.isLoading
-                    ? f.default.createElement(v.default, null)
-                    : f.default.createElement(h.default, {
-                        onRef: function (ac) {
-                          K.parallax = ac;
-                        },
-                        scrollRef: function (ac) {
-                          K.parallax = ac;
-                        },
-                        foreground: this.renderForeground(),
-                        header: this.renderHeader(),
-                        parallaxHeight: 0.45 * _.default.window.height,
-                        headerHeight: 0,
-                        headerSize: function () {},
-                        onEndReached: function () {
-                          return K.setState({
-                            commentOnEnd: !Y,
-                          });
-                        },
-                        bounces: false,
-                        snapToEdge: false,
-                        disableScroll: "android" === p.Platform.OS,
-                        scrollEvent: p.Animated.event(
-                          [
-                            {
-                              nativeEvent: {
-                                contentOffset: {
-                                  y: X,
-                                },
-                              },
-                            },
-                          ],
-                          {
-                            useNativeDriver: false,
-                          }
-                        ),
-                        tabs: [
-                          {
-                            title: C.lang("漫畫介紹"),
-                            content: this.renderIntro(),
-                          },
-                          {
-                            title: C.lang("目錄"),
-                            content: this.renderList(),
-                          },
-                          {
-                            title: C.lang("評論"),
-                            content: this.renderComment(),
-                          },
-                        ],
-                        contentContainerStyles:
-                          "1" === g.darkMode
-                            ? {
-                                backgroundColor: M.colors.primaryDark,
-                              }
-                            : {},
-                        tabTextContainerStyle: j.tabTextContainerStyle,
-                        tabTextContainerActiveStyle: j.tabTextContainerActiveStyle,
-                        tabTextStyle: "1" === g.darkMode ? j.darkTabText : j.lightTabText,
-                        tabsContainerBackgroundColor:
-                          "1" === g.darkMode ? M.colors.primaryDark : M.colors.primary,
-                        tabsWrapperStyle: j.tabWrapperStyle,
-                        tabTextActiveStyle:
-                          "1" === g.darkMode
-                            ? {
-                                color: M.colors.textPrimaryDark,
-                              }
-                            : {
-                                color: "black",
-                              },
-                      })
-                )
-              );
-            },
-          },
-        ]),
-        H
-      );
-    })(f.Component),
-    I = b.connect(
-      function (q) {
-        return {
-          Detail: q.Detail,
-          Setting: q.Setting,
-          Member: q.Member,
-        };
-      },
-      {
-        detail: y.detail,
-      }
-    )(B);
-  e.default = I;
-  var j = p.StyleSheet.create({
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[7]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[8]),
+    ParallaxView = interopDefault(r(d[9])).default,
+    reactRedux = r(d[10]),
+    endpoints = r(d[11]),
+    detailActions = r(d[12]),
+    LoadingSpinner = interopDefault(r(d[13])).default,
+    DetailInfoTabs = interopDefault(r(d[14])).default,
+    EpisodeList = interopDefault(r(d[15])).default,
+    CommentList = interopDefault(r(d[16])).default,
+    ComicDetailBanner = interopDefault(r(d[17])).default,
+    windowDimensions = interopDefault(r(d[18])).default,
+    analytics = interopDefault(r(d[19])).default,
+    AdBanner = interopDefault(r(d[20])).default,
+    lang = r(d[21]).lang,
+    colors = r(d[22]).colors,
+    navigation = r(d[23]),
+    CoinBuyModal = interopDefault(r(d[24])).default;
+
+  var detailParams = {
+    id: 0,
+  };
+
+  var styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
-      backgroundColor: M.colors.main,
-      paddingTop: "android" === p.Platform.OS ? p.StatusBar.currentHeight : 0,
+      backgroundColor: colors.main,
+      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
     },
     container: {
       backgroundColor: "#ececec",
       flex: 1,
     },
     darkBackground: {
-      backgroundColor: M.colors.backgroundDark,
+      backgroundColor: colors.backgroundDark,
     },
     commentContainer: {
       padding: 10,
     },
     darkText: {
-      color: M.colors.textPrimaryDark,
+      color: colors.textPrimaryDark,
     },
     secondaryText: {
-      color: M.colors.secondary,
+      color: colors.secondary,
     },
     footerInputContainerStyle: {
       position: "relative",
@@ -527,30 +59,412 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
     },
     flex: {
       flex: 1,
-      backgroundColor: M.colors.primary,
+      backgroundColor: colors.primary,
     },
     tabWrapperStyle: {
       paddingVertical: 10,
     },
     tabTextContainerStyle: {
-      width: 0.3 * _.default.window.width,
+      width: 0.3 * windowDimensions.window.width,
     },
     tabTextContainerActiveStyle: {
       borderBottomWidth: 3,
-      borderBottomColor: M.colors.secondary,
+      borderBottomColor: colors.secondary,
       borderStyle: "solid",
     },
     darkTabText: {
-      color: M.colors.primary,
+      color: colors.primary,
       fontSize: 14,
       lineHeight: 18,
       paddingVertical: 8,
     },
     lightTabText: {
-      color: M.colors.tertiary,
+      color: colors.tertiary,
       fontSize: 14,
       lineHeight: 18,
       paddingVertical: 8,
     },
   });
+
+  // 漫画详情主页面：头图视差区 + “漫畫介紹 / 目錄 / 評論”三个 Tab，并处理刷新、空漫画提示和购买弹窗。
+  class ComicDetailScreen extends React.Component {
+    constructor(props) {
+      super(props);
+      this.scrollTabViewRef = React.createRef({});
+      this.state = {
+        dataSource: {},
+        positionY: 0,
+        reload: false,
+        scroll: new ReactNative.Animated.Value(0),
+        commentOnEnd: false,
+        isReady: false,
+        modalVisible: false,
+      };
+      this.addEvent = async () => {
+        var props = this.props;
+        var route = props.route;
+        var Detail = props.Detail;
+        await analytics().logEvent("ComicDetail", {
+          id: route.params.id,
+          name: Detail.detailList.name,
+        });
+      };
+      this.renderIntro = () => {
+        var detail = this.props.Detail.detailList;
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: styles.container,
+          },
+          React.createElement(AdBanner, {
+            width: windowDimensions.window.width,
+            height: (windowDimensions.window.width / 728) * 90,
+            group: "app_detail_tab_bottom",
+          }),
+          React.createElement(DetailInfoTabs, {
+            goToPage: () => {
+              return this.parallax.goToPage(2);
+            },
+            data: detail || [],
+            handleModal: this.handleModal,
+          }),
+          React.createElement(AdBanner, {
+            width: windowDimensions.window.width,
+            height: (windowDimensions.window.width / 728) * 90,
+            group: "app_detail_introduction_bottom",
+          })
+        );
+      };
+      this.renderList = () => {
+        var detail = this.props.Detail.detailList;
+        var reload = this.state.reload;
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: [styles.container, g.darkMode === "1" ? styles.darkBackground : {}],
+          },
+          React.createElement(AdBanner, {
+            width: windowDimensions.window.width,
+            height: (windowDimensions.window.width / 728) * 90,
+            group: "app_detail_tab_bottom",
+          }),
+          !reload &&
+            React.createElement(EpisodeList, {
+              navigation: this.props.navigation,
+              data: detail,
+              showDefault: true,
+            }),
+          React.createElement(AdBanner, {
+            width: windowDimensions.window.width,
+            height: (windowDimensions.window.width / 728) * 90,
+            group: "app_detail_introduction_bottom",
+          })
+        );
+      };
+      this.renderComment = () => {
+        var Detail = this.props.Detail;
+        var commentOnEnd = this.state.commentOnEnd;
+        var detail = Detail.detailList;
+        var isDarkMode = g.darkMode === "1";
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: styles.container,
+          },
+          React.createElement(AdBanner, {
+            width: windowDimensions.window.width,
+            height: (windowDimensions.window.width / 728) * 90,
+            group: "app_detail_tab_bottom",
+          }),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: [styles.commentContainer, isDarkMode ? styles.darkBackground : {}],
+            },
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: isDarkMode ? styles.darkText : {},
+              },
+              lang("請遵守"),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.secondaryText,
+                },
+                lang("《社群規範》")
+              ),
+              lang(
+                "，劇透請開屏蔽。多次違規將永久刪除帳號。\n1.禁止任何政治話題\n2.禁止留個人聯絡資訊\n3.無意義評論管理員有權扣分/永BAN\n※何謂 【無意義評論】？5555,666,每日刷分,文不對題評論\n4.評論是自由的，但請互相尊重\n5.催更可以但口氣請注意(*重要)"
+              )
+            )
+          ),
+          React.createElement(CommentList, {
+            commentOnEnd,
+            bounces: false,
+            mode: "manhua",
+            aid: detail.id,
+            scrollEnabled: false,
+            footerInputContainerStyle: styles.footerInputContainerStyle,
+          }),
+          React.createElement(AdBanner, {
+            width: windowDimensions.window.width,
+            height: (windowDimensions.window.width / 728) * 90,
+            group: "app_detail_introduction_bottom",
+          })
+        );
+      };
+      this.renderForeground = () => {
+        var props = this.props;
+        var Detail = props.Detail;
+        var Setting = props.Setting;
+        var Member = props.Member;
+        var reload = this.state.reload;
+        var detail = Detail.detailList;
+        var backgroundHeight = Math.floor(0.45 * windowDimensions.window.height);
+        var previewImage =
+          Setting.info.img_host + "/media/albums/" + detail.id + ".jpg?v=" + detail.addtime;
+        return (
+          !reload &&
+          React.createElement(ComicDetailBanner, {
+            navigation: this.props.navigation,
+            backgroundHeight,
+            preview_image: previewImage,
+            data: detail,
+            Setting,
+            refreshData: this.initData,
+            memberCoin:
+              Member == null || Member.memberInfo == null
+                ? undefined
+                : Member.memberInfo.coin,
+            handleModal: this.handleModal,
+          })
+        );
+      };
+      this.renderHeader = () => {
+        return React.createElement(React.Fragment, null);
+      };
+      this.handleModal = () => {
+        this.setState({
+          modalVisible: !this.state.modalVisible,
+        });
+      };
+      this.initData = () => {
+        detailParams.id = this.props.route.params.id;
+        this.props.detail(endpoints.API_COMBIC_DETAIL, detailParams, true);
+      };
+    }
+
+    componentDidMount() {
+      var self = this;
+      this.state.scroll.addListener(function (event) {
+        var value = event.value;
+        return (self._value = value);
+      });
+      var nav = this.props.navigation;
+      detailParams.id = this.props.route.params.id;
+      this.initData();
+      this._unsubscribe = nav.addListener("focus", function () {
+        self.setState(
+          {
+            reload: true,
+          },
+          function () {
+            setTimeout(function () {
+              self.setState({
+                reload: false,
+              });
+            }, 100);
+          }
+        );
+      });
+      setTimeout(function () {
+        return self.setState({
+          isReady: true,
+        });
+      }, 1000);
+    }
+
+    componentWillUnmount() {
+      this._unsubscribe && this._unsubscribe();
+    }
+
+    componentDidUpdate(prevProps, prevState) {
+      var self = this;
+      var Detail = this.props.Detail;
+      var isReady = this.state.isReady;
+      if (prevProps.route.params.id !== this.props.route.params.id) {
+        this.initData();
+        this.addEvent();
+      }
+      var previousId =
+        prevProps.Detail == null ||
+        prevProps.Detail.detailList == null
+          ? undefined
+          : prevProps.Detail.detailList.id;
+      var currentId =
+        Detail == null || Detail.detailList == null
+          ? undefined
+          : Detail.detailList.id;
+      if (previousId !== currentId) {
+        this.setState(
+          {
+            reload: true,
+          },
+          function () {
+            setTimeout(function () {
+              self.setState({
+                reload: false,
+              });
+            }, 100);
+          }
+        );
+      }
+      if (!prevState.isReady && isReady && !Detail.detailList) {
+        ReactNative.Alert.alert(
+          lang("提示"),
+          lang("查無此漫畫"),
+          [
+            {
+              text: "OK",
+              onPress: function () {
+                return navigation.goBack();
+              },
+            },
+          ],
+          {
+            cancelable: false,
+          }
+        );
+      }
+    }
+
+    render() {
+      var self = this;
+      var props = this.props;
+      var Detail = props.Detail;
+      var Member = props.Member;
+      var scroll = this.state.scroll;
+      var commentOnEnd = this.state.commentOnEnd;
+      var isReady = this.state.isReady;
+      var modalVisible = this.state.modalVisible;
+      var statusBarThreshold = Math.floor(0.35 * windowDimensions.window.height);
+      var isDarkMode = g.darkMode === "1";
+      return React.createElement(
+        ReactNative.SafeAreaView,
+        {
+          style: styles.AndroidSafeArea,
+        },
+        React.createElement(CoinBuyModal, {
+          modalVisible,
+          data: Detail.detailList,
+          memberCoin:
+            Member == null || Member.memberInfo == null
+              ? undefined
+              : Member.memberInfo.coin,
+          handleModal: this.handleModal,
+          refreshData: this.initData,
+        }),
+        React.createElement(
+          ReactNative.View,
+          {
+            style: [styles.flex, isDarkMode ? styles.darkBackground : {}],
+          },
+          React.createElement(ReactNative.StatusBar, {
+            backgroundColor:
+              this.state.positionY >= statusBarThreshold
+                ? "rgba(35, 35, 35, 1)"
+                : "rgba(35, 35, 35, 0)",
+            translucent: true,
+            barStyle: "light-content",
+            hidden: false,
+          }),
+          !isReady || Detail.isLoading
+            ? React.createElement(LoadingSpinner, null)
+            : React.createElement(ParallaxView, {
+                onRef: function (ref) {
+                  self.parallax = ref;
+                },
+                scrollRef: function (ref) {
+                  self.parallax = ref;
+                },
+                foreground: this.renderForeground(),
+                header: this.renderHeader(),
+                parallaxHeight: 0.45 * windowDimensions.window.height,
+                headerHeight: 0,
+                headerSize: function () {},
+                onEndReached: function () {
+                  return self.setState({
+                    commentOnEnd: !commentOnEnd,
+                  });
+                },
+                bounces: false,
+                snapToEdge: false,
+                disableScroll: ReactNative.Platform.OS === "android",
+                scrollEvent: ReactNative.Animated.event(
+                  [
+                    {
+                      nativeEvent: {
+                        contentOffset: {
+                          y: scroll,
+                        },
+                      },
+                    },
+                  ],
+                  {
+                    useNativeDriver: false,
+                  }
+                ),
+                tabs: [
+                  {
+                    title: lang("漫畫介紹"),
+                    content: this.renderIntro(),
+                  },
+                  {
+                    title: lang("目錄"),
+                    content: this.renderList(),
+                  },
+                  {
+                    title: lang("評論"),
+                    content: this.renderComment(),
+                  },
+                ],
+                contentContainerStyles: isDarkMode
+                  ? {
+                      backgroundColor: colors.primaryDark,
+                    }
+                  : {},
+                tabTextContainerStyle: styles.tabTextContainerStyle,
+                tabTextContainerActiveStyle: styles.tabTextContainerActiveStyle,
+                tabTextStyle: isDarkMode ? styles.darkTabText : styles.lightTabText,
+                tabsContainerBackgroundColor: isDarkMode
+                  ? colors.primaryDark
+                  : colors.primary,
+                tabsWrapperStyle: styles.tabWrapperStyle,
+                tabTextActiveStyle: isDarkMode
+                  ? {
+                      color: colors.textPrimaryDark,
+                    }
+                  : {
+                      color: "black",
+                    },
+              })
+        )
+      );
+    }
+  }
+
+  var ConnectedComicDetailScreen = reactRedux.connect(
+    function (state) {
+      return {
+        Detail: state.Detail,
+        Setting: state.Setting,
+        Member: state.Member,
+      };
+    },
+    {
+      detail: detailActions.detail,
+    }
+  )(ComicDetailScreen);
+  e.default = ConnectedComicDetailScreen;
 }

@@ -3,752 +3,669 @@
  * deps: []
  */
 export default function __module_2145__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var o = t(r(d[1])),
-    n = t(r(d[2])),
-    l = t(r(d[3])),
-    c = t(r(d[4])),
-    u = t(r(d[5])),
-    s = D(r(d[6])),
-    f = r(d[7]),
-    h = r(d[8]),
-    w = t(r(d[9])),
-    p = t(r(d[10])),
-    b = r(d[11]),
-    y = r(d[12]),
-    k = r(d[13]),
-    v = r(d[14]),
-    E = t(r(d[15])),
-    _ = r(d[16]),
-    S = D(r(d[17])),
-    V = t(r(d[18])),
-    C = D(r(d[19])),
-    x = r(d[20]),
-    B = t(r(d[21])),
-    T = t(r(d[22])),
-    M = t(r(d[23]));
-  function R(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      F = new WeakMap();
-    return (R = function (G) {
-      return G ? F : q;
-    })(j);
-  }
-  function D(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[6]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[7]),
+    colors = r(d[8]).colors,
+    AppHeader = interopDefault(r(d[9])).default,
+    AdBanner = interopDefault(r(d[10])).default,
+    WebView = r(d[11]).WebView,
+    reactRedux = r(d[12]),
+    gameActions = r(d[13]),
+    endpoints = r(d[14]),
+    LoadingSpinner = interopDefault(r(d[15])).default,
+    lang = r(d[16]).lang,
+    animatedViewModule = r(d[17]),
+    Icon = interopDefault(r(d[18])).default,
+    navigation = r(d[19]),
+    likeActions = r(d[20]),
+    BrowserHelper = interopDefault(r(d[21])).default,
+    windowDimensions = interopDefault(r(d[22])).default,
+    FastImage = interopDefault(r(d[23])).default;
+
+  var styles = ReactNative.StyleSheet.create({
+    header: {
+      borderWidth: 0.5,
+      borderColor: "gray",
+      flex: 1,
+      flexDirection: "row",
+      justifyContent: "space-around",
+    },
+    headerItem: {
+      borderColor: "#ececec",
+      borderWidth: 0.5,
+      padding: 7,
+      flexGrow: 1,
+      textAlign: "center",
+      justifyContent: "center",
+    },
+    headerItemText: {
+      textAlign: "center",
+      color: "#7F7F7F",
+    },
+    introRowTags: {
+      flexDirection: "row",
+      flexWrap: "wrap",
+    },
+    introRowTag: {
+      color: "#7F7F7F",
+      marginTop: 10,
+      marginRight: 7,
+      padding: 5,
+      paddingHorizontal: 10,
+      borderRadius: 5,
+      backgroundColor: "#ececec",
+      fontSize: 13,
+    },
+    active: {
+      backgroundColor: colors.secondary,
+      color: "white",
+    },
+  });
+
+  var safeAreaStyles = ReactNative.StyleSheet.create({
+    AndroidSafeArea: {
+      flex: 1,
+      backgroundColor: colors.main,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
+    },
+  });
+
+  // 游戏详情页：封面/标签/WebView 描述、下载链接、相关游戏横滑、四宫格与底部广告。
+  class GameDetailScreen extends React.Component {
+    constructor(props) {
+      super(props);
+      this.scroll = new ReactNative.Animated.Value(0);
+      this.scrollViewRef = React.createRef({});
+      this.handleBackButtonClick = () => {
+        this.setState({
+          showAd: false,
+        });
       };
-    var F = R(q);
-    if (F && F.has(j)) return F.get(j);
-    var G = {},
-      I = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var J in j)
-      if ("default" !== J && Object.prototype.hasOwnProperty.call(j, J)) {
-        var K = I ? Object.getOwnPropertyDescriptor(j, J) : null;
-        K && (K.get || K.set) ? Object.defineProperty(G, J, K) : (G[J] = j[J]);
-      }
-    return (G.default = j), F && F.set(j, G), G;
-  }
-  function O() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (j) {
-      return false;
+      this.initData = () => {
+        var game = this.props.game;
+        var gid = this.props.route.params.gid;
+        game(endpoints.API_GAME_INFO + "/" + gid, true);
+      };
+      this.onWebViewMessage = (event) => {
+        this.setState({
+          webViewHeight: Number(event.nativeEvent.data),
+        });
+      };
+      this.injectJS = () => {
+        return "\n\n            setTimeout(function () {\n                window.ReactNativeWebView.postMessage(document.getElementById('blog_content').offsetHeight);\n            }, 500);\n            ";
+      };
+      this.state = {
+        showAd: true,
+      };
     }
-  }
-  var A = (function (j) {
-      l.default(I, j);
-      var q,
-        F,
-        G =
-          ((q = I),
-          (F = O()),
+
+    componentDidMount() {
+      var self = this;
+      var nav = this.props.navigation;
+      this.initData();
+      this._unsubscribe = nav.addListener("focus", function () {
+        self.setState(
+          {
+            reload: true,
+          },
           function () {
-            var J,
-              K = u.default(q);
-            if (F) {
-              var L = u.default(this).constructor;
-              J = Reflect.construct(K, arguments, L);
-            } else J = K.apply(this, arguments);
-            return c.default(this, J);
-          });
-      function I(J) {
-        var K;
-        return (
-          o.default(this, I),
-          ((K = G.call(this, J)).state = {
-            webheight: 300,
-            contentLoading: true,
-            height: 0,
-            isLiked: false,
-            reload: false,
-            webViewHeight: 0,
-          }),
-          (K.scroll = new f.Animated.Value(0)),
-          (K.scrollViewRef = new s.default.createRef({})),
-          (K.handleBackButtonClick = function () {
-            K.setState({
-              showAd: false,
-            });
-          }),
-          (K.initData = function () {
-            var L = K.props,
-              N = (L.blog, L.game),
-              Q = L.route.params.gid;
-            N(v.API_GAME_INFO + "/" + Q, true);
-          }),
-          (K.onWebViewMessage = function (L) {
-            K.setState({
-              webViewHeight: Number(L.nativeEvent.data),
-            });
-          }),
-          (K.injectJS = function () {
-            return "\n\n            setTimeout(function () {\n                window.ReactNativeWebView.postMessage(document.getElementById('blog_content').offsetHeight);\n            }, 500);\n            ";
-          }),
-          (K.state = {
-            showAd: true,
-          }),
-          K
+            setTimeout(function () {
+              self.setState({
+                reload: false,
+                showAd: true,
+              });
+            }, 100);
+          }
         );
-      }
-      return (
-        n.default(I, [
+      });
+      nav.addListener("blur", function () {
+        self.setState({
+          showAd: false,
+        });
+      });
+      ReactNative.BackHandler.addEventListener(
+        "hardwareBackPress",
+        this.handleBackButtonClick
+      );
+    }
+
+    componentWillUnmount() {
+      this._unsubscribe();
+      ReactNative.BackHandler.removeEventListener(
+        "hardwareBackPress",
+        this.handleBackButtonClick
+      );
+    }
+
+    render() {
+      var self = this;
+      var windowSize = ReactNative.Dimensions.get("window");
+      var windowWidth = windowSize.width;
+      var props = this.props;
+      var Blogs = props.Blogs;
+      var Setting = props.Setting;
+      var route = props.route;
+      var game = Blogs.game;
+      var gid = route.params.gid;
+      var gameInfo = game == null ? undefined : game.info;
+      var relatedGames = game == null ? undefined : game.related_games;
+      var isDarkMode = g.darkMode === "1";
+      var textColor = isDarkMode ? colors.textPrimaryDark : "black";
+      var backgroundColor = isDarkMode ? colors.backgroundDark : "white";
+      return React.createElement(
+        ReactNative.SafeAreaView,
+        {
+          style: safeAreaStyles.AndroidSafeArea,
+        },
+        React.createElement(
+          ReactNative.View,
           {
-            key: "componentDidUpdate",
-            value: function (J) {},
+            style: [
+              {
+                flex: 1,
+                backgroundColor: colors.primary,
+              },
+              isDarkMode
+                ? {
+                    backgroundColor: colors.primaryDark,
+                  }
+                : {},
+            ],
           },
-          {
-            key: "componentDidMount",
-            value: function () {
-              var J = this,
-                K = this.props.navigation;
-              this.initData(),
-                (this._unsubscribe = K.addListener("focus", function () {
-                  J.setState(
-                    {
-                      reload: true,
-                    },
-                    function () {
-                      setTimeout(function () {
-                        J.setState({
-                          reload: false,
-                          showAd: true,
-                        });
-                      }, 100);
-                    }
-                  );
-                })),
-                K.addListener("blur", function () {
-                  J.setState({
-                    showAd: false,
-                  });
+          this.state.reload || Blogs.isGameLoading || !gameInfo
+            ? React.createElement(LoadingSpinner, null)
+            : React.createElement(
+                React.Fragment,
+                null,
+                React.createElement(AppHeader, {
+                  handleBackButtonClick: this.handleBackButtonClick,
+                  headerStyle: {
+                    marginBottom: 10,
+                  },
+                  title: gameInfo.title,
+                  rightButtonIcon: "ellipsis-h",
+                  rightButtonIconStyle: {
+                    color: "white",
+                  },
+                  rightButtonFunction: function () {
+                    return BrowserHelper.open({
+                      title: gameInfo.title,
+                      url: "https://" + Setting.info.main_web_host + "/game/" + gid,
+                    });
+                  },
                 }),
-                f.BackHandler.addEventListener(
-                  "hardwareBackPress",
-                  this.handleBackButtonClick
-                );
-            },
-          },
-          {
-            key: "componentWillUnmount",
-            value: function () {
-              this._unsubscribe(),
-                f.BackHandler.removeEventListener(
-                  "hardwareBackPress",
-                  this.handleBackButtonClick
-                );
-            },
-          },
-          {
-            key: "render",
-            value: function () {
-              var J,
-                K = this,
-                L = f.Dimensions.get("window"),
-                N = L.width,
-                Q = (L.height, this.props),
-                U = Q.Blogs,
-                W = Q.Setting,
-                X = Q.route,
-                Y = (Q.like, Q.Forum, U.game),
-                Z = X.params.gid,
-                aa = null == (J = U.game) ? void 0 : J.info,
-                ab = null == Y ? void 0 : Y.related_games,
-                ac =
-                  (X.params.blog_type,
-                  this.scroll.interpolate({
-                    inputRange: [0, 100],
-                    outputRange: [45, -30],
-                    extrapolate: "clamp",
-                  }),
-                  "1" === g.darkMode ? h.colors.textPrimaryDark : "black"),
-                ad = "1" === g.darkMode ? h.colors.backgroundDark : "white";
-              return s.default.createElement(
-                f.SafeAreaView,
-                {
-                  style: H.AndroidSafeArea,
-                },
-                s.default.createElement(
-                  f.View,
+                React.createElement(
+                  ReactNative.View,
                   {
                     style: [
                       {
-                        flex: 1,
-                        backgroundColor: h.colors.primary,
+                        top: 55,
+                        position: "absolute",
+                        zIndex: 1,
+                        width: windowWidth,
+                        backgroundColor: "white",
                       },
-                      "1" === g.darkMode
+                      isDarkMode
                         ? {
-                            backgroundColor: h.colors.primaryDark,
+                            backgroundColor: colors.backgroundDark,
                           }
                         : {},
                     ],
                   },
-                  this.state.reload || U.isGameLoading || !aa
-                    ? s.default.createElement(E.default, null)
-                    : s.default.createElement(
-                        s.default.Fragment,
-                        null,
-                        s.default.createElement(w.default, {
-                          handleBackButtonClick: this.handleBackButtonClick,
-                          headerStyle: {
-                            marginBottom: 10,
-                          },
-                          title: null == aa ? void 0 : aa.title,
-                          rightButtonIcon: "ellipsis-h",
-                          rightButtonIconStyle: {
-                            color: "white",
-                          },
-                          rightButtonFunction: function () {
-                            return B.default.open({
-                              title: aa.title,
-                              url: "https://" + W.info.main_web_host + "/game/" + Z,
-                            });
-                          },
-                        }),
-                        s.default.createElement(
-                          f.View,
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: {
+                        padding: 10,
+                      },
+                    },
+                    React.createElement(
+                      ReactNative.Text,
+                      {
+                        numberOfLines: 2,
+                        style: [
                           {
-                            style: [
-                              {
-                                top: 55,
-                                position: "absolute",
-                                zIndex: 1,
-                                width: N,
-                                backgroundColor: "white",
-                              },
-                              "1" === g.darkMode
-                                ? {
-                                    backgroundColor: h.colors.backgroundDark,
-                                  }
-                                : {},
-                            ],
+                            fontSize: 15,
                           },
-                          s.default.createElement(
-                            f.View,
+                          isDarkMode
+                            ? {
+                                color: colors.textPrimaryDark,
+                              }
+                            : {},
+                        ],
+                      },
+                      gameInfo == null ? undefined : gameInfo.title
+                    ),
+                    React.createElement(
+                      ReactNative.ScrollView,
+                      {
+                        showsHorizontalScrollIndicator: false,
+                        horizontal: true,
+                      },
+                      gameInfo.categories.name &&
+                        React.createElement(
+                          ReactNative.TouchableOpacity,
+                          {
+                            disabled: true,
+                          },
+                          React.createElement(
+                            ReactNative.View,
                             {
-                              style: {
-                                padding: 10,
-                              },
+                              style: styles.introRowTags,
                             },
-                            s.default.createElement(
-                              f.Text,
+                            React.createElement(
+                              ReactNative.Text,
                               {
-                                numberOfLines: 2,
-                                style: [
-                                  {
-                                    fontSize: 15,
-                                  },
-                                  "1" === g.darkMode
-                                    ? {
-                                        color: h.colors.textPrimaryDark,
-                                      }
-                                    : {},
-                                ],
+                                style: [styles.introRowTag, styles.active],
                               },
-                              null == aa ? void 0 : aa.title
-                            ),
-                            s.default.createElement(
-                              f.ScrollView,
-                              {
-                                showsHorizontalScrollIndicator: false,
-                                horizontal: true,
-                              },
-                              aa.categories.name &&
-                                s.default.createElement(
-                                  f.TouchableOpacity,
-                                  {
-                                    disabled: true,
-                                  },
-                                  s.default.createElement(
-                                    f.View,
-                                    {
-                                      style: z.introRowTags,
-                                    },
-                                    s.default.createElement(
-                                      f.Text,
-                                      {
-                                        style: [z.introRowTag, z.active],
-                                      },
-                                      aa.categories.name
-                                    )
-                                  )
-                                ),
-                              "" !== (null == aa ? void 0 : aa.tags) &&
-                                (null == aa
-                                  ? void 0
-                                  : aa.tags.split(",").map(function (ae, af) {
-                                      return s.default.createElement(
-                                        f.TouchableOpacity,
-                                        {
-                                          disabled: true,
-                                          key: af,
-                                        },
-                                        s.default.createElement(
-                                          f.View,
-                                          {
-                                            style: z.introRowTags,
-                                          },
-                                          s.default.createElement(
-                                            f.Text,
-                                            {
-                                              style: [
-                                                z.introRowTag,
-                                                {
-                                                  fontWeight: "bold",
-                                                },
-                                              ],
-                                            },
-                                            ae
-                                          )
-                                        )
-                                      );
-                                    }))
+                              gameInfo.categories.name
                             )
                           )
                         ),
-                        s.default.createElement(
-                          f.ScrollView,
-                          {
-                            ref: function (ae) {
-                              return (K.scrollViewRef = ae);
-                            },
-                            onContentSizeChange: function (ae, af) {
-                              return K.setState({
-                                height: af,
-                              });
-                            },
-                            onScroll: f.Animated.event(
-                              [
-                                {
-                                  nativeEvent: {
-                                    contentOffset: {
-                                      y: this.scroll,
-                                    },
-                                  },
-                                },
-                              ],
+                      (gameInfo == null ? undefined : gameInfo.tags) !== "" &&
+                        (gameInfo == null ? undefined : gameInfo.tags)
+                          .split(",")
+                          .map(function (tag, index) {
+                            return React.createElement(
+                              ReactNative.TouchableOpacity,
                               {
-                                useNativeDriver: false,
-                              }
-                            ),
-                          },
-                          s.default.createElement(
-                            f.View,
-                            {
-                              style: [
+                                disabled: true,
+                                key: index,
+                              },
+                              React.createElement(
+                                ReactNative.View,
                                 {
-                                  backgroundColor: "white",
-                                  padding: 15,
-                                  marginTop:
-                                    "android" === f.Platform.OS
-                                      ? "" !== (null == aa ? void 0 : aa.tags)
-                                        ? 85
-                                        : 50
-                                      : "" !== (null == aa ? void 0 : aa.tags)
-                                      ? 75
-                                      : 40,
+                                  style: styles.introRowTags,
                                 },
-                                "1" === g.darkMode
-                                  ? {
-                                      backgroundColor: h.colors.backgroundDark,
-                                    }
-                                  : {},
-                              ],
+                                React.createElement(
+                                  ReactNative.Text,
+                                  {
+                                    style: [
+                                      styles.introRowTag,
+                                      {
+                                        fontWeight: "bold",
+                                      },
+                                    ],
+                                  },
+                                  tag
+                                )
+                              )
+                            );
+                          })
+                    )
+                  )
+                ),
+                React.createElement(
+                  ReactNative.ScrollView,
+                  {
+                    ref: function (scrollView) {
+                      return (self.scrollViewRef = scrollView);
+                    },
+                    onContentSizeChange: function (contentWidth, contentHeight) {
+                      return self.setState({
+                        height: contentHeight,
+                      });
+                    },
+                    onScroll: ReactNative.Animated.event(
+                      [
+                        {
+                          nativeEvent: {
+                            contentOffset: {
+                              y: self.scroll,
                             },
-                            s.default.createElement(M.default, {
-                              source: {
-                                uri: aa.photo,
+                          },
+                        },
+                      ],
+                      {
+                        useNativeDriver: false,
+                      }
+                    ),
+                  },
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: [
+                        {
+                          backgroundColor: "white",
+                          padding: 15,
+                          marginTop:
+                            ReactNative.Platform.OS === "android"
+                              ? (gameInfo == null ? undefined : gameInfo.tags) !== ""
+                                ? 85
+                                : 50
+                              : (gameInfo == null ? undefined : gameInfo.tags) !== ""
+                              ? 75
+                              : 40,
+                        },
+                        isDarkMode
+                          ? {
+                              backgroundColor: colors.backgroundDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    React.createElement(FastImage, {
+                      source: {
+                        uri: gameInfo.photo,
+                      },
+                      style: {
+                        width: windowDimensions.window.width - 30,
+                        height: 200,
+                      },
+                      resizeMode: "contain",
+                    }),
+                    this.state.showAd &&
+                      React.createElement(
+                        ReactNative.View,
+                        {
+                          style: {
+                            height: this.state.webViewHeight,
+                          },
+                        },
+                        React.createElement(WebView, {
+                          style: {
+                            flex: 1,
+                            overflow: "hidden",
+                            backgroundColor: "transparent",
+                            opacity: 0.99,
+                          },
+                          containerStyle: [
+                            isDarkMode
+                              ? {
+                                  backgroundColor: "black",
+                                }
+                              : {},
+                          ],
+                          originWhitelist: ["*"],
+                          source: {
+                            html:
+                              '<meta name="viewport" content="width=device-width, initial-scale=1.0"><style>img{height:auto !important} p{color:' +
+                              textColor +
+                              " !important} div{color:" +
+                              textColor +
+                              " !important} body{background-color:" +
+                              backgroundColor +
+                              " !important} a{color:" +
+                              colors.secondary +
+                              " !important}</style><div>" +
+                              gameInfo.description +
+                              "</div>",
+                          },
+                          injectedJavaScript:
+                            "window.ReactNativeWebView.postMessage(document.documentElement.scrollHeight)",
+                          onMessage: this.onWebViewMessage,
+                        })
+                      ),
+                    this.state.webViewHeight !== undefined &&
+                      (gameInfo == null
+                        ? undefined
+                        : gameInfo.download_link.split(",").map(function (link, index) {
+                            return React.createElement(
+                              ReactNative.View,
+                              {
+                                style: {
+                                  marginTop: 20,
+                                },
+                              },
+                              React.createElement(ReactNative.Button, {
+                                color: colors.secondary,
+                                style: {
+                                  width: 100,
+                                },
+                                onPress: function () {
+                                  return ReactNative.Linking.openURL(link);
+                                },
+                                title: lang(
+                                  gameInfo == null
+                                    ? undefined
+                                    : gameInfo.download_title.split(",")[index]
+                                ),
+                              })
+                            );
+                          })),
+                    this.state.webViewHeight === undefined &&
+                      React.createElement(ReactNative.ActivityIndicator, {
+                        size: "small",
+                        style: {
+                          marginTop: 10,
+                          justifyContent: "center",
+                        },
+                        color: isDarkMode ? colors.primary : colors.main,
+                      })
+                  ),
+                  relatedGames &&
+                    relatedGames.length > 0 &&
+                    React.createElement(
+                      ReactNative.View,
+                      {
+                        style: [
+                          {
+                            backgroundColor: "white",
+                            margin: 10,
+                            padding: 10,
+                          },
+                          isDarkMode
+                            ? {
+                                backgroundColor: colors.backgroundDark,
+                              }
+                            : {},
+                        ],
+                      },
+                      React.createElement(
+                        ReactNative.Text,
+                        {
+                          style: [
+                            {
+                              fontSize: 14,
+                              marginHorizontal: 10,
+                              marginBottom: 10,
+                            },
+                            isDarkMode
+                              ? {
+                                  color: colors.textPrimaryDark,
+                                }
+                              : {},
+                          ],
+                        },
+                        lang("相關遊戲")
+                      ),
+                      React.createElement(
+                        ReactNative.ScrollView,
+                        {
+                          horizontal: true,
+                          showsHorizontalScrollIndicator: false,
+                        },
+                        relatedGames.map(function (relatedGame) {
+                          return React.createElement(
+                            ReactNative.TouchableOpacity,
+                            {
+                              onPress: function () {
+                                navigation.push("GameView", {
+                                  gid: relatedGame.GID,
+                                });
                               },
                               style: {
-                                width: T.default.window.width - 30,
-                                height: 200,
+                                width: 0.7 * windowDimensions.window.width,
+                                paddingHorizontal: 10,
                               },
-                              resizeMode: "contain",
+                            },
+                            React.createElement(FastImage, {
+                              source: {
+                                uri: relatedGame.photo,
+                              },
+                              style: {
+                                width: "100%",
+                                height: 120,
+                                borderRadius: 8,
+                              },
+                              resizeMode: "stretch",
                             }),
-                            this.state.showAd &&
-                              s.default.createElement(
-                                f.View,
-                                {
-                                  style: {
-                                    height: this.state.webViewHeight,
-                                  },
-                                },
-                                s.default.createElement(b.WebView, {
-                                  style: {
-                                    flex: 1,
-                                    overflow: "hidden",
-                                    backgroundColor: "transparent",
-                                    opacity: 0.99,
-                                  },
-                                  containerStyle: [
-                                    1 === g.darkMode
-                                      ? {
-                                          backgroundColor: "black",
-                                        }
-                                      : {},
-                                  ],
-                                  originWhitelist: ["*"],
-                                  source: {
-                                    html:
-                                      '<meta name="viewport" content="width=device-width, initial-scale=1.0"><style>img{height:auto !important} p{color:' +
-                                      ac +
-                                      " !important} div{color:" +
-                                      ac +
-                                      " !important} body{background-color:" +
-                                      ad +
-                                      " !important} a{color:" +
-                                      h.colors.secondary +
-                                      " !important}</style><div>" +
-                                      aa.description +
-                                      "</div>",
-                                  },
-                                  injectedJavaScript:
-                                    "window.ReactNativeWebView.postMessage(document.documentElement.scrollHeight)",
-                                  onMessage: this.onWebViewMessage,
-                                })
-                              ),
-                            void 0 !== this.state.webViewHeight &&
-                              (null == aa
-                                ? void 0
-                                : aa.download_link.split(",").map(function (ae, af) {
-                                    return s.default.createElement(
-                                      f.View,
-                                      {
-                                        style: {
-                                          marginTop: 20,
-                                        },
-                                      },
-                                      s.default.createElement(f.Button, {
-                                        color: h.colors.secondary,
-                                        style: {
-                                          width: 100,
-                                        },
-                                        onPress: function () {
-                                          return f.Linking.openURL(ae);
-                                        },
-                                        title: _.lang(
-                                          null == aa
-                                            ? void 0
-                                            : aa.download_title.split(",")[af]
-                                        ),
-                                      })
-                                    );
-                                  })),
-                            void 0 === this.state.webViewHeight &&
-                              s.default.createElement(f.ActivityIndicator, {
-                                size: "small",
-                                style: {
-                                  marginTop: 10,
-                                  justifyContent: "center",
-                                },
-                                color:
-                                  "1" === g.darkMode ? h.colors.primary : h.colors.main,
-                              })
-                          ),
-                          ab &&
-                            ab.length > 0 &&
-                            s.default.createElement(
-                              f.View,
+                            React.createElement(
+                              ReactNative.View,
                               {
-                                style: [
-                                  {
-                                    backgroundColor: "white",
-                                    margin: 10,
-                                    padding: 10,
-                                  },
-                                  "1" === g.darkMode
-                                    ? {
-                                        backgroundColor: h.colors.backgroundDark,
-                                      }
-                                    : {},
-                                ],
+                                style: {
+                                  paddingTop: 5,
+                                  width: "100%",
+                                },
                               },
-                              s.default.createElement(
-                                f.Text,
+                              React.createElement(
+                                ReactNative.Text,
                                 {
                                   style: [
-                                    {
-                                      fontSize: 14,
-                                      marginHorizontal: 10,
-                                      marginBottom: 10,
-                                    },
-                                    "1" === g.darkMode
+                                    isDarkMode
                                       ? {
-                                          color: h.colors.textPrimaryDark,
+                                          color: "white",
                                         }
                                       : {},
                                   ],
+                                  numberOfLines: 1,
                                 },
-                                _.lang("相關遊戲")
+                                relatedGame.title
                               ),
-                              s.default.createElement(
-                                f.ScrollView,
+                              React.createElement(
+                                ReactNative.View,
                                 {
-                                  horizontal: true,
-                                  showsHorizontalScrollIndicator: false,
+                                  style: {
+                                    flexDirection: "row",
+                                    width: "100%",
+                                  },
                                 },
-                                ab.map(function (ae, af) {
-                                  return s.default.createElement(
-                                    f.TouchableOpacity,
-                                    {
-                                      onPress: function () {
-                                        C.push("GameView", {
-                                          gid: ae.GID,
-                                        });
-                                      },
-                                      style: {
-                                        width: 0.7 * T.default.window.width,
-                                        paddingHorizontal: 10,
-                                      },
+                                React.createElement(
+                                  ReactNative.Text,
+                                  {
+                                    style: {
+                                      paddingTop: 2,
+                                      color: colors.secondary,
+                                      flex: 1,
                                     },
-                                    s.default.createElement(M.default, {
-                                      source: {
-                                        uri: ae.photo,
-                                      },
-                                      style: {
-                                        width: "100%",
-                                        height: 120,
-                                        borderRadius: 8,
-                                      },
-                                      resizeMode: "stretch",
-                                    }),
-                                    s.default.createElement(
-                                      f.View,
-                                      {
-                                        style: {
-                                          paddingTop: 5,
-                                          width: "100%",
-                                        },
-                                      },
-                                      s.default.createElement(
-                                        f.Text,
-                                        {
-                                          style: [
-                                            "1" === g.darkMode
-                                              ? {
-                                                  color: "white",
-                                                }
-                                              : {},
-                                          ],
-                                          numberOfLines: 1,
-                                        },
-                                        ae.title
-                                      ),
-                                      s.default.createElement(
-                                        f.View,
-                                        {
-                                          style: {
-                                            flexDirection: "row",
-                                            width: "100%",
-                                          },
-                                        },
-                                        s.default.createElement(
-                                          f.Text,
-                                          {
-                                            style: {
-                                              paddingTop: 2,
-                                              color: h.colors.secondary,
-                                              flex: 1,
-                                            },
-                                            numberOfLines: 1,
-                                          },
-                                          ae.tags
-                                        )
-                                      )
-                                    )
-                                  );
-                                })
-                              ),
-                              s.default.createElement(
-                                S.View,
-                                {
-                                  useNativeDriver: true,
-                                  animation: "slideInRight",
-                                  iterationCount: "infinite",
-                                  direction: "alternate",
-                                  style: {
-                                    position: "absolute",
-                                    right: 10,
-                                    top: "50%",
+                                    numberOfLines: 1,
                                   },
-                                },
-                                s.default.createElement(V.default, {
-                                  name: "angle-right",
-                                  size: 25,
-                                  color: h.colors.secondary,
-                                })
+                                  relatedGame.tags
+                                )
                               )
-                            ),
-                          this.state.showAd &&
-                            s.default.createElement(
-                              f.View,
-                              {
-                                style: {
-                                  flexDirection: "row",
-                                },
-                              },
-                              s.default.createElement(
-                                f.View,
-                                {
-                                  style: {
-                                    width: "50%",
-                                  },
-                                },
-                                s.default.createElement(p.default, {
-                                  width: 0.5 * T.default.window.width,
-                                  height: ((0.5 * T.default.window.width) / 300) * 250,
-                                  group: "app_blog_bottom_left_1",
-                                }),
-                                s.default.createElement(p.default, {
-                                  width: 0.5 * T.default.window.width,
-                                  height: ((0.5 * T.default.window.width) / 300) * 250,
-                                  group: "app_blog_bottom_left_2",
-                                })
-                              ),
-                              s.default.createElement(
-                                f.View,
-                                {
-                                  style: {
-                                    width: "50%",
-                                  },
-                                },
-                                s.default.createElement(p.default, {
-                                  width: 0.5 * T.default.window.width,
-                                  height: ((0.5 * T.default.window.width) / 300) * 250,
-                                  group: "app_blog_bottom_right_1",
-                                }),
-                                s.default.createElement(p.default, {
-                                  width: 0.5 * T.default.window.width,
-                                  height: ((0.5 * T.default.window.width) / 300) * 250,
-                                  group: "app_blog_bottom_right_2",
-                                })
-                              )
-                            ),
-                          this.state.showAd &&
-                            s.default.createElement(
-                              f.View,
-                              {
-                                style: {
-                                  marginTop: 10,
-                                },
-                              },
-                              s.default.createElement(p.default, {
-                                width: T.default.window.width,
-                                height: (T.default.window.width / 300) * 250,
-                                group: "app_blog_bottom",
-                              })
                             )
-                        )
+                          );
+                        })
                       ),
-                  s.default.createElement(p.default, {
-                    width: T.default.window.width,
-                    height: (T.default.window.width / 728) * 90,
-                    group: "app_blog_fixed_bottom",
-                    isCanClose: true,
-                  })
+                      React.createElement(
+                        animatedViewModule.View,
+                        {
+                          useNativeDriver: true,
+                          animation: "slideInRight",
+                          iterationCount: "infinite",
+                          direction: "alternate",
+                          style: {
+                            position: "absolute",
+                            right: 10,
+                            top: "50%",
+                          },
+                        },
+                        React.createElement(Icon, {
+                          name: "angle-right",
+                          size: 25,
+                          color: colors.secondary,
+                        })
+                      )
+                    ),
+                  this.state.showAd &&
+                    React.createElement(
+                      ReactNative.View,
+                      {
+                        style: {
+                          flexDirection: "row",
+                        },
+                      },
+                      React.createElement(
+                        ReactNative.View,
+                        {
+                          style: {
+                            width: "50%",
+                          },
+                        },
+                        React.createElement(AdBanner, {
+                          width: 0.5 * windowDimensions.window.width,
+                          height:
+                            ((0.5 * windowDimensions.window.width) / 300) * 250,
+                          group: "app_blog_bottom_left_1",
+                        }),
+                        React.createElement(AdBanner, {
+                          width: 0.5 * windowDimensions.window.width,
+                          height:
+                            ((0.5 * windowDimensions.window.width) / 300) * 250,
+                          group: "app_blog_bottom_left_2",
+                        })
+                      ),
+                      React.createElement(
+                        ReactNative.View,
+                        {
+                          style: {
+                            width: "50%",
+                          },
+                        },
+                        React.createElement(AdBanner, {
+                          width: 0.5 * windowDimensions.window.width,
+                          height:
+                            ((0.5 * windowDimensions.window.width) / 300) * 250,
+                          group: "app_blog_bottom_right_1",
+                        }),
+                        React.createElement(AdBanner, {
+                          width: 0.5 * windowDimensions.window.width,
+                          height:
+                            ((0.5 * windowDimensions.window.width) / 300) * 250,
+                          group: "app_blog_bottom_right_2",
+                        })
+                      )
+                    ),
+                  this.state.showAd &&
+                    React.createElement(
+                      ReactNative.View,
+                      {
+                        style: {
+                          marginTop: 10,
+                        },
+                      },
+                      React.createElement(AdBanner, {
+                        width: windowDimensions.window.width,
+                        height: (windowDimensions.window.width / 300) * 250,
+                        group: "app_blog_bottom",
+                      })
+                    )
                 )
-              );
-            },
-          },
-        ]),
-        I
+              ),
+          React.createElement(AdBanner, {
+            width: windowDimensions.window.width,
+            height: (windowDimensions.window.width / 728) * 90,
+            group: "app_blog_fixed_bottom",
+            isCanClose: true,
+          })
+        )
       );
-    })(s.Component),
-    P = y.connect(
-      function (j) {
-        var q = j.Forum;
-        return {
-          Setting: j.Setting,
-          Blogs: j.Blogs,
-          Favorite: j.Favorite,
-          Forum: q,
-        };
-      },
-      {
-        blog: k.blog,
-        like: x.like,
-        game: k.game,
-      }
-    )(A);
-  e.default = P;
-  var z = f.StyleSheet.create({
-      header: {
-        borderWidth: 0.5,
-        borderColor: "gray",
-        flex: 1,
-        flexDirection: "row",
-        justifyContent: "space-around",
-        borderColor: "#ececec",
-      },
-      headerItem: {
-        borderColor: "#ececec",
-        borderWidth: 0.5,
-        padding: 7,
-        flexGrow: 1,
-        textAlign: "center",
-        justifyContent: "center",
-      },
-      headerItemText: {
-        textAlign: "center",
-        color: "#7F7F7F",
-      },
-      introRowTags: {
-        flexDirection: "row",
-        flexWrap: "wrap",
-      },
-      introRowTag: {
-        color: "#7F7F7F",
-        marginTop: 10,
-        marginRight: 7,
-        padding: 5,
-        paddingHorizontal: 10,
-        borderRadius: 5,
-        backgroundColor: "#ececec",
-        fontSize: 13,
-      },
-      active: {
-        backgroundColor: h.colors.secondary,
-        color: "white",
-      },
-    }),
-    H = f.StyleSheet.create({
-      AndroidSafeArea: {
-        flex: 1,
-        backgroundColor: h.colors.main,
-        paddingTop: "android" === f.Platform.OS ? f.StatusBar.currentHeight : 0,
-      },
-    });
+    }
+  }
+
+  var ConnectedGameDetailScreen = reactRedux.connect(
+    function (state) {
+      var Forum = state.Forum;
+      return {
+        Setting: state.Setting,
+        Blogs: state.Blogs,
+        Favorite: state.Favorite,
+        Forum,
+      };
+    },
+    {
+      blog: gameActions.blog,
+      like: likeActions.like,
+      game: gameActions.game,
+    }
+  )(GameDetailScreen);
+  e.default = ConnectedGameDetailScreen;
 }

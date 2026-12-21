@@ -3,191 +3,219 @@
  * deps: []
  */
 export default function __module_1653__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    o = t(r(d[2])),
-    l = t(r(d[3])),
-    s = t(r(d[4])),
-    u = t(r(d[5])),
-    c = O(r(d[6])),
-    f = r(d[7]),
-    p = t(r(d[8])),
-    h = O(r(d[9])),
-    y = t(r(d[10])),
-    E = t(r(d[11])),
-    L = t(r(d[12])),
-    b = O(r(d[13])),
-    R = r(d[14]),
-    M = r(d[15]),
-    v = t(r(d[16])),
-    C = t(r(d[17])),
-    S = t(r(d[18])),
-    I = t(r(d[19])),
-    k = r(d[20]),
-    T = r(d[21]);
-  function D(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      z = new WeakMap();
-    return (D = function (A) {
-      return A ? z : q;
-    })(j);
-  }
-  function O(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[6]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[7]),
+    Icon = interopDefault(r(d[8])).default,
+    navigation = r(d[9]),
+    ForumPostListItem = interopDefault(r(d[10])).default,
+    InlinePromo = interopDefault(r(d[11])).default,
+    CommentFooterInput = interopDefault(r(d[12])).default,
+    endpoints = r(d[13]),
+    reactRedux = r(d[14]),
+    forumActions = r(d[15]),
+    FastImage = interopDefault(r(d[16])).default,
+    LoginModal = interopDefault(r(d[17])).default,
+    ReplyInput = interopDefault(r(d[18])).default,
+    LoadingSpinner = interopDefault(r(d[19])).default,
+    colors = r(d[20]).colors,
+    lang = r(d[21]).lang;
+
+  var styles = ReactNative.StyleSheet.create({
+    loadMoreButton: {
+      padding: 10,
+      backgroundColor: colors.secondary,
+      borderRadius: 8,
+      margin: 10,
+    },
+    loadMoreText: {
+      color: "#fff",
+    },
+  });
+
+  // 通用评论列表组件：支持帖子/回复渲染、内嵌回复输入、分页加载、下拉刷新及评论成功后回到首页。
+  class CommentsScreen extends React.Component {
+    constructor(props) {
+      super(props);
+      this.state = {
+        page: 1,
+        list: [],
+        isLoading: true,
+        isReplyEditing: false,
+        isCommentResultLoading: false,
+        isRefreshing: false,
+        isLoadFinishedAll: false,
+        commentText: "",
+        commentIndex: 0,
+        onEnd: false,
+        commentOnEnd: false,
       };
-    var z = D(q);
-    if (z && z.has(j)) return z.get(j);
-    var A = {},
-      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var G in j)
-      if ("default" !== G && Object.prototype.hasOwnProperty.call(j, G)) {
-        var H = B ? Object.getOwnPropertyDescriptor(j, G) : null;
-        H && (H.get || H.set) ? Object.defineProperty(A, G, H) : (A[G] = j[G]);
-      }
-    return (A.default = j), z && z.set(j, A), A;
-  }
-  function x() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (j) {
-      return false;
-    }
-  }
-  var F = (function (j) {
-      l.default(B, j);
-      var q,
-        z,
-        A =
-          ((q = B),
-          (z = x()),
-          function () {
-            var G,
-              H = u.default(q);
-            if (z) {
-              var J = u.default(this).constructor;
-              G = Reflect.construct(H, arguments, J);
-            } else G = H.apply(this, arguments);
-            return s.default(this, G);
-          });
-      function B(G) {
-        var H;
-        return (
-          n.default(this, B),
-          ((H = A.call(this, G)).toggleLoginModal = function () {
-            H.setState({
-              isLoginModalVisible: !H.state.isLoginModalVisible,
-            });
-          }),
-          (H._renderItem = function (J) {
-            var K = J.item,
-              N = J.index,
-              P = H.props,
-              Q = P.hideReplyInput,
-              U = P.commentOpenModal,
-              V = P.Setting,
-              W = P.Member,
-              X = P.Forum;
-            return c.default.createElement(
-              f.View,
+      this.onEndReachedCalledDuringMomentum = false;
+      this.toggleLoginModal = () => {
+        this.setState({
+          isLoginModalVisible: !this.state.isLoginModalVisible,
+        });
+      };
+      this.renderItem = (renderProps) => {
+        var self = this;
+        var item = renderProps.item;
+        var index = renderProps.index;
+        var props = this.props;
+        var hideReplyInput = props.hideReplyInput;
+        var commentOpenModal = props.commentOpenModal;
+        var Setting = props.Setting;
+        var Member = props.Member;
+        var Forum = props.Forum;
+        var isDarkMode = g.darkMode === "1";
+        var avatarBasePath = Setting.info.img_host + "/media/users/";
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: [
               {
-                style: [
-                  {
-                    flex: 1,
-                    flexDirection: "column",
-                    paddingBottom: 5,
-                    paddingTop: 5,
-                  },
-                  "1" === g.darkMode
-                    ? {
-                        backgroundColor: k.colors.primaryDark,
-                      }
-                    : {},
-                ],
+                flex: 1,
+                flexDirection: "column",
+                paddingBottom: 5,
+                paddingTop: 5,
               },
-              N > 0 &&
-                N % 7 == 0 &&
-                c.default.createElement(E.default, {
-                  avatarBasePath: V.info.img_host + "/media/users/",
-                }),
-              c.default.createElement(y.default, {
-                avatarBasePath: V.info.img_host + "/media/users/",
-                item: K,
-                isReply: false,
-              }),
-              K.replys &&
-                K.replys.length > 0 &&
-                K.replys.map(function (Y, Z) {
-                  return c.default.createElement(y.default, {
-                    avatarBasePath: V.info.img_host + "/media/users/",
-                    key: Z,
-                    item: Y,
-                    isReply: true,
-                  });
-                }),
-              !Q && U
-                ? c.default.createElement(
-                    f.TouchableOpacity,
+              isDarkMode
+                ? {
+                    backgroundColor: colors.primaryDark,
+                  }
+                : {},
+            ],
+          },
+          index > 0 &&
+            index % 7 == 0 &&
+            React.createElement(InlinePromo, {
+              avatarBasePath,
+            }),
+          React.createElement(ForumPostListItem, {
+            avatarBasePath,
+            item,
+            isReply: false,
+          }),
+          item.replys &&
+            item.replys.length > 0 &&
+            item.replys.map(function (reply, replyIndex) {
+              return React.createElement(ForumPostListItem, {
+                avatarBasePath,
+                key: replyIndex,
+                item: reply,
+                isReply: true,
+              });
+            }),
+          !hideReplyInput && commentOpenModal
+            ? React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  style: [
                     {
-                      style: [
-                        {
-                          flexDirection: "row",
-                          backgroundColor: "rgba(236, 236, 236, 0.6)",
-                          padding: 10,
-                          paddingLeft: 15,
-                          paddingRight: 15,
-                        },
-                        "1" === g.darkMode
-                          ? {
-                              backgroundColor: "rgba(200, 200, 200, 0.6)",
-                            }
-                          : {},
-                      ],
-                      onPress: function () {
-                        return true === W.isLogin
-                          ? h.navigate("CommentModal", {
-                              aid: K.AID,
-                            })
-                          : H.toggleLoginModal();
-                      },
+                      flexDirection: "row",
+                      backgroundColor: "rgba(236, 236, 236, 0.6)",
+                      padding: 10,
+                      paddingLeft: 15,
+                      paddingRight: 15,
                     },
-                    c.default.createElement(f.TextInput, {
-                      editable: false,
-                      placeholder: T.lang("給個回應"),
-                      dismiss: true,
-                      disableFullscreenUI: true,
-                      style: {
-                        width: "90%",
-                        height: 40,
-                        borderRadius: 10,
-                        paddingLeft: 5,
-                        backgroundColor: "white",
-                        borderColor: "transparent",
-                        borderWidth: 1,
+                    isDarkMode
+                      ? {
+                          backgroundColor: "rgba(200, 200, 200, 0.6)",
+                        }
+                      : {},
+                  ],
+                  onPress: function () {
+                    return Member.isLogin === true
+                      ? navigation.navigate("CommentModal", {
+                          aid: item.AID,
+                        })
+                      : self.toggleLoginModal();
+                  },
+                },
+                React.createElement(ReactNative.TextInput, {
+                  editable: false,
+                  placeholder: lang("給個回應"),
+                  dismiss: true,
+                  disableFullscreenUI: true,
+                  style: {
+                    width: "90%",
+                    height: 40,
+                    borderRadius: 10,
+                    paddingLeft: 5,
+                    backgroundColor: "white",
+                    borderColor: "transparent",
+                    borderWidth: 1,
+                  },
+                }),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: {
+                      padding: 3,
+                      paddingLeft: 10,
+                    },
+                  },
+                  React.createElement(Icon, {
+                    name: "reply",
+                    size: 15,
+                    color: "#ececec",
+                    style: {
+                      backgroundColor: "#aaa",
+                      borderRadius: 20,
+                      padding: 8,
+                    },
+                  })
+                )
+              )
+            : !hideReplyInput &&
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: [
+                      {
+                        flexDirection: "row",
+                        backgroundColor: "rgba(236, 236, 236, 0.6)",
+                        padding: 10,
+                        paddingLeft: 15,
+                        paddingRight: 15,
                       },
-                    }),
-                    c.default.createElement(
-                      f.View,
+                      isDarkMode
+                        ? {
+                            backgroundColor: "rgba(100, 100, 100, 0.6)",
+                          }
+                        : {},
+                    ],
+                  },
+                  React.createElement(ReplyInput, {
+                    isLogin: Member.isLogin,
+                    toggleLoginModal: this.toggleLoginModal,
+                    item,
+                    sendComment: this.sendComment,
+                    isReplyEditing: this.state.isReplyEditing,
+                    setReplyEditing: this.setReplyEditing,
+                  }),
+                  React.createElement(
+                    ReactNative.TouchableOpacity,
+                    {
+                      onPress: function () {
+                        return Member.isLogin
+                          ? self.sendComment(item)
+                          : self.toggleLoginModal();
+                      },
+                      disabled: Forum.isCommentResultLoading,
+                    },
+                    React.createElement(
+                      ReactNative.View,
                       {
                         style: {
                           padding: 3,
                           paddingLeft: 10,
                         },
                       },
-                      c.default.createElement(p.default, {
+                      React.createElement(Icon, {
                         name: "reply",
                         size: 15,
                         color: "#ececec",
@@ -199,561 +227,533 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
                       })
                     )
                   )
-                : !Q &&
-                    c.default.createElement(
-                      f.View,
-                      {
-                        style: [
-                          {
-                            flexDirection: "row",
-                            backgroundColor: "rgba(236, 236, 236, 0.6)",
-                            padding: 10,
-                            paddingLeft: 15,
-                            paddingRight: 15,
-                          },
-                          "1" === g.darkMode
-                            ? {
-                                backgroundColor: "rgba(100, 100, 100, 0.6)",
-                              }
-                            : {},
-                        ],
-                      },
-                      c.default.createElement(S.default, {
-                        isLogin: W.isLogin,
-                        toggleLoginModal: H.toggleLoginModal,
-                        item: K,
-                        sendComment: H.sendComment,
-                        isReplyEditing: H.state.isReplyEditing,
-                        setReplyEditing: H.setReplyEditing,
-                      }),
-                      c.default.createElement(
-                        f.TouchableOpacity,
-                        {
-                          onPress: function () {
-                            return W.isLogin ? H.sendComment(K) : H.toggleLoginModal();
-                          },
-                          disabled: X.isCommentResultLoading,
-                        },
-                        c.default.createElement(
-                          f.View,
-                          {
-                            style: {
-                              padding: 3,
-                              paddingLeft: 10,
-                            },
-                          },
-                          c.default.createElement(p.default, {
-                            name: "reply",
-                            size: 15,
-                            color: "#ececec",
-                            style: {
-                              backgroundColor: "#aaa",
-                              borderRadius: 20,
-                              padding: 8,
-                            },
-                          })
-                        )
-                      )
-                    )
-            );
-          }),
-          (H.setReplyEditing = function (J, K) {
-            H.setState({
-              isReplyEditing: J,
-              commentText: K,
-            });
-          }),
-          (H._renderFooter = function () {
-            var J = H.props.footerInputContainerStyle;
-            return c.default.createElement(L.default, {
-              initData: function () {
-                return H.initData();
-              },
-              aid: H.props.aid,
-              bid: H.props.bid,
-              newTheme: true,
-              footerInputContainerStyle: J,
-            });
-          }),
-          (H.initData = function () {
-            var J = H.props,
-              K = J.forum,
-              N = J.mode,
-              P = J.aid,
-              Q = J.uid,
-              U = J.bid,
-              V = {
-                page: 1,
-                mode: N,
-              };
-            P && (V.aid = P),
-              U && (V.bid = U),
-              Q && parseInt(Q, 10) > 0 && (V.uid = Q),
-              H.setState(
-                {
-                  isLoading: true,
-                  page: 1,
-                  list: [],
-                },
-                function () {
-                  return K(b.API_FORUM_LIST, V, true);
-                }
-              );
-          }),
-          (H.sendComment = function (J, K) {
-            var N = H.props,
-              P = N.comment,
-              Q = N.aid,
-              U = N.bid,
-              V = {
-                comment: null != K ? K : H.state.commentText,
-              };
-            Q && (V.aid = Q),
-              J.CID && (V.comment_id = parseInt(J.CID, 10)),
-              U && (V.bid = U),
-              H.setState({
-                commentText: "",
-                isCommentResultLoading: true,
-              }),
-              P(b.API_COMMENT_SEND, V, true);
-          }),
-          (H.onRefresh = function () {
-            H.setState(
-              {
-                isRefreshing: true,
-              },
-              function () {
-                H.initData(),
-                  setTimeout(function () {
-                    return H.setState({
-                      isRefreshing: false,
-                      page: 1,
-                    });
-                  }, 500);
-              }
-            );
-          }),
-          (H.renderLoadMore = function () {
-            var J = H.props,
-              K = J.isBlogView,
-              N = J.isMemberSite,
-              P = J.Forum,
-              Q = H.state.isLoadFinishedAll;
-            return !N || Q || P.isLoading
-              ? N && !Q && P.isLoading && P.isLoadMore
-                ? c.default.createElement(v.default, {
-                    source: r(d[22]),
-                    style: {
-                      width: 50,
-                      height: 50,
-                      alignSelf: "center",
-                      marginTop: 20,
-                    },
-                  })
-                : N && Q
-                ? c.default.createElement(
-                    f.Text,
-                    {
-                      style: [
-                        {
-                          flex: 1,
-                          alignSelf: "center",
-                          alignItems: "center",
-                          justifyContent: "center",
-                          marginTop: 20,
-                        },
-                        "1" === g.darkMode
-                          ? {
-                              color: k.colors.textPrimaryDark,
-                            }
-                          : {},
-                      ],
-                    },
-                    T.lang("已經到底啦")
-                  )
-                : H.state.isLoadFinishedAll
-                ? H.state.isLoadFinishedAll
-                  ? c.default.createElement(
-                      f.Text,
-                      {
-                        style: [
-                          {
-                            flex: 1,
-                            alignSelf: "center",
-                            alignItems: "center",
-                            justifyContent: "center",
-                            marginTop: 20,
-                          },
-                          "1" === g.darkMode
-                            ? {
-                                color: k.colors.textPrimaryDark,
-                              }
-                            : {},
-                        ],
-                      },
-                      T.lang("已經到底啦")
-                    )
-                  : void 0
-                : c.default.createElement(v.default, {
-                    source: r(d[22]),
-                    style: [
-                      {
-                        width: 50,
-                        height: 50,
-                        alignSelf: "center",
-                        marginTop: 20,
-                        marginBottom: 40,
-                      },
-                      K && {
-                        width: 40,
-                        height: 40,
-                        marginTop: 10,
-                        marginBottom: 0,
-                      },
-                    ],
-                  })
-              : c.default.createElement(
-                  f.View,
-                  {
-                    style: {
-                      alignItems: "center",
-                    },
-                  },
-                  c.default.createElement(
-                    f.TouchableOpacity,
-                    {
-                      onPress: function () {
-                        H.handleLoadMore();
-                      },
-                      style: _.loadMoreButton,
-                    },
-                    c.default.createElement(
-                      f.Text,
-                      {
-                        style: _.loadMoreText,
-                      },
-                      T.lang("加載更多")
-                    )
-                  )
-                );
-          }),
-          (H.handleLoadMore = function () {
-            var J = H.props,
-              K = J.forum,
-              N = J.mode,
-              P = J.aid,
-              Q = J.uid,
-              U = J.bid,
-              V = {
-                page: H.state.page + 1,
-                mode: N,
-              };
-            H.state.isLoadFinishedAll ||
-              (P && (V.aid = P),
-              parseInt(Q, 10) > 0 && (V.uid = Q),
-              U && (V.bid = U),
-              K(b.API_FORUM_LIST, V, true, true),
-              H.setState({
-                page: H.state.page + 1,
-                isLoading: true,
-                onEnd: false,
-              }));
-          }),
-          (H.onEndReached = function () {
-            var J = H.props,
-              K = J.forum,
-              N = J.mode,
-              P = J.aid,
-              Q = J.uid,
-              U = J.bid,
-              V = {
-                page: H.state.page + 1,
-                mode: N,
-              };
-            !H.state.isLoadFinishedAll &&
-              H.state.onEnd &&
-              (P && (V.aid = P),
-              parseInt(Q, 10) > 0 && (V.uid = Q),
-              U && (V.bid = U),
-              K(b.API_FORUM_LIST, V, true, true),
-              H.setState({
-                page: H.state.page + 1,
-                isLoading: true,
-                onEnd: false,
-              }),
-              (H.onEndReachedCalledDuringMomentum = true)),
-              H.onEndReachedCalledDuringMomentum ||
-                (P && (V.aid = P),
-                parseInt(Q) > 0 && (V.uid = Q),
-                U && (V.bid = U),
-                K(b.API_FORUM_LIST, V, true, true),
-                H.setState({
-                  page: H.state.page + 1,
-                  isLoading: true,
-                }),
-                (H.onEndReachedCalledDuringMomentum = true)),
-              H.state.commentOnEnd &&
-                (P && (V.aid = P),
-                parseInt(Q, 10) > 0 && (V.uid = Q),
-                U && (V.bid = U),
-                K(b.API_FORUM_LIST, V, true, true),
-                H.setState({
-                  page: H.state.page + 1,
-                  isLoading: true,
-                  commentOnEnd: false,
-                }));
-          }),
-          (H.state = {
+                )
+        );
+      };
+      this.setReplyEditing = (isReplyEditing, commentText) => {
+        this.setState({
+          isReplyEditing,
+          commentText,
+        });
+      };
+      this.renderFooter = () => {
+        var footerStyle = this.props.footerInputContainerStyle;
+        return React.createElement(CommentFooterInput, {
+          initData: () => this.initData(),
+          aid: this.props.aid,
+          bid: this.props.bid,
+          newTheme: true,
+          footerInputContainerStyle: footerStyle,
+        });
+      };
+      this.initData = () => {
+        var props = this.props;
+        var forum = props.forum;
+        var mode = props.mode;
+        var aid = props.aid;
+        var uid = props.uid;
+        var bid = props.bid;
+        var params = {
+          page: 1,
+          mode,
+        };
+        if (aid) {
+          params.aid = aid;
+        }
+        if (bid) {
+          params.bid = bid;
+        }
+        if (uid && parseInt(uid, 10) > 0) {
+          params.uid = uid;
+        }
+        this.setState(
+          {
+            isLoading: true,
             page: 1,
             list: [],
+          },
+          function () {
+            return forum(endpoints.API_FORUM_LIST, params, true);
+          }
+        );
+      };
+      this.sendComment = (item, explicitText) => {
+        var props = this.props;
+        var comment = props.comment;
+        var aid = props.aid;
+        var bid = props.bid;
+        var payload = {
+          comment: explicitText != null ? explicitText : this.state.commentText,
+        };
+        if (aid) {
+          payload.aid = aid;
+        }
+        if (item.CID) {
+          payload.comment_id = parseInt(item.CID, 10);
+        }
+        if (bid) {
+          payload.bid = bid;
+        }
+        this.setState({
+          commentText: "",
+          isCommentResultLoading: true,
+        });
+        comment(endpoints.API_COMMENT_SEND, payload, true);
+      };
+      this.onRefresh = () => {
+        this.setState(
+          {
+            isRefreshing: true,
+          },
+          () => {
+            this.initData();
+            setTimeout(() => {
+              return this.setState({
+                isRefreshing: false,
+                page: 1,
+              });
+            }, 500);
+          }
+        );
+      };
+      this.renderLoadMore = () => {
+        var props = this.props;
+        var isBlogView = props.isBlogView;
+        var isMemberSite = props.isMemberSite;
+        var Forum = props.Forum;
+        var isLoadFinishedAll = this.state.isLoadFinishedAll;
+        var isDarkMode = g.darkMode === "1";
+        if (!isMemberSite || isLoadFinishedAll || Forum.isLoading) {
+          if (
+            isMemberSite &&
+            !isLoadFinishedAll &&
+            Forum.isLoading &&
+            Forum.isLoadMore
+          ) {
+            return React.createElement(FastImage, {
+              source: r(d[22]),
+              style: {
+                width: 50,
+                height: 50,
+                alignSelf: "center",
+                marginTop: 20,
+              },
+            });
+          }
+          if (isMemberSite && isLoadFinishedAll) {
+            return React.createElement(
+              ReactNative.Text,
+              {
+                style: [
+                  {
+                    flex: 1,
+                    alignSelf: "center",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    marginTop: 20,
+                  },
+                  isDarkMode
+                    ? {
+                        color: colors.textPrimaryDark,
+                      }
+                    : {},
+                ],
+              },
+              lang("已經到底啦")
+            );
+          }
+          if (this.state.isLoadFinishedAll) {
+            if (this.state.isLoadFinishedAll) {
+              return React.createElement(
+                ReactNative.Text,
+                {
+                  style: [
+                    {
+                      flex: 1,
+                      alignSelf: "center",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      marginTop: 20,
+                    },
+                    isDarkMode
+                      ? {
+                          color: colors.textPrimaryDark,
+                        }
+                      : {},
+                  ],
+                },
+                lang("已經到底啦")
+              );
+            }
+            return undefined;
+          }
+          return React.createElement(FastImage, {
+            source: r(d[22]),
+            style: [
+              {
+                width: 50,
+                height: 50,
+                alignSelf: "center",
+                marginTop: 20,
+                marginBottom: 40,
+              },
+              isBlogView && {
+                width: 40,
+                height: 40,
+                marginTop: 10,
+                marginBottom: 0,
+              },
+            ],
+          });
+        }
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: {
+              alignItems: "center",
+            },
+          },
+          React.createElement(
+            ReactNative.TouchableOpacity,
+            {
+              onPress: () => {
+                this.handleLoadMore();
+              },
+              style: styles.loadMoreButton,
+            },
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: styles.loadMoreText,
+              },
+              lang("加載更多")
+            )
+          )
+        );
+      };
+      this.handleLoadMore = () => {
+        var props = this.props;
+        var forum = props.forum;
+        var mode = props.mode;
+        var aid = props.aid;
+        var uid = props.uid;
+        var bid = props.bid;
+        var params = {
+          page: this.state.page + 1,
+          mode,
+        };
+        if (!this.state.isLoadFinishedAll) {
+          if (aid) {
+            params.aid = aid;
+          }
+          if (parseInt(uid, 10) > 0) {
+            params.uid = uid;
+          }
+          if (bid) {
+            params.bid = bid;
+          }
+          forum(endpoints.API_FORUM_LIST, params, true, true);
+          this.setState({
+            page: this.state.page + 1,
             isLoading: true,
-            isReplyEditing: false,
-            isCommentResultLoading: false,
-            isRefreshing: false,
-            isLoadFinishedAll: false,
-            commentText: "",
-            commentIndex: 0,
             onEnd: false,
+          });
+        }
+      };
+      this.onEndReached = () => {
+        var props = this.props;
+        var forum = props.forum;
+        var mode = props.mode;
+        var aid = props.aid;
+        var uid = props.uid;
+        var bid = props.bid;
+        var params = {
+          page: this.state.page + 1,
+          mode,
+        };
+        if (!this.state.isLoadFinishedAll && this.state.onEnd) {
+          if (aid) {
+            params.aid = aid;
+          }
+          if (parseInt(uid, 10) > 0) {
+            params.uid = uid;
+          }
+          if (bid) {
+            params.bid = bid;
+          }
+          forum(endpoints.API_FORUM_LIST, params, true, true);
+          this.setState({
+            page: this.state.page + 1,
+            isLoading: true,
+            onEnd: false,
+          });
+          this.onEndReachedCalledDuringMomentum = true;
+        }
+        if (!this.onEndReachedCalledDuringMomentum) {
+          if (aid) {
+            params.aid = aid;
+          }
+          if (parseInt(uid) > 0) {
+            params.uid = uid;
+          }
+          if (bid) {
+            params.bid = bid;
+          }
+          forum(endpoints.API_FORUM_LIST, params, true, true);
+          this.setState({
+            page: this.state.page + 1,
+            isLoading: true,
+          });
+          this.onEndReachedCalledDuringMomentum = true;
+        }
+        if (this.state.commentOnEnd) {
+          if (aid) {
+            params.aid = aid;
+          }
+          if (parseInt(uid, 10) > 0) {
+            params.uid = uid;
+          }
+          if (bid) {
+            params.bid = bid;
+          }
+          forum(endpoints.API_FORUM_LIST, params, true, true);
+          this.setState({
+            page: this.state.page + 1,
+            isLoading: true,
             commentOnEnd: false,
-          }),
-          (H.onEndReachedCalledDuringMomentum = false),
-          H
+          });
+        }
+      };
+    }
+
+    componentDidUpdate(prevProps) {
+      var self = this;
+      var Forum = this.props.Forum;
+      if (
+        prevProps.Forum.isLoading &&
+        !Forum.isLoading &&
+        this.state.isLoading === true
+      ) {
+        var nextList =
+          this.state.list.length !== parseInt(Forum.forumList.total, 10)
+            ? this.state.list.concat(Forum.forumList.list)
+            : this.state.list;
+        if (
+          nextList.length !== parseInt(Forum.forumList.total, 10) ||
+          this.state.isLoadFinishedAll
+        ) {
+          this.setState({
+            list: nextList,
+            isLoading: false,
+          });
+        } else {
+          this.setState({
+            list: nextList,
+            isLoadFinishedAll: true,
+            isLoading: false,
+          });
+        }
+      }
+      if (
+        prevProps.Forum.isCommentResultLoading &&
+        !Forum.isCommentResultLoading &&
+        this.state.isCommentResultLoading === true
+      ) {
+        var message =
+          Forum.commentResult.code === 200
+            ? Forum.commentResult.data.msg
+            : Forum.commentResult.errorMsg;
+        var toastOptions = {
+          duration: 3000,
+          style: {
+            padding: 0,
+            zIndex: 9999,
+          },
+          textStyle: {
+            fontSize: 16,
+          },
+          type: Forum.commentResult.code !== 200 ? "danger" : "success",
+        };
+        if (Forum.commentResult.code === 401) {
+          this.toggleLoginModal();
+        }
+        g.toastTop.show(message, toastOptions);
+        this.setState(
+          {
+            isCommentResultLoading: false,
+            list: [],
+          },
+          function () {
+            self.initData();
+          }
         );
       }
-      return (
-        o.default(B, [
-          {
-            key: "componentDidUpdate",
-            value: function (G) {
-              var H = this,
-                J = this.props.Forum;
-              if (G.Forum.isLoading && !J.isLoading && true === this.state.isLoading) {
-                var K =
-                  this.state.list.length !== parseInt(J.forumList.total, 10)
-                    ? this.state.list.concat(J.forumList.list)
-                    : this.state.list;
-                K.length !== parseInt(J.forumList.total, 10) ||
-                this.state.isLoadFinishedAll
-                  ? this.setState({
-                      list: K,
-                      isLoading: false,
-                    })
-                  : this.setState({
-                      list: K,
-                      isLoadFinishedAll: true,
-                      isLoading: false,
-                    });
-              }
-              if (
-                G.Forum.isCommentResultLoading &&
-                !J.isCommentResultLoading &&
-                true === this.state.isCommentResultLoading
-              ) {
-                var N =
-                    200 === J.commentResult.code
-                      ? J.commentResult.data.msg
-                      : J.commentResult.errorMsg,
-                  P = {
-                    duration: 3000,
-                    style: {
-                      padding: 0,
-                      zIndex: 9999,
-                    },
-                    textStyle: {
-                      fontSize: 16,
-                    },
-                    type: 200 !== J.commentResult.code ? "danger" : "success",
-                  };
-                401 === J.commentResult.code && this.toggleLoginModal(),
-                  g.toastTop.show(N, P),
-                  this.setState(
-                    {
-                      isCommentResultLoading: false,
-                      list: [],
-                    },
-                    function () {
-                      H.initData();
-                    }
-                  );
-              }
-              var Q = this.props.favOnEnd;
-              Q &&
-                !G.favOnEnd === Q &&
-                (this.setState({
-                  onEnd: true,
-                }),
-                setTimeout(function () {
-                  H.onEndReached();
-                }, 1000));
-              var U = this.props.commentOnEnd;
-              U &&
-                !G.commentOnEnd === U &&
-                (this.setState({
-                  commentOnEnd: true,
-                }),
-                setTimeout(function () {
-                  H.onEndReached();
-                }, 1000)),
-                this.props.bid && this.props.bid !== G.bid && this.initData();
-            },
-          },
-          {
-            key: "componentDidMount",
-            value: function () {
-              this.initData();
-            },
-          },
-          {
-            key: "render",
-            value: function () {
-              var G = this,
-                H = this.props,
-                J = H.hideFooter,
-                K = H.listHeaderComponent,
-                N = H.scrollEnabled,
-                P = H.Forum,
-                Q = H.scroll;
-              return c.default.createElement(
-                f.View,
-                {
-                  style: {
-                    flex: 1,
-                  },
-                },
-                P.isLoading && !P.isLoadMore && c.default.createElement(I.default, null),
-                (J && true === J) || this.state.isReplyEditing
-                  ? c.default.createElement(c.default.Fragment, null)
-                  : this._renderFooter(),
-                this.state.list.length > 0 &&
-                  this.state.list[0] &&
-                  c.default.createElement(
-                    f.View,
-                    {
-                      style: [
-                        {
-                          flex: 1,
-                        },
-                        "1" === g.darkMode
-                          ? {
-                              backgroundColor: k.colors.primaryDark,
-                            }
-                          : {},
-                      ],
-                    },
-                    c.default.createElement(C.default, {
-                      isModalVisible: this.state.isLoginModalVisible,
-                      toggleModal: this.toggleLoginModal,
-                    }),
-                    c.default.createElement(f.FlatList, {
-                      data: this.state.list,
-                      ListHeaderComponent:
-                        null != K ? K : c.default.createElement(c.default.Fragment, null),
-                      renderItem: this._renderItem,
-                      keyExtractor: function (U, V) {
-                        return U.CID + "_" + U.UID + V;
-                      },
-                      onEndReached: this.onEndReached,
-                      onEndReachedThreshold: 0.3,
-                      onMomentumScrollBegin: function () {
-                        G.onEndReachedCalledDuringMomentum = false;
-                      },
-                      ListFooterComponent: function () {
-                        return G.renderLoadMore();
-                      },
-                      contentContainerStyle: {
-                        paddingBottom: 20,
-                      },
-                      scrollEnabled: null == N || N,
-                      keyboardDismissMode: "interactive",
-                      initialNumToRender: 10,
-                      windowSize: 3,
-                      removeClippedSubviews: true,
-                      maxToRenderPerBatch: 10,
-                      updateCellsBatchingPeriod: 50,
-                      refreshControl: c.default.createElement(f.RefreshControl, {
-                        refreshing: this.state.isRefreshing,
-                        onRefresh: this.onRefresh,
-                        progressViewOffset: 10,
-                      }),
-                      onScroll: Q
-                        ? f.Animated.event(
-                            [
-                              {
-                                nativeEvent: {
-                                  contentOffset: {
-                                    y: Q,
-                                  },
-                                },
-                              },
-                            ],
-                            {
-                              useNativeDriver: true,
-                            }
-                          )
-                        : function () {},
-                    })
-                  ),
-                !this.state.list.length > 0 &&
-                  !P.isLoading &&
-                  c.default.createElement(
-                    f.View,
-                    {
-                      style: [
-                        {
-                          height: 65,
-                          justifyContent: "center",
-                          alignItems: "center",
-                        },
-                        "1" === g.darkMode
-                          ? {
-                              backgroundColor: k.colors.backgroundDark,
-                            }
-                          : {},
-                      ],
-                    },
-                    c.default.createElement(
-                      f.Text,
-                      {
-                        style:
-                          "1" === g.darkMode
-                            ? {
-                                color: k.colors.textPrimaryDark,
-                              }
-                            : {},
-                      },
-                      T.lang("目前沒有留言")
-                    )
-                  )
-              );
-            },
-          },
-        ]),
-        B
-      );
-    })(c.Component),
-    w = R.connect(
-      function (j) {
-        return {
-          Forum: j.Forum,
-          Setting: j.Setting,
-          Member: j.Member,
-        };
-      },
-      {
-        forum: M.forum,
-        comment: M.comment,
+      var favOnEnd = this.props.favOnEnd;
+      if (favOnEnd && !prevProps.favOnEnd === favOnEnd) {
+        this.setState({
+          onEnd: true,
+        });
+        setTimeout(function () {
+          self.onEndReached();
+        }, 1000);
       }
-    )(F);
-  e.default = w;
-  var _ = f.StyleSheet.create({
-    loadMoreButton: {
-      padding: 10,
-      backgroundColor: k.colors.secondary,
-      borderRadius: 8,
-      margin: 10,
+      var commentOnEnd = this.props.commentOnEnd;
+      if (commentOnEnd && !prevProps.commentOnEnd === commentOnEnd) {
+        this.setState({
+          commentOnEnd: true,
+        });
+        setTimeout(function () {
+          self.onEndReached();
+        }, 1000);
+      }
+      if (this.props.bid && this.props.bid !== prevProps.bid) {
+        this.initData();
+      }
+    }
+
+    componentDidMount() {
+      this.initData();
+    }
+
+    render() {
+      var self = this;
+      var props = this.props;
+      var hideFooter = props.hideFooter;
+      var listHeaderComponent = props.listHeaderComponent;
+      var scrollEnabled = props.scrollEnabled;
+      var Forum = props.Forum;
+      var scroll = props.scroll;
+      var isDarkMode = g.darkMode === "1";
+      var hasList = this.state.list.length > 0 && this.state.list[0];
+      return React.createElement(
+        ReactNative.View,
+        {
+          style: {
+            flex: 1,
+          },
+        },
+        Forum.isLoading &&
+          !Forum.isLoadMore &&
+          React.createElement(LoadingSpinner, null),
+        (hideFooter && hideFooter === true) || this.state.isReplyEditing
+          ? React.createElement(React.Fragment, null)
+          : this.renderFooter(),
+        hasList &&
+          React.createElement(
+            ReactNative.View,
+            {
+              style: [
+                {
+                  flex: 1,
+                },
+                isDarkMode
+                  ? {
+                      backgroundColor: colors.primaryDark,
+                    }
+                  : {},
+              ],
+            },
+            React.createElement(LoginModal, {
+              isModalVisible: this.state.isLoginModalVisible,
+              toggleModal: this.toggleLoginModal,
+            }),
+            React.createElement(ReactNative.FlatList, {
+              data: this.state.list,
+              ListHeaderComponent:
+                listHeaderComponent != null
+                  ? listHeaderComponent
+                  : React.createElement(React.Fragment, null),
+              renderItem: this.renderItem,
+              keyExtractor: function (item, index) {
+                return item.CID + "_" + item.UID + index;
+              },
+              onEndReached: this.onEndReached,
+              onEndReachedThreshold: 0.3,
+              onMomentumScrollBegin: function () {
+                self.onEndReachedCalledDuringMomentum = false;
+              },
+              ListFooterComponent: function () {
+                return self.renderLoadMore();
+              },
+              contentContainerStyle: {
+                paddingBottom: 20,
+              },
+              scrollEnabled: scrollEnabled == null || scrollEnabled,
+              keyboardDismissMode: "interactive",
+              initialNumToRender: 10,
+              windowSize: 3,
+              removeClippedSubviews: true,
+              maxToRenderPerBatch: 10,
+              updateCellsBatchingPeriod: 50,
+              refreshControl: React.createElement(ReactNative.RefreshControl, {
+                refreshing: this.state.isRefreshing,
+                onRefresh: this.onRefresh,
+                progressViewOffset: 10,
+              }),
+              onScroll: scroll
+                ? ReactNative.Animated.event(
+                    [
+                      {
+                        nativeEvent: {
+                          contentOffset: {
+                            y: scroll,
+                          },
+                        },
+                      },
+                    ],
+                    {
+                      useNativeDriver: true,
+                    }
+                  )
+                : function () {},
+            })
+          ),
+        !(this.state.list.length > 0) &&
+          !Forum.isLoading &&
+          React.createElement(
+            ReactNative.View,
+            {
+              style: [
+                {
+                  height: 65,
+                  justifyContent: "center",
+                  alignItems: "center",
+                },
+                isDarkMode
+                  ? {
+                      backgroundColor: colors.backgroundDark,
+                    }
+                  : {},
+              ],
+            },
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: isDarkMode
+                  ? {
+                      color: colors.textPrimaryDark,
+                    }
+                  : {},
+              },
+              lang("目前沒有留言")
+            )
+          )
+      );
+    }
+  }
+
+  var ConnectedCommentsScreen = reactRedux.connect(
+    function (state) {
+      return {
+        Forum: state.Forum,
+        Setting: state.Setting,
+        Member: state.Member,
+      };
     },
-    loadMoreText: {
-      color: "#fff",
-    },
-  });
+    {
+      forum: forumActions.forum,
+      comment: forumActions.comment,
+    }
+  )(CommentsScreen);
+  e.default = ConnectedCommentsScreen;
 }

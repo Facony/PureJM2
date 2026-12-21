@@ -3,1092 +3,27 @@
  * deps: []
  */
 export default function __module_1919__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var n = t(r(d[1])),
-    l = t(r(d[2])),
-    o = t(r(d[3])),
-    c = t(r(d[4])),
-    u = t(r(d[5])),
-    s = t(r(d[6])),
-    f = B(r(d[7])),
-    h = r(d[8]),
-    y = r(d[9]),
-    p = t(r(d[10])),
-    x = r(d[11]),
-    E = t(r(d[12])),
-    b = t(r(d[13])),
-    w = t(r(d[14])),
-    T = r(d[15]),
-    I = B(r(d[16])),
-    C = r(d[17]),
-    V = t(r(d[18])),
-    v = t(r(d[19])),
-    P = B(r(d[20]));
-  function z(k) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      A = new WeakMap();
-    return (z = function (D) {
-      return D ? A : q;
-    })(k);
-  }
-  function B(k, q) {
-    if (!q && k && k.__esModule) return k;
-    if (null === k || ("object" != typeof k && "function" != typeof k))
-      return {
-        default: k,
-      };
-    var A = z(q);
-    if (A && A.has(k)) return A.get(k);
-    var D = {},
-      F = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var G in k)
-      if ("default" !== G && Object.prototype.hasOwnProperty.call(k, G)) {
-        var H = F ? Object.getOwnPropertyDescriptor(k, G) : null;
-        H && (H.get || H.set) ? Object.defineProperty(D, G, H) : (D[G] = k[G]);
-      }
-    return (D.default = k), A && A.set(k, D), D;
-  }
-  function R() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (k) {
-      return false;
-    }
-  }
-  var S = (function (k) {
-    c.default(F, k);
-    var q,
-      A,
-      D =
-        ((q = F),
-        (A = R()),
-        function () {
-          var G,
-            H = s.default(q);
-          if (A) {
-            var J = s.default(this).constructor;
-            G = Reflect.construct(H, arguments, J);
-          } else G = H.apply(this, arguments);
-          return u.default(this, G);
-        });
-    function F() {
-      var G;
-      l.default(this, F);
-      for (var H = arguments.length, J = new Array(H), K = 0; K < H; K++)
-        J[K] = arguments[K];
-      return (
-        ((G = D.call.apply(D, [this].concat(J))).state = {
-          modalVisible: false,
-          currentModal: 0,
-        }),
-        (G.toggleModal = function (L) {
-          G.setState(function (M) {
-            return {
-              modalVisible: !M.modalVisible,
-              currentModal: void 0 !== L ? L : M.currentModal,
-            };
-          });
-        }),
-        (G.onPressCopy = function () {
-          var L,
-            M = G.props.Member;
-          h.Clipboard.setString(null == (L = M.memberInfo) ? void 0 : L.invitation_url),
-            G.toast.show("已複製到剪貼板", {
-              duration: 1000,
-              type: "normal",
-            });
-        }),
-        (G.getNextQuarter = function () {
-          var L = new Date().getMonth() + 1;
-          return (
-            ["1月", "4月", "7月", "10月"][(Math.floor((L - 1) / 3) + 1) % 4] + "重新計算"
-          );
-        }),
-        (G.renderHeader = function (L, M, N) {
-          return f.default.createElement(
-            h.View,
-            {
-              style: j.headContainer,
-            },
-            L.title(),
-            f.default.createElement(b.default, {
-              name: N ? "angle-up" : "angle-down",
-              size: 16,
-              color: "white",
-            })
-          );
-        }),
-        (G.renderBody = function (L) {
-          return f.default.createElement(
-            h.View,
-            {
-              style: j.body,
-            },
-            f.default.createElement(
-              h.Text,
-              {
-                style: j.bodyText,
-              },
-              L.body
-            )
-          );
-        }),
-        (G.coinBuyCharge = function () {
-          v.default.fetchPost(P.API_COIN_BUY_CHARGE, {}, function (L) {
-            var M = L.data.msg,
-              N = {
-                duration: 3000,
-                style: {
-                  padding: 0,
-                  zIndex: 9999,
-                },
-                textStyle: {
-                  fontSize: 16,
-                },
-                type: "fail" === L.data.status ? "danger" : "success",
-              };
-            "fail" === L.data.status && G.toast.show(M, N),
-              "ok" === L.data.status &&
-                (G.toggleModal(),
-                g.toastTop.show(M, N),
-                setTimeout(function () {
-                  return G.props.refreshData();
-                }, 1000));
-          });
-        }),
-        G
-      );
-    }
-    return (
-      o.default(F, [
-        {
-          key: "render",
-          value: function () {
-            var G = this,
-              H = [
-                {
-                  id: 1,
-                  title: function () {
-                    return f.default.createElement(
-                      h.View,
-                      {
-                        style: {
-                          flexDirection: "row",
-                          alignItems: "center",
-                        },
-                      },
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.headText,
-                        },
-                        x.lang("什麼是J罐")
-                      ),
-                      f.default.createElement(E.default, {
-                        source: r(d[21]),
-                        style: j.headJarIcon,
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.headText,
-                        },
-                        x.lang("?什麼是充能")
-                      ),
-                      f.default.createElement(E.default, {
-                        source: r(d[22]),
-                        style: j.headChargeIcon,
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.headText,
-                        },
-                        x.lang("?")
-                      )
-                    );
-                  },
-                  body: x.lang(
-                    "J罐是一種禁漫天堂專屬的能源道具，只要將J罐充能至滿後使用就能長時間隱蔽站內所有廣告"
-                  ),
-                },
-                {
-                  id: 2,
-                  title: function () {
-                    return f.default.createElement(
-                      h.View,
-                      {
-                        style: {
-                          flexDirection: "row",
-                          alignItems: "center",
-                        },
-                      },
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.headText,
-                        },
-                        x.lang("如何賺取J罐")
-                      ),
-                      f.default.createElement(E.default, {
-                        source: r(d[21]),
-                        style: j.headJarIcon,
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.headText,
-                        },
-                        x.lang("or充能")
-                      ),
-                      f.default.createElement(E.default, {
-                        source: r(d[22]),
-                        style: j.headChargeIcon,
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.headText,
-                        },
-                        x.lang("?")
-                      )
-                    );
-                  },
-                  body: x.lang("能量能藉由完成站內任務獲得後進行充能"),
-                },
-                {
-                  id: 3,
-                  title: function () {
-                    return f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headText,
-                      },
-                      x.lang("未到期再兌換是否累加?")
-                    );
-                  },
-                  body: x.lang(
-                    "未到期的能量都可以進行累加，但一旦到期便作廢，請注意使用期限"
-                  ),
-                },
-                {
-                  id: 4,
-                  title: function () {
-                    return f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headText,
-                      },
-                      x.lang("APP和網頁是否需要分開兌換?")
-                    );
-                  },
-                  body: x.lang("APP和網頁可以合併使用喔"),
-                },
-              ],
-              J = this.props,
-              K = J.Setting,
-              L = J.Member,
-              M = J.isRefreshing,
-              N = this.state,
-              O = N.modalVisible,
-              Q = N.currentModal,
-              U = L.isLogin,
-              W = L.memberInfo,
-              X = null == W ? void 0 : W.ad_free,
-              Y = null == W ? void 0 : W.ad_free_before,
-              Z = null == W ? void 0 : W.jar,
-              aa = null == W ? void 0 : W.charge,
-              ab = null == W ? void 0 : W.invitation_qrcode,
-              ac = null == W ? void 0 : W.invitation_url,
-              ad = null == W ? void 0 : W.invited_cnt;
-            return f.default.createElement(
-              h.View,
-              null,
-              f.default.createElement(
-                h.View,
-                {
-                  style: j.headerPerson,
-                },
-                f.default.createElement(p.default, null),
-                U &&
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: j.headerPersonRow,
-                    },
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        onPress: function () {
-                          G.toggleModal(2);
-                        },
-                      },
-                      f.default.createElement(h.Image, {
-                        source: {
-                          uri: K.info.img_host + "/media/users/" + W.photo,
-                        },
-                        style: j.headerPersonRowAvatar,
-                        resizeMode: "cover",
-                      }),
-                      f.default.createElement(
-                        h.View,
-                        {
-                          style: {
-                            position: "absolute",
-                            right: 0,
-                            bottom: 20,
-                          },
-                        },
-                        f.default.createElement(b.default, {
-                          name: "qrcode",
-                          size: 20,
-                          color: "white",
-                        })
-                      )
-                    ),
-                    f.default.createElement(
-                      h.View,
-                      null,
-                      f.default.createElement(
-                        h.View,
-                        {
-                          style: j.memberInfoContainer,
-                        },
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: j.memberInfoText,
-                          },
-                          "Hi！"
-                        ),
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: [j.memberInfoText, j.boldText],
-                          },
-                          W.username + " · "
-                        ),
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: [j.memberInfoText, j.secondaryText],
-                          },
-                          W.level_name
-                        )
-                      ),
-                      f.default.createElement(
-                        h.View,
-                        {
-                          style: j.badgesContainer,
-                        },
-                        L.memberInfo.badges &&
-                          L.memberInfo.badges.map(function (ae, af) {
-                            return f.default.createElement(E.default, {
-                              key: af,
-                              source: {
-                                uri: K.info.img_host + ae.content,
-                              },
-                              style: j.badge,
-                            });
-                          })
-                      ),
-                      f.default.createElement(
-                        h.View,
-                        {
-                          style: j.statusContainer,
-                        },
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: [j.memberInfoText, j.boldText],
-                          },
-                          x.lang("狀態：")
-                        ),
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: [j.memberInfoText, j.secondaryText, j.boldText],
-                          },
-                          X ? x.lang("超級JM人") : x.lang("普通JM人")
-                        ),
-                        f.default.createElement(
-                          h.View,
-                          {
-                            style: [
-                              j.statusTimeContainer,
-                              !X && {
-                                backgroundColor: "none",
-                              },
-                            ],
-                          },
-                          f.default.createElement(
-                            h.Text,
-                            {
-                              style: j.statusTimeText,
-                            },
-                            X ? Y : ""
-                          )
-                        )
-                      )
-                    )
-                  )
-              ),
-              f.default.createElement(
-                h.View,
-                {
-                  style: j.headerInfoContainer,
-                },
-                f.default.createElement(
-                  h.View,
-                  {
-                    style: j.headerInfo,
-                  },
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: [
-                        j.headerInfoItem,
-                        {
-                          flex: 2,
-                        },
-                      ],
-                    },
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemContent,
-                      },
-                      x.lang("經驗值")
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemTitle,
-                      },
-                      !U || M ? "----" : W.exp + "/" + W.nextLevelExp
-                    )
-                  ),
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: [
-                        j.headerInfoItem,
-                        {
-                          flex: 1,
-                        },
-                      ],
-                    },
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemContent,
-                      },
-                      x.lang("LV")
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemTitle,
-                      },
-                      !U || M ? "----" : W.level
-                    )
-                  ),
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: [
-                        j.headerInfoItem,
-                        {
-                          flex: 1,
-                        },
-                      ],
-                    },
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemContent,
-                      },
-                      x.lang("J Coins")
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemTitle,
-                      },
-                      !U || M ? "----" : W.coin
-                    )
-                  ),
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: [
-                        j.headerInfoItem,
-                        {
-                          flex: 2,
-                        },
-                      ],
-                    },
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemContent,
-                      },
-                      x.lang("可收藏數量")
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.headerInfoItemTitle,
-                      },
-                      !U || M ? "----" : W.album_favorites + "/" + W.album_favorites_max
-                    )
-                  )
-                ),
-                f.default.createElement(
-                  h.View,
-                  {
-                    style: j.headerInfo,
-                  },
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: j.chargeAndJarWrapper,
-                    },
-                    (function () {
-                      var ae = 0;
-                      if (aa && "string" == typeof aa) {
-                        var af = aa.split("/").map(Number),
-                          ag = n.default(af, 2);
-                        ae = (ag[0] / ag[1]) * 100;
-                      }
-                      var ah = ae.toFixed(2) + "%";
-                      return f.default.createElement(
-                        h.View,
-                        {
-                          style: j.chargeProgressContainer,
-                        },
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: j.chargeInfoText,
-                          },
-                          x.lang("充能")
-                        ),
-                        f.default.createElement(
-                          h.View,
-                          {
-                            style: j.chargeProgressInnerContainer,
-                          },
-                          f.default.createElement(
-                            h.Text,
-                            {
-                              style: j.chargeProgressText,
-                            },
-                            !U || M ? x.lang("????") : aa
-                          ),
-                          f.default.createElement(
-                            h.View,
-                            {
-                              style: j.chargeProgressIconContainer,
-                            },
-                            f.default.createElement(E.default, {
-                              style: j.chargeProgressIcon,
-                              source: r(d[22]),
-                            })
-                          ),
-                          f.default.createElement(
-                            h.View,
-                            {
-                              style: j.chargeProgressBarWrapper,
-                            },
-                            f.default.createElement(
-                              h.View,
-                              {
-                                style: j.chargeProgressBarBackground,
-                              },
-                              f.default.createElement(
-                                h.View,
-                                {
-                                  style: {
-                                    width: "100%",
-                                    backgroundColor: "white",
-                                    height: 12,
-                                    borderRadius: 16,
-                                  },
-                                },
-                                f.default.createElement(h.View, {
-                                  style: [
-                                    j.chargeProgressBar,
-                                    {
-                                      width: ah,
-                                    },
-                                  ],
-                                })
-                              )
-                            )
-                          )
-                        )
-                      );
-                    })(),
-                    f.default.createElement(
-                      h.View,
-                      {
-                        style: j.jarInfoContainer,
-                      },
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.chargeInfoText,
-                        },
-                        x.lang("J罐")
-                      ),
-                      f.default.createElement(
-                        h.View,
-                        {
-                          style: j.jarIconContainer,
-                        },
-                        f.default.createElement(E.default, {
-                          style: j.jarIcon,
-                          source: r(d[21]),
-                        }),
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: j.jarInfoCount,
-                          },
-                          !U || M ? x.lang("??/??") : Z
-                        )
-                      )
-                    )
-                  )
-                ),
-                f.default.createElement(
-                  h.View,
-                  {
-                    style: j.headerInfo,
-                  },
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: j.actionButtonWrapper,
-                    },
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        disabled: !U || M,
-                        onPress: function () {
-                          return G.toggleModal(0);
-                        },
-                        style: j.actionButton,
-                      },
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.actionButtonText,
-                        },
-                        x.lang("兌換充能")
-                      )
-                    ),
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        disabled: !U || M,
-                        onPress: function () {
-                          return I.navigate("RedeemJCharge");
-                        },
-                        style: j.actionButton,
-                      },
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.actionButtonText,
-                        },
-                        x.lang("開啟無敵")
-                      )
-                    )
-                  ),
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: j.helpButtonWrapper,
-                    },
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        style: j.helpButton,
-                        onPress: function () {
-                          return G.toggleModal(1);
-                        },
-                      },
-                      f.default.createElement(b.default, {
-                        name: "question-circle",
-                        size: 16,
-                        color: y.colors.secondary,
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: j.helpButtonText,
-                        },
-                        x.lang("充能和J罐?")
-                      )
-                    )
-                  )
-                )
-              ),
-              f.default.createElement(
-                w.default,
-                {
-                  animationType: "slide",
-                  isVisible: O,
-                },
-                f.default.createElement(V.default, {
-                  ref: function (ae) {
-                    return (G.toast = ae);
-                  },
-                  placement: "top",
-                }),
-                2 === Q &&
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: {
-                        padding: 40,
-                        paddingBottom: 5,
-                        backgroundColor: "white",
-                        margin: 20,
-                      },
-                    },
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        onPress: function () {
-                          return G.toggleModal();
-                        },
-                        style: j.modalCloseButton,
-                      },
-                      f.default.createElement(b.default, {
-                        name: "times",
-                        size: 16,
-                        color: y.colors.tertiary,
-                      })
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: {
-                          fontSize: 20,
-                          fontWeight: "bold",
-                          alignSelf: "center",
-                        },
-                      },
-                      W.username
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: {
-                          fontSize: 18,
-                          fontWeight: "bold",
-                          alignSelf: "center",
-                        },
-                      },
-                      x.lang("邀請碼")
-                    ),
-                    f.default.createElement(E.default, {
-                      source: {
-                        uri: ab,
-                      },
-                      style: {
-                        width: 120,
-                        height: 120,
-                        marginBottom: 10,
-                        alignSelf: "center",
-                      },
-                    }),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: {
-                          fontSize: 14,
-                        },
-                      },
-                      x.lang("邀請連結：")
-                    ),
-                    f.default.createElement(
-                      h.View,
-                      {
-                        style: {
-                          flexDirection: "row",
-                        },
-                      },
-                      f.default.createElement(
-                        h.View,
-                        {
-                          style: {
-                            backgroundColor: y.colors.main,
-                            paddingVertical: 5,
-                            paddingHorizontal: 10,
-                            flex: 1,
-                            borderTopLeftRadius: 3,
-                            borderBottomLeftRadius: 3,
-                          },
-                        },
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: {
-                              fontSize: 12,
-                              color: "white",
-                            },
-                          },
-                          ac
-                        )
-                      ),
-                      f.default.createElement(
-                        h.TouchableOpacity,
-                        {
-                          onPress: this.onPressCopy,
-                          style: {
-                            backgroundColor: y.colors.secondary,
-                            padding: 5,
-                            borderTopRightRadius: 3,
-                            borderBottomRightRadius: 3,
-                            justifyContent: "center",
-                          },
-                        },
-                        f.default.createElement(
-                          h.Text,
-                          {
-                            style: {
-                              fontSize: 12,
-                              color: "white",
-                            },
-                          },
-                          x.lang("複製")
-                        )
-                      )
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: {
-                          fontSize: 12,
-                          color: y.colors.secondary,
-                          alignSelf: "center",
-                          marginTop: 3,
-                        },
-                      },
-                      "已邀請人數：" + ad + "/10"
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: {
-                          fontSize: 12,
-                          color: y.colors.secondary,
-                          alignSelf: "center",
-                          marginTop: 3,
-                        },
-                      },
-                      this.getNextQuarter()
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: {
-                          fontSize: 14,
-                          alignSelf: "center",
-                          marginTop: 10,
-                        },
-                      },
-                      x.lang("＊每季重置邀請人數，邀請1人+3充能")
-                    )
-                  ),
-                1 === Q &&
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: {
-                        padding: 20,
-                        backgroundColor: "white",
-                        alignItems: "center",
-                      },
-                    },
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        onPress: function () {
-                          return G.toggleModal();
-                        },
-                        style: j.modalCloseButton,
-                      },
-                      f.default.createElement(b.default, {
-                        name: "times",
-                        size: 16,
-                        color: y.colors.tertiary,
-                      })
-                    ),
-                    f.default.createElement(
-                      h.Text,
-                      {
-                        style: j.faqTitle,
-                      },
-                      x.lang("常見問題")
-                    ),
-                    f.default.createElement(C.AccordionList, {
-                      list: H,
-                      header: this.renderHeader,
-                      body: this.renderBody,
-                      keyExtractor: function (ae) {
-                        return "" + ae.id;
-                      },
-                    })
-                  ),
-                0 === Q &&
-                  f.default.createElement(
-                    h.View,
-                    {
-                      style: {
-                        paddingTop: 40,
-                        paddingBottom: 20,
-                        backgroundColor: "white",
-                        alignItems: "center",
-                      },
-                    },
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        onPress: function () {
-                          return G.toggleModal();
-                        },
-                        style: j.modalCloseButton,
-                      },
-                      f.default.createElement(b.default, {
-                        name: "times",
-                        size: 16,
-                        color: y.colors.tertiary,
-                      })
-                    ),
-                    f.default.createElement(
-                      h.View,
-                      {
-                        style: {
-                          flexDirection: "row",
-                          alignItems: "center",
-                        },
-                      },
-                      f.default.createElement(E.default, {
-                        source: r(d[23]),
-                        style: {
-                          width: 30,
-                          height: 30,
-                          marginRight: 10,
-                        },
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: {
-                            fontSize: 26,
-                            marginRight: 5,
-                            fontWeight: "bold",
-                          },
-                        },
-                        x.lang("10,000")
-                      ),
-                      f.default.createElement(h.Text, null, x.lang("JCoin"))
-                    ),
-                    f.default.createElement(E.default, {
-                      source: r(d[24]),
-                      style: {
-                        width: 30,
-                        height: 30,
-                        margin: 15,
-                      },
-                    }),
-                    f.default.createElement(
-                      h.View,
-                      {
-                        style: {
-                          flexDirection: "row",
-                          alignItems: "center",
-                        },
-                      },
-                      f.default.createElement(E.default, {
-                        source: r(d[22]),
-                        style: {
-                          width: 18,
-                          height: 30,
-                          marginRight: 10,
-                        },
-                      }),
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: {
-                            fontSize: 26,
-                            marginRight: 5,
-                            fontWeight: "bold",
-                          },
-                        },
-                        x.lang("1")
-                      ),
-                      f.default.createElement(h.Text, null, x.lang("充能"))
-                    ),
-                    f.default.createElement(T.Divider, {
-                      style: {
-                        width: "90%",
-                        height: 1,
-                        marginVertical: 20,
-                      },
-                    }),
-                    f.default.createElement(
-                      h.TouchableOpacity,
-                      {
-                        style: {
-                          paddingVertical: 5,
-                          paddingHorizontal: 30,
-                          backgroundColor: y.colors.secondary,
-                          marginVertical: 5,
-                          borderRadius: 50,
-                        },
-                        onPress: this.coinBuyCharge,
-                      },
-                      f.default.createElement(
-                        h.Text,
-                        {
-                          style: {
-                            color: "white",
-                            fontSize: 26,
-                            fontWeight: "bold",
-                          },
-                        },
-                        x.lang("確認兌換")
-                      )
-                    )
-                  )
-              )
-            );
-          },
-        },
-      ]),
-      F
-    );
-  })(f.Component);
-  e.default = S;
-  var j = h.StyleSheet.create({
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[7]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[8]),
+    colors = r(d[9]).colors,
+    Loading = interopDefault(r(d[10])).default,
+    lang = r(d[11]).lang,
+    FastImage = interopDefault(r(d[12])).default,
+    Icon = interopDefault(r(d[13])).default,
+    Modal = interopDefault(r(d[14])).default,
+    Divider = r(d[15]).Divider,
+    navigationActions = r(d[16]),
+    AccordionList = r(d[17]).AccordionList,
+    Toast = interopDefault(r(d[18])).default,
+    apiClient = interopDefault(r(d[19])).default,
+    endpoints = r(d[20]);
+
+  var styles = ReactNative.StyleSheet.create({
     headerPerson: {
       flex: 1,
       flexDirection: "row",
@@ -1119,7 +54,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
       fontWeight: "bold",
     },
     secondaryText: {
-      color: y.colors.secondary,
+      color: colors.secondary,
     },
     badgesContainer: {
       flexDirection: "row",
@@ -1168,7 +103,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
       padding: 10,
     },
     headerInfoItemTitle: {
-      color: y.colors.secondary,
+      color: colors.secondary,
       fontSize: 12,
     },
     headerInfoItemContent: {
@@ -1217,13 +152,13 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
     },
     chargeProgressBarBackground: {
       width: "100%",
-      backgroundColor: y.colors.secondary,
+      backgroundColor: colors.secondary,
       height: 16,
       borderRadius: 16,
       padding: 2,
     },
     chargeProgressBar: {
-      backgroundColor: y.colors.secondary,
+      backgroundColor: colors.secondary,
       height: 12,
       borderRadius: 16,
     },
@@ -1248,7 +183,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
       height: 16,
     },
     jarInfoCount: {
-      color: y.colors.secondary,
+      color: colors.secondary,
       fontSize: 12,
       marginLeft: 3,
     },
@@ -1259,7 +194,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
       flexDirection: "row",
     },
     actionButton: {
-      backgroundColor: y.colors.secondary,
+      backgroundColor: colors.secondary,
       padding: 5,
       borderRadius: 5,
       marginRight: 20,
@@ -1284,17 +219,17 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
     },
     helpButtonText: {
       fontSize: 12,
-      color: y.colors.secondary,
+      color: colors.secondary,
     },
     faqTitle: {
       fontSize: 36,
-      color: y.colors.secondary,
+      color: colors.secondary,
       fontWeight: "bold",
       textAlign: "center",
       marginBottom: 10,
     },
     headContainer: {
-      backgroundColor: y.colors.secondary,
+      backgroundColor: colors.secondary,
       marginTop: 10,
       paddingVertical: 10,
       paddingHorizontal: 15,
@@ -1332,4 +267,1021 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
       padding: 20,
     },
   });
+
+  // 会员 J罐/充能面板：会员信息、充能与 J 罐进度、兑换充能、邀请二维码、FAQ 与兑换确认弹窗。
+  class ChargeJarPanel extends React.Component {
+    constructor(props) {
+      super(props);
+      this.state = {
+        modalVisible: false,
+        currentModal: 0,
+      };
+      this.toggleModal = (modalIndex) => {
+        this.setState(function (state) {
+          return {
+            modalVisible: !state.modalVisible,
+            currentModal:
+              modalIndex !== undefined ? modalIndex : state.currentModal,
+          };
+        });
+      };
+      this.onPressCopy = () => {
+        var Member = this.props.Member;
+        ReactNative.Clipboard.setString(
+          Member.memberInfo == null
+            ? undefined
+            : Member.memberInfo.invitation_url
+        );
+        this.toast.show("已複製到剪貼板", {
+          duration: 1000,
+          type: "normal",
+        });
+      };
+      this.getNextQuarter = () => {
+        var month = new Date().getMonth() + 1;
+        return (
+          ["1月", "4月", "7月", "10月"][
+            (Math.floor((month - 1) / 3) + 1) % 4
+          ] + "重新計算"
+        );
+      };
+      this.renderHeader = (item, expanded, isOpen) => {
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: styles.headContainer,
+          },
+          item.title(),
+          React.createElement(Icon, {
+            name: isOpen ? "angle-up" : "angle-down",
+            size: 16,
+            color: "white",
+          })
+        );
+      };
+      this.renderBody = (item) => {
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: styles.body,
+          },
+          React.createElement(
+            ReactNative.Text,
+            {
+              style: styles.bodyText,
+            },
+            item.body
+          )
+        );
+      };
+      this.coinBuyCharge = () => {
+        apiClient.fetchPost(endpoints.API_COIN_BUY_CHARGE, {}, (response) => {
+          var message = response.data.msg;
+          var toastOptions = {
+            duration: 3000,
+            style: {
+              padding: 0,
+              zIndex: 9999,
+            },
+            textStyle: {
+              fontSize: 16,
+            },
+            type: response.data.status === "fail" ? "danger" : "success",
+          };
+          if (response.data.status === "fail") {
+            this.toast.show(message, toastOptions);
+          }
+          if (response.data.status === "ok") {
+            this.toggleModal();
+            g.toastTop.show(message, toastOptions);
+            setTimeout(() => this.props.refreshData(), 1000);
+          }
+        });
+      };
+    }
+
+    render() {
+      var self = this;
+      var faqList = [
+        {
+          id: 1,
+          title: function () {
+            return React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  flexDirection: "row",
+                  alignItems: "center",
+                },
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headText,
+                },
+                lang("什麼是J罐")
+              ),
+              React.createElement(FastImage, {
+                source: r(d[21]),
+                style: styles.headJarIcon,
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headText,
+                },
+                lang("?什麼是充能")
+              ),
+              React.createElement(FastImage, {
+                source: r(d[22]),
+                style: styles.headChargeIcon,
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headText,
+                },
+                lang("?")
+              )
+            );
+          },
+          body: lang(
+            "J罐是一種禁漫天堂專屬的能源道具，只要將J罐充能至滿後使用就能長時間隱蔽站內所有廣告"
+          ),
+        },
+        {
+          id: 2,
+          title: function () {
+            return React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  flexDirection: "row",
+                  alignItems: "center",
+                },
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headText,
+                },
+                lang("如何賺取J罐")
+              ),
+              React.createElement(FastImage, {
+                source: r(d[21]),
+                style: styles.headJarIcon,
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headText,
+                },
+                lang("or充能")
+              ),
+              React.createElement(FastImage, {
+                source: r(d[22]),
+                style: styles.headChargeIcon,
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headText,
+                },
+                lang("?")
+              )
+            );
+          },
+          body: lang("能量能藉由完成站內任務獲得後進行充能"),
+        },
+        {
+          id: 3,
+          title: function () {
+            return React.createElement(
+              ReactNative.Text,
+              {
+                style: styles.headText,
+              },
+              lang("未到期再兌換是否累加?")
+            );
+          },
+          body: lang(
+            "未到期的能量都可以進行累加，但一旦到期便作廢，請注意使用期限"
+          ),
+        },
+        {
+          id: 4,
+          title: function () {
+            return React.createElement(
+              ReactNative.Text,
+              {
+                style: styles.headText,
+              },
+              lang("APP和網頁是否需要分開兌換?")
+            );
+          },
+          body: lang("APP和網頁可以合併使用喔"),
+        },
+      ];
+      var props = this.props;
+      var Setting = props.Setting;
+      var Member = props.Member;
+      var isRefreshing = props.isRefreshing;
+      var state = this.state;
+      var modalVisible = state.modalVisible;
+      var currentModal = state.currentModal;
+      var isLogin = Member.isLogin;
+      var memberInfo = Member.memberInfo;
+      var adFree = memberInfo == null ? undefined : memberInfo.ad_free;
+      var adFreeBefore =
+        memberInfo == null ? undefined : memberInfo.ad_free_before;
+      var jar = memberInfo == null ? undefined : memberInfo.jar;
+      var charge = memberInfo == null ? undefined : memberInfo.charge;
+      var invitationQrcode =
+        memberInfo == null ? undefined : memberInfo.invitation_qrcode;
+      var invitationUrl =
+        memberInfo == null ? undefined : memberInfo.invitation_url;
+      var invitedCount =
+        memberInfo == null ? undefined : memberInfo.invited_cnt;
+      return React.createElement(
+        ReactNative.View,
+        null,
+        React.createElement(
+          ReactNative.View,
+          {
+            style: styles.headerPerson,
+          },
+          React.createElement(Loading, null),
+          isLogin &&
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.headerPersonRow,
+              },
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  onPress: function () {
+                    self.toggleModal(2);
+                  },
+                },
+                React.createElement(ReactNative.Image, {
+                  source: {
+                    uri: Setting.info.img_host + "/media/users/" + memberInfo.photo,
+                  },
+                  style: styles.headerPersonRowAvatar,
+                  resizeMode: "cover",
+                }),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: {
+                      position: "absolute",
+                      right: 0,
+                      bottom: 20,
+                    },
+                  },
+                  React.createElement(Icon, {
+                    name: "qrcode",
+                    size: 20,
+                    color: "white",
+                  })
+                )
+              ),
+              React.createElement(
+                ReactNative.View,
+                null,
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.memberInfoContainer,
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: styles.memberInfoText,
+                    },
+                    "Hi！"
+                  ),
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [styles.memberInfoText, styles.boldText],
+                    },
+                    memberInfo.username + " · "
+                  ),
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [styles.memberInfoText, styles.secondaryText],
+                    },
+                    memberInfo.level_name
+                  )
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.badgesContainer,
+                  },
+                  Member.memberInfo.badges &&
+                    Member.memberInfo.badges.map(function (badge, index) {
+                      return React.createElement(FastImage, {
+                        key: index,
+                        source: {
+                          uri: Setting.info.img_host + badge.content,
+                        },
+                        style: styles.badge,
+                      });
+                    })
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.statusContainer,
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [styles.memberInfoText, styles.boldText],
+                    },
+                    lang("狀態：")
+                  ),
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [
+                        styles.memberInfoText,
+                        styles.secondaryText,
+                        styles.boldText,
+                      ],
+                    },
+                    adFree ? lang("超級JM人") : lang("普通JM人")
+                  ),
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: [
+                        styles.statusTimeContainer,
+                        !adFree && {
+                          backgroundColor: "none",
+                        },
+                      ],
+                    },
+                    React.createElement(
+                      ReactNative.Text,
+                      {
+                        style: styles.statusTimeText,
+                      },
+                      adFree ? adFreeBefore : ""
+                    )
+                  )
+                )
+              )
+            )
+        ),
+        React.createElement(
+          ReactNative.View,
+          {
+            style: styles.headerInfoContainer,
+          },
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.headerInfo,
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: [
+                  styles.headerInfoItem,
+                  {
+                    flex: 2,
+                  },
+                ],
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemContent,
+                },
+                lang("經驗值")
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemTitle,
+                },
+                !isLogin || isRefreshing
+                  ? "----"
+                  : memberInfo.exp + "/" + memberInfo.nextLevelExp
+              )
+            ),
+            React.createElement(
+              ReactNative.View,
+              {
+                style: [
+                  styles.headerInfoItem,
+                  {
+                    flex: 1,
+                  },
+                ],
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemContent,
+                },
+                lang("LV")
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemTitle,
+                },
+                !isLogin || isRefreshing ? "----" : memberInfo.level
+              )
+            ),
+            React.createElement(
+              ReactNative.View,
+              {
+                style: [
+                  styles.headerInfoItem,
+                  {
+                    flex: 1,
+                  },
+                ],
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemContent,
+                },
+                lang("J Coins")
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemTitle,
+                },
+                !isLogin || isRefreshing ? "----" : memberInfo.coin
+              )
+            ),
+            React.createElement(
+              ReactNative.View,
+              {
+                style: [
+                  styles.headerInfoItem,
+                  {
+                    flex: 2,
+                  },
+                ],
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemContent,
+                },
+                lang("可收藏數量")
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.headerInfoItemTitle,
+                },
+                !isLogin || isRefreshing
+                  ? "----"
+                  : memberInfo.album_favorites +
+                    "/" +
+                    memberInfo.album_favorites_max
+              )
+            )
+          ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.headerInfo,
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.chargeAndJarWrapper,
+              },
+              (function () {
+                var progressPercent = 0;
+                if (charge && typeof charge === "string") {
+                  var parts = charge.split("/").map(Number);
+                  progressPercent = (parts[0] / parts[1]) * 100;
+                }
+                var progressWidth = progressPercent.toFixed(2) + "%";
+                return React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.chargeProgressContainer,
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: styles.chargeInfoText,
+                    },
+                    lang("充能")
+                  ),
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: styles.chargeProgressInnerContainer,
+                    },
+                    React.createElement(
+                      ReactNative.Text,
+                      {
+                        style: styles.chargeProgressText,
+                      },
+                      !isLogin || isRefreshing ? lang("????") : charge
+                    ),
+                    React.createElement(
+                      ReactNative.View,
+                      {
+                        style: styles.chargeProgressIconContainer,
+                      },
+                      React.createElement(FastImage, {
+                        style: styles.chargeProgressIcon,
+                        source: r(d[22]),
+                      })
+                    ),
+                    React.createElement(
+                      ReactNative.View,
+                      {
+                        style: styles.chargeProgressBarWrapper,
+                      },
+                      React.createElement(
+                        ReactNative.View,
+                        {
+                          style: styles.chargeProgressBarBackground,
+                        },
+                        React.createElement(
+                          ReactNative.View,
+                          {
+                            style: {
+                              width: "100%",
+                              backgroundColor: "white",
+                              height: 12,
+                              borderRadius: 16,
+                            },
+                          },
+                          React.createElement(ReactNative.View, {
+                            style: [
+                              styles.chargeProgressBar,
+                              {
+                                width: progressWidth,
+                              },
+                            ],
+                          })
+                        )
+                      )
+                    )
+                  )
+                );
+              })(),
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.jarInfoContainer,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: styles.chargeInfoText,
+                  },
+                  lang("J罐")
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.jarIconContainer,
+                  },
+                  React.createElement(FastImage, {
+                    style: styles.jarIcon,
+                    source: r(d[21]),
+                  }),
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: styles.jarInfoCount,
+                    },
+                    !isLogin || isRefreshing ? lang("??/??") : jar
+                  )
+                )
+              )
+            )
+          ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.headerInfo,
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.actionButtonWrapper,
+              },
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  disabled: !isLogin || isRefreshing,
+                  onPress: function () {
+                    return self.toggleModal(0);
+                  },
+                  style: styles.actionButton,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: styles.actionButtonText,
+                  },
+                  lang("兌換充能")
+                )
+              ),
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  disabled: !isLogin || isRefreshing,
+                  onPress: function () {
+                    return navigationActions.navigate("RedeemJCharge");
+                  },
+                  style: styles.actionButton,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: styles.actionButtonText,
+                  },
+                  lang("開啟無敵")
+                )
+              )
+            ),
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.helpButtonWrapper,
+              },
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  style: styles.helpButton,
+                  onPress: function () {
+                    return self.toggleModal(1);
+                  },
+                },
+                React.createElement(Icon, {
+                  name: "question-circle",
+                  size: 16,
+                  color: colors.secondary,
+                }),
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: styles.helpButtonText,
+                  },
+                  lang("充能和J罐?")
+                )
+              )
+            )
+          )
+        ),
+        React.createElement(
+          Modal,
+          {
+            animationType: "slide",
+            isVisible: modalVisible,
+          },
+          React.createElement(Toast, {
+            ref: function (node) {
+              return (self.toast = node);
+            },
+            placement: "top",
+          }),
+          currentModal === 2 &&
+            React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  padding: 40,
+                  paddingBottom: 5,
+                  backgroundColor: "white",
+                  margin: 20,
+                },
+              },
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  onPress: function () {
+                    return self.toggleModal();
+                  },
+                  style: styles.modalCloseButton,
+                },
+                React.createElement(Icon, {
+                  name: "times",
+                  size: 16,
+                  color: colors.tertiary,
+                })
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: {
+                    fontSize: 20,
+                    fontWeight: "bold",
+                    alignSelf: "center",
+                  },
+                },
+                memberInfo.username
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: {
+                    fontSize: 18,
+                    fontWeight: "bold",
+                    alignSelf: "center",
+                  },
+                },
+                lang("邀請碼")
+              ),
+              React.createElement(FastImage, {
+                source: {
+                  uri: invitationQrcode,
+                },
+                style: {
+                  width: 120,
+                  height: 120,
+                  marginBottom: 10,
+                  alignSelf: "center",
+                },
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: {
+                    fontSize: 14,
+                  },
+                },
+                lang("邀請連結：")
+              ),
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                  },
+                },
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: {
+                      backgroundColor: colors.main,
+                      paddingVertical: 5,
+                      paddingHorizontal: 10,
+                      flex: 1,
+                      borderTopLeftRadius: 3,
+                      borderBottomLeftRadius: 3,
+                    },
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: {
+                        fontSize: 12,
+                        color: "white",
+                      },
+                    },
+                    invitationUrl
+                  )
+                ),
+                React.createElement(
+                  ReactNative.TouchableOpacity,
+                  {
+                    onPress: this.onPressCopy,
+                    style: {
+                      backgroundColor: colors.secondary,
+                      padding: 5,
+                      borderTopRightRadius: 3,
+                      borderBottomRightRadius: 3,
+                      justifyContent: "center",
+                    },
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: {
+                        fontSize: 12,
+                        color: "white",
+                      },
+                    },
+                    lang("複製")
+                  )
+                )
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: {
+                    fontSize: 12,
+                    color: colors.secondary,
+                    alignSelf: "center",
+                    marginTop: 3,
+                  },
+                },
+                "已邀請人數：" + invitedCount + "/10"
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: {
+                    fontSize: 12,
+                    color: colors.secondary,
+                    alignSelf: "center",
+                    marginTop: 3,
+                  },
+                },
+                this.getNextQuarter()
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: {
+                    fontSize: 14,
+                    alignSelf: "center",
+                    marginTop: 10,
+                  },
+                },
+                lang("＊每季重置邀請人數，邀請1人+3充能")
+              )
+            ),
+          currentModal === 1 &&
+            React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  padding: 20,
+                  backgroundColor: "white",
+                  alignItems: "center",
+                },
+              },
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  onPress: function () {
+                    return self.toggleModal();
+                  },
+                  style: styles.modalCloseButton,
+                },
+                React.createElement(Icon, {
+                  name: "times",
+                  size: 16,
+                  color: colors.tertiary,
+                })
+              ),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.faqTitle,
+                },
+                lang("常見問題")
+              ),
+              React.createElement(AccordionList, {
+                list: faqList,
+                header: this.renderHeader,
+                body: this.renderBody,
+                keyExtractor: function (item) {
+                  return "" + item.id;
+                },
+              })
+            ),
+          currentModal === 0 &&
+            React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  paddingTop: 40,
+                  paddingBottom: 20,
+                  backgroundColor: "white",
+                  alignItems: "center",
+                },
+              },
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  onPress: function () {
+                    return self.toggleModal();
+                  },
+                  style: styles.modalCloseButton,
+                },
+                React.createElement(Icon, {
+                  name: "times",
+                  size: 16,
+                  color: colors.tertiary,
+                })
+              ),
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    alignItems: "center",
+                  },
+                },
+                React.createElement(FastImage, {
+                  source: r(d[23]),
+                  style: {
+                    width: 30,
+                    height: 30,
+                    marginRight: 10,
+                  },
+                }),
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: {
+                      fontSize: 26,
+                      marginRight: 5,
+                      fontWeight: "bold",
+                    },
+                  },
+                  lang("10,000")
+                ),
+                React.createElement(ReactNative.Text, null, lang("JCoin"))
+              ),
+              React.createElement(FastImage, {
+                source: r(d[24]),
+                style: {
+                  width: 30,
+                  height: 30,
+                  margin: 15,
+                },
+              }),
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: {
+                    flexDirection: "row",
+                    alignItems: "center",
+                  },
+                },
+                React.createElement(FastImage, {
+                  source: r(d[22]),
+                  style: {
+                    width: 18,
+                    height: 30,
+                    marginRight: 10,
+                  },
+                }),
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: {
+                      fontSize: 26,
+                      marginRight: 5,
+                      fontWeight: "bold",
+                    },
+                  },
+                  lang("1")
+                ),
+                React.createElement(ReactNative.Text, null, lang("充能"))
+              ),
+              React.createElement(Divider, {
+                style: {
+                  width: "90%",
+                  height: 1,
+                  marginVertical: 20,
+                },
+              }),
+              React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  style: {
+                    paddingVertical: 5,
+                    paddingHorizontal: 30,
+                    backgroundColor: colors.secondary,
+                    marginVertical: 5,
+                    borderRadius: 50,
+                  },
+                  onPress: this.coinBuyCharge,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: {
+                      color: "white",
+                      fontSize: 26,
+                      fontWeight: "bold",
+                    },
+                  },
+                  lang("確認兌換")
+                )
+              )
+            )
+        )
+      );
+    }
+  }
+
+  e.default = ChargeJarPanel;
 }

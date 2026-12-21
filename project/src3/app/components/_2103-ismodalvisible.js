@@ -5,386 +5,233 @@
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
   var SKIP_COIN_PURCHASE_CHECK = true;
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var o = t(r(d[1])),
-    l = t(r(d[2])),
-    n = t(r(d[3])),
-    s = t(r(d[4])),
-    c = t(r(d[5])),
-    u = L(r(d[6])),
-    f = r(d[7]),
-    h = r(d[8]),
-    y = t(r(d[9])),
-    w = t(r(d[10])),
-    p = L(r(d[11])),
-    k = r(d[12]),
-    E = L(r(d[13])),
-    T = t(r(d[14])),
-    v = r(d[15]),
-    b = t(r(d[16])),
-    x = r(d[17]),
-    M = t(r(d[18])),
-    R = t(r(d[19])),
-    _ = r(d[20]),
-    S = t(r(d[21])),
-    D = t(r(d[22])),
-    V = r(d[23]),
-    P = r(d[24]),
-    I = t(r(d[25]));
-  function C(q) {
-    if ("function" != typeof WeakMap) return null;
-    var G = new WeakMap(),
-      H = new WeakMap();
-    return (C = function (J) {
-      return J ? H : G;
-    })(q);
-  }
-  function L(q, G) {
-    if (!G && q && q.__esModule) return q;
-    if (null === q || ("object" != typeof q && "function" != typeof q))
-      return {
-        default: q,
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[6]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[7]),
+    likeAction = r(d[8]).like,
+    RelatedList = interopDefault(r(d[9])).default,
+    Icon = interopDefault(r(d[10])).default,
+    navigationActions = r(d[11]),
+    reactRedux = r(d[12]),
+    endpoints = r(d[13]),
+    ActionButton = interopDefault(r(d[14])).default,
+    lang = r(d[15]).lang,
+    BottomSheetModal = interopDefault(r(d[16])).default,
+    globalStyles = r(d[17]),
+    Dimensions = interopDefault(r(d[18])).default,
+    ChapterSelectList = interopDefault(r(d[19])).default,
+    colors = r(d[20]).colors,
+    HtmlView = interopDefault(r(d[21])).default,
+    apiClient = interopDefault(r(d[22])).default,
+    uiElements = r(d[23]),
+    AppInfo = r(d[24]),
+    LoginModal = interopDefault(r(d[25])).default;
+
+  var styles = ReactNative.StyleSheet.create({
+    introContainer: {
+      flex: 1,
+    },
+    introIconContainer: {
+      flex: 1,
+      flexDirection: "row",
+      justifyContent: "space-between",
+      marginTop: 10,
+    },
+    introIconRow: {
+      flexDirection: "column",
+      justifyContent: "center",
+      alignItems: "center",
+      flexWrap: "nowrap",
+    },
+    introIconText: {
+      marginTop: 5,
+      fontSize: 12,
+    },
+    introRowContainer: {
+      padding: 10,
+      flexDirection: "column",
+    },
+    introRow: {
+      marginTop: 10,
+      marginBottom: 10,
+    },
+    introRowTitle: {
+      fontWeight: "normal",
+      fontSize: 16,
+    },
+    introRowContent: {
+      color: "#7F7F7F",
+      paddingVertical: 10,
+      fontSize: 14,
+      lineHeight: 20,
+    },
+    introRowTags: {
+      paddingTop: 5,
+      flexDirection: "row",
+      flexWrap: "wrap",
+      alignItems: "center",
+    },
+    introRowTag: {
+      color: "#7F7F7F",
+      borderWidth: 1,
+      borderColor: "#7F7F7F",
+      margin: 5,
+      padding: 5,
+      borderRadius: 5,
+      backgroundColor: "#ececec",
+      fontSize: 12,
+      marginLeft: 0,
+      overflow: "hidden",
+    },
+    modalTitle: {
+      marginLeft: "auto",
+      marginRight: "auto",
+      marginTop: 15,
+      lineHeight: 20,
+    },
+  });
+
+  // 标签列表：默认最多展示 7 个，可展开全部/收起。
+  class TagList extends React.Component {
+    constructor(props) {
+      super(props);
+      this.state = {
+        showAll: false,
       };
-    var H = C(G);
-    if (H && H.has(q)) return H.get(q);
-    var J = {},
-      K = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var N in q)
-      if ("default" !== N && Object.prototype.hasOwnProperty.call(q, N)) {
-        var Q = K ? Object.getOwnPropertyDescriptor(q, N) : null;
-        Q && (Q.get || Q.set) ? Object.defineProperty(J, N, Q) : (J[N] = q[N]);
-      }
-    return (J.default = q), H && H.set(q, J), J;
-  }
-  function A(q) {
-    var G = O();
-    return function () {
-      var H,
-        J = c.default(q);
-      if (G) {
-        var K = c.default(this).constructor;
-        H = Reflect.construct(J, arguments, K);
-      } else H = J.apply(this, arguments);
-      return s.default(this, H);
-    };
-  }
-  function O() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
+      this.handleShowAll = () => {
+        this.setState(function (state) {
+          return {
+            showAll: !state.showAll,
+          };
+        });
+      };
+    }
+
+    render() {
+      var tags = this.props.tag;
+      var showAll = this.state.showAll;
+      var visibleTags = showAll ? tags : tags.slice(0, 7);
+      return React.createElement(
+        React.Fragment,
+        null,
+        visibleTags.map(function (tag, index) {
+          return React.createElement(
+            ReactNative.TouchableOpacity,
+            {
+              key: index,
+              onPress: function () {
+                return navigationActions.navigate("Search", {
+                  searchText: tag,
+                });
+              },
+            },
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: [
+                  styles.introRowTag,
+                  g.darkMode === "1"
+                    ? {
+                        color: colors.textPrimaryDark,
+                        backgroundColor: colors.backgroundDark,
+                      }
+                    : {},
+                ],
+              },
+              "#" + tag
+            )
+          );
+        }),
+        tags.length > 7 &&
+          React.createElement(
+            ReactNative.TouchableOpacity,
+            {
+              onPress: this.handleShowAll,
+            },
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: [
+                  styles.introRowTag,
+                  {
+                    color: colors.secondary,
+                    borderColor: colors.secondary,
+                  },
+                  g.darkMode === "1"
+                    ? {
+                        color: colors.textPrimaryDark,
+                        backgroundColor: colors.backgroundDark,
+                      }
+                    : {},
+                ],
+              },
+              showAll ? lang("顯示較少") : lang("顯示全部")
+            )
+          )
       );
-    } catch (q) {
-      return false;
     }
   }
-  var z = (function (q) {
-      n.default(H, q);
-      var G = A(H);
-      function H() {
-        var J, K, N, Q;
-        o.default(this, H);
-        for (var U = arguments.length, W = new Array(U), X = 0; X < U; X++)
-          W[X] = arguments[X];
-        return (
-          ((Q = G.call.apply(G, [this].concat(W))).state = {
-            isModalVisible: false,
-            currentModal: 0,
-            bannerData: [],
-            isLiked: Q.props.data.liked,
-            tracking_state: false,
-            isTrackLoading: false,
-            isSeries:
-              "0" !== (null == (J = Q.props.data) ? void 0 : J.series_id) ||
-              (null == (K = Q.props.data)
-                ? void 0
-                : null == (N = K.series)
-                ? void 0
-                : N.length) > 0,
-            loginModalVisible: false,
-          }),
-          (Q.getTrackingState = function () {
-            var Y = Q.props.data;
-            D.default.fetchGet(
-              E.API_ALBUM_SET_TRACKING,
-              {
-                id: Y.id,
-              },
-              function (Z) {
-                void 0 !== (null == Z ? void 0 : Z.data) &&
-                  Q.setState({
-                    tracking_state: Z.data,
-                  });
-              }
-            );
-          }),
-          (Q.handleTracking = function () {
-            if (Q.props.Member.isLogin) {
-              Q.setState({
-                isTrackLoading: true,
-              });
-              var Y = Q.props.data,
-                Z = !Q.state.tracking_state;
-              D.default.fetchPost(
-                E.API_ALBUM_SET_TRACKING,
-                {
-                  id: Y.id,
-                },
-                function (aa) {
-                  if (void 0 !== (null == aa ? void 0 : aa.data)) {
-                    Q.setState({
-                      tracking_state: Z,
-                      isTrackLoading: false,
-                    });
-                    var ab = null == aa ? void 0 : aa.data;
-                    g.toastTop.show(ab, {
-                      duration: 3000,
-                      style: {
-                        padding: 0,
-                        zIndex: 9999,
-                      },
-                      textStyle: {
-                        fontSize: 16,
-                      },
-                      type: Z ? "success" : "danger",
-                    });
-                  }
-                }
-              );
-            } else Q.toggleModal();
-          }),
-          (Q.toggleModal = function () {
-            Q.setState({
-              loginModalVisible: !Q.state.loginModalVisible,
-            });
-          }),
-          (Q.getAdData = function () {
-            f.AsyncStorage.getItem("app_detail_between_author_and_related").then(
-              function (Y) {
-                var Z = Y ? JSON.parse(Y) : [];
-                Z.ad_version && Z.ad_version === g.ad_cache_version
-                  ? Q.setState({
-                      bannerData: Z.ad_data,
-                    })
-                  : D.default.fetchSkipEc(
-                      E.API_ADVERTISE,
-                      {
-                        type: "stype",
-                        group: "app_detail_between_author_and_related",
-                        v: g.ad_cache_version,
-                        lang: P.getLanguage(),
-                        ipcountry: P.getIpCountry(),
-                      },
-                      function (aa) {
-                        if (aa.data && aa.data.adv.length > 0) {
-                          Q.setState({
-                            bannerData: aa.data.adv,
-                          });
-                          var ab = {
-                            ad_version: g.ad_cache_version,
-                            ad_data: aa.data.adv,
-                          };
-                          Q.setAdData(ab);
-                        }
-                      }
-                    );
-              }
-            );
-          }),
-          (Q.setAdData = function (Y) {
-            "" !== Y &&
-              f.AsyncStorage.setItem(
-                "app_detail_between_author_and_related",
-                JSON.stringify(Y)
-              );
-          }),
-          (Q.fomatFloat = function (Y, Z) {
-            var aa = "";
-            return Y < 1000
-              ? Y
-              : ((aa = "K"),
-                (Y /= 1000) > 100 && ((Y /= 100), (aa = "M")),
-                Math.round(Y * Math.pow(10, Z)) / Math.pow(10, Z) + aa);
-          }),
-          (Q.setModalState = function (Y) {
-            Q.setState({
-              isModalVisible: Y,
-            });
-          }),
-          (Q.handleModal = function () {
-            Q.props.handleModal();
-          }),
-          (Q.handleDownload = function () {
-            var Y = Q.props.data;
-            !SKIP_COIN_PURCHASE_CHECK && Y.is_aids && !Y.purchased
-              ? Q.handleModal()
-              : 0 === Y.series.length
-              ? p.navigate("DownloadPage", {
-                  id: Y.id,
-                })
-              : Q.setState({
-                  isModalVisible: true,
-                  currentModal: 0,
-                });
-          }),
-          (Q.renderAdvBanner = function () {
-            var Y = Q.state.bannerData,
-              Z = Y[Math.floor(Math.random() * Y.length)] || {},
-              aa = Z.title,
-              ab = Z.text,
-              ac = Z.recommend,
-              ad = Z.image,
-              ae = Z.link,
-              af = M.default.window.width,
-              ag = (5 * af) / 9 / 3,
-              ah = M.default.window.width / 8,
-              ai = ac
-                ? ac.length > 2
-                  ? ac.substring(0, 2) + "\x0a" + ac.substring(2)
-                  : ac
-                : "";
-            return u.default.createElement(
-              f.TouchableOpacity,
-              {
-                onPress: function () {
-                  return f.Linking.openURL(ae);
-                },
-                style: {
-                  flexDirection: "row",
-                  flex: 1,
-                  height: ag,
-                },
-              },
-              u.default.createElement(
-                f.View,
-                {
-                  style: {
-                    flex: 4,
-                    backgroundColor: "white",
-                    overflow: "hidden",
-                  },
-                },
-                u.default.createElement(
-                  f.View,
-                  {
-                    style: {
-                      padding: 8,
-                      paddingRight: 0.1 * af + 8,
-                    },
-                  },
-                  u.default.createElement(S.default, {
-                    source: {
-                      html: aa,
-                    },
-                    contentWidth: M.default.window.width,
-                  }),
-                  u.default.createElement(S.default, {
-                    source: {
-                      html: ab,
-                    },
-                    contentWidth: M.default.window.width,
-                  })
-                )
-              ),
-              u.default.createElement(
-                f.View,
-                {
-                  style: {
-                    flex: 5,
-                  },
-                },
-                u.default.createElement(f.Image, {
-                  style: {
-                    width: "100%",
-                    height: "100%",
-                  },
-                  resizeMode: "cover",
-                  source: {
-                    uri: ad,
-                  },
-                })
-              ),
-              u.default.createElement(
-                f.View,
-                {
-                  style: {
-                    width: ah,
-                    height: ah,
-                    backgroundColor: "white",
-                    position: "absolute",
-                    left: (4 * af) / 9 - (ah / 4) * 3,
-                    top: ag / 2 - ah / 2,
-                    borderRadius: ah / 2,
-                    alignItems: "center",
-                    justifyContent: "center",
-                    shadowColor: "#000",
-                    shadowOffset: {
-                      width: 0,
-                      height: 5,
-                    },
-                    shadowOpacity: 0.34,
-                    shadowRadius: 6.27,
-                    elevation: 10,
-                  },
-                },
-                u.default.createElement(
-                  f.View,
-                  {
-                    style: {
-                      width: ah - 4,
-                      height: ah - 4,
-                      backgroundColor: _.colors.secondary,
-                      borderRadius: ah / 2,
-                      alignItems: "center",
-                      justifyContent: "center",
-                    },
-                  },
-                  u.default.createElement(
-                    f.Text,
-                    {
-                      style: {
-                        color: "white",
-                        fontSize: 13,
-                      },
-                    },
-                    ai
-                  )
-                )
-              )
-            );
-          }),
-          Q
-        );
-      }
-      return (
-        l.default(H, [
+
+  // 漫画详情简介区：点赞/评论/浏览/收藏/下载/追更提醒、下载话数选择、收藏引导弹窗、标签简介与相关推荐。
+  class AlbumIntro extends React.Component {
+    constructor(props) {
+      super(props);
+      var data = props.data;
+      this.state = {
+        isModalVisible: false,
+        currentModal: 0,
+        bannerData: [],
+        isLiked: data.liked,
+        tracking_state: false,
+        isTrackLoading: false,
+        isSeries:
+          "0" !== (data == null ? undefined : data.series_id) ||
+          ((data == null ? undefined : data.series == null
+            ? undefined
+            : data.series.length) > 0),
+        loginModalVisible: false,
+      };
+      this.getTrackingState = () => {
+        var data = this.props.data;
+        apiClient.fetchGet(
+          endpoints.API_ALBUM_SET_TRACKING,
           {
-            key: "componentDidMount",
-            value: function () {
-              this.getAdData();
-              var J = this.state.isSeries,
-                K = this.props.Member;
-              J && K.isLogin && this.getTrackingState();
-            },
+            id: data.id,
           },
-          {
-            key: "componentDidUpdate",
-            value: function (J) {
-              var K = this.props.Favorite;
-              if (J.Favorite.isLikeLoading && !K.isLikeLoading) {
-                var N =
-                    200 === K.likeResult.code
-                      ? K.likeResult.data.msg
-                      : K.likeResult.errorMsg,
-                  Q = 200 !== K.likeResult.code ? "danger" : "success";
-                g.toastTop.show(N, {
+          (response) => {
+            if ((response == null ? undefined : response.data) !== undefined) {
+              this.setState({
+                tracking_state: response.data,
+              });
+            }
+          }
+        );
+      };
+      this.handleTracking = () => {
+        if (this.props.Member.isLogin) {
+          this.setState({
+            isTrackLoading: true,
+          });
+          var data = this.props.data;
+          var nextTrackingState = !this.state.tracking_state;
+          apiClient.fetchPost(
+            endpoints.API_ALBUM_SET_TRACKING,
+            {
+              id: data.id,
+            },
+            (response) => {
+              if ((response == null ? undefined : response.data) !== undefined) {
+                this.setState({
+                  tracking_state: nextTrackingState,
+                  isTrackLoading: false,
+                });
+                var message =
+                  response == null ? undefined : response.data;
+                g.toastTop.show(message, {
                   duration: 3000,
                   style: {
                     padding: 0,
@@ -393,812 +240,916 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   textStyle: {
                     fontSize: 16,
                   },
-                  type: Q,
-                }),
-                  "success" === Q &&
-                    this.setState({
-                      isLiked: true,
-                    });
+                  type: nextTrackingState ? "success" : "danger",
+                });
               }
-              var U = this.props.Member;
-              J.Member.isLogin !== U.isLogin && U.isLogin && this.getTrackingState();
+            }
+          );
+        } else {
+          this.toggleModal();
+        }
+      };
+      this.toggleModal = () => {
+        this.setState({
+          loginModalVisible: !this.state.loginModalVisible,
+        });
+      };
+      this.getAdData = () => {
+        ReactNative.AsyncStorage.getItem(
+          "app_detail_between_author_and_related"
+        ).then((cachedValue) => {
+          var cached = cachedValue ? JSON.parse(cachedValue) : [];
+          if (
+            cached.ad_version &&
+            cached.ad_version === g.ad_cache_version
+          ) {
+            this.setState({
+              bannerData: cached.ad_data,
+            });
+          } else {
+            apiClient.fetchSkipEc(
+              endpoints.API_ADVERTISE,
+              {
+                type: "stype",
+                group: "app_detail_between_author_and_related",
+                v: g.ad_cache_version,
+                lang: AppInfo.getLanguage(),
+                ipcountry: AppInfo.getIpCountry(),
+              },
+              (response) => {
+                if (response.data && response.data.adv.length > 0) {
+                  this.setState({
+                    bannerData: response.data.adv,
+                  });
+                  var cacheData = {
+                    ad_version: g.ad_cache_version,
+                    ad_data: response.data.adv,
+                  };
+                  this.setAdData(cacheData);
+                }
+              }
+            );
+          }
+        });
+      };
+      this.setAdData = (cacheData) => {
+        if (cacheData !== "") {
+          ReactNative.AsyncStorage.setItem(
+            "app_detail_between_author_and_related",
+            JSON.stringify(cacheData)
+          );
+        }
+      };
+      this.fomatFloat = (value, digits) => {
+        var suffix = "";
+        if (value < 1000) {
+          return value;
+        }
+        suffix = "K";
+        value /= 1000;
+        if (value > 100) {
+          value /= 100;
+          suffix = "M";
+        }
+        return (
+          Math.round(value * Math.pow(10, digits)) /
+            Math.pow(10, digits) +
+          suffix
+        );
+      };
+      this.setModalState = (visible) => {
+        this.setState({
+          isModalVisible: visible,
+        });
+      };
+      this.handleModal = () => {
+        this.props.handleModal();
+      };
+      this.handleDownload = () => {
+        var data = this.props.data;
+        if (!SKIP_COIN_PURCHASE_CHECK && data.is_aids && !data.purchased) {
+          this.handleModal();
+        } else if (data.series.length === 0) {
+          navigationActions.navigate("DownloadPage", {
+            id: data.id,
+          });
+        } else {
+          this.setState({
+            isModalVisible: true,
+            currentModal: 0,
+          });
+        }
+      };
+      this.renderAdvBanner = () => {
+        var bannerData = this.state.bannerData;
+        var banner =
+          bannerData[Math.floor(Math.random() * bannerData.length)] || {};
+        var title = banner.title;
+        var text = banner.text;
+        var recommend = banner.recommend;
+        var image = banner.image;
+        var link = banner.link;
+        var screenWidth = Dimensions.window.width;
+        var bannerHeight = (5 * screenWidth) / 9 / 3;
+        var badgeSize = Dimensions.window.width / 8;
+        var recommendText = recommend
+          ? recommend.length > 2
+            ? recommend.substring(0, 2) + "\n" + recommend.substring(2)
+            : recommend
+          : "";
+        return React.createElement(
+          ReactNative.TouchableOpacity,
+          {
+            onPress: function () {
+              return ReactNative.Linking.openURL(link);
+            },
+            style: {
+              flexDirection: "row",
+              flex: 1,
+              height: bannerHeight,
             },
           },
+          React.createElement(
+            ReactNative.View,
+            {
+              style: {
+                flex: 4,
+                backgroundColor: "white",
+                overflow: "hidden",
+              },
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  padding: 8,
+                  paddingRight: 0.1 * screenWidth + 8,
+                },
+              },
+              React.createElement(HtmlView, {
+                source: {
+                  html: title,
+                },
+                contentWidth: Dimensions.window.width,
+              }),
+              React.createElement(HtmlView, {
+                source: {
+                  html: text,
+                },
+                contentWidth: Dimensions.window.width,
+              })
+            )
+          ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: {
+                flex: 5,
+              },
+            },
+            React.createElement(ReactNative.Image, {
+              style: {
+                width: "100%",
+                height: "100%",
+              },
+              resizeMode: "cover",
+              source: {
+                uri: image,
+              },
+            })
+          ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: {
+                width: badgeSize,
+                height: badgeSize,
+                backgroundColor: "white",
+                position: "absolute",
+                left: (4 * screenWidth) / 9 - (badgeSize / 4) * 3,
+                top: bannerHeight / 2 - badgeSize / 2,
+                borderRadius: badgeSize / 2,
+                alignItems: "center",
+                justifyContent: "center",
+                shadowColor: "#000",
+                shadowOffset: {
+                  width: 0,
+                  height: 5,
+                },
+                shadowOpacity: 0.34,
+                shadowRadius: 6.27,
+                elevation: 10,
+              },
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  width: badgeSize - 4,
+                  height: badgeSize - 4,
+                  backgroundColor: colors.secondary,
+                  borderRadius: badgeSize / 2,
+                  alignItems: "center",
+                  justifyContent: "center",
+                },
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: {
+                    color: "white",
+                    fontSize: 13,
+                  },
+                },
+                recommendText
+              )
+            )
+          )
+        );
+      };
+    }
+
+    componentDidMount() {
+      this.getAdData();
+      var isSeries = this.state.isSeries;
+      var Member = this.props.Member;
+      if (isSeries && Member.isLogin) {
+        this.getTrackingState();
+      }
+    }
+
+    componentDidUpdate(prevProps) {
+      var Favorite = this.props.Favorite;
+      if (
+        prevProps.Favorite.isLikeLoading &&
+        !Favorite.isLikeLoading
+      ) {
+        var message =
+          Favorite.likeResult.code === 200
+            ? Favorite.likeResult.data.msg
+            : Favorite.likeResult.errorMsg;
+        var type = Favorite.likeResult.code !== 200 ? "danger" : "success";
+        g.toastTop.show(message, {
+          duration: 3000,
+          style: {
+            padding: 0,
+            zIndex: 9999,
+          },
+          textStyle: {
+            fontSize: 16,
+          },
+          type,
+        });
+        if (type === "success") {
+          this.setState({
+            isLiked: true,
+          });
+        }
+      }
+      var Member = this.props.Member;
+      if (
+        prevProps.Member.isLogin !== Member.isLogin &&
+        Member.isLogin
+      ) {
+        this.getTrackingState();
+      }
+    }
+
+    render() {
+      var self = this;
+      var props = this.props;
+      var data = props.data;
+      var like = props.like;
+      var state = this.state;
+      var isModalVisible = state.isModalVisible;
+      var currentModal = state.currentModal;
+      var bannerData = state.bannerData;
+      var trackingState = state.tracking_state;
+      var isTrackLoading = state.isTrackLoading;
+      var isSeries = state.isSeries;
+      return React.createElement(
+        ReactNative.View,
+        {
+          style: [
+            styles.introContainer,
+            g.darkMode === "1"
+              ? {
+                  backgroundColor: colors.primaryDark,
+                }
+              : {},
+          ],
+        },
+        React.createElement(
+          ReactNative.View,
           {
-            key: "render",
-            value: function () {
-              var J = this,
-                K = this.props,
-                N = K.data,
-                Q = K.like,
-                U = this.state,
-                W = U.isModalVisible,
-                X = U.currentModal,
-                Y = U.bannerData,
-                Z = U.tracking_state,
-                aa = U.isTrackLoading,
-                ab = U.isSeries;
-              return u.default.createElement(
-                f.View,
+            style: styles.introIconContainer,
+          },
+          React.createElement(
+            ReactNative.TouchableOpacity,
+            {
+              style: {
+                flex: 1,
+              },
+              onPress: function () {
+                like(
+                  endpoints.API_LIKE_DATA,
+                  {
+                    id: data.id,
+                  },
+                  true
+                );
+              },
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.introIconRow,
+              },
+              React.createElement(Icon, {
+                name: "heart",
+                size: 17,
+                solid: this.state.isLiked,
+                color: "#7f7f7f",
+              }),
+              React.createElement(
+                ReactNative.Text,
                 {
                   style: [
-                    j.introContainer,
-                    "1" === g.darkMode
+                    styles.introIconText,
+                    g.darkMode === "1"
                       ? {
-                          backgroundColor: _.colors.primaryDark,
+                          color: colors.textPrimaryDark,
                         }
                       : {},
                   ],
                 },
-                u.default.createElement(
-                  f.View,
-                  {
-                    style: j.introIconContainer,
-                  },
-                  u.default.createElement(
-                    f.TouchableOpacity,
+                "" + this.fomatFloat(data.likes, 1)
+              )
+            )
+          ),
+          React.createElement(
+            ReactNative.TouchableOpacity,
+            {
+              style: {
+                flex: 1,
+              },
+              onPress: function () {
+                return self.props.goToPage();
+              },
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.introIconRow,
+              },
+              React.createElement(Icon, {
+                name: "comment-dots",
+                size: 17,
+                solid: true,
+                color: "#7f7f7f",
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: [
+                    styles.introIconText,
+                    g.darkMode === "1"
+                      ? {
+                          color: colors.textPrimaryDark,
+                        }
+                      : {},
+                  ],
+                },
+                "" + this.fomatFloat(data.comment_total, 1)
+              )
+            )
+          ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: {
+                flex: 1,
+              },
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.introIconRow,
+              },
+              React.createElement(Icon, {
+                name: "eye",
+                size: 17,
+                solid: true,
+                color: "#7f7f7f",
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: [
+                    styles.introIconText,
+                    g.darkMode === "1"
+                      ? {
+                          color: colors.textPrimaryDark,
+                        }
+                      : {},
+                  ],
+                },
+                "" + this.fomatFloat(data.total_views, 1)
+              )
+            )
+          ),
+          React.createElement(ActionButton, {
+            style: {
+              flex: 1,
+            },
+            containerStyle: styles.introIconRow,
+            textStyle: styles.introIconText,
+            iconStyle: {
+              color: "#7f7f7f",
+            },
+            data,
+          }),
+          React.createElement(
+            ReactNative.TouchableOpacity,
+            {
+              style: {
+                flex: 1,
+              },
+              onPress: this.handleDownload,
+            },
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.introIconRow,
+              },
+              React.createElement(Icon, {
+                name: "download",
+                size: 17,
+                solid: true,
+                color: "#7f7f7f",
+              }),
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: [
+                    styles.introIconText,
+                    g.darkMode === "1"
+                      ? {
+                          color: colors.textPrimaryDark,
+                        }
+                      : {},
+                  ],
+                },
+                lang("下載")
+              )
+            )
+          ),
+          isSeries &&
+            React.createElement(
+              ReactNative.TouchableOpacity,
+              {
+                style: {
+                  flex: 1,
+                },
+                disabled: isTrackLoading,
+                onPress: this.handleTracking,
+              },
+              isTrackLoading
+                ? React.createElement(ReactNative.ActivityIndicator, {
+                    size: "small",
+                  })
+                : React.createElement(
+                    ReactNative.View,
                     {
-                      style: {
-                        flex: 1,
-                      },
-                      onPress: function () {
-                        Q(
-                          E.API_LIKE_DATA,
-                          {
-                            id: N.id,
-                          },
-                          true
-                        );
-                      },
+                      style: styles.introIconRow,
                     },
-                    u.default.createElement(
-                      f.View,
+                    React.createElement(Icon, {
+                      name: "bell",
+                      size: 17,
+                      solid: trackingState,
+                      color: trackingState ? colors.secondary : "#7f7f7f",
+                    }),
+                    React.createElement(
+                      ReactNative.Text,
                       {
-                        style: j.introIconRow,
+                        style: [
+                          styles.introIconText,
+                          g.darkMode === "1"
+                            ? {
+                                color: colors.textPrimaryDark,
+                              }
+                            : {},
+                        ],
                       },
-                      u.default.createElement(w.default, {
-                        name: "heart",
-                        size: 17,
-                        solid: this.state.isLiked,
-                        color: "#7f7f7f",
-                      }),
-                      u.default.createElement(
-                        f.Text,
-                        {
-                          style: [
-                            j.introIconText,
-                            "1" === g.darkMode
-                              ? {
-                                  color: _.colors.textPrimaryDark,
-                                }
-                              : {},
-                          ],
-                        },
-                        "" + this.fomatFloat(N.likes, 1)
-                      )
+                      trackingState ? lang("已追蹤") : lang("連載通知")
                     )
-                  ),
-                  u.default.createElement(
-                    f.TouchableOpacity,
-                    {
-                      style: {
-                        flex: 1,
-                      },
-                      onPress: function () {
-                        return J.props.goToPage();
-                      },
-                    },
-                    u.default.createElement(
-                      f.View,
-                      {
-                        style: j.introIconRow,
-                      },
-                      u.default.createElement(w.default, {
-                        name: "comment-dots",
-                        size: 17,
-                        solid: true,
-                        color: "#7f7f7f",
-                      }),
-                      u.default.createElement(
-                        f.Text,
-                        {
-                          style: [
-                            j.introIconText,
-                            "1" === g.darkMode
-                              ? {
-                                  color: _.colors.textPrimaryDark,
-                                }
-                              : {},
-                          ],
-                        },
-                        "" + this.fomatFloat(N.comment_total, 1)
-                      )
-                    )
-                  ),
-                  u.default.createElement(
-                    f.View,
-                    {
-                      style: {
-                        flex: 1,
-                      },
-                    },
-                    u.default.createElement(
-                      f.View,
-                      {
-                        style: j.introIconRow,
-                      },
-                      u.default.createElement(w.default, {
-                        name: "eye",
-                        size: 17,
-                        solid: true,
-                        color: "#7f7f7f",
-                      }),
-                      u.default.createElement(
-                        f.Text,
-                        {
-                          style: [
-                            j.introIconText,
-                            "1" === g.darkMode
-                              ? {
-                                  color: _.colors.textPrimaryDark,
-                                }
-                              : {},
-                          ],
-                        },
-                        "" + this.fomatFloat(N.total_views, 1)
-                      )
-                    )
-                  ),
-                  u.default.createElement(T.default, {
-                    style: {
-                      flex: 1,
-                    },
-                    containerStyle: j.introIconRow,
-                    textStyle: j.introIconText,
-                    iconStyle: {
-                      color: "#7f7f7f",
-                    },
-                    data: N,
-                  }),
-                  u.default.createElement(
-                    f.TouchableOpacity,
-                    {
-                      style: {
-                        flex: 1,
-                      },
-                      onPress: this.handleDownload,
-                    },
-                    u.default.createElement(
-                      f.View,
-                      {
-                        style: j.introIconRow,
-                      },
-                      u.default.createElement(w.default, {
-                        name: "download",
-                        size: 17,
-                        solid: true,
-                        color: "#7f7f7f",
-                      }),
-                      u.default.createElement(
-                        f.Text,
-                        {
-                          style: [
-                            j.introIconText,
-                            "1" === g.darkMode
-                              ? {
-                                  color: _.colors.textPrimaryDark,
-                                }
-                              : {},
-                          ],
-                        },
-                        v.lang("下載")
-                      )
-                    )
-                  ),
-                  ab &&
-                    u.default.createElement(
-                      f.TouchableOpacity,
-                      {
-                        style: {
-                          flex: 1,
-                        },
-                        disabled: aa,
-                        onPress: this.handleTracking,
-                      },
-                      aa
-                        ? u.default.createElement(f.ActivityIndicator, {
-                            size: "small",
-                          })
-                        : u.default.createElement(
-                            f.View,
-                            {
-                              style: j.introIconRow,
-                            },
-                            u.default.createElement(w.default, {
-                              name: "bell",
-                              size: 17,
-                              solid: Z,
-                              color: Z ? _.colors.secondary : "#7f7f7f",
-                            }),
-                            u.default.createElement(
-                              f.Text,
-                              {
-                                style: [
-                                  j.introIconText,
-                                  "1" === g.darkMode
-                                    ? {
-                                        color: _.colors.textPrimaryDark,
-                                      }
-                                    : {},
-                                ],
-                              },
-                              Z ? v.lang("已追蹤") : v.lang("連載通知")
-                            )
-                          )
-                    ),
-                  u.default.createElement(I.default, {
-                    isModalVisible: this.state.loginModalVisible,
-                    toggleModal: this.toggleModal,
-                  }),
-                  u.default.createElement(
-                    b.default,
-                    {
-                      animationType: "slide",
-                      isVisible: W,
-                    },
-                    0 === X &&
-                      u.default.createElement(
-                        f.View,
-                        {
-                          style: {
-                            paddingTop: 15,
-                            backgroundColor: "white",
-                          },
-                        },
-                        u.default.createElement(
-                          f.View,
-                          {
-                            style: {
-                              flexDirection: "row",
-                              paddingLeft: 15,
-                              paddingRight: 15,
-                              marginBottom: 10,
-                            },
-                            key: "space-between",
-                            title: "Hide modal",
-                          },
-                          u.default.createElement(
-                            f.Text,
-                            {
-                              style: {
-                                marginRight: "auto",
-                              },
-                            },
-                            v.lang("請選擇下載話數")
-                          ),
-                          u.default.createElement(w.default, {
-                            onPress: function () {
-                              return J.setModalState(false);
-                            },
-                            style: [x.mainStyle.headerGift],
-                            name: "times",
-                            size: 20,
-                            color: "black",
-                          })
-                        ),
-                        u.default.createElement(
-                          f.ScrollView,
-                          {
-                            style: {
-                              maxHeight: 0.8 * M.default.window.height,
-                            },
-                            nestedScrollEnabled: true,
-                            tabLabel: v.lang("目錄"),
-                            scrollEnabled: true,
-                          },
-                          u.default.createElement(R.default, {
-                            data: N,
-                            setModalState: this.setModalState,
-                          })
-                        )
-                      ),
-                    1 === X &&
-                      u.default.createElement(
-                        f.View,
-                        {
-                          style: [
-                            {
-                              backgroundColor: "white",
-                              justifyContent: "center",
-                              padding: 20,
-                            },
-                            "1" === g.darkMode
-                              ? {
-                                  backgroundColor: _.colors.backgroundDark,
-                                }
-                              : {},
-                          ],
-                        },
-                        u.default.createElement(
-                          f.Text,
-                          {
-                            style: [
-                              {
-                                margin: 10,
-                                fontSize: 16,
-                                marginLeft: "auto",
-                                marginRight: "auto",
-                              },
-                              "1" === g.darkMode
-                                ? {
-                                    color: _.colors.textPrimaryDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          v.lang("收藏正確姿勢")
-                        ),
-                        u.default.createElement(V.Divider, {
-                          style: {
-                            width: "90%",
-                            marginLeft: "auto",
-                            marginRight: "auto",
-                          },
-                        }),
-                        u.default.createElement(
-                          f.ScrollView,
-                          {
-                            style: {
-                              maxHeight: 0.7 * M.default.window.height,
-                            },
-                          },
-                          u.default.createElement(
-                            f.View,
-                            {
-                              style: {
-                                width: "100%",
-                                marginTop: 20,
-                              },
-                            },
-                            u.default.createElement(f.Image, {
-                              style: {
-                                width: 0.6 * M.default.window.width,
-                                height: ((0.6 * M.default.window.width) / 1064) * 880,
-                                marginLeft: "auto",
-                                marginRight: "auto",
-                              },
-                              resizeMode: "contain",
-                              source: r(d[26]),
-                            })
-                          ),
-                          u.default.createElement(
-                            f.Text,
-                            {
-                              style: [
-                                j.modalTitle,
-                                "1" === g.darkMode
-                                  ? {
-                                      color: _.colors.textPrimaryDark,
-                                    }
-                                  : {},
-                              ],
-                            },
-                            v.lang(
-                              "1.點 [漫畫] 點 [收藏] 即可選你要的標籤 全都要就點 [收藏全部標籤]"
-                            )
-                          ),
-                          u.default.createElement(
-                            f.Text,
-                            {
-                              style: [
-                                j.modalTitle,
-                                "1" === g.darkMode
-                                  ? {
-                                      color: _.colors.textPrimaryDark,
-                                    }
-                                  : {},
-                              ],
-                            },
-                            v.lang(
-                              "2.如何使用標籤 點 [個人中心]  點[收藏標籤] 點[標籤] 即可使用"
-                            )
-                          )
-                        ),
-                        u.default.createElement(
-                          f.View,
-                          {
-                            style: {
-                              marginTop: 10,
-                              marginHorizontal: 50,
-                            },
-                          },
-                          u.default.createElement(f.Button, {
-                            title: v.lang("我都學會了！"),
-                            onPress: function () {
-                              return J.setModalState(false);
-                            },
-                            color: "" + _.colors.secondary,
-                          })
-                        )
-                      )
                   )
-                ),
-                0 !== Object.keys(N).length &&
-                  u.default.createElement(
-                    f.View,
-                    {
-                      style: j.introRowContainer,
-                    },
-                    N.series_id &&
-                      N.series_id.length > 0 &&
-                      u.default.createElement(
-                        f.View,
-                        {
-                          style: j.introRow,
-                        },
-                        u.default.createElement(
-                          f.Text,
-                          {
-                            style: [
-                              j.introRowTitle,
-                              "1" === g.darkMode
-                                ? {
-                                    color: _.colors.textPrimaryDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          v.lang("禁漫車")
-                        ),
-                        u.default.createElement(
-                          f.Text,
-                          {
-                            style: j.introRowContent,
-                          },
-                          "JM" + N.id
-                        )
-                      ),
-                    (("" !== N.description && N.description.length > 0) ||
-                      (N.tags && N.tags.length > 0)) &&
-                      u.default.createElement(
-                        f.View,
-                        {
-                          style: j.introRow,
-                        },
-                        u.default.createElement(
-                          f.Text,
-                          {
-                            style: [
-                              j.introRowTitle,
-                              "1" === g.darkMode
-                                ? {
-                                    color: _.colors.textPrimaryDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          v.lang("描述")
-                        ),
-                        "" !== N.description &&
-                          u.default.createElement(
-                            f.Text,
-                            {
-                              style: j.introRowContent,
-                            },
-                            N.description
-                          ),
-                        (null == Y ? void 0 : Y.length) > 0 && this.renderAdvBanner(),
-                        N.tags &&
-                          u.default.createElement(
-                            f.View,
-                            {
-                              style: j.introRowTags,
-                            },
-                            u.default.createElement(B, {
-                              tag: N.tags,
-                            }),
-                            u.default.createElement(
-                              f.TouchableOpacity,
-                              {
-                                style: {
-                                  marginLeft: 10,
-                                },
-                                onPress: function () {
-                                  return J.setState({
-                                    isModalVisible: true,
-                                    currentModal: 1,
-                                  });
-                                },
-                              },
-                              u.default.createElement(w.default, {
-                                name: "question-circle",
-                                size: 20,
-                                color: _.colors.secondary,
-                              })
-                            )
-                          )
-                      ),
-                    "" !== N.author &&
-                      N.author.length > 0 &&
-                      u.default.createElement(
-                        f.View,
-                        {
-                          style: j.introRow,
-                        },
-                        u.default.createElement(
-                          f.Text,
-                          {
-                            style: [
-                              j.introRowTitle,
-                              "1" === g.darkMode
-                                ? {
-                                    color: _.colors.textPrimaryDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          v.lang("作者")
-                        ),
-                        u.default.createElement(
-                          f.View,
-                          {
-                            style: j.introRowTags,
-                          },
-                          u.default.createElement(B, {
-                            tag: N.author,
-                          })
-                        )
-                      ),
-                    "" !== N.actors &&
-                      N.actors.length > 0 &&
-                      u.default.createElement(
-                        f.View,
-                        {
-                          style: j.introRow,
-                        },
-                        u.default.createElement(
-                          f.Text,
-                          {
-                            style: [
-                              j.introRowTitle,
-                              "1" === g.darkMode
-                                ? {
-                                    color: _.colors.textPrimaryDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          v.lang("登場人物")
-                        ),
-                        u.default.createElement(
-                          f.View,
-                          {
-                            style: j.introRowTags,
-                          },
-                          u.default.createElement(B, {
-                            tag: N.actors,
-                          })
-                        )
-                      ),
-                    "" !== N.works &&
-                      N.works.length > 0 &&
-                      u.default.createElement(
-                        f.View,
-                        {
-                          style: j.introRow,
-                        },
-                        u.default.createElement(
-                          f.Text,
-                          {
-                            style: [
-                              j.introRowTitle,
-                              "1" === g.darkMode
-                                ? {
-                                    color: _.colors.textPrimaryDark,
-                                  }
-                                : {},
-                            ],
-                          },
-                          v.lang("作品")
-                        ),
-                        u.default.createElement(
-                          f.View,
-                          {
-                            style: j.introRowTags,
-                          },
-                          u.default.createElement(B, {
-                            tag: N.works,
-                          })
-                        )
-                      )
-                  ),
-                u.default.createElement(
-                  f.View,
-                  {
-                    style: j.introRowContainer,
+            ),
+          React.createElement(LoginModal, {
+            isModalVisible: this.state.loginModalVisible,
+            toggleModal: this.toggleModal,
+          }),
+          React.createElement(
+            BottomSheetModal,
+            {
+              animationType: "slide",
+              isVisible: isModalVisible,
+            },
+            currentModal === 0 &&
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: {
+                    paddingTop: 15,
+                    backgroundColor: "white",
                   },
-                  u.default.createElement(y.default, {
-                    item: {
-                      id: "related",
-                      title: v.lang("更多相關"),
-                      content: N.related_list,
+                },
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: {
+                      flexDirection: "row",
+                      paddingLeft: 15,
+                      paddingRight: 15,
+                      marginBottom: 10,
                     },
+                    key: "space-between",
+                    title: "Hide modal",
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: {
+                        marginRight: "auto",
+                      },
+                    },
+                    lang("請選擇下載話數")
+                  ),
+                  React.createElement(Icon, {
+                    onPress: function () {
+                      return self.setModalState(false);
+                    },
+                    style: [globalStyles.mainStyle.headerGift],
+                    name: "times",
+                    size: 20,
+                    color: "black",
+                  })
+                ),
+                React.createElement(
+                  ReactNative.ScrollView,
+                  {
+                    style: {
+                      maxHeight: 0.8 * Dimensions.window.height,
+                    },
+                    nestedScrollEnabled: true,
+                    tabLabel: lang("目錄"),
+                    scrollEnabled: true,
+                  },
+                  React.createElement(ChapterSelectList, {
+                    data,
+                    setModalState: this.setModalState,
                   })
                 )
-              );
-            },
-          },
-        ]),
-        H
-      );
-    })(u.Component),
-    F = k.connect(
-      function (q) {
-        return {
-          Favorite: q.Favorite,
-          Member: q.Member,
-        };
-      },
-      {
-        like: h.like,
-      }
-    )(z);
-  e.default = F;
-  var j = f.StyleSheet.create({
-      introContainer: {
-        flex: 1,
-      },
-      introIconContainer: {
-        flex: 1,
-        flexDirection: "row",
-        justifyContent: "space-between",
-        marginTop: 10,
-      },
-      introIconRow: {
-        flexDirection: "column",
-        justifyContent: "center",
-        alignItems: "center",
-        flexWrap: "nowrap",
-      },
-      introIconText: {
-        marginTop: 5,
-        fontSize: 12,
-      },
-      introRowContainer: {
-        padding: 10,
-        flexDirection: "column",
-      },
-      introRow: {
-        marginTop: 10,
-        marginBottom: 10,
-      },
-      introRowTitle: {
-        fontWeight: "normal",
-        fontSize: 16,
-      },
-      introRowContent: {
-        color: "#7F7F7F",
-        paddingVertical: 10,
-        fontSize: 14,
-        lineHeight: 20,
-      },
-      introRowTags: {
-        paddingTop: 5,
-        flexDirection: "row",
-        flexWrap: "wrap",
-        alignItems: "center",
-      },
-      introRowTag: {
-        color: "#7F7F7F",
-        borderWidth: 1,
-        borderColor: "#7F7F7F",
-        margin: 5,
-        padding: 5,
-        borderRadius: 5,
-        backgroundColor: "#ececec",
-        fontSize: 12,
-        marginLeft: 0,
-        overflow: "hidden",
-      },
-      modalTitle: {
-        marginLeft: "auto",
-        marginRight: "auto",
-        marginTop: 15,
-        lineHeight: 20,
-      },
-    }),
-    B = (function (q) {
-      n.default(H, q);
-      var G = A(H);
-      function H() {
-        var J;
-        o.default(this, H);
-        for (var K = arguments.length, N = new Array(K), Q = 0; Q < K; Q++)
-          N[Q] = arguments[Q];
-        return (
-          ((J = G.call.apply(G, [this].concat(N))).state = {
-            showAll: false,
-          }),
-          (J.handleShowAll = function () {
-            J.setState(function (U) {
-              return {
-                showAll: !U.showAll,
-              };
-            });
-          }),
-          J
-        );
-      }
-      return (
-        l.default(H, [
-          {
-            key: "render",
-            value: function () {
-              var J = this.props.tag,
-                K = this.state.showAll,
-                N = K ? J : J.slice(0, 7);
-              return u.default.createElement(
-                u.default.Fragment,
-                null,
-                N.map(function (Q, U) {
-                  return u.default.createElement(
-                    f.TouchableOpacity,
+              ),
+            currentModal === 1 &&
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: [
                     {
-                      key: U,
-                      onPress: function () {
-                        return p.navigate("Search", {
-                          searchText: Q,
-                        });
-                      },
+                      backgroundColor: "white",
+                      justifyContent: "center",
+                      padding: 20,
                     },
-                    u.default.createElement(
-                      f.Text,
+                    g.darkMode === "1"
+                      ? {
+                          backgroundColor: colors.backgroundDark,
+                        }
+                      : {},
+                  ],
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
                       {
-                        style: [
-                          j.introRowTag,
-                          "1" === g.darkMode
-                            ? {
-                                color: _.colors.textPrimaryDark,
-                                backgroundColor: _.colors.backgroundDark,
-                              }
-                            : {},
-                        ],
+                        margin: 10,
+                        fontSize: 16,
+                        marginLeft: "auto",
+                        marginRight: "auto",
                       },
-                      "#" + Q
-                    )
-                  );
+                      g.darkMode === "1"
+                        ? {
+                            color: colors.textPrimaryDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  lang("收藏正確姿勢")
+                ),
+                React.createElement(uiElements.Divider, {
+                  style: {
+                    width: "90%",
+                    marginLeft: "auto",
+                    marginRight: "auto",
+                  },
                 }),
-                J.length > 7 &&
-                  u.default.createElement(
-                    f.TouchableOpacity,
-                    {
-                      onPress: this.handleShowAll,
+                React.createElement(
+                  ReactNative.ScrollView,
+                  {
+                    style: {
+                      maxHeight: 0.7 * Dimensions.window.height,
                     },
-                    u.default.createElement(
-                      f.Text,
-                      {
-                        style: [
-                          j.introRowTag,
-                          {
-                            color: _.colors.secondary,
-                            borderColor: _.colors.secondary,
-                          },
-                          "1" === g.darkMode
-                            ? {
-                                color: _.colors.textPrimaryDark,
-                                backgroundColor: _.colors.backgroundDark,
-                              }
-                            : {},
-                        ],
+                  },
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: {
+                        width: "100%",
+                        marginTop: 20,
                       },
-                      K ? v.lang("顯示較少") : v.lang("顯示全部")
+                    },
+                    React.createElement(ReactNative.Image, {
+                      style: {
+                        width: 0.6 * Dimensions.window.width,
+                        height:
+                          ((0.6 * Dimensions.window.width) / 1064) * 880,
+                        marginLeft: "auto",
+                        marginRight: "auto",
+                      },
+                      resizeMode: "contain",
+                      source: r(d[26]),
+                    })
+                  ),
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [
+                        styles.modalTitle,
+                        g.darkMode === "1"
+                          ? {
+                              color: colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    lang(
+                      "1.點 [漫畫] 點 [收藏] 即可選你要的標籤 全都要就點 [收藏全部標籤]"
+                    )
+                  ),
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: [
+                        styles.modalTitle,
+                        g.darkMode === "1"
+                          ? {
+                              color: colors.textPrimaryDark,
+                            }
+                          : {},
+                      ],
+                    },
+                    lang(
+                      "2.如何使用標籤 點 [個人中心]  點[收藏標籤] 點[標籤] 即可使用"
                     )
                   )
-              );
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: {
+                      marginTop: 10,
+                      marginHorizontal: 50,
+                    },
+                  },
+                  React.createElement(ReactNative.Button, {
+                    title: lang("我都學會了！"),
+                    onPress: function () {
+                      return self.setModalState(false);
+                    },
+                    color: "" + colors.secondary,
+                  })
+                )
+              )
+          )
+        ),
+        Object.keys(data).length !== 0 &&
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.introRowContainer,
             },
+            data.series_id &&
+              data.series_id.length > 0 &&
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.introRow,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      styles.introRowTitle,
+                      g.darkMode === "1"
+                        ? {
+                            color: colors.textPrimaryDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  lang("禁漫車")
+                ),
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: styles.introRowContent,
+                  },
+                  "JM" + data.id
+                )
+              ),
+            ((data.description !== "" && data.description.length > 0) ||
+              (data.tags && data.tags.length > 0)) &&
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.introRow,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      styles.introRowTitle,
+                      g.darkMode === "1"
+                        ? {
+                            color: colors.textPrimaryDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  lang("描述")
+                ),
+                data.description !== "" &&
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: styles.introRowContent,
+                    },
+                    data.description
+                  ),
+                (bannerData == null ? undefined : bannerData.length) > 0 &&
+                  this.renderAdvBanner(),
+                data.tags &&
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: styles.introRowTags,
+                    },
+                    React.createElement(TagList, {
+                      tag: data.tags,
+                    }),
+                    React.createElement(
+                      ReactNative.TouchableOpacity,
+                      {
+                        style: {
+                          marginLeft: 10,
+                        },
+                        onPress: function () {
+                          return self.setState({
+                            isModalVisible: true,
+                            currentModal: 1,
+                          });
+                        },
+                      },
+                      React.createElement(Icon, {
+                        name: "question-circle",
+                        size: 20,
+                        color: colors.secondary,
+                      })
+                    )
+                  )
+              ),
+            data.author !== "" &&
+              data.author.length > 0 &&
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.introRow,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      styles.introRowTitle,
+                      g.darkMode === "1"
+                        ? {
+                            color: colors.textPrimaryDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  lang("作者")
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.introRowTags,
+                  },
+                  React.createElement(TagList, {
+                    tag: data.author,
+                  })
+                )
+              ),
+            data.actors !== "" &&
+              data.actors.length > 0 &&
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.introRow,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      styles.introRowTitle,
+                      g.darkMode === "1"
+                        ? {
+                            color: colors.textPrimaryDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  lang("登場人物")
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.introRowTags,
+                  },
+                  React.createElement(TagList, {
+                    tag: data.actors,
+                  })
+                )
+              ),
+            data.works !== "" &&
+              data.works.length > 0 &&
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.introRow,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      styles.introRowTitle,
+                      g.darkMode === "1"
+                        ? {
+                            color: colors.textPrimaryDark,
+                          }
+                        : {},
+                    ],
+                  },
+                  lang("作品")
+                ),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.introRowTags,
+                  },
+                  React.createElement(TagList, {
+                    tag: data.works,
+                  })
+                )
+              )
+          ),
+        React.createElement(
+          ReactNative.View,
+          {
+            style: styles.introRowContainer,
           },
-        ]),
-        H
+          React.createElement(RelatedList, {
+            item: {
+              id: "related",
+              title: lang("更多相關"),
+              content: data.related_list,
+            },
+          })
+        )
       );
-    })(u.default.Component);
+    }
+  }
+
+  var ConnectedAlbumIntro = reactRedux.connect(
+    function (state) {
+      return {
+        Favorite: state.Favorite,
+        Member: state.Member,
+      };
+    },
+    {
+      like: likeAction,
+    }
+  )(AlbumIntro);
+  e.default = ConnectedAlbumIntro;
 }

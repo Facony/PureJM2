@@ -3,411 +3,43 @@
  * deps: []
  */
 export default function __module_2052__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var o = t(r(d[1])),
-    l = t(r(d[2])),
-    n = t(r(d[3])),
-    u = P(r(d[4])),
-    c = r(d[5]),
-    f = t(r(d[6])),
-    s = r(d[7]),
-    h = r(d[8]),
-    p = t(r(d[9])),
-    w = P(r(d[10])),
-    k = t(r(d[11])),
-    b = r(d[12]),
-    y = t(r(d[13])),
-    v = t(r(d[14])),
-    C = r(d[15]),
-    E = r(d[16]);
-  function x(j) {
-    if ("function" != typeof WeakMap) return null;
-    var q = new WeakMap(),
-      z = new WeakMap();
-    return (x = function (A) {
-      return A ? z : q;
-    })(j);
-  }
-  function P(j, q) {
-    if (!q && j && j.__esModule) return j;
-    if (null === j || ("object" != typeof j && "function" != typeof j))
-      return {
-        default: j,
-      };
-    var z = x(q);
-    if (z && z.has(j)) return z.get(j);
-    var A = {},
-      B = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var D in j)
-      if ("default" !== D && Object.prototype.hasOwnProperty.call(j, D)) {
-        var F = B ? Object.getOwnPropertyDescriptor(j, D) : null;
-        F && (F.get || F.set) ? Object.defineProperty(A, D, F) : (A[D] = j[D]);
-      }
-    return (A.default = j), z && z.set(j, A), A;
-  }
-  var S = b.connect(function (j) {
-    return {
-      Setting: j.Setting,
-    };
-  })(function (j) {
-    var q,
-      z = j.Setting,
-      A = j.route,
-      B = j.navigation,
-      D = u.useState([]),
-      F = n.default(D, 2),
-      G = F[0],
-      H = F[1],
-      I = u.useState(true),
-      J = n.default(I, 2),
-      K = J[0],
-      L = J[1],
-      M = u.useState("all"),
-      N = n.default(M, 2),
-      O = N[0],
-      Q = N[1],
-      R = u.useState("all"),
-      T = n.default(R, 2),
-      U = T[0],
-      V = T[1],
-      W = null == G ? void 0 : G.filters,
-      X = [],
-      Y = [];
-    null != W && W.language && (X = W.language), null != W && W.source && (Y = W.source);
-    var Z = A.params.authorId || "";
-    u.useEffect(
-      function () {
-        var ac;
-        o.default.async(
-          function (ad) {
-            for (;;)
-              switch ((ad.prev = ad.next)) {
-                case 0:
-                  return (ad.prev = 0), L(true), (ad.next = 4), o.default.awrap(aa());
-                case 4:
-                  (ac = ad.sent), H(ac), (ad.next = 11);
-                  break;
-                case 8:
-                  (ad.prev = 8),
-                    (ad.t0 = ad.catch(0)),
-                    console.error("Failed to fetch data:", ad.t0);
-                case 11:
-                  return (ad.prev = 11), L(false), ad.finish(11);
-                case 14:
-                case "end":
-                  return ad.stop();
-              }
-          },
-          null,
-          null,
-          [[0, 8, 11, 14]],
-          Promise
-        );
-      },
-      [O, U]
-    );
-    var aa = function () {
-        var ac = {
-          page: 1,
-          id: Z,
-        };
-        return (
-          "all" !== O && (ac.lang = O),
-          "all" !== U && (ac.source = U),
-          new Promise(function (ad, ae) {
-            p.default.fetchGet(w.API_CREATOR_WORK_DETAIL, ac, function (af) {
-              200 === af.code ? ad(af.data.data) : ae("Failed to fetch works data");
-            });
-          })
-        );
-      },
-      ab = {
-        patreon: "#c53e2c",
-        fanbox: "#59bde8",
-        fantia: "#3f751c",
-        boosty: "#b27d0a",
-        dlsite: "#0f1883",
-        gumroad: "#ff90e8",
-        subscribestar: "#56b8ae",
-      };
-    return u.default.createElement(
-      c.SafeAreaView,
-      {
-        style: _.AndroidSafeArea,
-      },
-      u.default.createElement(f.default, {
-        handleBackButtonClick: function () {},
-      }),
-      K &&
-        u.default.createElement(v.default, {
-          customStyle: {
-            top: 0,
-            left: 0,
-            width: k.default.window.width,
-            height: k.default.window.height,
-            backgroundColor: "rgba(0,0,0,0.3)",
-            zIndex: 100,
-          },
-        }),
-      u.default.createElement(c.FlatList, {
-        key: 1,
-        data:
-          (null == G ? void 0 : null == (q = G.related_works) ? void 0 : q.length) > 0
-            ? G.related_works
-            : [],
-        keyExtractor: function (ac) {
-          return ac.id.toString();
-        },
-        ListHeaderComponent: function () {
-          var ac;
-          return u.default.createElement(
-            u.default.Fragment,
-            null,
-            u.default.createElement(
-              c.View,
-              {
-                style: {
-                  overflow: "hidden",
-                },
-              },
-              u.default.createElement(y.default, {
-                source: {
-                  uri: z.info.img_host + "" + (null == G ? void 0 : G.background_image),
-                },
-                style: _.authorBackgroundImage,
-              }),
-              u.default.createElement(c.View, {
-                style: _.authorOverlay,
-              }),
-              u.default.createElement(
-                c.View,
-                {
-                  style: _.authorCard,
-                },
-                u.default.createElement(y.default, {
-                  source: {
-                    uri: z.info.img_host + "" + (null == G ? void 0 : G.author_avatar),
-                  },
-                  style: _.authorAvatar,
-                }),
-                u.default.createElement(
-                  c.View,
-                  {
-                    style: _.authorInfo,
-                  },
-                  u.default.createElement(
-                    c.Text,
-                    {
-                      numberOfLines: 2,
-                      style: _.authorName,
-                    },
-                    null == G ? void 0 : G.author_name
-                  )
-                )
-              ),
-              u.default.createElement(
-                C.Form,
-                {
-                  style: _.pickerContainer,
-                },
-                u.default.createElement(
-                  C.Form,
-                  {
-                    style: _.form,
-                  },
-                  u.default.createElement(
-                    c.Text,
-                    {
-                      style: _.label,
-                    },
-                    h.lang("語系:")
-                  ),
-                  u.default.createElement(
-                    C.Picker,
-                    {
-                      note: true,
-                      mode: "dropdown",
-                      selectedValue: O,
-                      onValueChange: function (ad) {
-                        ad && Q(ad);
-                      },
-                    },
-                    u.default.createElement(C.Picker.Item, {
-                      key: "all",
-                      label: "All",
-                      value: "all",
-                    }),
-                    X.map(function (ad) {
-                      return u.default.createElement(C.Picker.Item, {
-                        key: ad,
-                        label: ad,
-                        value: ad,
-                      });
-                    })
-                  )
-                ),
-                u.default.createElement(
-                  C.Form,
-                  {
-                    style: _.form,
-                  },
-                  u.default.createElement(
-                    c.Text,
-                    {
-                      style: _.label,
-                    },
-                    h.lang("來源:")
-                  ),
-                  u.default.createElement(
-                    C.Picker,
-                    {
-                      note: true,
-                      mode: "dropdown",
-                      selectedValue: U,
-                      onValueChange: function (ad) {
-                        return V(ad);
-                      },
-                    },
-                    u.default.createElement(C.Picker.Item, {
-                      key: "all",
-                      label: "All",
-                      value: "all",
-                    }),
-                    Y.map(function (ad) {
-                      return u.default.createElement(C.Picker.Item, {
-                        key: ad.service,
-                        label: ad.name,
-                        value: ad.service,
-                      });
-                    })
-                  )
-                )
-              )
-            ),
-            u.default.createElement(
-              c.View,
-              {
-                style: _.sponsorContainer,
-              },
-              (null == G ? void 0 : null == (ac = G.sponsor) ? void 0 : ac.length) > 0 &&
-                (null == G
-                  ? void 0
-                  : G.sponsor.map(function (ad, ae) {
-                      return u.default.createElement(
-                        c.Pressable,
-                        {
-                          key: ae,
-                          onPress: function () {
-                            return c.Linking.openURL(ad.platform_url);
-                          },
-                          style: _.sponsorPressable,
-                        },
-                        u.default.createElement(
-                          c.Text,
-                          {
-                            style: {
-                              color: "white",
-                            },
-                          },
-                          "支持作者 → " + ad.platform_name
-                        )
-                      );
-                    }))
-            )
-          );
-        },
-        numColumns: 2,
-        renderItem: function (ac) {
-          var ad = ac.item,
-            ae = ab[ad.platform_name] || "transparent";
-          return u.default.createElement(
-            c.Pressable,
-            {
-              onPress: function () {
-                return (
-                  (af = ad.id),
-                  void B.navigate("CreatorView", {
-                    workId: af,
-                  })
-                );
-                var af;
-              },
-              key: ad.id,
-              style: [
-                _.workCard,
-                E.isDarkMode() && {
-                  backgroundColor: s.colors.backgroundDark,
-                },
-              ],
-            },
-            u.default.createElement(y.default, {
-              source: {
-                uri: z.info.img_host + "" + ad.work_image,
-              },
-              style: _.workImage,
-            }),
-            u.default.createElement(
-              c.View,
-              {
-                style: [
-                  _.workPlatformName,
-                  {
-                    backgroundColor: ae,
-                  },
-                ],
-              },
-              u.default.createElement(
-                c.Text,
-                {
-                  style: _.workPlatformNameText,
-                },
-                ad.platform_name
-              )
-            ),
-            u.default.createElement(
-              c.Text,
-              {
-                numberOfLines: 1,
-                style: [
-                  _.workTitle,
-                  E.isDarkMode() && {
-                    color: s.colors.textPrimaryDark,
-                  },
-                ],
-              },
-              ad.work_title
-            ),
-            u.default.createElement(
-              c.Text,
-              {
-                style: _.workDate,
-              },
-              ad.work_date
-            )
-          );
-        },
-        contentContainerStyle: [
-          _.scrollViewContainer,
-          E.isDarkMode() && {
-            backgroundColor: s.colors.primaryDark,
-          },
-        ],
-      })
-    );
   });
-  e.default = S;
-  var _ = c.StyleSheet.create({
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[4]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[5]),
+    PageHeaderBar = interopDefault(r(d[6])).default,
+    colors = r(d[7]).colors,
+    lang = r(d[8]).lang,
+    apiClient = interopDefault(r(d[9])).default,
+    endpoints = r(d[10]),
+    windowDimensions = interopDefault(r(d[11])).default,
+    reactRedux = r(d[12]),
+    FastImage = interopDefault(r(d[13])).default,
+    LoadingSpinner = interopDefault(r(d[14])).default,
+    formLib = r(d[15]),
+    theme = r(d[16]);
+
+  var PLATFORM_COLORS = {
+    patreon: "#c53e2c",
+    fanbox: "#59bde8",
+    fantia: "#3f751c",
+    boosty: "#b27d0a",
+    dlsite: "#0f1883",
+    gumroad: "#ff90e8",
+    subscribestar: "#56b8ae",
+  };
+
+  var styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
-      backgroundColor: s.colors.main,
-      paddingTop: "android" === c.Platform.OS ? c.StatusBar.currentHeight : 0,
+      backgroundColor: colors.main,
+      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
     },
     headerTitle: {
-      color: s.colors.secondary,
+      color: colors.secondary,
       fontSize: 20,
     },
     topSpacer: {
@@ -415,13 +47,13 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
       backgroundColor: "black",
     },
     scrollViewContainer: {
-      backgroundColor: s.colors.primary,
+      backgroundColor: colors.primary,
       paddingBottom: 20,
     },
     filterContainer: {
       width: "100%",
       flexDirection: "row",
-      backgroundColor: s.colors.primary,
+      backgroundColor: colors.primary,
       marginLeft: 10,
       marginTop: 10,
     },
@@ -448,8 +80,8 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
       borderRadius: 12,
     },
     searchBarContainer: {
-      backgroundColor: s.colors.primary,
-      borderColor: s.colors.primary,
+      backgroundColor: colors.primary,
+      borderColor: colors.primary,
       borderTopWidth: 0,
       borderBottomWidth: 0,
       height: 60,
@@ -480,7 +112,7 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
       paddingVertical: 10,
       paddingHorizontal: 20,
     },
-    authorOverlay: l.default({}, c.StyleSheet.absoluteFillObject, {
+    authorOverlay: Object.assign({}, ReactNative.StyleSheet.absoluteFillObject, {
       backgroundColor: "rgba(0, 0, 0, 0.6)",
     }),
     authorCard: {
@@ -489,7 +121,7 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
       alignItems: "center",
     },
     authorAvatar: {
-      width: (k.default.window.width / 400) * 120 - 16,
+      width: (windowDimensions.window.width / 400) * 120 - 16,
       aspectRatio: 1,
       marginVertical: 8,
       marginHorizontal: 16,
@@ -500,19 +132,19 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
       flex: 1,
     },
     authorName: {
-      color: s.colors.secondary,
+      color: colors.secondary,
       fontSize: 24,
       fontWeight: "bold",
       marginVertical: 8,
       flex: 1,
     },
     authorDate: {
-      color: s.colors.primary,
+      color: colors.primary,
       marginVertical: 8,
     },
     authorBackgroundImage: {
       position: "absolute",
-      width: k.default.window.width,
+      width: windowDimensions.window.width,
       aspectRatio: 2,
     },
     workCard: {
@@ -528,13 +160,13 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
     workTitle: {
       padding: 8,
       fontSize: 16,
-      color: s.colors.tertiary,
+      color: colors.tertiary,
     },
     workDate: {
       textAlign: "right",
       padding: 8,
       fontSize: 14,
-      color: s.colors.tertiary,
+      color: colors.tertiary,
     },
     workPlatformName: {
       top: 8,
@@ -567,9 +199,356 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
     },
     sponsorPressable: {
       padding: 10,
-      backgroundColor: s.colors.secondary,
+      backgroundColor: colors.secondary,
       borderRadius: 6,
       marginBottom: 10,
     },
   });
+
+  // 创作者主页：展示作者信息与赞助平台，按语系/来源筛选作者作品列表。
+  function CreatorWorksByAuthorScreen(props) {
+    var Setting = props.Setting;
+    var route = props.route;
+    var navigation = props.navigation;
+    var worksState = React.useState([]);
+    var works = worksState[0];
+    var setWorks = worksState[1];
+    var loadingState = React.useState(true);
+    var isLoading = loadingState[0];
+    var setLoading = loadingState[1];
+    var langFilterState = React.useState("all");
+    var selectedLang = langFilterState[0];
+    var setSelectedLang = langFilterState[1];
+    var sourceFilterState = React.useState("all");
+    var selectedSource = sourceFilterState[0];
+    var setSelectedSource = sourceFilterState[1];
+
+    var filters = works == null ? undefined : works.filters;
+    var languages = [];
+    var sources = [];
+    if (filters != null && filters.language) {
+      languages = filters.language;
+    }
+    if (filters != null && filters.source) {
+      sources = filters.source;
+    }
+    var authorId = route.params.authorId || "";
+
+    function fetchWorks() {
+      var params = {
+        page: 1,
+        id: authorId,
+      };
+      if (selectedLang !== "all") {
+        params.lang = selectedLang;
+      }
+      if (selectedSource !== "all") {
+        params.source = selectedSource;
+      }
+      return new Promise(function (resolve, reject) {
+        apiClient.fetchGet(endpoints.API_CREATOR_WORK_DETAIL, params, function (response) {
+          if (response.code === 200) {
+            resolve(response.data.data);
+          } else {
+            reject("Failed to fetch works data");
+          }
+        });
+      });
+    }
+
+    React.useEffect(
+      function () {
+        (async function () {
+          try {
+            setLoading(true);
+            var data = await fetchWorks();
+            setWorks(data);
+          } catch (error) {
+            console.error("Failed to fetch data:", error);
+          } finally {
+            setLoading(false);
+          }
+        })();
+      },
+      [selectedLang, selectedSource]
+    );
+
+    var isDarkMode = theme.isDarkMode();
+    return React.createElement(
+      ReactNative.SafeAreaView,
+      {
+        style: styles.AndroidSafeArea,
+      },
+      React.createElement(PageHeaderBar, {
+        handleBackButtonClick: function () {},
+      }),
+      isLoading &&
+        React.createElement(LoadingSpinner, {
+          customStyle: {
+            top: 0,
+            left: 0,
+            width: windowDimensions.window.width,
+            height: windowDimensions.window.height,
+            backgroundColor: "rgba(0,0,0,0.3)",
+            zIndex: 100,
+          },
+        }),
+      React.createElement(ReactNative.FlatList, {
+        key: 1,
+        data:
+          works != null &&
+          works.related_works != null &&
+          works.related_works.length > 0
+            ? works.related_works
+            : [],
+        keyExtractor: function (item) {
+          return item.id.toString();
+        },
+        ListHeaderComponent: function () {
+          return React.createElement(
+            React.Fragment,
+            null,
+            React.createElement(
+              ReactNative.View,
+              {
+                style: {
+                  overflow: "hidden",
+                },
+              },
+              React.createElement(FastImage, {
+                source: {
+                  uri:
+                    Setting.info.img_host +
+                    "" +
+                    (works == null ? undefined : works.background_image),
+                },
+                style: styles.authorBackgroundImage,
+              }),
+              React.createElement(ReactNative.View, {
+                style: styles.authorOverlay,
+              }),
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.authorCard,
+                },
+                React.createElement(FastImage, {
+                  source: {
+                    uri:
+                      Setting.info.img_host +
+                      "" +
+                      (works == null ? undefined : works.author_avatar),
+                  },
+                  style: styles.authorAvatar,
+                }),
+                React.createElement(
+                  ReactNative.View,
+                  {
+                    style: styles.authorInfo,
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      numberOfLines: 2,
+                      style: styles.authorName,
+                    },
+                    works == null ? undefined : works.author_name
+                  )
+                )
+              ),
+              React.createElement(
+                formLib.Form,
+                {
+                  style: styles.pickerContainer,
+                },
+                React.createElement(
+                  formLib.Form,
+                  {
+                    style: styles.form,
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: styles.label,
+                    },
+                    lang("語系:")
+                  ),
+                  React.createElement(
+                    formLib.Picker,
+                    {
+                      note: true,
+                      mode: "dropdown",
+                      selectedValue: selectedLang,
+                      onValueChange: function (value) {
+                        if (value) {
+                          setSelectedLang(value);
+                        }
+                      },
+                    },
+                    React.createElement(formLib.Picker.Item, {
+                      key: "all",
+                      label: "All",
+                      value: "all",
+                    }),
+                    languages.map(function (language) {
+                      return React.createElement(formLib.Picker.Item, {
+                        key: language,
+                        label: language,
+                        value: language,
+                      });
+                    })
+                  )
+                ),
+                React.createElement(
+                  formLib.Form,
+                  {
+                    style: styles.form,
+                  },
+                  React.createElement(
+                    ReactNative.Text,
+                    {
+                      style: styles.label,
+                    },
+                    lang("來源:")
+                  ),
+                  React.createElement(
+                    formLib.Picker,
+                    {
+                      note: true,
+                      mode: "dropdown",
+                      selectedValue: selectedSource,
+                      onValueChange: function (value) {
+                        return setSelectedSource(value);
+                      },
+                    },
+                    React.createElement(formLib.Picker.Item, {
+                      key: "all",
+                      label: "All",
+                      value: "all",
+                    }),
+                    sources.map(function (source) {
+                      return React.createElement(formLib.Picker.Item, {
+                        key: source.service,
+                        label: source.name,
+                        value: source.service,
+                      });
+                    })
+                  )
+                )
+              )
+            ),
+            React.createElement(
+              ReactNative.View,
+              {
+                style: styles.sponsorContainer,
+              },
+              works != null &&
+                works.sponsor != null &&
+                works.sponsor.length > 0 &&
+                works.sponsor.map(function (sponsor, index) {
+                  return React.createElement(
+                    ReactNative.Pressable,
+                    {
+                      key: index,
+                      onPress: function () {
+                        return ReactNative.Linking.openURL(sponsor.platform_url);
+                      },
+                      style: styles.sponsorPressable,
+                    },
+                    React.createElement(
+                      ReactNative.Text,
+                      {
+                        style: {
+                          color: "white",
+                        },
+                      },
+                      "支持作者 → " + sponsor.platform_name
+                    )
+                  );
+                })
+            )
+          );
+        },
+        numColumns: 2,
+        renderItem: function (renderProps) {
+          var item = renderProps.item;
+          var platformColor = PLATFORM_COLORS[item.platform_name] || "transparent";
+          return React.createElement(
+            ReactNative.Pressable,
+            {
+              onPress: function () {
+                return navigation.navigate("CreatorView", {
+                  workId: item.id,
+                });
+              },
+              key: item.id,
+              style: [
+                styles.workCard,
+                isDarkMode && {
+                  backgroundColor: colors.backgroundDark,
+                },
+              ],
+            },
+            React.createElement(FastImage, {
+              source: {
+                uri: Setting.info.img_host + "" + item.work_image,
+              },
+              style: styles.workImage,
+            }),
+            React.createElement(
+              ReactNative.View,
+              {
+                style: [
+                  styles.workPlatformName,
+                  {
+                    backgroundColor: platformColor,
+                  },
+                ],
+              },
+              React.createElement(
+                ReactNative.Text,
+                {
+                  style: styles.workPlatformNameText,
+                },
+                item.platform_name
+              )
+            ),
+            React.createElement(
+              ReactNative.Text,
+              {
+                numberOfLines: 1,
+                style: [
+                  styles.workTitle,
+                  isDarkMode && {
+                    color: colors.textPrimaryDark,
+                  },
+                ],
+              },
+              item.work_title
+            ),
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: styles.workDate,
+              },
+              item.work_date
+            )
+          );
+        },
+        contentContainerStyle: [
+          styles.scrollViewContainer,
+          isDarkMode && {
+            backgroundColor: colors.primaryDark,
+          },
+        ],
+      })
+    );
+  }
+
+  var ConnectedCreatorWorksByAuthorScreen = reactRedux.connect(function (state) {
+    return {
+      Setting: state.Setting,
+    };
+  })(CreatorWorksByAuthorScreen);
+  e.default = ConnectedCreatorWorksByAuthorScreen;
 }

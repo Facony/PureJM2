@@ -3,664 +3,36 @@
  * deps: []
  */
 export default function __module_2043__(g, r, i, a, m, e, d) {
-  var t = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var o = t(r(d[1])),
-    n = t(r(d[2])),
-    l = t(r(d[3])),
-    u = t(r(d[4])),
-    s = t(r(d[5])),
-    c = t(r(d[6])),
-    f = t(r(d[7])),
-    p = R(r(d[8])),
-    h = r(d[9]),
-    y = r(d[10]),
-    v = t(r(d[11])),
-    _ = r(d[12]),
-    w = t(r(d[13])),
-    b = r(d[14]),
-    T = t(r(d[15])),
-    S = r(d[16]),
-    E = r(d[17]),
-    L = R(r(d[18])),
-    k = t(r(d[19])),
-    x = t(r(d[20])),
-    q = t(r(d[21])),
-    P = t(r(d[22])),
-    V = r(d[23]),
-    D = t(r(d[24])),
-    C = r(d[25]),
-    B = t(r(d[26]));
-  function O(z) {
-    if ("function" != typeof WeakMap) return null;
-    var F = new WeakMap(),
-      G = new WeakMap();
-    return (O = function (J) {
-      return J ? G : F;
-    })(z);
-  }
-  function R(z, F) {
-    if (!F && z && z.__esModule) return z;
-    if (null === z || ("object" != typeof z && "function" != typeof z))
-      return {
-        default: z,
-      };
-    var G = O(F);
-    if (G && G.has(z)) return G.get(z);
-    var J = {},
-      K = Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (var N in z)
-      if ("default" !== N && Object.prototype.hasOwnProperty.call(z, N)) {
-        var Q = K ? Object.getOwnPropertyDescriptor(z, N) : null;
-        Q && (Q.get || Q.set) ? Object.defineProperty(J, N, Q) : (J[N] = z[N]);
-      }
-    return (J.default = z), G && G.set(z, J), J;
-  }
-  function H() {
-    if ("undefined" == typeof Reflect || !Reflect.construct) return false;
-    if (Reflect.construct.sham) return false;
-    if ("function" == typeof Proxy) return true;
-    try {
-      return (
-        Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})),
-        true
-      );
-    } catch (z) {
-      return false;
-    }
-  }
-  var I = {
-      page: 1,
-    },
-    M = (function (z) {
-      s.default(K, z);
-      var F,
-        G,
-        J =
-          ((F = K),
-          (G = H()),
-          function () {
-            var N,
-              Q = f.default(F);
-            if (G) {
-              var U = f.default(this).constructor;
-              N = Reflect.construct(Q, arguments, U);
-            } else N = Q.apply(this, arguments);
-            return c.default(this, N);
-          });
-      function K() {
-        var N, Q, U, W, X, Y, Z;
-        l.default(this, K);
-        for (var aa = arguments.length, ab = new Array(aa), ac = 0; ac < aa; ac++)
-          ab[ac] = arguments[ac];
-        return (
-          ((Z = J.call.apply(J, [this].concat(ab))).state = {
-            showStatusBar: true,
-            isAllLoaded: false,
-            showBanner: true,
-            video_type:
-              null !=
-              (N =
-                null == (Q = Z.props.route)
-                  ? void 0
-                  : null == (U = Q.params)
-                  ? void 0
-                  : U.video_type)
-                ? N
-                : "movie",
-            search_query:
-              null !=
-              (W =
-                null == (X = Z.props.route)
-                  ? void 0
-                  : null == (Y = X.params)
-                  ? void 0
-                  : Y.search_query)
-                ? W
-                : "",
-            latestHanime: [],
-          }),
-          (Z.pressTag = function (ad) {
-            Z.setState(
-              n.default(
-                {},
-                ad.video_type && {
-                  video_type: ad.video_type,
-                },
-                ad.search_query && {
-                  search_query: ad.search_query,
-                }
-              )
-            );
-          }),
-          (Z.stopListLoading = function () {
-            return o.default.async(
-              function (ad) {
-                for (;;)
-                  switch ((ad.prev = ad.next)) {
-                    case 0:
-                      return (ad.next = 2), o.default.awrap(Z.FlatListRef.endLoading());
-                    case 2:
-                    case "end":
-                      return ad.stop();
-                  }
-              },
-              null,
-              null,
-              null,
-              Promise
-            );
-          }),
-          (Z._onEndReach = function () {
-            var ad,
-              ae,
-              af = Z.props,
-              ag = af.Videos,
-              ah = af.videos,
-              ai = Z.state,
-              aj = ai.video_type,
-              ak = ai.search_query;
-            Z.state.isAllLoaded ||
-              ag.isLoading ||
-              ((null == (ad = ag.videos) ? void 0 : ad.list.length) >=
-              parseInt(null == (ae = ag.videos) ? void 0 : ae.total, 10)
-                ? Z.setState({
-                    isAllLoaded: true,
-                  })
-                : ((I.video_type = aj),
-                  (I.page += 1),
-                  (I.search_query = ak),
-                  ah(L.API_VIDEOS_LIST, I, true, true)));
-          }),
-          (Z._renderHeader = function () {
-            var ad = Z.state,
-              ae = ad.search_query,
-              af = ad.video_type,
-              ag = ad.latestHanime,
-              ah = Z.props.navigation,
-              ai = function (aj) {
-                return p.default.createElement(
-                  h.TouchableOpacity,
-                  {
-                    onPress: function () {
-                      ah.navigate("VideoView", {
-                        id: aj.id,
-                        video_type: "video",
-                      });
-                    },
-                    style: {
-                      width: 0.32 * w.default.window.width,
-                      marginHorizontal: 3,
-                    },
-                  },
-                  p.default.createElement(v.default, {
-                    source: {
-                      uri: aj.photo,
-                    },
-                    style: {
-                      width: "100%",
-                      aspectRatio: 0.6802030456852792,
-                      borderRadius: 5,
-                    },
-                    resizeMode: "cover",
-                  }),
-                  p.default.createElement(
-                    h.Text,
-                    {
-                      style: {
-                        fontSize: 13,
-                        marginTop: 5,
-                      },
-                    },
-                    null == aj ? void 0 : aj.title
-                  )
-                );
-              };
-            return p.default.createElement(
-              h.View,
-              {
-                style: {
-                  width: "100%",
-                  height: "auto",
-                },
-              },
-              p.default.createElement(T.default, {
-                imageStyle: {
-                  height: (w.default.window.width / 300) * 250,
-                },
-                data: {
-                  type: "img",
-                  group: "app_movies_top_banner",
-                  v: g.ad_cache_version,
-                },
-              }),
-              "video" === af &&
-                p.default.createElement(
-                  h.View,
-                  null,
-                  p.default.createElement(
-                    h.View,
-                    {
-                      style: j.blockTitle,
-                    },
-                    p.default.createElement(
-                      h.Text,
-                      {
-                        style: [
-                          {
-                            marginLeft: 6,
-                          },
-                          C.isDarkMode() && {
-                            color: "white",
-                          },
-                        ],
-                      },
-                      V.lang("最新裏番")
-                    )
-                  ),
-                  p.default.createElement(
-                    h.ScrollView,
-                    {
-                      horizontal: true,
-                      showsHorizontalScrollIndicator: false,
-                      style: {
-                        paddingVertical: 10,
-                      },
-                      contentContainerStyle: {
-                        paddingHorizontal: 3,
-                      },
-                    },
-                    ag.map(function (aj, ak) {
-                      return p.default.createElement(
-                        ai,
-                        n.default(
-                          {
-                            key: ak,
-                          },
-                          aj
-                        )
-                      );
-                    })
-                  )
-                ),
-              p.default.createElement(
-                h.View,
-                {
-                  style: j.blockTitle,
-                },
-                p.default.createElement(
-                  h.Text,
-                  {
-                    style: [
-                      {
-                        marginLeft: 6,
-                      },
-                      C.isDarkMode() && {
-                        color: "white",
-                      },
-                    ],
-                  },
-                  V.lang(
-                    "movie" === af
-                      ? "成人小電影"
-                      : "mosaic" === af
-                      ? "馬賽克破壞版"
-                      : "cos" === af
-                      ? "COS片"
-                      : "H動漫"
-                  ),
-                  ae && " - " + ae
-                )
-              )
-            );
-          }),
-          (Z._renderIndexPath = function (ad) {
-            var ae = ad.row,
-              af = Z.props,
-              ag = af.Setting,
-              ah = af.Videos,
-              ai = Z.state.video_type;
-            if (ae > 0 && ae % 5 == 0)
-              return p.default.createElement(
-                h.View,
-                {
-                  style: {
-                    paddingTop: 0,
-                    marginBottom: 5,
-                  },
-                },
-                p.default.createElement(P.default, {
-                  width: w.default.window.width,
-                  height: (w.default.window.width / 728) * 90,
-                  group: "app_movies_ten",
-                })
-              );
-            var aj = k.default.modifyData(ah.videos.list, 2),
-              ak =
-                aj &&
-                aj[ae] &&
-                aj[ae].map(function (al, am) {
-                  return p.default.createElement(x.default, {
-                    pressTag: Z.pressTag,
-                    Setting: ag,
-                    key: am,
-                    data: al,
-                    video_type: ai,
-                    containerStyle:
-                      "1" === g.darkMode
-                        ? {
-                            backgroundColor: b.colors.backgroundDark,
-                          }
-                        : {
-                            backgroundColor: "white",
-                          },
-                    titleStyle:
-                      "1" === g.darkMode
-                        ? {
-                            color: b.colors.textPrimaryDark,
-                          }
-                        : {},
-                  });
-                });
-            return p.default.createElement(
-              h.View,
-              {
-                style: {
-                  flex: 1,
-                  flexDirection: "row",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                  padding: 6,
-                },
-              },
-              ak
-            );
-          }),
-          (Z.initData = function () {
-            var ad = Z.props,
-              ae = ad.navigation,
-              af = ad.videos,
-              ag = Z.state,
-              ah = ag.video_type,
-              ai = ag.search_query,
-              aj = ag.showStatusBar,
-              ak = ag.latestHanime;
-            af(
-              L.API_VIDEOS_LIST,
-              {
-                page: 1,
-                video_type: ah,
-                search_query: ai,
-              },
-              true
-            ),
-              (Z._unsubscribe = ae.addListener("focus", function () {
-                Z.setState(
-                  {
-                    showStatusBar: !aj,
-                    showBanner: false,
-                  },
-                  function () {
-                    setTimeout(function () {
-                      Z.setState({
-                        showStatusBar: !aj,
-                        showBanner: true,
-                      });
-                    }, 100);
-                  }
-                );
-              })),
-              "video" !== ah ||
-                ak.length ||
-                B.default.fetchGet(L.API_LATEST_H_ANIME, {}, function (al) {
-                  Z.setState({
-                    latestHanime: al.data,
-                  });
-                });
-          }),
-          Z
-        );
-      }
-      return (
-        u.default(K, [
-          {
-            key: "componentDidUpdate",
-            value: function (N, Q) {
-              var U = this.props,
-                W = U.route,
-                X = U.Videos;
-              if (!X.isLoading) {
-                var Y,
-                  Z = this.state,
-                  aa = Z.video_type,
-                  ab = Z.search_query,
-                  ac = Q.video_type,
-                  ad = Q.search_query;
-                (aa === ac && ab === ad) || this.initData();
-                var ae = null != (Y = W.params) ? Y : {};
-                (void 0 === ae.video_type && void 0 === ae.search_query) ||
-                  (ae.video_type === aa && ae.search_query === ab) ||
-                  this.setState(
-                    {
-                      video_type: ae.video_type || aa,
-                      search_query: ae.video_type !== aa ? "" : ae.search_query,
-                    },
-                    this.initData
-                  );
-              }
-              X.isLoadMore &&
-                N.Videos.isLoading &&
-                !X.isLoading &&
-                this.stopListLoading();
-            },
-          },
-          {
-            key: "componentDidMount",
-            value: function () {
-              this.initData();
-            },
-          },
-          {
-            key: "render",
-            value: function () {
-              var N,
-                Q = this,
-                U = this.state,
-                W = U.isAllLoaded,
-                X = U.video_type,
-                Y = U.search_query,
-                Z = this.props,
-                aa = Z.Videos,
-                ab = Z.route,
-                ac = null == aa ? void 0 : null == (N = aa.videos) ? void 0 : N.list,
-                ad = [
-                  {
-                    items: k.default.modifyData(ac, 2),
-                  },
-                ];
-              return p.default.createElement(
-                h.SafeAreaView,
-                {
-                  style: [
-                    {
-                      flex: 1,
-                    },
-                    ab.params
-                      ? {
-                          paddingTop:
-                            "android" === h.Platform.OS ? h.StatusBar.currentHeight : 0,
-                        }
-                      : {},
-                    "1" === g.darkMode
-                      ? {
-                          backgroundColor: b.colors.primaryDark,
-                        }
-                      : {},
-                  ],
-                },
-                p.default.createElement(h.StatusBar, {
-                  backgroundColor: b.colors.main,
-                  translucent: true,
-                  barStyle: "light-content",
-                  hidden: false,
-                }),
-                !ab.params &&
-                  p.default.createElement(D.default, {
-                    backgroundOpacity: b.colors.main,
-                  }),
-                !ab.params &&
-                  p.default.createElement(
-                    h.View,
-                    {
-                      style: j.headerTab,
-                    },
-                    [
-                      {
-                        label: V.lang("成人小電影"),
-                        videoType: "movie",
-                        query: "",
-                      },
-                      {
-                        label: V.lang("馬賽克破壞版"),
-                        videoType: "movie",
-                        query: V.lang("馬賽克破壞版"),
-                      },
-                      {
-                        label: V.lang("H動漫"),
-                        videoType: "video",
-                        query: "",
-                      },
-                      {
-                        label: V.lang("COS片"),
-                        videoType: "cos",
-                        query: "",
-                      },
-                    ].map(function (ae) {
-                      var af = ae.label,
-                        ag = ae.videoType,
-                        ah = ae.query,
-                        ai = X === ag && (ah ? Y === ah : "" === Y);
-                      return p.default.createElement(
-                        h.TouchableOpacity,
-                        {
-                          key: af,
-                          onPress: function () {
-                            return Q.setState({
-                              video_type: ag,
-                              search_query: ah,
-                            });
-                          },
-                          style: [
-                            j.headerTabButton,
-                            ai ? j.headerTabButtonActive : {},
-                            {
-                              color: b.colors.secondary,
-                            },
-                          ],
-                        },
-                        p.default.createElement(
-                          h.Text,
-                          {
-                            style: [j.headerTabText, ai ? j.active : {}],
-                            numberOfLines: 1,
-                          },
-                          af
-                        )
-                      );
-                    })
-                  ),
-                !aa.isLoadMore && aa.isLoading
-                  ? p.default.createElement(q.default, null)
-                  : p.default.createElement(y.LargeList, {
-                      style: {
-                        flex: 1,
-                      },
-                      ref: function (ae) {
-                        return (Q.FlatListRef = ae);
-                      },
-                      data: ad,
-                      renderHeader: this._renderHeader,
-                      renderFooter: function () {
-                        return p.default.createElement(
-                          h.View,
-                          null,
-                          p.default.createElement(
-                            h.View,
-                            {
-                              style: {
-                                backgroundColor: "white",
-                                padding: 10,
-                              },
-                            },
-                            p.default.createElement(
-                              h.Text,
-                              {
-                                style: {
-                                  textAlign: "center",
-                                  color: b.colors.secondary,
-                                },
-                              },
-                              V.lang("往上拉加載更多哦"),
-                              "！"
-                            )
-                          ),
-                          p.default.createElement(P.default, {
-                            width: w.default.window.width,
-                            height: (w.default.window.width / 300) * 250,
-                            group: "app_movies_bottom",
-                          })
-                        );
-                      },
-                      heightForIndexPath: function (ae) {
-                        var af = ae.row,
-                          ag =
-                            af > 0 && af % 5 == 0
-                              ? "android" === h.Platform.OS
-                                ? 16.7 * h.PixelRatio.get()
-                                : 24 * h.PixelRatio.get()
-                              : 65 * h.PixelRatio.get();
-                        return af > 0 && af % 5 == 0 ? ag : ag < 240 ? 240 : ag;
-                      },
-                      renderIndexPath: this._renderIndexPath,
-                      loadingFooter: _.ChineseWithLastDateFooter,
-                      allLoaded: W,
-                      onLoading: this._onEndReach,
-                      refreshHeader: _.ChineseWithLastDateHeader,
-                      onRefresh: function () {
-                        setTimeout(function () {
-                          return Q.initData();
-                        }, 500);
-                      },
-                    }),
-                p.default.createElement(P.default, {
-                  width: w.default.window.width,
-                  height: (w.default.window.width / 728) * 90,
-                  group: "app_movies_fixed_bottom",
-                  isCanClose: true,
-                })
-              );
-            },
-          },
-        ]),
-        K
-      );
-    })(p.Component),
-    A = S.connect(
-      function (z) {
-        return {
-          Setting: z.Setting,
-          Videos: z.Videos,
-        };
-      },
-      {
-        videos: E.videos,
-      }
-    )(M);
-  e.default = A;
-  var j = h.StyleSheet.create({
+  });
+  var interopDefault = r(d[0]),
+    ReactModule = r(d[8]),
+    React = ReactModule.default || ReactModule,
+    ReactNative = r(d[9]),
+    largeList = r(d[10]),
+    FastImage = interopDefault(r(d[11])).default,
+    listFooterComponents = r(d[12]),
+    windowDimensions = interopDefault(r(d[13])).default,
+    colors = r(d[14]).colors,
+    BannerCarousel = interopDefault(r(d[15])).default,
+    reactRedux = r(d[16]),
+    videoActions = r(d[17]),
+    endpoints = r(d[18]),
+    utils = interopDefault(r(d[19])).default,
+    VideoListItem = interopDefault(r(d[20])).default,
+    LoadingSpinner = interopDefault(r(d[21])).default,
+    AdBanner = interopDefault(r(d[22])).default,
+    lang = r(d[23]).lang,
+    AppHeader = interopDefault(r(d[24])).default,
+    theme = r(d[25]),
+    apiClient = interopDefault(r(d[26])).default;
+
+  var listParams = {
+    page: 1,
+  };
+
+  var styles = ReactNative.StyleSheet.create({
     headerLeft: {
       paddingTop: 10,
       paddingRight: 15,
@@ -672,7 +44,7 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
     headerTab: {
       height: 45,
       marginTop: 45,
-      backgroundColor: b.colors.main,
+      backgroundColor: colors.main,
       flexDirection: "row",
       paddingHorizontal: 5,
     },
@@ -685,18 +57,18 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
       justifyContent: "center",
     },
     headerTabButtonActive: {
-      borderBottomColor: b.colors.secondary,
+      borderBottomColor: colors.secondary,
       borderBottomWidth: 3,
     },
     active: {
-      color: b.colors.secondary,
+      color: colors.secondary,
     },
     headerRight: {
       justifyContent: "center",
       width: "13%",
     },
     headerRightText: {
-      color: b.colors.secondary,
+      color: colors.secondary,
       paddingLeft: 15,
       paddingTop: 10,
       paddingRight: 5,
@@ -707,8 +79,539 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
     },
     blockTitle: {
       borderLeftWidth: 4,
-      borderLeftColor: b.colors.secondary,
+      borderLeftColor: colors.secondary,
       marginTop: 10,
     },
   });
+
+  // 视频列表页：顶部横幅、最新里番横滑区、成人小电影/马赛克/H动漫/COS 分类 Tab 与分页列表。
+  class VideoListScreen extends React.Component {
+    constructor(props) {
+      super(props);
+      var params = props.route == null ? undefined : props.route.params;
+      this.state = {
+        showStatusBar: true,
+        isAllLoaded: false,
+        showBanner: true,
+        video_type:
+          params == null || params.video_type == null ? "movie" : params.video_type,
+        search_query:
+          params == null || params.search_query == null ? "" : params.search_query,
+        latestHanime: [],
+      };
+      this.pressTag = (tag) => {
+        var update = {};
+        if (tag.video_type) {
+          update.video_type = tag.video_type;
+        }
+        if (tag.search_query) {
+          update.search_query = tag.search_query;
+        }
+        this.setState(update);
+      };
+      this.stopListLoading = async () => {
+        await this.FlatListRef.endLoading();
+      };
+      this.onEndReach = () => {
+        var props = this.props;
+        var Videos = props.Videos;
+        var videos = props.videos;
+        var videoType = this.state.video_type;
+        var searchQuery = this.state.search_query;
+        if (this.state.isAllLoaded || Videos.isLoading) {
+          return;
+        }
+        var loadedCount =
+          Videos.videos == null ? undefined : Videos.videos.list.length;
+        var total = Videos.videos == null ? undefined : Videos.videos.total;
+        if (loadedCount >= parseInt(total, 10)) {
+          this.setState({
+            isAllLoaded: true,
+          });
+        } else {
+          listParams.video_type = videoType;
+          listParams.page += 1;
+          listParams.search_query = searchQuery;
+          videos(endpoints.API_VIDEOS_LIST, listParams, true, true);
+        }
+      };
+      this.renderHeader = () => {
+        var searchQuery = this.state.search_query;
+        var videoType = this.state.video_type;
+        var latestHanime = this.state.latestHanime;
+        var nav = this.props.navigation;
+        var isDarkMode = theme.isDarkMode();
+        var categoryTitle =
+          videoType === "movie"
+            ? lang("成人小電影")
+            : videoType === "mosaic"
+            ? lang("馬賽克破壞版")
+            : videoType === "cos"
+            ? lang("COS片")
+            : lang("H動漫");
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: {
+              width: "100%",
+              height: "auto",
+            },
+          },
+          React.createElement(BannerCarousel, {
+            imageStyle: {
+              height: (windowDimensions.window.width / 300) * 250,
+            },
+            data: {
+              type: "img",
+              group: "app_movies_top_banner",
+              v: g.ad_cache_version,
+            },
+          }),
+          videoType === "video" &&
+            React.createElement(
+              ReactNative.View,
+              null,
+              React.createElement(
+                ReactNative.View,
+                {
+                  style: styles.blockTitle,
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [
+                      {
+                        marginLeft: 6,
+                      },
+                      isDarkMode && {
+                        color: "white",
+                      },
+                    ],
+                  },
+                  lang("最新裏番")
+                )
+              ),
+              React.createElement(
+                ReactNative.ScrollView,
+                {
+                  horizontal: true,
+                  showsHorizontalScrollIndicator: false,
+                  style: {
+                    paddingVertical: 10,
+                  },
+                  contentContainerStyle: {
+                    paddingHorizontal: 3,
+                  },
+                },
+                latestHanime.map(function (item, index) {
+                  return React.createElement(
+                    ReactNative.TouchableOpacity,
+                    {
+                      key: index,
+                      onPress: function () {
+                        nav.navigate("VideoView", {
+                          id: item.id,
+                          video_type: "video",
+                        });
+                      },
+                      style: {
+                        width: 0.32 * windowDimensions.window.width,
+                        marginHorizontal: 3,
+                      },
+                    },
+                    React.createElement(FastImage, {
+                      source: {
+                        uri: item.photo,
+                      },
+                      style: {
+                        width: "100%",
+                        aspectRatio: 0.6802030456852792,
+                        borderRadius: 5,
+                      },
+                      resizeMode: "cover",
+                    }),
+                    React.createElement(
+                      ReactNative.Text,
+                      {
+                        style: {
+                          fontSize: 13,
+                          marginTop: 5,
+                        },
+                      },
+                      item == null ? undefined : item.title
+                    )
+                  );
+                })
+              )
+            ),
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.blockTitle,
+            },
+            React.createElement(
+              ReactNative.Text,
+              {
+                style: [
+                  {
+                    marginLeft: 6,
+                  },
+                  isDarkMode && {
+                    color: "white",
+                  },
+                ],
+              },
+              categoryTitle,
+              searchQuery ? " - " + searchQuery : ""
+            )
+          )
+        );
+      };
+      this.renderIndexPath = (indexPath) => {
+        var row = indexPath.row;
+        var props = this.props;
+        var Setting = props.Setting;
+        var Videos = props.Videos;
+        var videoType = this.state.video_type;
+        var isDarkMode = g.darkMode === "1";
+        if (row > 0 && row % 5 == 0) {
+          return React.createElement(
+            ReactNative.View,
+            {
+              style: {
+                paddingTop: 0,
+                marginBottom: 5,
+              },
+            },
+            React.createElement(AdBanner, {
+              width: windowDimensions.window.width,
+              height: (windowDimensions.window.width / 728) * 90,
+              group: "app_movies_ten",
+            })
+          );
+        }
+        var groupedVideos = utils.modifyData(Videos.videos.list, 2);
+        var cards =
+          groupedVideos &&
+          groupedVideos[row] &&
+          groupedVideos[row].map(function (item, index) {
+            return React.createElement(VideoListItem, {
+              pressTag: this.pressTag,
+              Setting,
+              key: index,
+              data: item,
+              video_type: videoType,
+              containerStyle: isDarkMode
+                ? {
+                    backgroundColor: colors.backgroundDark,
+                  }
+                : {
+                    backgroundColor: "white",
+                  },
+              titleStyle: isDarkMode
+                ? {
+                    color: colors.textPrimaryDark,
+                  }
+                : {},
+            });
+          }, this);
+        return React.createElement(
+          ReactNative.View,
+          {
+            style: {
+              flex: 1,
+              flexDirection: "row",
+              justifyContent: "space-between",
+              alignItems: "center",
+              padding: 6,
+            },
+          },
+          cards
+        );
+      };
+      this.initData = () => {
+        var props = this.props;
+        var nav = props.navigation;
+        var videos = props.videos;
+        var state = this.state;
+        var videoType = state.video_type;
+        var searchQuery = state.search_query;
+        var showStatusBar = state.showStatusBar;
+        var latestHanime = state.latestHanime;
+        videos(
+          endpoints.API_VIDEOS_LIST,
+          {
+            page: 1,
+            video_type: videoType,
+            search_query: searchQuery,
+          },
+          true
+        );
+        this._unsubscribe = nav.addListener("focus", () => {
+          this.setState(
+            {
+              showStatusBar: !showStatusBar,
+              showBanner: false,
+            },
+            () => {
+              setTimeout(() => {
+                this.setState({
+                  showStatusBar: !showStatusBar,
+                  showBanner: true,
+                });
+              }, 100);
+            }
+          );
+        });
+        if (videoType === "video" && !latestHanime.length) {
+          apiClient.fetchGet(endpoints.API_LATEST_H_ANIME, {}, (response) => {
+            this.setState({
+              latestHanime: response.data,
+            });
+          });
+        }
+      };
+    }
+
+    componentDidUpdate(prevProps, prevState) {
+      var route = this.props.route;
+      var Videos = this.props.Videos;
+      if (!Videos.isLoading) {
+        var state = this.state;
+        var videoType = state.video_type;
+        var searchQuery = state.search_query;
+        var prevVideoType = prevState.video_type;
+        var prevQuery = prevState.search_query;
+        if (videoType !== prevVideoType || searchQuery !== prevQuery) {
+          this.initData();
+        }
+        var params = route.params != null ? route.params : {};
+        if (
+          (params.video_type !== undefined || params.search_query !== undefined) &&
+          !(params.video_type === videoType && params.search_query === searchQuery)
+        ) {
+          this.setState(
+            {
+              video_type: params.video_type || videoType,
+              search_query:
+                params.video_type !== videoType ? "" : params.search_query,
+            },
+            this.initData
+          );
+        }
+      }
+      if (
+        Videos.isLoadMore &&
+        prevProps.Videos.isLoading &&
+        !Videos.isLoading
+      ) {
+        this.stopListLoading();
+      }
+    }
+
+    componentDidMount() {
+      this.initData();
+    }
+
+    render() {
+      var self = this;
+      var state = this.state;
+      var isAllLoaded = state.isAllLoaded;
+      var videoType = state.video_type;
+      var searchQuery = state.search_query;
+      var props = this.props;
+      var Videos = props.Videos;
+      var route = props.route;
+      var list = Videos == null || Videos.videos == null ? undefined : Videos.videos.list;
+      var data = [
+        {
+          items: utils.modifyData(list, 2),
+        },
+      ];
+      var isDarkMode = g.darkMode === "1";
+      var tabs = [
+        {
+          label: lang("成人小電影"),
+          videoType: "movie",
+          query: "",
+        },
+        {
+          label: lang("馬賽克破壞版"),
+          videoType: "movie",
+          query: lang("馬賽克破壞版"),
+        },
+        {
+          label: lang("H動漫"),
+          videoType: "video",
+          query: "",
+        },
+        {
+          label: lang("COS片"),
+          videoType: "cos",
+          query: "",
+        },
+      ];
+      return React.createElement(
+        ReactNative.SafeAreaView,
+        {
+          style: [
+            {
+              flex: 1,
+            },
+            route.params
+              ? {
+                  paddingTop:
+                    ReactNative.Platform.OS === "android"
+                      ? ReactNative.StatusBar.currentHeight
+                      : 0,
+                }
+              : {},
+            isDarkMode
+              ? {
+                  backgroundColor: colors.primaryDark,
+                }
+              : {},
+          ],
+        },
+        React.createElement(ReactNative.StatusBar, {
+          backgroundColor: colors.main,
+          translucent: true,
+          barStyle: "light-content",
+          hidden: false,
+        }),
+        !route.params &&
+          React.createElement(AppHeader, {
+            backgroundOpacity: colors.main,
+          }),
+        !route.params &&
+          React.createElement(
+            ReactNative.View,
+            {
+              style: styles.headerTab,
+            },
+            tabs.map(function (tab) {
+              var label = tab.label;
+              var tabVideoType = tab.videoType;
+              var tabQuery = tab.query;
+              var isActive =
+                videoType === tabVideoType &&
+                (tabQuery ? searchQuery === tabQuery : searchQuery === "");
+              return React.createElement(
+                ReactNative.TouchableOpacity,
+                {
+                  key: label,
+                  onPress: function () {
+                    return self.setState({
+                      video_type: tabVideoType,
+                      search_query: tabQuery,
+                    });
+                  },
+                  style: [
+                    styles.headerTabButton,
+                    isActive ? styles.headerTabButtonActive : {},
+                    {
+                      color: colors.secondary,
+                    },
+                  ],
+                },
+                React.createElement(
+                  ReactNative.Text,
+                  {
+                    style: [styles.headerTabText, isActive ? styles.active : {}],
+                    numberOfLines: 1,
+                  },
+                  label
+                )
+              );
+            })
+          ),
+        !Videos.isLoadMore && Videos.isLoading
+          ? React.createElement(LoadingSpinner, null)
+          : React.createElement(largeList.LargeList, {
+              style: {
+                flex: 1,
+              },
+              ref: function (listRef) {
+                return (self.FlatListRef = listRef);
+              },
+              data,
+              renderHeader: this.renderHeader,
+              renderFooter: function () {
+                return React.createElement(
+                  ReactNative.View,
+                  null,
+                  React.createElement(
+                    ReactNative.View,
+                    {
+                      style: {
+                        backgroundColor: "white",
+                        padding: 10,
+                      },
+                    },
+                    React.createElement(
+                      ReactNative.Text,
+                      {
+                        style: {
+                          textAlign: "center",
+                          color: colors.secondary,
+                        },
+                      },
+                      lang("往上拉加載更多哦"),
+                      "！"
+                    )
+                  ),
+                  React.createElement(AdBanner, {
+                    width: windowDimensions.window.width,
+                    height: (windowDimensions.window.width / 300) * 250,
+                    group: "app_movies_bottom",
+                  })
+                );
+              },
+              heightForIndexPath: function (indexPath) {
+                var row = indexPath.row;
+                var rowHeight =
+                  row > 0 && row % 5 == 0
+                    ? ReactNative.Platform.OS === "android"
+                      ? 16.7 * ReactNative.PixelRatio.get()
+                      : 24 * ReactNative.PixelRatio.get()
+                    : 65 * ReactNative.PixelRatio.get();
+                return row > 0 && row % 5 == 0
+                  ? rowHeight
+                  : rowHeight < 240
+                  ? 240
+                  : rowHeight;
+              },
+              renderIndexPath: this.renderIndexPath,
+              loadingFooter: listFooterComponents.ChineseWithLastDateFooter,
+              allLoaded: isAllLoaded,
+              onLoading: this.onEndReach,
+              refreshHeader: listFooterComponents.ChineseWithLastDateHeader,
+              onRefresh: function () {
+                setTimeout(function () {
+                  return self.initData();
+                }, 500);
+              },
+            }),
+        React.createElement(AdBanner, {
+          width: windowDimensions.window.width,
+          height: (windowDimensions.window.width / 728) * 90,
+          group: "app_movies_fixed_bottom",
+          isCanClose: true,
+        })
+      );
+    }
+  }
+
+  var ConnectedVideoListScreen = reactRedux.connect(
+    function (state) {
+      return {
+        Setting: state.Setting,
+        Videos: state.Videos,
+      };
+    },
+    {
+      videos: videoActions.videos,
+    }
+  )(VideoListScreen);
+  e.default = ConnectedVideoListScreen;
 }
