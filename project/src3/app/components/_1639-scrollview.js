@@ -1,12 +1,13 @@
 /*!
  * module 1639
- * deps: [1,440,481,58,155,156,157,159,162,55,2,810,827,729,410,731,650,1640,651,648,732]
+ * deps: [1,440,481,58,155,156,157,159,162,55,2,810,827,729,410,731,650,1640,651,648,732,2158]
  */
 export default function __module_1639__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[21]);
   const ReactModule = r(d[9]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[10]);
@@ -129,17 +130,9 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           requestParams,
           (response) => {
             const message = response.data.msg;
-            const toastOptions = {
-              duration: 3000,
-              style: {
-                padding: 0,
-                zIndex: 9999,
-              },
-              textStyle: {
-                fontSize: 16,
-              },
-              type: response.data.status === "ok" ? "success" : "danger",
-            };
+            const toastOptions = uiHelper.createToastOptions(
+              response.data.status === "ok" ? "success" : "danger"
+            );
             this.toast.show(message, toastOptions);
             if (response.data.status === "ok") {
               this.setState({
@@ -164,16 +157,6 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           email,
           gender,
         };
-        const baseToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-        };
         if (age) {
           if (terms) {
             apiClient.fetchPost(
@@ -183,9 +166,9 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                 const message = response.data.msg;
                 this.toast.show(
                   message,
-                  Object.assign({}, baseToastOptions, {
-                    type: response.data.status === "ok" ? "success" : "danger",
-                  })
+                  uiHelper.createToastOptions(
+                    response.data.status === "ok" ? "success" : "danger"
+                  )
                 );
                 if (response.data.status === "ok") {
                   this.setState({
@@ -204,17 +187,13 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           } else {
             this.toast.show(
               lang("請確認同意使用條款和隱私政策"),
-              Object.assign({}, baseToastOptions, {
-                type: "danger",
-              })
+              uiHelper.createToastOptions("danger")
             );
           }
         } else {
           this.toast.show(
             lang("請確認已滿１８歲"),
-            Object.assign({}, baseToastOptions, {
-              type: "danger",
-            })
+            uiHelper.createToastOptions("danger")
           );
         }
       };
@@ -232,18 +211,10 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           Member.memberInfo.errorMsg != null
             ? Member.memberInfo.errorMsg
             : lang("登入成功!");
-        const toastOptions = {
-          duration: Member.memberInfo.errorMsg ? 5000 : 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: Member.memberInfo.errorMsg ? "danger" : "success",
-          placement: "top",
-        };
+        const toastOptions = uiHelper.createToastOptions(
+          Member.memberInfo.errorMsg ? "danger" : "success",
+          Member.memberInfo.errorMsg ? 5000 : 3000
+        );
         if (Member.memberInfo.errorMsg) {
           this.toast.show(message, toastOptions);
         } else {

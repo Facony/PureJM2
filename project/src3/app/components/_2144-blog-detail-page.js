@@ -1,12 +1,13 @@
 /*!
  * module 2144
- * deps: [1,155,156,157,159,162,55,2,729,2048,1629,718,1630,410,2141,650,805,1628,651,1424,829,810,1653,825,1425,2062,2142,655]
+ * deps: [1,155,156,157,159,162,55,2,729,2048,1629,718,1630,410,2141,650,805,1628,651,1424,829,810,1653,825,1425,2062,2142,655,2158]
  */
 export default function __module_2144__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[28]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -147,17 +148,7 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
             ? Favorite.likeResult.data.msg
             : Favorite.likeResult.errorMsg;
         const type = Favorite.likeResult.code !== 200 ? "danger" : "success";
-        const toastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type,
-        };
+        const toastOptions = uiHelper.createToastOptions(type);
         if (type === "success") {
           this.setState({
             isLiked: true,

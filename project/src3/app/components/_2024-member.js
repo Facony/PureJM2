@@ -1,12 +1,13 @@
 /*!
  * module 2024
- * deps: [1,448,459,55,2,729,655,651,730,810,410,648,650,825,718]
+ * deps: [1,448,459,55,2,729,655,651,730,810,410,648,650,825,718,2158]
  */
 export default function __module_2024__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[15]);
   const ReactModule = r(d[3]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[4]);
@@ -222,17 +223,10 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
                         setTotal((previousTotal) => previousTotal - 1);
                         const message =
                           response == null ? undefined : response.data;
-                        g.toastTop.show(message, {
-                          duration: 3000,
-                          style: {
-                            padding: 0,
-                            zIndex: 9999,
-                          },
-                          textStyle: {
-                            fontSize: 16,
-                          },
-                          type: "danger",
-                        });
+                        g.toastTop.show(
+                          message,
+                          uiHelper.createToastOptions("danger")
+                        );
                       }
                     }
                   );

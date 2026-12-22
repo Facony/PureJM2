@@ -1,6 +1,6 @@
 /*!
  * module 2103
- * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105]
+ * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158]
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
@@ -9,6 +9,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[27]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -231,17 +232,12 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   isTrackLoading: false,
                 });
                 const message = response == null ? undefined : response.data;
-                g.toastTop.show(message, {
-                  duration: 3000,
-                  style: {
-                    padding: 0,
-                    zIndex: 9999,
-                  },
-                  textStyle: {
-                    fontSize: 16,
-                  },
-                  type: nextTrackingState ? "success" : "danger",
-                });
+                g.toastTop.show(
+                  message,
+                  uiHelper.createToastOptions(
+                    nextTrackingState ? "success" : "danger"
+                  )
+                );
               }
             }
           );
@@ -480,17 +476,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
             ? Favorite.likeResult.data.msg
             : Favorite.likeResult.errorMsg;
         const type = Favorite.likeResult.code !== 200 ? "danger" : "success";
-        g.toastTop.show(message, {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type,
-        });
+        g.toastTop.show(message, uiHelper.createToastOptions(type));
         if (type === "success") {
           this.setState({
             isLiked: true,

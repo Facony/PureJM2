@@ -1,12 +1,13 @@
 /*!
  * module 2018
- * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807]
+ * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158]
  */
 export default function __module_2018__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[23]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -386,17 +387,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             : Member.addFolderInfo.errorMsg;
         const addType =
           Member.addFolderInfo.code !== 200 ? "danger" : "success";
-        const addToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: addType,
-        };
+        const addToastOptions = uiHelper.createToastOptions(addType);
         if (addType === "success") {
           this.setModalState(false);
           this.setIsEditState(false);
@@ -421,17 +412,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             : Member.editFolderInfo.errorMsg;
         const editType =
           Member.editFolderInfo.code !== 200 ? "danger" : "success";
-        const editToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: editType,
-        };
+        const editToastOptions = uiHelper.createToastOptions(editType);
         if (editType === "success") {
           this.setEditModalFileState(false);
           this.setIsEditState(false);
@@ -458,17 +439,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             : Member.deleteFolderInfo.errorMsg;
         const deleteType =
           Member.deleteFolderInfo.code !== 200 ? "danger" : "success";
-        const deleteToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: deleteType,
-        };
+        const deleteToastOptions = uiHelper.createToastOptions(deleteType);
         if (deleteType === "success") {
           this.setModalFileState(false);
           this.setIsEditState(false);
@@ -493,17 +464,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             : Member.moveFolderInfo.errorMsg;
         const moveType =
           Member.moveFolderInfo.code !== 200 ? "danger" : "success";
-        const moveToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: moveType,
-        };
+        const moveToastOptions = uiHelper.createToastOptions(moveType);
         if (moveType === "success") {
           this.setModalFileState(false);
           this.setIsEditState(false);

@@ -1,12 +1,13 @@
 /*!
  * module 2106
- * deps: [1,440,155,156,157,159,162,55,2,810,718,825,2062,651,729,1636,648,650]
+ * deps: [1,440,155,156,157,159,162,55,2,810,718,825,2062,651,729,1636,648,650,2158]
  */
 export default function __module_2106__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[18]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -119,17 +120,9 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
           },
           (response) => {
             const message = response.data.msg;
-            const toastOptions = {
-              duration: 3000,
-              style: {
-                padding: 0,
-                zIndex: 9999,
-              },
-              textStyle: {
-                fontSize: 16,
-              },
-              type: response.data.status === "fail" ? "danger" : "success",
-            };
+            const toastOptions = uiHelper.createToastOptions(
+              response.data.status === "fail" ? "danger" : "success"
+            );
             if (response.data.status === "fail") {
               this.toast.show(message, toastOptions);
             }

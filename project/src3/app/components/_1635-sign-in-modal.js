@@ -1,12 +1,13 @@
 /*!
  * module 1635
- * deps: [1,155,156,157,159,162,55,2,410,729,650,648,651,730,1636,1638,1639,1646,1647,1648,1649,1650]
+ * deps: [1,155,156,157,159,162,55,2,410,729,650,648,651,730,1636,1638,1639,1646,1647,1648,1649,1650,2158]
  */
 export default function __module_1635__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[22]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -79,17 +80,10 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
             (response) => {
               if (response.code === 200) {
                 const message = response.data.msg;
-                g.toastTop.show(message, {
-                  duration: 3000,
-                  style: {
-                    padding: 0,
-                    zIndex: 9999,
-                  },
-                  textStyle: {
-                    fontSize: 16,
-                  },
-                  type: "success",
-                });
+                g.toastTop.show(
+                  message,
+                  uiHelper.createToastOptions("success")
+                );
                 this.getSignList();
               }
             }

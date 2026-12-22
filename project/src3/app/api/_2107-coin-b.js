@@ -1,12 +1,13 @@
 /*!
  * module 2107
- * deps: [1,55,2,730,729,651,648,650,1650]
+ * deps: [1,55,2,730,729,651,648,650,1650,2158]
  */
 export default function __module_2107__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[9]);
   const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
@@ -82,19 +83,10 @@ export default function __module_2107__(g, r, i, a, m, e, d) {
                   id: data.id,
                 },
                 (response) => {
-                  const message = response.data.msg,
-                    toastOptions = {
-                      duration: 3000,
-                      style: {
-                        padding: 0,
-                        zIndex: 9999,
-                      },
-                      textStyle: {
-                        fontSize: 16,
-                      },
-                      type:
-                        response.data.status === "fail" ? "danger" : "success",
-                    };
+                  const message = response.data.msg;
+                  const toastOptions = uiHelper.createToastOptions(
+                    response.data.status === "fail" ? "danger" : "success"
+                  );
                   // 失败只提示；成功时关闭弹窗、提示并短暂延时后刷新数据。
                   if (response.data.status === "fail") {
                     g.toastTop.show(message, toastOptions);

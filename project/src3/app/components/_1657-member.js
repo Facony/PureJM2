@@ -1,12 +1,13 @@
 /*!
  * module 1657
- * deps: [1,155,156,157,159,162,55,2,810,825,650,410,1655,1639,651,729]
+ * deps: [1,155,156,157,159,162,55,2,810,825,650,410,1655,1639,651,729,2158]
  */
 export default function __module_1657__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[16]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -65,17 +66,9 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
           Forum.commentResult.code === 200
             ? Forum.commentResult.data.msg
             : Forum.commentResult.errorMsg;
-        const toastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: Forum.commentResult.code !== 200 ? "danger" : "success",
-        };
+        const toastOptions = uiHelper.createToastOptions(
+          Forum.commentResult.code !== 200 ? "danger" : "success"
+        );
         if (Forum.commentResult.code === 401) {
           this.toggleLoginModal();
         }

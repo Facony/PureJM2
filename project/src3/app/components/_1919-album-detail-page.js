@@ -1,12 +1,13 @@
 /*!
  * module 1919
- * deps: [1,459,155,156,157,159,162,55,2,729,1870,651,730,810,827,1920,825,2008,1640,648,650,2014,2015,1650,2016]
+ * deps: [1,459,155,156,157,159,162,55,2,729,1870,651,730,810,827,1920,825,2008,1640,648,650,2014,2015,1650,2016,2158]
  */
 export default function __module_1919__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[25]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -332,17 +333,9 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
       this.coinBuyCharge = () => {
         apiClient.fetchPost(endpoints.API_COIN_BUY_CHARGE, {}, (response) => {
           const message = response.data.msg;
-          const toastOptions = {
-            duration: 3000,
-            style: {
-              padding: 0,
-              zIndex: 9999,
-            },
-            textStyle: {
-              fontSize: 16,
-            },
-            type: response.data.status === "fail" ? "danger" : "success",
-          };
+          const toastOptions = uiHelper.createToastOptions(
+            response.data.status === "fail" ? "danger" : "success"
+          );
           if (response.data.status === "fail") {
             this.toast.show(message, toastOptions);
           }

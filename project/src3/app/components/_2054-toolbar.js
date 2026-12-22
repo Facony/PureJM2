@@ -1,12 +1,13 @@
 /*!
  * module 2054
- * deps: [1,440,155,156,157,159,162,55,2,410,650,2055,805,2056,2057,2061,718,2066,1630,649,2100,651,679]
+ * deps: [1,440,155,156,157,159,162,55,2,410,650,2055,805,2056,2057,2061,718,2066,1630,649,2100,651,679,2158]
  */
 export default function __module_2054__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[23]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -347,17 +348,10 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         });
       }
       if (ReactNative.Platform.OS === "android") {
-        g.toastTop.show(lang("可使用音量鍵+-翻頁"), {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: "none",
-        });
+        g.toastTop.show(
+          lang("可使用音量鍵+-翻頁"),
+          uiHelper.createToastOptions("none")
+        );
       }
     }
 

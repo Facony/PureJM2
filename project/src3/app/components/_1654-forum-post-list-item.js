@@ -1,12 +1,13 @@
 /*!
  * module 1654
- * deps: [1,155,156,157,159,162,55,2,810,730,729,825,650,410,1655,718,651,852]
+ * deps: [1,155,156,157,159,162,55,2,810,730,729,825,650,410,1655,718,651,852,2158]
  */
 export default function __module_1654__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[18]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -138,17 +139,7 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
             ? Forum.voteData.data.msg
             : Forum.voteData.errorMsg;
         const type = Forum.voteData.code !== 200 ? "danger" : "success";
-        const toastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type,
-        };
+        const toastOptions = uiHelper.createToastOptions(type);
         const nextState = {
           voteLoading: false,
           isLiked: type === "success",

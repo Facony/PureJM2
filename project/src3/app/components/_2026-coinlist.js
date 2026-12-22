@@ -1,12 +1,13 @@
 /*!
  * module 2026
- * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807]
+ * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807,2158]
  */
 export default function __module_2026__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[27]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -169,17 +170,10 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
           }
         );
         if (this.state.selected === "badge" && !isSorting) {
-          g.toastBottom.show(lang("請長按勳章開始排序"), {
-            duration: 5000,
-            style: {
-              padding: 0,
-              zIndex: 9999,
-            },
-            textStyle: {
-              fontSize: 16,
-            },
-            type: "success",
-          });
+          g.toastBottom.show(
+            lang("請長按勳章開始排序"),
+            uiHelper.createToastOptions("success", 5000)
+          );
         }
         if (
           this.state.selected === "badge" &&
@@ -301,17 +295,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
             : Achievement.setTitleInfo.errorMsg;
         const titleType =
           Achievement.setTitleInfo.code !== 200 ? "danger" : "success";
-        const titleToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: titleType,
-        };
+        const titleToastOptions = uiHelper.createToastOptions(titleType);
         if (titleType === "success") {
           setTimeout(() => this.refresh(), 500);
         }
@@ -327,17 +311,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
             : Achievement.buyTitleInfo.errorMsg;
         const buyType =
           Achievement.buyTitleInfo.code !== 200 ? "danger" : "success";
-        const buyToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: buyType,
-        };
+        const buyToastOptions = uiHelper.createToastOptions(buyType);
         if (buyType === "success") {
           setTimeout(() => this.refresh(), 500);
         }

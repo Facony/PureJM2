@@ -1,12 +1,13 @@
 /*!
  * module 1424
- * deps: [1,440,155,156,157,159,162,55,2,825,410,827,1425,1426,650,651,729,1427,718,810,648,1429]
+ * deps: [1,440,155,156,157,159,162,55,2,825,410,827,1425,1426,650,651,729,1427,718,810,648,1429,2158]
  */
 export default function __module_1424__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[22]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -136,17 +137,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           (response) => {
             const message = response.data.msg;
             const type = response.data.status === "fail" ? "danger" : "success";
-            const toastOptions = {
-              duration: 3000,
-              style: {
-                padding: 0,
-                zIndex: 9999,
-              },
-              textStyle: {
-                fontSize: 16,
-              },
-              type,
-            };
+            const toastOptions = uiHelper.createToastOptions(type);
             if (type === "success") {
               this.setModalFileState(false);
             }
@@ -174,32 +165,14 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           (response) => {
             if (response.code === 401) {
               const errorMessage = response.errorMsg;
-              const errorToastOptions = {
-                duration: 3000,
-                style: {
-                  padding: 0,
-                  zIndex: 9999,
-                },
-                textStyle: {
-                  fontSize: 16,
-                },
-                type: "danger",
-              };
+              const errorToastOptions = uiHelper.createToastOptions("danger");
               g.toastTop.show(errorMessage, errorToastOptions);
             }
             if (response.code === 200) {
               const message = response.data.msg;
-              const toastOptions = {
-                duration: 3000,
-                style: {
-                  padding: 0,
-                  zIndex: 9999,
-                },
-                textStyle: {
-                  fontSize: 16,
-                },
-                type: response.data.type === "remove" ? "danger" : "success",
-              };
+              const toastOptions = uiHelper.createToastOptions(
+                response.data.type === "remove" ? "danger" : "success"
+              );
               g.toastTop.show(message, toastOptions);
               if (response.data.type === "add") {
                 this.setState({
@@ -238,17 +211,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           (response) => {
             if (response.data.status === "success") {
               const message = response.data.msg;
-              const toastOptions = {
-                duration: 3000,
-                style: {
-                  padding: 0,
-                  zIndex: 9999,
-                },
-                textStyle: {
-                  fontSize: 16,
-                },
-                type: "success",
-              };
+              const toastOptions = uiHelper.createToastOptions("success");
               g.toastTop.show(message, toastOptions);
               this.setState({
                 pressed_Like: item.id,
@@ -306,17 +269,9 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
       ) {
         const result = Favorite.addOrRemoveResult;
         const message = result.code === 200 ? result.data.msg : result.errorMsg;
-        const toastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: result.errorMsg ? "danger" : "success",
-        };
+        const toastOptions = uiHelper.createToastOptions(
+          result.errorMsg ? "danger" : "success"
+        );
         this.props.favorite(
           endpoints.API_FAVORITE_LIST,
           {
@@ -337,17 +292,9 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           removeResult.code === 200
             ? removeResult.data.msg
             : removeResult.errorMsg;
-        const removeToastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: removeResult.errorMsg ? "danger" : "success",
-        };
+        const removeToastOptions = uiHelper.createToastOptions(
+          removeResult.errorMsg ? "danger" : "success"
+        );
         this.props.history(
           endpoints.API_HISTORY_LIST,
           {

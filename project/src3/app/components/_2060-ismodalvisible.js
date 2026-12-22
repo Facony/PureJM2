@@ -1,12 +1,13 @@
 /*!
  * module 2060
- * deps: [1,448,155,156,157,159,162,55,2,1425,810,410,650,1639,651,827,809,1429,729,648,1920,1640]
+ * deps: [1,448,155,156,157,159,162,55,2,1425,810,410,650,1639,651,827,809,1429,729,648,1920,1640,2158]
  */
 export default function __module_2060__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[22]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -65,17 +66,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
               const message = response.data.msg;
               const type =
                 response.data.status === "fail" ? "danger" : "success";
-              const toastOptions = {
-                duration: 3000,
-                style: {
-                  padding: 0,
-                  zIndex: 9999,
-                },
-                textStyle: {
-                  fontSize: 16,
-                },
-                type,
-              };
+              const toastOptions = uiHelper.createToastOptions(type);
               if (type === "success") {
                 this.setModalFileState(false);
                 g.toastTop.show(message, toastOptions);
@@ -97,17 +88,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
               const message = response.data.msg;
               const type =
                 response.data.status === "fail" ? "danger" : "success";
-              const toastOptions = {
-                duration: 3000,
-                style: {
-                  padding: 0,
-                  zIndex: 9999,
-                },
-                textStyle: {
-                  fontSize: 16,
-                },
-                type,
-              };
+              const toastOptions = uiHelper.createToastOptions(type);
               if (type === "success") {
                 this.setModalFileState(false);
                 g.toastTop.show(message, toastOptions);
@@ -174,21 +155,12 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
               Favorite.addOrRemoveResult.code === 200
                 ? Favorite.addOrRemoveResult.data.msg
                 : Favorite.addOrRemoveResult.errorMsg;
-            const toastOptions = {
-              duration: 3000,
-              style: {
-                padding: 0,
-                zIndex: 9999,
-              },
-              textStyle: {
-                fontSize: 16,
-              },
-              type:
-                Favorite.addOrRemoveResult.errorMsg ||
+            const toastOptions = uiHelper.createToastOptions(
+              Favorite.addOrRemoveResult.errorMsg ||
                 Favorite.addOrRemoveResult.data.type === "remove"
-                  ? "danger"
-                  : "success",
-            };
+                ? "danger"
+                : "success"
+            );
             switch (Favorite.addOrRemoveResult.data.type) {
               case "add":
                 this.setState({
@@ -213,17 +185,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
             ? Member.moveFolderInfo.data.msg
             : Member.moveFolderInfo.errorMsg;
         const type = Member.moveFolderInfo.code !== 200 ? "danger" : "success";
-        const toastOptions = {
-          duration: 3000,
-          style: {
-            padding: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type,
-        };
+        const toastOptions = uiHelper.createToastOptions(type);
         if (type === "success") {
           this.setModalFileState(false);
         }

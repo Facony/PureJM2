@@ -1,6 +1,6 @@
 /*!
  * module 2021
- * deps: [1,448,155,156,157,159,162,55,410,2,650,651,729,810,825,648,718]
+ * deps: [1,448,155,156,157,159,162,55,410,2,650,651,729,810,825,648,718,2158]
  */
 export default function __module_2021__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -8,6 +8,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
   });
   e.default = void 0;
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[17]);
   const ReactModule = r(d[7]);
   const React = Object.assign({}, ReactModule, {
     default: ReactModule,
@@ -62,17 +63,9 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
         (response) => {
           if (response) {
             const message = response.data.msg;
-            const toastOptions = {
-              duration: 3000,
-              style: {
-                padding: 0,
-                zIndex: 9999,
-              },
-              textStyle: {
-                fontSize: 16,
-              },
-              type: response.data.status !== "ok" ? "danger" : "success",
-            };
+            const toastOptions = uiHelper.createToastOptions(
+              response.data.status !== "ok" ? "danger" : "success"
+            );
             g.toastTop.show(message, toastOptions);
           }
           this.initData();
