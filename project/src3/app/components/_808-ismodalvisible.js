@@ -20,7 +20,7 @@ export default function __module_808__(g, r, i, a, m, e, d) {
   const apiEndpoints = r(d[10]);
   const colors = r(d[11]).colors;
 
-  // 页面头部组件：Logo、图源切换弹窗及博客/每周必看/搜索入口。
+  // 页面头部组件：Logo、图源切换弹窗及每周必看/搜索入口。
   class AppHeader extends React.Component {
     constructor(props) {
       super(props);

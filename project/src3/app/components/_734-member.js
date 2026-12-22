@@ -32,7 +32,7 @@ export default function __module_734__(g, r, i, a, m, e, d) {
     },
   });
 
-  // 主界面：底部 Tab 导航（首页、分类、游戏、小电影、讨论区、个人中心）。
+  // 主界面：底部 Tab 导航（首页、分类、讨论区、个人中心）。
   class MainTabs extends React.PureComponent {
     constructor(props) {
       super(props);

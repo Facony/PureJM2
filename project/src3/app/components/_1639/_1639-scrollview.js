@@ -17,7 +17,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
   );
   const { renderLoginModal } = r(d[5]);
 
-  // 登录/注册/找回密码底部弹层：表单切换、协议与年龄校验、登录成功后保存账号并刷新未读数。
+  // 登录/注册/找回密码底部弹层：表单切换、协议校验、登录成功后保存账号并刷新未读数。
   class LoginModal extends React.Component {
     constructor(props) {
       super(props);

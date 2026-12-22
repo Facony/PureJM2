@@ -56,7 +56,6 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
       this.state = {
         showStatusBar: true,
         isAllLoaded: false,
-        showBanner: true,
       };
       this.initData = () => {
         const moreList = this.props.moreList;
@@ -184,14 +183,12 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
           this.setState(
             {
               showStatusBar: !this.state.showStatusBar,
-              showBanner: false,
             },
             () => {
               setTimeout(() => {
                 if (this._isMounted) {
                   this.setState({
                     showStatusBar: !this.state.showStatusBar,
-                    showBanner: true,
                   });
                 }
               }, 1);

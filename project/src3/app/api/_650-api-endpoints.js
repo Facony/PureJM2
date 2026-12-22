@@ -52,11 +52,6 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   e.API_TAGS_FAVORITE_UPDATE =
     "https://www.cdnxxx-proxy.xyz/tags_favorite_update";
 
-  // 游戏、视频
-  e.API_GAMES_LIST = "https://www.cdnxxx-proxy.xyz/games";
-  e.API_ALL_GAMES_LIST = "https://www.cdnxxx-proxy.xyz/allgames";
-  e.API_GAME_INFO = "https://www.cdnxxx-proxy.xyz/game";
-
   // 任务、金币、会员
   e.API_TASKS_LIST = "https://www.cdnxxx-proxy.xyz/tasks";
   e.API_TASKS_BUY_LIST = "https://www.cdnxxx-proxy.xyz/coin";
@@ -72,11 +67,10 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   e.API_WEEK = "https://www.cdnxxx-proxy.xyz/week";
   e.API_WEEK__FILTER_LIST = "https://www.cdnxxx-proxy.xyz/week/filter";
 
-  // 创作者、连载、广告、通知等其它入口
+  // 创作者、连载、链接配置、通知等其它入口
   e.API_ALBUM_DOWNLOAD = "https://www.cdnxxx-proxy.xyz/album_download_2";
   e.API_ADVERTISE = "https://www.cdnxxx-proxy.xyz/advertise";
   e.API_CREATOR_WORK_INFO = "https://www.cdnxxx-proxy.xyz/creator_work_info";
-  e.API_LATEST_H_ANIME = "https://www.cdnxxx-proxy.xyz/latest_hanime";
   e.API_NOTIFICATIONS = "https://www.cdnxxx-proxy.xyz/notifications";
   e.API_API_NOTIFICATIONS_UNREAD =
     "https://www.cdnxxx-proxy.xyz/notifications/unreadCount";
