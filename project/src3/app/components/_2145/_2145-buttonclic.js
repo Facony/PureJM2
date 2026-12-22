@@ -1,6 +1,6 @@
 /*!
  * module 2145
- * deps: [1,155,156,157,159,162,55,2,729,2048,1629,1630,410,2141,650,805,651,829,810,825,1425,2062,718,730]
+ * deps: [1,155,156,157,159,162,55,2,729,2048,1629,1630,410,2141,650,805,651,829,810,825,1425,2062,718,730,2217,2218]
  */
 export default function __module_2145__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -16,7 +16,6 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
   const WebView = r(d[11]).WebView;
   const reactRedux = r(d[12]);
   const gameActions = r(d[13]);
-  const endpoints = r(d[14]);
   const LoadingSpinner = interopDefault(r(d[15])).default;
   const lang = r(d[16]).lang;
   const animatedViewModule = r(d[17]);
@@ -27,56 +26,8 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
   const windowDimensions = interopDefault(r(d[22])).default;
   const FastImage = interopDefault(r(d[23])).default;
 
-  const styles = ReactNative.StyleSheet.create({
-    header: {
-      borderWidth: 0.5,
-      borderColor: "gray",
-      flex: 1,
-      flexDirection: "row",
-      justifyContent: "space-around",
-    },
-    headerItem: {
-      borderColor: "#ececec",
-      borderWidth: 0.5,
-      padding: 7,
-      flexGrow: 1,
-      textAlign: "center",
-      justifyContent: "center",
-    },
-    headerItemText: {
-      textAlign: "center",
-      color: "#7F7F7F",
-    },
-    introRowTags: {
-      flexDirection: "row",
-      flexWrap: "wrap",
-    },
-    introRowTag: {
-      color: "#7F7F7F",
-      marginTop: 10,
-      marginRight: 7,
-      padding: 5,
-      paddingHorizontal: 10,
-      borderRadius: 5,
-      backgroundColor: "#ececec",
-      fontSize: 13,
-    },
-    active: {
-      backgroundColor: colors.secondary,
-      color: "white",
-    },
-  });
-
-  const safeAreaStyles = ReactNative.StyleSheet.create({
-    AndroidSafeArea: {
-      flex: 1,
-      backgroundColor: colors.main,
-      paddingTop:
-        ReactNative.Platform.OS === "android"
-          ? ReactNative.StatusBar.currentHeight
-          : 0,
-    },
-  });
+  const { styles, safeAreaStyles } = r(d[24]);
+  const { handleBackButtonClick, initData, didMount, willUnmount } = r(d[25]);
 
   // 游戏详情页：封面/标签/WebView 描述、下载链接、相关游戏横滑、四宫格与底部广告。
   class GameDetailScreen extends React.Component {
@@ -84,16 +35,8 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
       super(props);
       this.scroll = new ReactNative.Animated.Value(0);
       this.scrollViewRef = React.createRef({});
-      this.handleBackButtonClick = () => {
-        this.setState({
-          showAd: false,
-        });
-      };
-      this.initData = () => {
-        const game = this.props.game;
-        const gid = this.props.route.params.gid;
-        game(endpoints.API_GAME_INFO + "/" + gid, true);
-      };
+      this.handleBackButtonClick = () => handleBackButtonClick(this);
+      this.initData = () => initData(this);
       this.onWebViewMessage = (event) => {
         this.setState({
           webViewHeight: Number(event.nativeEvent.data),
@@ -107,40 +50,11 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      const nav = this.props.navigation;
-      this.initData();
-      this._unsubscribe = nav.addListener("focus", () => {
-        this.setState(
-          {
-            reload: true,
-          },
-          () => {
-            setTimeout(() => {
-              this.setState({
-                reload: false,
-                showAd: true,
-              });
-            }, 100);
-          }
-        );
-      });
-      nav.addListener("blur", () => {
-        this.setState({
-          showAd: false,
-        });
-      });
-      ReactNative.BackHandler.addEventListener(
-        "hardwareBackPress",
-        this.handleBackButtonClick
-      );
+      didMount(this);
     }
 
     componentWillUnmount() {
-      this._unsubscribe();
-      ReactNative.BackHandler.removeEventListener(
-        "hardwareBackPress",
-        this.handleBackButtonClick
-      );
+      willUnmount(this);
     }
 
     render() {

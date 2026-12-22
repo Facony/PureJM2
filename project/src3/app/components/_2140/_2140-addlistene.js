@@ -1,13 +1,12 @@
 /*!
  * module 2140
- * deps: [1,440,155,156,157,159,162,55,2,810,1600,1621,718,729,825,1418,410,2141,650,2142,2143,805,1629,651,2158]
+ * deps: [1,440,155,156,157,159,162,55,2,810,1600,1621,718,729,825,1418,410,2141,650,2142,2143,805,1629,651,2158,2209,2210,2211]
  */
 export default function __module_2140__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[24]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -17,12 +16,9 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
   const windowDimensions = interopDefault(r(d[12])).default;
   const colors = r(d[13]).colors;
   const navigation = r(d[14]);
-  const BannerCarousel = interopDefault(r(d[15])).default;
   const reactRedux = r(d[16]);
   const blogActions = r(d[17]);
   const endpoints = r(d[18]);
-  const BlogCard = interopDefault(r(d[19])).default;
-  const InlineAdSlot = interopDefault(r(d[20])).default;
   const LoadingSpinner = interopDefault(r(d[21])).default;
   const FixedBottomAd = interopDefault(r(d[22])).default;
   const lang = r(d[23]).lang;
@@ -31,71 +27,9 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
     page: 1,
   };
 
-  const styles = ReactNative.StyleSheet.create({
-    AndroidSafeArea: {
-      flex: 1,
-      backgroundColor: colors.main,
-      paddingTop:
-        ReactNative.Platform.OS === "android"
-          ? ReactNative.StatusBar.currentHeight
-          : 0,
-    },
-  });
-
-  const headerStyles = ReactNative.StyleSheet.create({
-    header: {
-      position: "absolute",
-      zIndex: 2,
-      backgroundColor: colors.main,
-      width: windowDimensions.window.width,
-      height: 45,
-      flexDirection: "row",
-      justifyContent: "space-between",
-      paddingLeft: 5,
-      paddingRight: 7,
-    },
-    headerLeft: {
-      paddingTop: 10,
-      paddingRight: 15,
-      paddingBottom: 10,
-      justifyContent: "center",
-      alignItems: "stretch",
-      alignSelf: "stretch",
-    },
-    headerTab: {
-      justifyContent: "center",
-      flexDirection: "row",
-    },
-    headerTabText: {
-      color: "white",
-    },
-    headerTabButton: {
-      margin: 5,
-      bottom: 3,
-      justifyContent: "center",
-    },
-    headerTabButtonActive: {
-      borderBottomColor: colors.secondary,
-      borderBottomWidth: 3,
-    },
-    active: {
-      color: colors.secondary,
-    },
-    headerRight: {
-      justifyContent: "center",
-      width: "13%",
-    },
-    headerRightText: {
-      color: colors.secondary,
-      paddingLeft: 15,
-      paddingTop: 10,
-      paddingRight: 5,
-      paddingBottom: 10,
-      justifyContent: "center",
-      alignItems: "stretch",
-      alignSelf: "stretch",
-    },
-  });
+  const { styles, headerStyles } = r(d[25]);
+  const { renderHeader, renderIndexPath } = r(d[26]);
+  const { initData, didMount, didUpdate } = r(d[27]);
 
   // 博客/游戏文库列表页：顶部横幅与 Tab 切换、每 5 条插入广告位、分页加载及下拉刷新。
   class BlogListScreen extends React.Component {
@@ -137,159 +71,18 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
         listParams.search_query = this.state.search_query;
         blogs(endpoints.API_BLOGS_LIST, listParams, true, true);
       };
-      this.renderHeader = () => {
-        const blogType = this.state.blog_type;
-        const searchQuery = this.state.search_query;
-        return React.createElement(
-          ReactNative.View,
-          null,
-          React.createElement(BannerCarousel, {
-            imageStyle: {
-              height: (windowDimensions.window.width / 300) * 250,
-            },
-            data: {
-              type: "img",
-              group: "app_blogs_top_banner",
-              v: g.ad_cache_version,
-            },
-          }),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: [
-                {
-                  marginTop: 10,
-                  marginBottom: 0,
-                  borderLeftWidth: 4,
-                  paddingLeft: 7,
-                  borderLeftColor: colors.secondary,
-                },
-                uiHelper.getDarkTextStyle(g, colors),
-              ],
-            },
-            (blogType === "dinner" ? lang("紳夜食堂") : lang("遊戲文庫")) +
-              (searchQuery ? " - " + searchQuery : "")
-          )
-        );
-      };
-      this.renderIndexPath = (indexPath) => {
-        const row = indexPath.row;
-        const props = this.props;
-        const Setting = props.Setting;
-        const blog = props.Blogs.blogs.list[row];
-        const isDarkMode = g.darkMode === "1";
-        const rowStyle = {
-          flex: 1,
-          flexDirection: "row",
-          justifyContent: "space-between",
-          alignItems: "center",
-          padding: 10,
-        };
-        return row > 0 && row % 5 == 0
-          ? React.createElement(
-              ReactNative.View,
-              {
-                style: rowStyle,
-              },
-              React.createElement(InlineAdSlot, {
-                Setting,
-              })
-            )
-          : React.createElement(
-              ReactNative.View,
-              {
-                style: rowStyle,
-              },
-              React.createElement(BlogCard, {
-                Setting,
-                data: blog,
-                blog_type: this.state.blog_type,
-                containerStyle: isDarkMode
-                  ? {
-                      backgroundColor: colors.backgroundDark,
-                    }
-                  : {},
-                titleStyle: isDarkMode
-                  ? {
-                      color: colors.textPrimaryDark,
-                    }
-                  : {},
-              })
-            );
-      };
-      this.initData = () => {
-        const props = this.props;
-        const nav = props.navigation;
-        props.blogs(
-          endpoints.API_BLOGS_LIST,
-          {
-            page: 1,
-            blog_type: this.state.blog_type,
-            search_query: this.state.search_query,
-          },
-          true
-        );
-        this._unsubscribe = nav.addListener("focus", () => {
-          this.setState(
-            {
-              showStatusBar: !this.state.showStatusBar,
-              showBanner: false,
-            },
-            () => {
-              setTimeout(() => {
-                this.setState({
-                  showStatusBar: !this.state.showStatusBar,
-                  showBanner: true,
-                });
-              }, 100);
-            }
-          );
-        });
-      };
+      this.renderHeader = () => renderHeader(this);
+      this.renderIndexPath = (indexPath) => renderIndexPath(this, indexPath);
+
+      this.initData = () => initData(this);
     }
 
     componentDidUpdate(prevProps, prevState) {
-      const route = this.props.route;
-      const params = route == null ? undefined : route.params;
-      if (
-        prevState.blog_type === this.state.blog_type &&
-        prevState.search_query === this.state.search_query &&
-        !this.props.Blogs.isLoading
-      ) {
-        this.initData();
-      }
-      if (
-        ((params != null && params.blog_type) ||
-          (params != null && params.search_query)) &&
-        !this.props.Blogs.isLoading &&
-        (this.state.blog_type !== params.blog_type ||
-          this.state.search_query !== params.search_query)
-      ) {
-        const nextParams = {
-          blog_type:
-            this.state.blog_type !==
-            (params == null ? undefined : params.blog_type)
-              ? params.blog_type
-              : this.state.blog_type,
-          search_query:
-            this.state.blog_type !== params.blog_type
-              ? ""
-              : params.search_query,
-        };
-        this.setState(nextParams);
-        navigation.setParams(nextParams);
-      }
-      if (
-        this.props.Blogs.isLoadMore &&
-        prevProps.Blogs.isLoading &&
-        !this.props.isLoading
-      ) {
-        this.stopListLoading();
-      }
+      didUpdate(this, prevProps, prevState);
     }
 
     componentDidMount() {
-      this.initData();
+      didMount(this);
     }
 
     render() {

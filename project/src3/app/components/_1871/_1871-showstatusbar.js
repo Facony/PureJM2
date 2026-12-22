@@ -1,6 +1,6 @@
 /*!
  * module 1871
- * deps: [1,155,156,157,159,162,55,2,1872,410,731,1425,1918,729,718,1919,2017,2021,2022,2024,2025,2033,2035,2037,2038,2039,1629,730,650,805,651,1635]
+ * deps: [1,155,156,157,159,162,55,2,1872,410,731,1425,1918,729,718,1919,2017,2021,2022,2024,2025,2033,2035,2037,2038,2039,1629,730,650,805,651,1635,2223,2224,2225,2226]
  */
 export default function __module_1871__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -14,7 +14,6 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
   const reactRedux = r(d[9]);
   const memberActions = r(d[10]);
   const favoriteActions = r(d[11]);
-  const memberStyle = r(d[12]).memberStyle;
   const colors = r(d[13]).colors;
   const windowDimensions = interopDefault(r(d[14])).default;
   const MemberHeader = interopDefault(r(d[15])).default;
@@ -29,86 +28,22 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
   const UserProfile = interopDefault(r(d[24])).default;
   const SettingsScreen = interopDefault(r(d[25])).default;
   const AdBanner = interopDefault(r(d[26])).default;
-  const FastImage = interopDefault(r(d[27])).default;
-  const endpoints = r(d[28]);
   const LoadingSpinner = interopDefault(r(d[29])).default;
   const lang = r(d[30]).lang;
   const SignListModal = interopDefault(r(d[31])).default;
 
-  const styles = ReactNative.StyleSheet.create({
-    headerWrapper: {
-      width: windowDimensions.window.width,
-      height: 79,
-      backgroundColor: "#323232",
-      justifyContent: "center",
-      alignItems: "center",
-    },
-    headerTextContainer: {
-      flexDirection: "row",
-      marginLeft: 15,
-      marginTop: 10,
-    },
-    headerText: {
-      fontSize: 13,
-      color: "white",
-    },
-    headerTextBold: {
-      fontSize: 13,
-      color: "white",
-      fontWeight: "bold",
-    },
-    headerTextSecondary: {
-      fontSize: 13,
-      color: colors.secondary,
-    },
-    headerBadgeContainer: {
-      flexDirection: "row",
-      marginRight: "auto",
-      marginLeft: 15,
-      marginTop: 5,
-    },
-    headerBadge: {
-      width: 20,
-      height: 20,
-      alignSelf: "center",
-      marginRight: 7,
-    },
-    tabText: {
-      fontSize: 14,
-      lineHeight: 18,
-      paddingHorizontal: 12,
-      paddingVertical: 8,
-      color: "white",
-    },
-    tabTextContainerStyle: {
-      backgroundColor: "transparent",
-      borderTopLeftRadius: 7,
-      borderTopRightRadius: 7,
-    },
-    tabTextContainerActiveStyle: {
-      backgroundColor: "#232323",
-      borderBottomWidth: 3,
-      borderBottomColor: colors.secondary,
-      borderStyle: "solid",
-    },
-    tabsWrapper: {
-      paddingVertical: 10,
-    },
-    unreadBadge: {
-      backgroundColor: "red",
-      width: 25,
-      height: 25,
-      borderRadius: 15,
-      justifyContent: "center",
-      alignItems: "center",
-      marginLeft: 5,
-    },
-    unreadText: {
-      color: "white",
-      fontSize: 12,
-      fontWeight: "bold",
-    },
-  });
+  const { styles } = r(d[32]);
+  const {
+    toggleStatusBar,
+    setIsDragging,
+    openSignList,
+    toggleModal,
+    initData,
+    onRefresh,
+    logoutRefresh,
+  } = r(d[33]);
+  const { renderContent, renderHeader } = r(d[34]);
+  const { didMount, willUnmount, didUpdate } = r(d[35]);
 
   // 会员中心页：顶部会员信息视差区 + 收藏/标签/信箱/连载/成就/签到/纪录/资料/设置多个 Tab。
   class MemberCenterScreen extends React.Component {
@@ -124,232 +59,27 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
         signListVisible: false,
         logoutRefreshing: false,
       };
-      this.toggleStatusBar = () => {
-        this.setState(
-          {
-            showStatusBar: !this.state.showStatusBar,
-          },
-          () => {
-            setTimeout(() => {
-              this.setState({
-                showStatusBar: !this.state.showStatusBar,
-              });
-            }, 50);
-          }
-        );
-      };
-      this.setIsDragging = (isDragging) => {
-        this.setState({
-          isDragging,
-        });
-      };
-      this.openSignList = () => {
-        this.setState({
-          signListVisible: true,
-        });
-      };
-      this.toggleModal = () => {
-        this.setState({
-          signListVisible: !this.state.signListVisible,
-        });
-      };
-      this.initData = () => {
-        const login = this.props.login;
-        ReactNative.AsyncStorage.getItem("loginInfo").then((stored) => {
-          if (stored) {
-            const loginInfo = JSON.parse(stored);
-            login(endpoints.API_MEMBER_LOGIN, loginInfo, true);
-          }
-        });
-      };
-      this.onRefresh = () => {
-        this.setState(
-          {
-            isRefreshing: true,
-          },
-          () => {
-            this.initData();
-            setTimeout(() => {
-              this.setState({
-                isRefreshing: false,
-              });
-            }, 500);
-          }
-        );
-      };
-      this.logoutRefresh = () => {
-        this.setState(
-          {
-            logoutRefreshing: true,
-          },
-          () => {
-            setTimeout(() => {
-              this.setState({
-                logoutRefreshing: false,
-              });
-            }, 500);
-          }
-        );
-      };
-      this.renderContent = (ContentComponent, contentProps = {}) => {
-        const backgroundColor =
-          g.darkMode === "1"
-            ? {
-                backgroundColor: colors.backgroundDark,
-              }
-            : {
-                backgroundColor: "#ececec",
-              };
-        return React.createElement(
-          ReactNative.View,
-          {
-            style: [
-              backgroundColor,
-              {
-                flex: 1,
-              },
-            ],
-          },
-          React.createElement(ContentComponent, contentProps)
-        );
-      };
-      this.renderHeader = () => {
-        const props = this.props;
-        const Member = props.Member;
-        const Setting = props.Setting;
-        const headerOpacity = this.state.scroll.interpolate({
-          inputRange: [0, 50, 100],
-          outputRange: [0, 0, 1],
-          extrapolate: "clamp",
-          useNativeDriver: false,
-        });
-        return React.createElement(
-          ReactNative.View,
-          {
-            style: styles.headerWrapper,
-          },
-          React.createElement(
-            ReactNative.Animated.View,
-            {
-              style: {
-                opacity: headerOpacity,
-              },
-            },
-            Member.isLogin
-              ? React.createElement(
-                  ReactNative.View,
-                  {
-                    style: memberStyle.headerPersonRow,
-                  },
-                  React.createElement(ReactNative.Image, {
-                    source: {
-                      uri:
-                        Setting.info.img_host +
-                        "/media/users/" +
-                        Member.memberInfo.photo,
-                    },
-                    style: memberStyle.headerPersonRowAvatar,
-                    resizeMode: "cover",
-                  }),
-                  React.createElement(
-                    ReactNative.View,
-                    null,
-                    React.createElement(
-                      ReactNative.View,
-                      {
-                        style: styles.headerTextContainer,
-                      },
-                      React.createElement(
-                        ReactNative.Text,
-                        {
-                          style: styles.headerText,
-                        },
-                        lang("Hi！")
-                      ),
-                      React.createElement(
-                        ReactNative.Text,
-                        {
-                          style: styles.headerTextBold,
-                        },
-                        Member.memberInfo.username + " · "
-                      ),
-                      React.createElement(
-                        ReactNative.Text,
-                        {
-                          style: styles.headerTextSecondary,
-                        },
-                        Member.memberInfo.level_name
-                      )
-                    ),
-                    React.createElement(
-                      ReactNative.View,
-                      {
-                        style: styles.headerBadgeContainer,
-                      },
-                      Member.memberInfo.badges &&
-                        Member.memberInfo.badges.map((badge, index) =>
-                          React.createElement(FastImage, {
-                            key: index,
-                            source: {
-                              uri: Setting.info.img_host + badge.content,
-                            },
-                            style: styles.headerBadge,
-                          })
-                        )
-                    )
-                  )
-                )
-              : React.createElement(
-                  ReactNative.Text,
-                  {
-                    style: {
-                      color: "white",
-                    },
-                  },
-                  lang("請先登入")
-                )
-          )
-        );
-      };
+      this.toggleStatusBar = () => toggleStatusBar(this);
+      this.setIsDragging = (isDragging) => setIsDragging(this, isDragging);
+      this.openSignList = () => openSignList(this);
+      this.toggleModal = () => toggleModal(this);
+      this.initData = () => initData(this);
+      this.onRefresh = () => onRefresh(this);
+      this.logoutRefresh = () => logoutRefresh(this);
+      this.renderContent = renderContent;
+      this.renderHeader = () => renderHeader(this);
     }
 
     componentDidMount() {
-      this.state.scroll.addListener((event) => {
-        const value = event.value;
-        return (this._value = value);
-      });
-      const nav = this.props.navigation;
-      this._unsubscribe = nav.addListener("focus", this.toggleStatusBar);
-      if (!this.props.Member.isLogin) {
-        this.initData();
-      }
-      const Notifications = this.props.Notifications;
-      const followCount =
-        Notifications == null || Notifications.notifications == null
-          ? undefined
-          : Notifications.notifications.comic_follow;
-      const noticeCount =
-        Notifications == null || Notifications.notifications == null
-          ? undefined
-          : Notifications.notifications.site_notice;
-      const unreadCount = followCount + noticeCount || 0;
-      setTimeout(() => {
-        if (unreadCount > 0) {
-          this.stickyParallax.goToPage(2);
-        }
-      }, 1000);
+      didMount(this);
     }
 
     componentWillUnmount() {
-      this._unsubscribe();
+      willUnmount(this);
     }
 
     componentDidUpdate() {
-      if (this.parallax != null) {
-        this.parallax.setNativeProps({
-          scrollEnabled: !this.state.isDragging,
-        });
-      }
+      didUpdate(this);
     }
 
     render() {

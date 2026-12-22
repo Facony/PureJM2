@@ -1,6 +1,6 @@
 /*!
  * module 2060
- * deps: [1,448,155,156,157,159,162,55,2,1425,810,410,650,1639,651,827,809,1429,729,648,1920,1640,2158]
+ * deps: [1,448,155,156,157,159,162,55,2,1425,810,410,650,1639,651,827,809,1429,729,648,1920,1640,2158,2215,2216]
  */
 export default function __module_2060__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -24,6 +24,15 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
   const apiClient = interopDefault(r(d[19])).default;
   const dividerModule = r(d[20]);
   const Toast = interopDefault(r(d[21])).default;
+  const {
+    toggleModal,
+    setModalFileState,
+    sendMoveFolder,
+    selectAll,
+    selectTags,
+    onValueChange,
+  } = r(d[23]);
+  const { didUpdate } = r(d[24]);
 
   // 收藏按钮及“选择收藏文件夹/标签”底部弹层：点击切换收藏，首次收藏时弹出文件夹与标签选择。
   class FavoriteToggleButton extends React.Component {
@@ -40,166 +49,16 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
         hot_tags:
           [].concat(props.data.tags || [], props.data.author || []) || [],
       };
-      this.toggleModal = () => {
-        this.setState({
-          isModalVisible: !this.state.isModalVisible,
-        });
-      };
-      this.setModalFileState = (visible) => {
-        this.setState({
-          isModalFileVisible: visible,
-        });
-      };
-      this.sendMoveFolder = () => {
-        const selected = this.state.selected;
-        const selectedTags = this.state.selectedTags;
-        const joinedTags = selectedTags.join(",");
-        if (selected !== lang("選擇資料夾")) {
-          apiClient.fetchPost(
-            endpoints.API_FAVORITE_FOLDER,
-            {
-              type: "move",
-              folder_id: this.state.selected,
-              aid: this.props.data.id,
-            },
-            (response) => {
-              const message = response.data.msg;
-              const type =
-                response.data.status === "fail" ? "danger" : "success";
-              const toastOptions = uiHelper.createToastOptions(type);
-              if (type === "success") {
-                this.setModalFileState(false);
-                g.toastTop.show(message, toastOptions);
-              }
-              if (type === "danger") {
-                this.toast.show(message, toastOptions);
-              }
-            }
-          );
-        }
-        if (selectedTags.length > 0) {
-          apiClient.fetchPost(
-            endpoints.API_TAGS_FAVORITE_UPDATE,
-            {
-              type: "add",
-              tags: joinedTags,
-            },
-            (response) => {
-              const message = response.data.msg;
-              const type =
-                response.data.status === "fail" ? "danger" : "success";
-              const toastOptions = uiHelper.createToastOptions(type);
-              if (type === "success") {
-                this.setModalFileState(false);
-                g.toastTop.show(message, toastOptions);
-              }
-              if (type === "danger") {
-                this.toast.show(message, toastOptions);
-              }
-            }
-          );
-        }
-      };
-      this.selectAll = () => {
-        const selectAll = this.state.select_all;
-        const data = this.props.data;
-        const tags = selectAll
-          ? []
-          : [].concat(data.tags || [], data.author || []);
-        this.setState({
-          select_all: !selectAll,
-          selectedTags: tags,
-        });
-      };
-      this.selectTags = (tag) => {
-        const selectedTags = this.state.selectedTags;
-        const hotTags = this.state.hot_tags;
-        const nextTags = [].concat(selectedTags);
-        const index = nextTags.indexOf(tag);
-        if (index === -1) {
-          nextTags.push(tag);
-        } else {
-          nextTags.splice(index, 1);
-        }
-        this.setState({
-          selectedTags: nextTags,
-        });
-        const allSelected = nextTags.length === hotTags.length;
-        this.setState({
-          select_all: allSelected,
-        });
-      };
-      this.onValueChange = (value) => {
-        this.setState({
-          selected: value,
-        });
-      };
+      this.toggleModal = () => toggleModal(this);
+      this.setModalFileState = (visible) => setModalFileState(this, visible);
+      this.sendMoveFolder = () => sendMoveFolder(this);
+      this.selectAll = () => selectAll(this);
+      this.selectTags = (tag) => selectTags(this, tag);
+      this.onValueChange = (value) => onValueChange(this, value);
     }
 
     componentDidUpdate(prevProps, prevState) {
-      const currentModalVisible = this.state.isModalFileVisible;
-      const props = this.props;
-      const Favorite = props.Favorite;
-      const Member = props.Member;
-      if (
-        prevProps.Favorite.isAddOrRemoveLoading === true &&
-        !Favorite.isAddOrRemoveLoading &&
-        this.state.loading
-      ) {
-        this.setState(
-          {
-            loading: false,
-          },
-          () => {
-            const message =
-              Favorite.addOrRemoveResult.code === 200
-                ? Favorite.addOrRemoveResult.data.msg
-                : Favorite.addOrRemoveResult.errorMsg;
-            const toastOptions = uiHelper.createToastOptions(
-              Favorite.addOrRemoveResult.errorMsg ||
-                Favorite.addOrRemoveResult.data.type === "remove"
-                ? "danger"
-                : "success"
-            );
-            switch (Favorite.addOrRemoveResult.data.type) {
-              case "add":
-                this.setState({
-                  isFavorite: true,
-                });
-                break;
-              case "remove":
-                this.setState({
-                  isFavorite: false,
-                });
-                break;
-              case "auth_fail":
-                this.toggleModal();
-            }
-            g.toastTop.show(message, toastOptions);
-          }
-        );
-      }
-      if (prevProps.Member.isMoveFolderLoading && !Member.isMoveFolderLoading) {
-        const message =
-          Member.moveFolderInfo.code === 200
-            ? Member.moveFolderInfo.data.msg
-            : Member.moveFolderInfo.errorMsg;
-        const type = Member.moveFolderInfo.code !== 200 ? "danger" : "success";
-        const toastOptions = uiHelper.createToastOptions(type);
-        if (type === "success") {
-          this.setModalFileState(false);
-        }
-        g.toastTop.show(message, toastOptions);
-      }
-      if (
-        prevState.isModalFileVisible === true &&
-        currentModalVisible === false
-      ) {
-        this.setState({
-          selected: lang("選擇資料夾"),
-          selectedTags: [],
-        });
-      }
+      didUpdate(this, prevProps, prevState);
     }
 
     render() {
