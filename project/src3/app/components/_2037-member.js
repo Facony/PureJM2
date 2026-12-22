@@ -6,21 +6,21 @@ export default function __module_2037__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    reactRedux = r(d[8]),
-    MemberComments = interopDefault(r(d[9])),
-    lang = r(d[10]).lang,
-    windowDimensions = interopDefault(r(d[11]));
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const reactRedux = r(d[8]);
+  const MemberComments = interopDefault(r(d[9]));
+  const lang = r(d[10]).lang;
+  const windowDimensions = interopDefault(r(d[11]));
 
   // 个人主页内嵌的会员评论区：已登录时展示评论组件，否则提示先登录。
   class MemberCommentsPanel extends React.Component {
     componentDidMount() {}
 
     render() {
-      var member = this.props.Member;
+      const member = this.props.Member;
       if (member.isLogin) {
         return React.createElement(MemberComments.default, {
           scrollEnabled: false,
@@ -55,10 +55,11 @@ export default function __module_2037__(g, r, i, a, m, e, d) {
     }
   }
 
-  var MemberCommentsPanelContainer = reactRedux.connect(function (state) {
-    return {
+  const MemberCommentsPanelContainer = reactRedux.connect(
+    (state) => ({
       Member: state.Member,
-    };
-  }, {})(MemberCommentsPanel);
+    }),
+    {}
+  )(MemberCommentsPanel);
   e.default = MemberCommentsPanelContainer;
 }

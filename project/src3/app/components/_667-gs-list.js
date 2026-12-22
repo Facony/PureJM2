@@ -6,8 +6,8 @@ export default function __module_667__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     searchList: [],
     isLoading: true,
     isLoadMore: false,
@@ -18,7 +18,7 @@ export default function __module_667__(g, r, i, a, m, e, d) {
     isRandomRecommendLoading: true,
   };
   // 搜索列表、热门标签与随机推荐 reducer（搜索列表按 content 分页拼接）。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_SEARCH_LIST:
         return {
@@ -27,11 +27,14 @@ export default function __module_667__(g, r, i, a, m, e, d) {
           isLoadMore: action.isLoadMore,
           isRefreshing: action.isRefreshing,
         };
-      case actionTypes.GET_SEARCH_LIST:
-        var previousList = state.searchList;
-        var previousContent = previousList.content != null ? previousList.content : [];
+      case actionTypes.GET_SEARCH_LIST: {
+        const previousList = state.searchList;
+        const previousContent =
+          previousList.content != null ? previousList.content : [];
         if (state.isLoadMore) {
-          previousList.content = previousContent.concat(action.searchList.content);
+          previousList.content = previousContent.concat(
+            action.searchList.content
+          );
         }
         return {
           ...state,
@@ -39,6 +42,7 @@ export default function __module_667__(g, r, i, a, m, e, d) {
           searchList: state.isLoadMore ? previousList : action.searchList,
           isRefreshing: false,
         };
+      }
       case actionTypes.LOAD_HOT_TAGS_LIST:
         return {
           ...state,

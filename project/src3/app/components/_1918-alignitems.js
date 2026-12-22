@@ -6,8 +6,8 @@ export default function __module_1918__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var ReactNative = r(d[0]),
-    colors = r(d[1]).colors;
+  const ReactNative = r(d[0]);
+  const colors = r(d[1]).colors;
   // 个人中心/会员页样式。
   e.memberStyle = ReactNative.StyleSheet.create({
     headerPerson: {

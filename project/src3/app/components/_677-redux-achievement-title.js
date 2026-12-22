@@ -6,8 +6,8 @@ export default function __module_677__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     achievementList: [],
     isLoading: true,
     isRefreshing: false,
@@ -16,7 +16,7 @@ export default function __module_677__(g, r, i, a, m, e, d) {
     buyTitleInfo: [],
   };
   // 成就列表与成就称号（佩戴/购买）reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_ACHIEVEMENT_LIST:
         return {
@@ -24,10 +24,13 @@ export default function __module_677__(g, r, i, a, m, e, d) {
           isLoading: action.isLoading,
           isRefreshing: action.isRefreshing,
         };
-      case actionTypes.GET_ACHIEVEMENT_LIST:
-        var list = action.achievementList.list;
-        var updatedAchievementList = {
-          total: action.achievementList.list == null ? undefined : action.achievementList.list.length,
+      case actionTypes.GET_ACHIEVEMENT_LIST: {
+        const list = action.achievementList.list;
+        const updatedAchievementList = {
+          total:
+            action.achievementList.list == null
+              ? undefined
+              : action.achievementList.list.length,
           list,
         };
         if (state.isLoadMore) {
@@ -39,6 +42,7 @@ export default function __module_677__(g, r, i, a, m, e, d) {
           isRefreshing: false,
           achievementList: updatedAchievementList,
         };
+      }
       case actionTypes.LOAD_SET_TITLE:
         return {
           ...state,

@@ -6,8 +6,8 @@ export default function __module_675__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     videos: [],
     isLoading: false,
     isLoadMore: false,
@@ -15,7 +15,7 @@ export default function __module_675__(g, r, i, a, m, e, d) {
     isVideoLoading: false,
   };
   // 视频列表与视频详情 reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_VIDEOS_LIST:
         return {
@@ -23,8 +23,8 @@ export default function __module_675__(g, r, i, a, m, e, d) {
           isLoading: action.isLoading,
           isLoadMore: action.isLoadMore,
         };
-      case actionTypes.GET_VIDEOS_LIST:
-        var updatedVideos = { ...state.videos };
+      case actionTypes.GET_VIDEOS_LIST: {
+        let updatedVideos = { ...state.videos };
         if (state.isLoadMore) {
           updatedVideos.list = updatedVideos.list.concat(action.videos.list);
         } else {
@@ -35,6 +35,7 @@ export default function __module_675__(g, r, i, a, m, e, d) {
           isLoading: false,
           videos: updatedVideos,
         };
+      }
       case actionTypes.LOAD_VIDEO_INFO:
         return {
           ...state,

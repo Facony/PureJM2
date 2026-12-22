@@ -6,8 +6,8 @@ export default function __module_661__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     mainList: [],
     latestList: [],
     moreList: [],
@@ -22,7 +22,7 @@ export default function __module_661__(g, r, i, a, m, e, d) {
     isMoreListRefreshing: false,
   };
   // 首页主列表、最新列表与“更多”列表 reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_MAIN_LIST:
         return {
@@ -65,10 +65,12 @@ export default function __module_661__(g, r, i, a, m, e, d) {
           isMoreListLoading: action.isMoreListLoading,
           isMoreListRefreshing: action.isMoreListRefreshing,
         };
-      case actionTypes.GET_MORE_LIST:
-        var updatedMoreList = { ...state.moreList };
+      case actionTypes.GET_MORE_LIST: {
+        let updatedMoreList = { ...state.moreList };
         if (state.isMoreListLoadMore) {
-          updatedMoreList.list = updatedMoreList.list.concat(action.moreList.list);
+          updatedMoreList.list = updatedMoreList.list.concat(
+            action.moreList.list
+          );
         } else {
           updatedMoreList = action.moreList;
         }
@@ -78,6 +80,7 @@ export default function __module_661__(g, r, i, a, m, e, d) {
           isMoreListRefreshing: false,
           moreList: updatedMoreList,
         };
+      }
       default:
         return state;
     }

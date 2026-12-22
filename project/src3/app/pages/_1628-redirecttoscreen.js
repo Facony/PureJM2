@@ -6,11 +6,11 @@ export default function __module_1628__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var navigation = r(d[0]);
+  const navigation = r(d[0]);
 
   // 将数字格式化为带 K/M 单位的字符串。
-  function formatNumber(value, decimals) {
-    var unit = "";
+  const formatNumber = (value, decimals) => {
+    let unit = "";
     if (value < 1000) {
       return value;
     }
@@ -20,15 +20,17 @@ export default function __module_1628__(g, r, i, a, m, e, d) {
       value /= 100;
       unit = "M";
     }
-    return Math.round(value * Math.pow(10, decimals)) / Math.pow(10, decimals) + unit;
-  }
+    return (
+      Math.round(value * Math.pow(10, decimals)) / Math.pow(10, decimals) + unit
+    );
+  };
 
   // 将列表按组切分，可按固定间隔插入横幅对象。
-  function modifyData(data, groupSize = 3, bannerInterval = 6, banners = []) {
-    var groups = [],
-      currentGroup = [];
+  const modifyData = (data, groupSize = 3, bannerInterval = 6, banners = []) => {
+    const groups = [];
+    let currentGroup = [];
     if (data) {
-      data.forEach(function (item, index) {
+      data.forEach((item, index) => {
         if (index % groupSize === 0 && index !== 0) {
           groups.push(currentGroup);
           currentGroup = [];
@@ -45,25 +47,25 @@ export default function __module_1628__(g, r, i, a, m, e, d) {
     }
     groups.push(currentGroup);
     return groups;
-  }
+  };
 
   // 解析形如 a/b/路由名/key/value... 的路径并跳转。
-  function redirectToScreen(path) {
-    var segments = path.split("/");
-    var screenName = segments[2];
-    var params = {};
+  const redirectToScreen = (path) => {
+    const segments = path.split("/");
+    const screenName = segments[2];
+    const params = {};
     segments.splice(0, 3);
-    segments.forEach(function (segment, index) {
+    segments.forEach((segment, index) => {
       if (segment && segments[index + 1]) {
         params[segment] = segments[index + 1];
       }
     });
     navigation.navigate(screenName, params);
-  }
+  };
 
   e.default = {
     fomatFloat: formatNumber,
-    modifyData: modifyData,
-    redirectToScreen: redirectToScreen,
+    modifyData,
+    redirectToScreen,
   };
 }

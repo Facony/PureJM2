@@ -6,16 +6,16 @@ export default function __module_1870__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    colors = r(d[8]).colors,
-    LoginModal = interopDefault(r(d[9])),
-    lang = r(d[10]).lang,
-    reactRedux = r(d[11]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const colors = r(d[8]).colors;
+  const LoginModal = interopDefault(r(d[9]));
+  const lang = r(d[10]).lang;
+  const reactRedux = r(d[11]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       flex: 1,
       flexDirection: "row",
@@ -41,17 +41,17 @@ export default function __module_1870__(g, r, i, a, m, e, d) {
       this.state = {
         isModalVisible: false,
       };
-      this.toggleModal = function () {
+      this.toggleModal = () => {
         this.setState({
           isModalVisible: !this.state.isModalVisible,
         });
-      }.bind(this);
+      };
     }
 
     render() {
-      var isModalVisible = this.state.isModalVisible;
-      var title = this.props.title;
-      var member = this.props.Member;
+      const isModalVisible = this.state.isModalVisible;
+      const title = this.props.title;
+      const member = this.props.Member;
       return React.createElement(
         ReactNative.View,
         {
@@ -65,7 +65,7 @@ export default function __module_1870__(g, r, i, a, m, e, d) {
           ],
         },
         React.createElement(LoginModal.default, {
-          isModalVisible: isModalVisible,
+          isModalVisible,
           toggleModal: this.toggleModal,
         }),
         React.createElement(
@@ -85,10 +85,11 @@ export default function __module_1870__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedMemberLoginButton = reactRedux.connect(function (state) {
-    return {
+  const ConnectedMemberLoginButton = reactRedux.connect(
+    (state) => ({
       Member: state.Member,
-    };
-  }, {})(MemberLoginButton);
+    }),
+    {}
+  )(MemberLoginButton);
   e.default = ConnectedMemberLoginButton;
 }

@@ -6,8 +6,8 @@ export default function __module_665__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     memberInfo: {},
     isLoading: false,
     isLogin: false,
@@ -21,15 +21,15 @@ export default function __module_665__(g, r, i, a, m, e, d) {
     isMoveFolderLoading: false,
   };
   // 会员信息与收藏夹增删改移 reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_MEMBER_INFO:
         return {
           ...state,
           isLoading: action.isLoading,
         };
-      case actionTypes.GET_MEMBER_INFO:
-        var isSuccess = action.memberInfo.code === 200;
+      case actionTypes.GET_MEMBER_INFO: {
+        const isSuccess = action.memberInfo.code === 200;
         return {
           ...state,
           isLoading: false,
@@ -40,6 +40,7 @@ export default function __module_665__(g, r, i, a, m, e, d) {
               },
           isLogin: isSuccess,
         };
+      }
       case actionTypes.LOAD_ADD_FOLDER:
         return {
           ...state,

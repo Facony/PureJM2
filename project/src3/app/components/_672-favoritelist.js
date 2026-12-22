@@ -6,8 +6,8 @@ export default function __module_672__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     favoriteList: [],
     folderList: [],
     isLoading: true,
@@ -19,7 +19,7 @@ export default function __module_672__(g, r, i, a, m, e, d) {
     addOrRemoveResult: [],
   };
   // 收藏列表、收藏夹与点赞 reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_FAVORITE_LIST:
         return {
@@ -28,9 +28,9 @@ export default function __module_672__(g, r, i, a, m, e, d) {
           isLoadMore: action.isLoadMore,
           isRefreshing: action.isRefreshing,
         };
-      case actionTypes.GET_FAVORITE_LIST:
-        var list = action.favoriteList.list;
-        var updatedFavoriteList = {
+      case actionTypes.GET_FAVORITE_LIST: {
+        const list = action.favoriteList.list;
+        const updatedFavoriteList = {
           total: action.favoriteList.total,
           list,
         };
@@ -44,6 +44,7 @@ export default function __module_672__(g, r, i, a, m, e, d) {
           favoriteList: updatedFavoriteList,
           folderList: action.favoriteList.folder_list,
         };
+      }
       case actionTypes.LOAD_FAVORITE_ADD_REMOVE:
         return {
           ...state,

@@ -6,8 +6,8 @@ export default function __module_676__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     blogs: [],
     isLoading: false,
     isLoadMore: false,
@@ -17,7 +17,7 @@ export default function __module_676__(g, r, i, a, m, e, d) {
     game: {},
   };
   // 博客列表、博客详情与游戏详情 reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_BLOGS_LIST:
         return {
@@ -25,8 +25,8 @@ export default function __module_676__(g, r, i, a, m, e, d) {
           isLoading: action.isLoading,
           isLoadMore: action.isLoadMore,
         };
-      case actionTypes.GET_BLOGS_LIST:
-        var updatedBlogs = { ...state.blogs };
+      case actionTypes.GET_BLOGS_LIST: {
+        let updatedBlogs = { ...state.blogs };
         if (state.isLoadMore) {
           updatedBlogs.list = updatedBlogs.list.concat(action.blogs.list);
         } else {
@@ -37,6 +37,7 @@ export default function __module_676__(g, r, i, a, m, e, d) {
           isLoading: false,
           blogs: updatedBlogs,
         };
+      }
       case actionTypes.LOAD_BLOG_INFO:
         return {
           ...state,

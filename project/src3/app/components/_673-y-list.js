@@ -6,8 +6,8 @@ export default function __module_673__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     historyList: [],
     isLoading: false,
     isLoadMore: false,
@@ -16,7 +16,7 @@ export default function __module_673__(g, r, i, a, m, e, d) {
     removeHistoryResult: [],
   };
   // 观看历史列表与删除历史 reducer。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_HISTORY_LIST:
         return {

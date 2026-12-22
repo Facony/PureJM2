@@ -6,8 +6,8 @@ export default function __module_668__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var actionTypes = r(d[2]);
-  var initialState = {
+  const actionTypes = r(d[2]);
+  const initialState = {
     categoriesList: [],
     categoriesFilterList: [],
     isLoading: true,
@@ -15,7 +15,7 @@ export default function __module_668__(g, r, i, a, m, e, d) {
     isCategoriesFilterLoadMore: false,
   };
   // 分类列表与分类筛选列表 reducer（筛选数据按 content 分页拼接）。
-  e.default = function (state = initialState, action) {
+  e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_CATEGORIES_LIST:
         return {
@@ -38,9 +38,10 @@ export default function __module_668__(g, r, i, a, m, e, d) {
             action.isCategoriesFilterLoadMore != null &&
             action.isCategoriesFilterLoadMore,
         };
-      case actionTypes.GET_CATEGORIES_FILTER_LIST:
-        var previousList = state.categoriesFilterList;
-        var previousContent = previousList.content != null ? previousList.content : [];
+      case actionTypes.GET_CATEGORIES_FILTER_LIST: {
+        const previousList = state.categoriesFilterList;
+        const previousContent =
+          previousList.content != null ? previousList.content : [];
         if (state.isCategoriesFilterLoadMore) {
           previousList.content = previousContent.concat(
             action.categoriesFilterList.content
@@ -53,6 +54,7 @@ export default function __module_668__(g, r, i, a, m, e, d) {
             ? previousList
             : action.categoriesFilterList,
         };
+      }
       default:
         return state;
     }
