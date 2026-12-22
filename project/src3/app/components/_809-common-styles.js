@@ -6,10 +6,10 @@ export default function __module_809__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactNative = r(d[1]),
-    windowDimensions = interopDefault(r(d[2])),
-    colors = r(d[3]).colors;
+  const interopDefault = r(d[0]);
+  const ReactNative = r(d[1]);
+  const windowDimensions = interopDefault(r(d[2]));
+  const colors = r(d[3]).colors;
   // 全局公共样式：容器、头部、内容区及深色模式变体。
   e.mainStyle = ReactNative.StyleSheet.create({
     container: {

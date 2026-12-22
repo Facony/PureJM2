@@ -5,41 +5,18 @@
 export default function __module_2155__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var interopDefault = r(d[0]),
-    // React 以命名空间方式引入（既使用 React.default.createElement，也直接使用 React.createRef）
-    React = (function (module) {
-      if (!module || !module.__esModule) {
-        if (null === module || ("object" != typeof module && "function" != typeof module))
-          return {
-            default: module,
-          };
-        var namespace = {},
-          getOwnPropertyDescriptor =
-            Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var key in module)
-          if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
-            var descriptor = getOwnPropertyDescriptor
-              ? Object.getOwnPropertyDescriptor(module, key)
-              : null;
-            descriptor && (descriptor.get || descriptor.set)
-              ? Object.defineProperty(namespace, key, descriptor)
-              : (namespace[key] = module[key]);
-          }
-        namespace.default = module;
-        return namespace;
-      }
-      return module;
-    })(r(d[6])),
-    ReactNative = r(d[7]),
-    WebView = r(d[8]),
-    Icon = interopDefault(r(d[9])),
-    windowDimensions = interopDefault(r(d[10])),
-    appMeta = r(d[11]),
-    lang = r(d[12]),
-    reactRedux = r(d[13]),
-    theme = r(d[14]);
+  });
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const WebView = r(d[8]);
+  const Icon = interopDefault(r(d[9]));
+  const windowDimensions = interopDefault(r(d[10]));
+  const appMeta = r(d[11]);
+  const lang = r(d[12]);
+  const reactRedux = r(d[13]);
+  const theme = r(d[14]);
 
   // 全屏广告 WebView 页面：进入 3 秒后显示关闭按钮；关闭时先做 iOS 版本强更检查。
   class GameAdScreen extends React.Component {
@@ -50,17 +27,18 @@ export default function __module_2155__(g, r, i, a, m, e, d) {
       };
       this.web = React.createRef({});
       this.onClose = this.onClose.bind(this);
-      this.onShouldStartLoadWithRequest = this.onShouldStartLoadWithRequest.bind(this);
+      this.onShouldStartLoadWithRequest =
+        this.onShouldStartLoadWithRequest.bind(this);
     }
 
     componentDidMount() {
-      var self = this;
       this._isMounted = true;
-      setTimeout(function () {
-        self._isMounted &&
-          self.setState({
+      setTimeout(() => {
+        if (this._isMounted) {
+          this.setState({
             showClose: true,
           });
+        }
       }, 3000);
     }
 
@@ -69,11 +47,8 @@ export default function __module_2155__(g, r, i, a, m, e, d) {
     }
 
     onClose() {
-      var Setting = this.props.Setting;
-      if (
-        !Setting.isLoading &&
-        "ios" === ReactNative.Platform.OS
-      ) {
+      const Setting = this.props.Setting;
+      if (!Setting.isLoading && ReactNative.Platform.OS === "ios") {
         if (
           Setting.info &&
           Setting.info.ios_version &&
@@ -90,11 +65,11 @@ export default function __module_2155__(g, r, i, a, m, e, d) {
             [
               {
                 text: lang.lang("關閉"),
-                onPress: function () {},
+                onPress: () => {},
               },
               {
                 text: lang.lang("前往更新"),
-                onPress: function () {
+                onPress: () => {
                   ReactNative.Linking.openURL(Setting.info.ios_store_link);
                 },
               },
@@ -104,15 +79,18 @@ export default function __module_2155__(g, r, i, a, m, e, d) {
           this.props.navigation.navigate("Splash");
         }
       }
-      if ("android" === ReactNative.Platform.OS) {
+      if (ReactNative.Platform.OS === "android") {
         this.props.navigation.navigate("Splash");
       }
     }
 
     // 仅允许 iOS 页面内正常跳转；其它情况（Android 或点击跳转）交给系统浏览器打开。
     onShouldStartLoadWithRequest(request) {
-      var url = request.url;
-      if ("ios" !== ReactNative.Platform.OS || "click" === request.navigationType) {
+      const url = request.url;
+      if (
+        ReactNative.Platform.OS !== "ios" ||
+        request.navigationType === "click"
+      ) {
         ReactNative.Linking.openURL(url);
         if (this.web) this.web.stopLoading();
         return false;
@@ -121,31 +99,31 @@ export default function __module_2155__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this,
-        routeParams = this.props.route.params,
-        adGroup = routeParams == null ? void 0 : routeParams.group,
-        deviceParam = "ios" === ReactNative.Platform.OS ? "&device=" + ReactNative.Platform.OS : "",
-        adUrl =
-          "https://" +
-          g.api_host +
-          "/ad_template?group=" +
-          adGroup +
-          "&v=" +
-          g.ad_cache_version +
-          deviceParam +
-          "&lang=" +
-          theme.getLanguage() +
-          "&ipcountry=" +
-          theme.getIpCountry();
+      const routeParams = this.props.route.params;
+      const adGroup = routeParams == null ? undefined : routeParams.group;
+      const deviceParam =
+        ReactNative.Platform.OS === "ios"
+          ? "&device=" + ReactNative.Platform.OS
+          : "";
+      const adUrl =
+        "https://" +
+        g.api_host +
+        "/ad_template?group=" +
+        adGroup +
+        "&v=" +
+        g.ad_cache_version +
+        deviceParam +
+        "&lang=" +
+        theme.getLanguage() +
+        "&ipcountry=" +
+        theme.getIpCountry();
       return React.createElement(
         ReactNative.SafeAreaView,
         {
           style: styles.AndroidSafeArea,
         },
         React.createElement(WebView.WebView, {
-          ref: function (ref) {
-            return (self.web = ref);
-          },
+          ref: (ref) => (this.web = ref),
           style: {
             width: windowDimensions.default.window.width,
             height: windowDimensions.default.window.height,
@@ -187,18 +165,19 @@ export default function __module_2155__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedGameAdScreen = reactRedux.connect(function (state) {
-    return {
-      Setting: state.Setting,
-    };
-  })(GameAdScreen);
+  const ConnectedGameAdScreen = reactRedux.connect((state) => ({
+    Setting: state.Setting,
+  }))(GameAdScreen);
   e.default = ConnectedGameAdScreen;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: "#f2f2f2",
-      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
     },
   });
 }

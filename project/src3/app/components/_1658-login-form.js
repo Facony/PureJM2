@@ -6,11 +6,11 @@ export default function __module_1658__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    lang = r(d[8]).lang,
-    colors = r(d[9]).colors;
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const lang = r(d[8]).lang;
+  const colors = r(d[9]).colors;
 
   // 评论底部输入栏：未登录点击触发登录弹窗，已登录聚焦输入框。
   class LoginCommentInput extends React.Component {
@@ -45,16 +45,13 @@ export default function __module_1658__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var isReplyEditing = props.isReplyEditing;
-      var isDarkMode = g.darkMode === "1";
+      const props = this.props;
+      const isReplyEditing = props.isReplyEditing;
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         ReactNative.TouchableOpacity,
         {
-          onPress: function () {
-            return self.handlePress();
-          },
+          onPress: () => this.handlePress(),
           style: {
             width: "90%",
           },
@@ -65,28 +62,20 @@ export default function __module_1658__(g, r, i, a, m, e, d) {
             pointerEvents: isReplyEditing ? "auto" : "none",
           },
           React.createElement(ReactNative.TextInput, {
-            ref: function (input) {
-              return (self.input = input);
-            },
+            ref: (input) => (this.input = input),
             placeholder: lang("給個回應"),
             placeholderTextColor: isDarkMode ? "white" : "black",
             dismiss: true,
             contextMenuHidden: true,
             disableFullscreenUI: true,
-            onFocus: function () {
-              return props.setReplyEditing(true);
-            },
-            onEndEditing: function () {
-              return self.handleEndEditing();
-            },
-            onChangeText: function (text) {
-              self.setState({
+            onFocus: () => props.setReplyEditing(true),
+            onEndEditing: () => this.handleEndEditing(),
+            onChangeText: (text) => {
+              this.setState({
                 commentText: text,
               });
             },
-            onSubmitEditing: function () {
-              return self.handleSubmitEditing();
-            },
+            onSubmitEditing: () => this.handleSubmitEditing(),
             style: [
               {
                 width: "100%",

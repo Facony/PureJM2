@@ -6,18 +6,18 @@ export default function __module_2048__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Icon = interopDefault(r(d[8])).default,
-    windowDimensions = interopDefault(r(d[9])).default,
-    navigation = r(d[10]),
-    colors = r(d[11]).colors,
-    CheckBox = interopDefault(r(d[12])).default,
-    lang = r(d[13]).lang;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Icon = interopDefault(r(d[8])).default;
+  const windowDimensions = interopDefault(r(d[9])).default;
+  const navigation = r(d[10]);
+  const colors = r(d[11]).colors;
+  const CheckBox = interopDefault(r(d[12])).default;
+  const lang = r(d[13]).lang;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     header: {
       zIndex: 2,
       backgroundColor: colors.main,
@@ -64,7 +64,7 @@ export default function __module_2048__(g, r, i, a, m, e, d) {
         checkBoxValue: false,
       };
       this.onChangeCheck = () => {
-        var previousValue = this.state.checkBoxValue;
+        const previousValue = this.state.checkBoxValue;
         this.setState(
           {
             checkBoxValue: !previousValue,
@@ -82,16 +82,16 @@ export default function __module_2048__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var props = this.props;
-      var title = props.title;
-      var rightButtonFunction = props.rightButtonFunction;
-      var rightButtonText = props.rightButtonText;
-      var rightButtonIcon = props.rightButtonIcon;
-      var rightButtonIconStyle = props.rightButtonIconStyle;
-      var headerStyle = props.headerStyle;
-      var handleBackButtonClick = props.handleBackButtonClick;
-      var checkBox = props.checkBox;
-      var checkBoxValue = this.state.checkBoxValue;
+      const props = this.props;
+      const title = props.title;
+      const rightButtonFunction = props.rightButtonFunction;
+      const rightButtonText = props.rightButtonText;
+      const rightButtonIcon = props.rightButtonIcon;
+      const rightButtonIconStyle = props.rightButtonIconStyle;
+      const headerStyle = props.headerStyle;
+      const handleBackButtonClick = props.handleBackButtonClick;
+      const checkBox = props.checkBox;
+      const checkBoxValue = this.state.checkBoxValue;
       return React.createElement(
         ReactNative.View,
         {
@@ -101,12 +101,10 @@ export default function __module_2048__(g, r, i, a, m, e, d) {
           ReactNative.TouchableOpacity,
           {
             style: styles.headerLeft,
-            onPress: function () {
+            onPress: () => {
               if (handleBackButtonClick) {
                 handleBackButtonClick();
-                setTimeout(function () {
-                  return navigation.goBack();
-                }, 50);
+                setTimeout(() => navigation.goBack(), 50);
               } else {
                 navigation.goBack();
               }
@@ -127,7 +125,11 @@ export default function __module_2048__(g, r, i, a, m, e, d) {
             style: [
               styles.headerTitle,
               {
-                width: checkBox ? "50%" : rightButtonFunction ? "75%" : "90%",
+                width: checkBox
+                  ? "50%"
+                  : rightButtonFunction
+                  ? "75%"
+                  : "90%",
               },
             ],
           },
@@ -176,9 +178,7 @@ export default function __module_2048__(g, r, i, a, m, e, d) {
             ReactNative.TouchableOpacity,
             {
               style: styles.headerRight,
-              onPress: function () {
-                return rightButtonFunction();
-              },
+              onPress: () => rightButtonFunction(),
             },
             rightButtonIcon &&
               React.createElement(Icon, {

@@ -6,26 +6,28 @@ export default function __module_2142__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    FastImage = interopDefault(r(d[8])).default,
-    lang = r(d[9]).lang,
-    utils = interopDefault(r(d[10])).default,
-    navigation = r(d[11]),
-    Icon = interopDefault(r(d[12])).default,
-    colors = r(d[13]).colors;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const FastImage = interopDefault(r(d[8])).default;
+  const lang = r(d[9]).lang;
+  const utils = interopDefault(r(d[10])).default;
+  const navigation = r(d[11]);
+  const Icon = interopDefault(r(d[12])).default;
+  const colors = r(d[13]).colors;
 
   // 博客卡片：作者头像、标题、是否直接游玩入口、封面图以及点赞/评论/日期信息。
-  function BlogCard(props) {
-    var blog = props.data;
-    var Setting = props.Setting;
-    var blogType = props.blog_type;
-    var containerStyle = props.containerStyle;
-    var titleStyle = props.titleStyle;
-    var coverUri =
-      blog.photo.indexOf("http") < 0 ? Setting.info.img_host + blog.photo : blog.photo;
+  const BlogCard = (props) => {
+    const blog = props.data;
+    const Setting = props.Setting;
+    const blogType = props.blog_type;
+    const containerStyle = props.containerStyle;
+    const titleStyle = props.titleStyle;
+    const coverUri =
+      blog.photo.indexOf("http") < 0
+        ? Setting.info.img_host + blog.photo
+        : blog.photo;
     return React.createElement(
       ReactNative.View,
       {
@@ -76,12 +78,11 @@ export default function __module_2142__(g, r, i, a, m, e, d) {
             style: {
               flex: 4,
             },
-            onPress: function () {
-              return navigation.navigate("BlogView", {
+            onPress: () =>
+              navigation.navigate("BlogView", {
                 id: blog.id,
                 blog_type: blogType,
-              });
-            },
+              }),
           },
           React.createElement(
             ReactNative.View,
@@ -110,11 +111,10 @@ export default function __module_2142__(g, r, i, a, m, e, d) {
           React.createElement(
             ReactNative.TouchableOpacity,
             {
-              onPress: function () {
-                return navigation.navigate("GameView", {
+              onPress: () =>
+                navigation.navigate("GameView", {
                   gid: blog.gid,
-                });
-              },
+                }),
             },
             React.createElement(
               ReactNative.View,
@@ -157,7 +157,7 @@ export default function __module_2142__(g, r, i, a, m, e, d) {
         React.createElement(
           ReactNative.TouchableOpacity,
           {
-            onPress: function () {
+            onPress: () => {
               if (props.isPushStack) {
                 navigation.push("BlogView", {
                   id: blog.id,
@@ -217,7 +217,7 @@ export default function __module_2142__(g, r, i, a, m, e, d) {
         )
       )
     );
-  }
+  };
 
   e.default = BlogCard;
 }

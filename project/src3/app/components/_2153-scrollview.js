@@ -6,26 +6,29 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    PageHeaderBar = interopDefault(r(d[8])).default,
-    lang = r(d[9]).lang,
-    colors = r(d[10]).colors,
-    reactRedux = r(d[11]),
-    windowDimensions = interopDefault(r(d[12])).default,
-    Icon = interopDefault(r(d[13])).default,
-    endpoints = r(d[14]),
-    apiClient = interopDefault(r(d[15])).default,
-    AdBanner = interopDefault(r(d[16])).default,
-    navigation = r(d[17]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const PageHeaderBar = interopDefault(r(d[8])).default;
+  const lang = r(d[9]).lang;
+  const colors = r(d[10]).colors;
+  const reactRedux = r(d[11]);
+  const windowDimensions = interopDefault(r(d[12])).default;
+  const Icon = interopDefault(r(d[13])).default;
+  const endpoints = r(d[14]);
+  const apiClient = interopDefault(r(d[15])).default;
+  const AdBanner = interopDefault(r(d[16])).default;
+  const navigation = r(d[17]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.primary,
-      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
     },
   });
 
@@ -44,7 +47,7 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
           endpoints.API_ALBUM_DOWNLOAD + "/" + this.props.route.params.id,
           {},
           (response) => {
-            var downloadInfo = response.data;
+            const downloadInfo = response.data;
             this.setState({
               dataList: downloadInfo,
             });
@@ -52,7 +55,7 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
               ReactNative.Alert.alert(downloadInfo.msg, undefined, [
                 {
                   text: lang("返回"),
-                  onPress: function () {
+                  onPress: () => {
                     navigation.goBack();
                   },
                 },
@@ -62,8 +65,8 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
         );
       };
       this.generateCaptcha = () => {
-        var first = Math.floor(100 * Math.random()) + 1;
-        var second = Math.floor(100 * Math.random()) + 1;
+        const first = Math.floor(100 * Math.random()) + 1;
+        const second = Math.floor(100 * Math.random()) + 1;
         this.setState({
           randomNumberOne: first,
           randomNumberTwo: second,
@@ -73,8 +76,9 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
         });
       };
       this.validateCaptchaCode = () => {
-        var expectedSum = this.state.randomNumberOne + this.state.randomNumberTwo;
-        var downloadInfo = this.state.dataList;
+        const expectedSum =
+          this.state.randomNumberOne + this.state.randomNumberTwo;
+        const downloadInfo = this.state.dataList;
         if (this.state.textInputHolder == expectedSum) {
           ReactNative.Linking.openURL(
             downloadInfo == null ? undefined : downloadInfo.download_url
@@ -92,9 +96,8 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var width = windowDimensions.window.width;
-      var downloadInfo = this.state.dataList;
+      const width = windowDimensions.window.width;
+      const downloadInfo = this.state.dataList;
       return React.createElement(
         ReactNative.SafeAreaView,
         {
@@ -198,11 +201,10 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
               ),
               React.createElement(ReactNative.TextInput, {
                 placeholder: lang("請輸入答案"),
-                onChangeText: function (text) {
-                  return self.setState({
+                onChangeText: (text) =>
+                  this.setState({
                     textInputHolder: text,
-                  });
-                },
+                  }),
                 style: {
                   borderColor: "#efefef",
                   borderWidth: 1,
@@ -307,10 +309,11 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedCaptchaDownloadScreen = reactRedux.connect(function (state) {
-    return {
+  const ConnectedCaptchaDownloadScreen = reactRedux.connect(
+    (state) => ({
       Setting: state.Setting,
-    };
-  }, {})(CaptchaDownloadScreen);
+    }),
+    {}
+  )(CaptchaDownloadScreen);
   e.default = ConnectedCaptchaDownloadScreen;
 }

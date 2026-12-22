@@ -6,18 +6,18 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    reactRedux = r(d[7]),
-    favoriteActions = r(d[8]),
-    ReactNative = r(d[9]),
-    FavoriteList = interopDefault(r(d[10])).default,
-    apiEndpoints = r(d[11]),
-    lang = r(d[12]).lang,
-    achievementActions = r(d[13]),
-    windowDimensions = interopDefault(r(d[14])).default,
-    colors = r(d[15]).colors;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const reactRedux = r(d[7]);
+  const favoriteActions = r(d[8]);
+  const ReactNative = r(d[9]);
+  const FavoriteList = interopDefault(r(d[10])).default;
+  const apiEndpoints = r(d[11]);
+  const lang = r(d[12]).lang;
+  const achievementActions = r(d[13]);
+  const windowDimensions = interopDefault(r(d[14])).default;
+  const colors = r(d[15]).colors;
 
   // 会员收藏标签页：登录后按收藏夹与排序方式加载收藏列表，未登录提示先登录。
   class FavoriteTabItem extends React.Component {
@@ -35,20 +35,24 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
         );
       };
       this.setSort = (sort) => {
-        var Member = this.props.Member;
-        ReactNative.AsyncStorage.setItem("member_album_favorite_sort", sort, () => {
-          this.setState(
-            {
-              sort,
-              page: 1,
-            },
-            () => {
-              if (Member.isLogin) {
-                this.initData();
+        const Member = this.props.Member;
+        ReactNative.AsyncStorage.setItem(
+          "member_album_favorite_sort",
+          sort,
+          () => {
+            this.setState(
+              {
+                sort,
+                page: 1,
+              },
+              () => {
+                if (Member.isLogin) {
+                  this.initData();
+                }
               }
-            }
-          );
-        });
+            );
+          }
+        );
       };
       this.initData = () => {
         this.props.favorite(
@@ -73,16 +77,18 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Favorite = this.props.Favorite;
-      var Member = this.props.Member;
+      const Favorite = this.props.Favorite;
+      const Member = this.props.Member;
       if (!prevProps.Favorite.isLoading && Favorite.isLoading === true) {
-        var loadedCount =
+        const loadedCount =
           Favorite.favoriteList == null ||
           Favorite.favoriteList.list == null
             ? undefined
             : Favorite.favoriteList.list.length;
-        var total =
-          Favorite.favoriteList == null ? undefined : Favorite.favoriteList.total;
+        const total =
+          Favorite.favoriteList == null
+            ? undefined
+            : Favorite.favoriteList.total;
         if (loadedCount >= parseInt(total)) {
           this.setState({
             isAllLoaded: true,
@@ -95,17 +101,18 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var self = this;
-      ReactNative.AsyncStorage.getItem("member_album_favorite_sort").then(function (sort) {
-        self.setSort(sort != null ? sort : "mr");
+      ReactNative.AsyncStorage.getItem(
+        "member_album_favorite_sort"
+      ).then((sort) => {
+        this.setSort(sort != null ? sort : "mr");
       });
     }
 
     render() {
-      var Favorite = this.props.Favorite;
-      var Member = this.props.Member;
-      var scrollEnabled = this.props.scrollEnabled;
-      var isDarkMode = g.darkMode === "1";
+      const Favorite = this.props.Favorite;
+      const Member = this.props.Member;
+      const scrollEnabled = this.props.scrollEnabled;
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         React.Fragment,
         null,
@@ -115,7 +122,7 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
               React.createElement(FavoriteList, {
                 list: Favorite.favoriteList.list,
                 isAllLoaded: this.state.isAllLoaded,
-                scrollEnabled: scrollEnabled,
+                scrollEnabled,
                 cardActionType: "removeFavorite",
                 refreshData: this.initData,
                 setFolderId: this.setFolderId,
@@ -162,14 +169,12 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedFavoriteTabItem = reactRedux.connect(
-    function (state) {
-      return {
-        Member: state.Member,
-        Favorite: state.Favorite,
-        Achievement: state.Achievement,
-      };
-    },
+  const ConnectedFavoriteTabItem = reactRedux.connect(
+    (state) => ({
+      Member: state.Member,
+      Favorite: state.Favorite,
+      Achievement: state.Achievement,
+    }),
     {
       favorite: favoriteActions.favorite,
       achievement: achievementActions.achievement,

@@ -6,30 +6,30 @@ export default function __module_2061__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    AnimatedViewModule = r(d[8]),
-    AnimatedView = AnimatedViewModule.View,
-    Icon = interopDefault(r(d[9])).default,
-    windowDimensions = interopDefault(r(d[10])).default,
-    navigation = r(d[11]),
-    Share = interopDefault(r(d[12])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const AnimatedViewModule = r(d[8]);
+  const AnimatedView = AnimatedViewModule.View;
+  const Icon = interopDefault(r(d[9])).default;
+  const windowDimensions = interopDefault(r(d[10])).default;
+  const navigation = r(d[11]);
+  const Share = interopDefault(r(d[12])).default;
 
   // 相册页顶部悬浮操作栏：返回 + 相册标题 + 分享链接。
   class AlbumLinkOpener extends React.Component {
     componentDidMount() {}
 
     render() {
-      var props = this.props;
-      var isShow = props.IsShow;
-      var album = props.data;
-      var topPosition = props.topPosition;
-      var paddingTop = props.paddingTop;
-      var backgroundColor = props.backgroundColor;
-      var Setting = props.Setting;
-      var extraPaddingTop = paddingTop != null ? paddingTop : 0;
+      const props = this.props;
+      const isShow = props.IsShow;
+      const album = props.data;
+      const topPosition = props.topPosition;
+      const paddingTop = props.paddingTop;
+      const backgroundColor = props.backgroundColor;
+      const Setting = props.Setting;
+      const extraPaddingTop = paddingTop != null ? paddingTop : 0;
       return React.createElement(
         AnimatedView,
         {
@@ -41,7 +41,9 @@ export default function __module_2061__(g, r, i, a, m, e, d) {
             top: topPosition,
             zIndex: 2,
             backgroundColor:
-              backgroundColor != null ? backgroundColor : "rgba(35, 35, 35, 0.89)",
+              backgroundColor != null
+                ? backgroundColor
+                : "rgba(35, 35, 35, 0.89)",
             width: windowDimensions.window.width,
             height: 40 + extraPaddingTop,
             flexDirection: "row",
@@ -59,7 +61,7 @@ export default function __module_2061__(g, r, i, a, m, e, d) {
               justifyContent: "center",
               padding: 5,
             },
-            onPress: function () {
+            onPress: () => {
               navigation.goBack();
             },
           },
@@ -91,12 +93,11 @@ export default function __module_2061__(g, r, i, a, m, e, d) {
         React.createElement(
           ReactNative.TouchableOpacity,
           {
-            onPress: function () {
-              return Share.open({
+            onPress: () =>
+              Share.open({
                 title: album.name,
                 url: "https://" + Setting.info.main_web_host + "/album/" + album.id,
-              });
-            },
+              }),
             style: {
               justifyContent: "center",
               padding: 5,

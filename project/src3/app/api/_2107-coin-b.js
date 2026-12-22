@@ -5,80 +5,84 @@
 export default function __module_2107__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var interopDefault = r(d[0]),
-    React = interopDefault(r(d[1])),
-    ReactNative = r(d[2]),
-    FastImage = interopDefault(r(d[3])),
-    theme = r(d[4]),
-    lang = r(d[5]),
-    apiClient = interopDefault(r(d[6])),
-    apiEndpoints = r(d[7]);
+  });
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[1]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[2]);
+  const FastImage = interopDefault(r(d[3]));
+  const theme = r(d[4]);
+  const lang = r(d[5]);
+  const apiClient = interopDefault(r(d[6]));
+  const apiEndpoints = r(d[7]);
 
   // 购买漫画弹窗：展示 JCoin 价格与余额，确认后调用 API_COIN_BUY_COMICS 扣币。
-  function CoinBuyModal(props) {
-    var modalVisible = props.modalVisible,
+  const CoinBuyModal = (props) => {
+    const modalVisible = props.modalVisible,
       data = props.data,
       memberCoin = props.memberCoin,
       handleModal = props.handleModal,
       refreshData = props.refreshData;
-    return React.default.createElement(
+    return React.createElement(
       ReactNative.Modal,
       {
         animationType: "slide",
         visible: modalVisible,
         transparent: true,
       },
-      React.default.createElement(
+      React.createElement(
         ReactNative.View,
         {
           style: styles.modalContainer,
         },
-        React.default.createElement(
+        React.createElement(
           ReactNative.Text,
           {
             style: styles.modalTitle,
           },
           lang.lang("JCoin兌換")
         ),
-        React.default.createElement(
+        React.createElement(
           ReactNative.View,
           {
             style: styles.coinInfo,
           },
-          React.default.createElement(FastImage.default, {
+          React.createElement(FastImage.default, {
             source: r(d[8]),
             style: styles.coinImage,
           }),
-          React.default.createElement(ReactNative.Text, null, data.price + lang.lang("JCoin"))
+          React.createElement(
+            ReactNative.Text,
+            null,
+            data.price + lang.lang("JCoin")
+          )
         ),
-        React.default.createElement(
+        React.createElement(
           ReactNative.Text,
           {
             style: styles.modalText,
           },
           lang.lang("兌換禁漫去碼漫畫")
         ),
-        React.default.createElement(
+        React.createElement(
           ReactNative.Text,
           {
             style: styles.modalSubText,
           },
           lang.lang("現有") + (memberCoin || "????") + " JCoin"
         ),
-        React.default.createElement(
+        React.createElement(
           ReactNative.TouchableOpacity,
           {
             style: styles.confirmButton,
-            onPress: function () {
+            onPress: () => {
               apiClient.default.fetchPost(
                 apiEndpoints.API_COIN_BUY_COMICS,
                 {
                   id: data.id,
                 },
-                function (response) {
-                  var message = response.data.msg,
+                (response) => {
+                  const message = response.data.msg,
                     toastOptions = {
                       duration: 3000,
                       style: {
@@ -88,21 +92,23 @@ export default function __module_2107__(g, r, i, a, m, e, d) {
                       textStyle: {
                         fontSize: 16,
                       },
-                      type: "fail" === response.data.status ? "danger" : "success",
+                      type:
+                        response.data.status === "fail" ? "danger" : "success",
                     };
                   // 失败只提示；成功时关闭弹窗、提示并短暂延时后刷新数据。
-                  "fail" === response.data.status && g.toastTop.show(message, toastOptions);
-                  "ok" === response.data.status &&
-                    (handleModal(),
-                    g.toastTop.show(message, toastOptions),
-                    setTimeout(function () {
-                      return refreshData();
-                    }, 1000));
+                  if (response.data.status === "fail") {
+                    g.toastTop.show(message, toastOptions);
+                  }
+                  if (response.data.status === "ok") {
+                    handleModal();
+                    g.toastTop.show(message, toastOptions);
+                    setTimeout(() => refreshData(), 1000);
+                  }
                 }
               );
             },
           },
-          React.default.createElement(
+          React.createElement(
             ReactNative.Text,
             {
               style: styles.confirmButtonText,
@@ -110,20 +116,20 @@ export default function __module_2107__(g, r, i, a, m, e, d) {
             lang.lang("確認兌換")
           )
         ),
-        React.default.createElement(
+        React.createElement(
           ReactNative.TouchableOpacity,
           {
             style: styles.cancelButton,
             onPress: handleModal,
           },
-          React.default.createElement(ReactNative.Text, null, lang.lang("考慮一下"))
+          React.createElement(ReactNative.Text, null, lang.lang("考慮一下"))
         )
       )
     );
-  }
+  };
   e.default = CoinBuyModal;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     modalContainer: {
       paddingVertical: 10,
       backgroundColor: "white",

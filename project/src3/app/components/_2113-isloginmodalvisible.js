@@ -6,19 +6,19 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    PageHeaderBar = interopDefault(r(d[8])).default,
-    windowDimensions = interopDefault(r(d[9])).default,
-    apiEndpoints = r(d[10]),
-    reactRedux = r(d[11]),
-    forumActions = r(d[12]),
-    LoginModal = interopDefault(r(d[13])).default,
-    AdBanner = interopDefault(r(d[14])).default,
-    lang = r(d[15]).lang,
-    colors = r(d[16]).colors;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const PageHeaderBar = interopDefault(r(d[8])).default;
+  const windowDimensions = interopDefault(r(d[9])).default;
+  const apiEndpoints = r(d[10]);
+  const reactRedux = r(d[11]);
+  const forumActions = r(d[12]);
+  const LoginModal = interopDefault(r(d[13])).default;
+  const AdBanner = interopDefault(r(d[14])).default;
+  const lang = r(d[15]).lang;
+  const colors = r(d[16]).colors;
 
   // 开启新话题页：顶部标题栏提交回复、可选“有劇透”、底部广告位。
   class NewTopicComposer extends React.Component {
@@ -40,9 +40,9 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
         });
       };
       this.sendComment = () => {
-        var props = this.props;
-        var route = props.route;
-        var payload = {
+        const props = this.props;
+        const route = props.route;
+        const payload = {
           comment: this.state.commentText,
           status: this.state.checkBoxValue,
         };
@@ -61,17 +61,17 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Forum = this.props.Forum;
+      const Forum = this.props.Forum;
       if (
         prevProps.Forum.isCommentResultLoading &&
         !Forum.isCommentResultLoading &&
         this.state.isCommentResultLoading === true
       ) {
-        var message =
+        const message =
           Forum.commentResult.code === 200
             ? Forum.commentResult.data.msg
             : Forum.commentResult.errorMsg;
-        var toastOptions = {
+        const toastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -100,8 +100,7 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var isDarkMode = g.darkMode === "1";
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         ReactNative.View,
         {
@@ -121,9 +120,7 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
         React.createElement(PageHeaderBar, {
           title: lang("開啟新話題"),
           checkBox: true,
-          rightButtonFunction: function () {
-            return self.sendComment();
-          },
+          rightButtonFunction: () => this.sendComment(),
           rightButtonText: lang("發表"),
           setSpoiled: this.setSpoiled,
         }),
@@ -140,8 +137,8 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
           },
           React.createElement(ReactNative.TextInput, {
             multiline: true,
-            onChangeText: function (text) {
-              return self.setState({
+            onChangeText: (text) => {
+              this.setState({
                 commentText: text,
               });
             },
@@ -168,13 +165,11 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedNewTopicComposer = reactRedux.connect(
-    function (state) {
-      return {
-        Forum: state.Forum,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedNewTopicComposer = reactRedux.connect(
+    (state) => ({
+      Forum: state.Forum,
+      Setting: state.Setting,
+    }),
     {
       forum: forumActions.forum,
       comment: forumActions.comment,

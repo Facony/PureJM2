@@ -6,16 +6,16 @@ export default function __module_1656__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    FastImage = interopDefault(r(d[8])).default,
-    colors = r(d[9]).colors,
-    AdBanner = interopDefault(r(d[10])).default,
-    lang = r(d[11]).lang;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const FastImage = interopDefault(r(d[8])).default;
+  const colors = r(d[9]).colors;
+  const AdBanner = interopDefault(r(d[10])).default;
+  const lang = r(d[11]).lang;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       paddingTop: 5,
       paddingBottom: 10,
@@ -85,10 +85,10 @@ export default function __module_1656__(g, r, i, a, m, e, d) {
   });
 
   // 论坛回复列表中的赞助广告卡片。
-  function ForumReplyAdItem(props) {
-    var isReply = props.isReply;
-    var avatarBasePath = props.avatarBasePath;
-    var isDarkMode = g.darkMode === "1";
+  const ForumReplyAdItem = (props) => {
+    const isReply = props.isReply;
+    const avatarBasePath = props.avatarBasePath;
+    const isDarkMode = g.darkMode === "1";
     return React.createElement(
       ReactNative.View,
       {
@@ -168,7 +168,7 @@ export default function __module_1656__(g, r, i, a, m, e, d) {
         )
       )
     );
-  }
+  };
 
   e.default = ForumReplyAdItem;
 }

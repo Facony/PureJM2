@@ -6,18 +6,18 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    React = interopDefault(r(d[1])).default,
-    ReactNative = r(d[2]),
-    navigation = r(d[3]),
-    lang = r(d[4]).lang,
-    colors = r(d[5]).colors,
-    FastImage = interopDefault(r(d[6])).default,
-    theme = r(d[7]),
-    reactRedux = r(d[8]),
-    windowDimensions = interopDefault(r(d[9])).default;
+  const interopDefault = r(d[0]);
+  const React = interopDefault(r(d[1])).default;
+  const ReactNative = r(d[2]);
+  const navigation = r(d[3]);
+  const lang = r(d[4]).lang;
+  const colors = r(d[5]).colors;
+  const FastImage = interopDefault(r(d[6])).default;
+  const theme = r(d[7]);
+  const reactRedux = r(d[8]);
+  const windowDimensions = interopDefault(r(d[9])).default;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     listBlock: {
       padding: 8,
       backgroundColor: "white",
@@ -52,12 +52,12 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
   });
 
   // 创作者作品区块：标题栏“查看更多”跳转创作者列表，横向展示作品卡片。
-  var CreatorWorksBlock = function (props) {
-    var Setting = props.Setting;
-    var section = props.item;
-    var isGlobalDarkMode = g.darkMode === "1";
+  const CreatorWorksBlock = (props) => {
+    const Setting = props.Setting;
+    const section = props.item;
+    const isGlobalDarkMode = g.darkMode === "1";
 
-    var handleMorePress = function () {
+    const handleMorePress = () => {
       navigation.navigate("Creator");
     };
 
@@ -110,12 +110,12 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
       React.createElement(ReactNative.FlatList, {
         nestedScrollEnabled: true,
         data: section.content,
-        renderItem: function (renderProps) {
-          var work = renderProps.item;
+        renderItem: (renderProps) => {
+          const work = renderProps.item;
           return React.createElement(
             ReactNative.Pressable,
             {
-              onPress: function () {
+              onPress: () => {
                 navigation.navigate("CreatorView", {
                   workId: work.id,
                 });
@@ -157,18 +157,14 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
           );
         },
         horizontal: true,
-        keyExtractor: function (item) {
-          return item.id;
-        },
+        keyExtractor: (item) => item.id,
         showsHorizontalScrollIndicator: false,
       })
     );
   };
 
-  var ConnectedCreatorWorksBlock = reactRedux.connect(function (state) {
-    return {
-      Setting: state.Setting,
-    };
-  })(CreatorWorksBlock);
+  const ConnectedCreatorWorksBlock = reactRedux.connect((state) => ({
+    Setting: state.Setting,
+  }))(CreatorWorksBlock);
   e.default = ConnectedCreatorWorksBlock;
 }

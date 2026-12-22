@@ -6,21 +6,21 @@ export default function __module_2112__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    HeaderBar = interopDefault(r(d[8])).default,
-    colors = r(d[9]).colors,
-    CommentsList = interopDefault(r(d[10])).default,
-    ReplyInput = interopDefault(r(d[11])).default,
-    navigation = r(d[12]),
-    reactRedux = r(d[13]),
-    detailActions = r(d[14]),
-    apiEndpoints = r(d[15]),
-    lang = r(d[16]).lang;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const HeaderBar = interopDefault(r(d[8])).default;
+  const colors = r(d[9]).colors;
+  const CommentsList = interopDefault(r(d[10])).default;
+  const ReplyInput = interopDefault(r(d[11])).default;
+  const navigation = r(d[12]);
+  const reactRedux = r(d[13]);
+  const detailActions = r(d[14]);
+  const apiEndpoints = r(d[15]);
+  const lang = r(d[16]).lang;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       flex: 1,
       flexDirection: "column",
@@ -76,10 +76,11 @@ export default function __module_2112__(g, r, i, a, m, e, d) {
     constructor(props) {
       super(props);
       this.renderHeader = () => {
-        var Detail = this.props.Detail;
-        var Setting = this.props.Setting;
-        var comic = Detail.detailList;
-        var imageUri = Setting.info.img_host + "/media/albums/" + comic.id + ".jpg";
+        const Detail = this.props.Detail;
+        const Setting = this.props.Setting;
+        const comic = Detail.detailList;
+        const imageUri =
+          Setting.info.img_host + "/media/albums/" + comic.id + ".jpg";
         return React.createElement(
           ReactNative.View,
           {
@@ -117,11 +118,10 @@ export default function __module_2112__(g, r, i, a, m, e, d) {
                 ReactNative.TouchableHighlight,
                 {
                   style: styles.comicCardButton,
-                  onPress: function () {
-                    return navigation.navigate("Detail", {
+                  onPress: () =>
+                    navigation.navigate("Detail", {
                       id: comic.id,
-                    });
-                  },
+                    }),
                 },
                 React.createElement(
                   ReactNative.Text,
@@ -137,14 +137,14 @@ export default function __module_2112__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var detail = this.props.detail;
-      var params = {};
+      const detail = this.props.detail;
+      const params = {};
       params.id = this.props.route.params.aid;
       detail(apiEndpoints.API_COMBIC_DETAIL, params, true);
     }
 
     render() {
-      var Detail = this.props.Detail;
+      const Detail = this.props.Detail;
       return React.createElement(
         ReactNative.View,
         {
@@ -169,13 +169,11 @@ export default function __module_2112__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedTopicReplyModal = reactRedux.connect(
-    function (state) {
-      return {
-        Detail: state.Detail,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedTopicReplyModal = reactRedux.connect(
+    (state) => ({
+      Detail: state.Detail,
+      Setting: state.Setting,
+    }),
     {
       detail: detailActions.detail,
     }

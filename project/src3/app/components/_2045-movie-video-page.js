@@ -6,39 +6,36 @@ export default function __module_2045__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    colors = r(d[8]).colors,
-    navigation = r(d[9]),
-    FastImage = interopDefault(r(d[10])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const colors = r(d[8]).colors;
+  const navigation = r(d[9]);
+  const FastImage = interopDefault(r(d[10])).default;
 
   // 视频列表卡片：外链视频点击跳转浏览器，否则进入视频详情页；标题下方展示可点击标签。
-  function VideoListItem(props) {
-    var Setting = props.Setting;
-    var video = props.data;
-    var videoType = props.video_type;
-    var containerStyle = props.containerStyle;
-    var hiddenTags = props.hiddenTags;
-    var imageStyle = props.imageStyle;
-    var titleStyle = props.titleStyle;
-    var backlink = video.backlink;
-    var imageUri =
+  const VideoListItem = (props) => {
+    const Setting = props.Setting;
+    const video = props.data;
+    const videoType = props.video_type;
+    const containerStyle = props.containerStyle;
+    const hiddenTags = props.hiddenTags;
+    const imageStyle = props.imageStyle;
+    const titleStyle = props.titleStyle;
+    const backlink = video.backlink;
+    const imageUri =
       videoType === "movie" || videoType === "cos"
         ? video.photo
         : Setting.info.img_host + video.photo;
-    var hasBacklink = Boolean(backlink) && backlink !== "";
-    var handlePress = hasBacklink
-      ? function () {
-          return ReactNative.Linking.openURL(backlink);
-        }
-      : function () {
-          return navigation.navigate("VideoView", {
+    const hasBacklink = Boolean(backlink) && backlink !== "";
+    const handlePress = hasBacklink
+      ? () => ReactNative.Linking.openURL(backlink)
+      : () =>
+          navigation.navigate("VideoView", {
             id: video.id,
             video_type: videoType,
           });
-        };
     return React.createElement(
       ReactNative.View,
       {
@@ -118,16 +115,15 @@ export default function __module_2045__(g, r, i, a, m, e, d) {
               },
             },
             video.tags &&
-              video.tags.map(function (tag, index) {
-                return React.createElement(
+              video.tags.map((tag, index) =>
+                React.createElement(
                   ReactNative.TouchableOpacity,
                   {
-                    onPress: function () {
-                      return props.pressTag({
+                    onPress: () =>
+                      props.pressTag({
                         video_type: videoType,
                         search_query: tag,
-                      });
-                    },
+                      }),
                     key: index,
                   },
                   React.createElement(
@@ -141,12 +137,12 @@ export default function __module_2045__(g, r, i, a, m, e, d) {
                     },
                     tag
                   )
-                );
-              })
+                )
+              )
           )
       )
     );
-  }
+  };
 
   e.default = VideoListItem;
 }

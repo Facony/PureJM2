@@ -6,17 +6,18 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    React = interopDefault(r(d[1])),
-    ReactNative = r(d[2]),
-    horizontalListStyle = r(d[3]).comicHorizontalListStyle,
-    ComicListItem = interopDefault(r(d[4])),
-    navigation = r(d[5]),
-    lang = r(d[6]).lang,
-    colors = r(d[7]).colors,
-    theme = r(d[8]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[1]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[2]);
+  const horizontalListStyle = r(d[3]).comicHorizontalListStyle;
+  const ComicListItem = interopDefault(r(d[4]));
+  const navigation = r(d[5]);
+  const lang = r(d[6]).lang;
+  const colors = r(d[7]).colors;
+  const theme = r(d[8]);
 
-  var WEEKDAY_TITLES = [
+  const WEEKDAY_TITLES = [
     "週日連載更新",
     "週一連載更新",
     "週二連載更新",
@@ -27,14 +28,14 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
   ];
 
   // 横向漫画列表区块：标题栏支持跳转“查看更多”，下方为横向 FlatList。
-  var ComicHorizontalListSection = function (props) {
-    var section = props.item;
-    var isWeeklyUpdate = section.id === "26";
-    var displayTitle = isWeeklyUpdate
+  const ComicHorizontalListSection = (props) => {
+    const section = props.item;
+    const isWeeklyUpdate = section.id === "26";
+    const displayTitle = isWeeklyUpdate
       ? lang(WEEKDAY_TITLES[new Date().getDay()])
       : section.title;
 
-    var handleMorePress = function () {
+    const handleMorePress = () => {
       if (section.id === "26") {
         navigation.navigate("SerializationList");
       } else if (section.type === "promote") {
@@ -50,7 +51,7 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
       }
     };
 
-    return React.default.createElement(
+    return React.createElement(
       ReactNative.View,
       {
         style: [
@@ -60,7 +61,7 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
           },
         ],
       },
-      React.default.createElement(
+      React.createElement(
         ReactNative.View,
         {
           style: {
@@ -68,7 +69,7 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
             alignItems: "center",
           },
         },
-        React.default.createElement(
+        React.createElement(
           ReactNative.Text,
           {
             style: [
@@ -81,7 +82,7 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
           displayTitle
         ),
         section.type &&
-          React.default.createElement(
+          React.createElement(
             ReactNative.Pressable,
             {
               style: {
@@ -91,7 +92,7 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
               },
               onPress: handleMorePress,
             },
-            React.default.createElement(
+            React.createElement(
               ReactNative.Text,
               {
                 style: {
@@ -102,19 +103,16 @@ export default function __module_1422__(g, r, i, a, m, e, d) {
             )
           )
       ),
-      React.default.createElement(ReactNative.FlatList, {
+      React.createElement(ReactNative.FlatList, {
         nestedScrollEnabled: true,
         data: section.content,
-        renderItem: function (renderProps) {
-          return React.default.createElement(ComicListItem.default, {
+        renderItem: (renderProps) =>
+          React.createElement(ComicListItem.default, {
             showUpdate: isWeeklyUpdate,
             item: renderProps.item,
-          });
-        },
+          }),
         horizontal: true,
-        keyExtractor: function (item) {
-          return item.id;
-        },
+        keyExtractor: (item) => item.id,
         showsHorizontalScrollIndicator: false,
       })
     );

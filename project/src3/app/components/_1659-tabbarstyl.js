@@ -6,13 +6,13 @@ export default function __module_1659__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Icon = interopDefault(r(d[8])).default,
-    tabBarStyle = r(d[9]).tabBarStyle,
-    PropTypes = interopDefault(r(d[10])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Icon = interopDefault(r(d[8])).default;
+  const tabBarStyle = r(d[9]).tabBarStyle;
+  const PropTypes = interopDefault(r(d[10])).default;
 
   // 自定义 Tab 栏：支持图标、文字、下划线指示器和动画容器样式。
   class CustomTabBar extends React.PureComponent {
@@ -21,26 +21,26 @@ export default function __module_1659__(g, r, i, a, m, e, d) {
     componentDidMount() {}
 
     renderTab(route, index) {
-      var self = this;
-      var props = this.props;
-      var activeType = props.activeType;
-      var activeStyle = props.activeStyle;
-      var activeColor = props.activeColor;
-      var textActiveColor = props.textActiveColor;
-      var inActiveColor = props.inActiveColor;
-      var textFontSize = props.textFontSize;
-      var tabStyle = props.tabStyle;
-      var routes = props.routes;
-      var navigationState = props.navigationState;
-      var activeTab = props.activeTab;
-      var selectedIndex = activeTab != null ? activeTab : navigationState.index;
-      var iconColor =
+      const props = this.props;
+      const activeType = props.activeType;
+      const activeStyle = props.activeStyle;
+      const activeColor = props.activeColor;
+      const textActiveColor = props.textActiveColor;
+      const inActiveColor = props.inActiveColor;
+      const textFontSize = props.textFontSize;
+      const tabStyle = props.tabStyle;
+      const routes = props.routes;
+      const navigationState = props.navigationState;
+      const activeTab = props.activeTab;
+      const selectedIndex =
+        activeTab != null ? activeTab : navigationState.index;
+      const iconColor =
         selectedIndex === index
           ? activeColor != null
             ? activeColor
             : "#ff7a00"
           : "#8E8E8E";
-      var textColor =
+      const textColor =
         selectedIndex === index
           ? textActiveColor != null
             ? textActiveColor
@@ -52,9 +52,7 @@ export default function __module_1659__(g, r, i, a, m, e, d) {
         ReactNative.TouchableOpacity,
         {
           key: index,
-          onPress: function () {
-            return self.props.goToPage(routes ? route.key : index);
-          },
+          onPress: () => this.props.goToPage(routes ? route.key : index),
           style: [tabStyle != null ? tabStyle : tabBarStyle.tab],
         },
         React.createElement(
@@ -101,13 +99,12 @@ export default function __module_1659__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var containerStyle = props.containerStyle;
-      var animatedStyle = props.animatedStyle;
-      var tabsStyle = props.tabsStyle;
-      var tabs = props.tabs;
-      var routes = props.routes;
+      const props = this.props;
+      const containerStyle = props.containerStyle;
+      const animatedStyle = props.animatedStyle;
+      const tabsStyle = props.tabsStyle;
+      const tabs = props.tabs;
+      const routes = props.routes;
       return React.createElement(
         ReactNative.Animated.View,
         {
@@ -123,12 +120,8 @@ export default function __module_1659__(g, r, i, a, m, e, d) {
             style: tabsStyle != null ? tabsStyle : tabBarStyle.tabs,
           },
           routes
-            ? routes.map(function (route, index) {
-                return self.renderTab(route, index);
-              })
-            : tabs.map(function (tab, index) {
-                return self.renderTab(tab, index);
-              })
+            ? routes.map((route, index) => this.renderTab(route, index))
+            : tabs.map((tab, index) => this.renderTab(tab, index))
         )
       );
     }

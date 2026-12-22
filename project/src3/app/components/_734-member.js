@@ -6,26 +6,29 @@ export default function __module_734__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    materialTopTabs = r(d[7]),
-    ReactNative = r(d[8]),
-    HomeScreen = interopDefault(r(d[9])).default,
-    ForumScreen = interopDefault(r(d[10])).default,
-    CategoriesScreen = interopDefault(r(d[11])).default,
-    MemberScreen = interopDefault(r(d[12])).default,
-    lang = r(d[15]).lang,
-    BottomTabBar = interopDefault(r(d[16])).default,
-    colors = r(d[17]).colors,
-    reactRedux = r(d[18]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const materialTopTabs = r(d[7]);
+  const ReactNative = r(d[8]);
+  const HomeScreen = interopDefault(r(d[9])).default;
+  const ForumScreen = interopDefault(r(d[10])).default;
+  const CategoriesScreen = interopDefault(r(d[11])).default;
+  const MemberScreen = interopDefault(r(d[12])).default;
+  const lang = r(d[15]).lang;
+  const BottomTabBar = interopDefault(r(d[16])).default;
+  const colors = r(d[17]).colors;
+  const reactRedux = r(d[18]);
 
-  var TopTabNavigator = materialTopTabs.createMaterialTopTabNavigator();
-  var styles = ReactNative.StyleSheet.create({
+  const TopTabNavigator = materialTopTabs.createMaterialTopTabNavigator();
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
-      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
     },
   });
 
@@ -40,19 +43,17 @@ export default function __module_734__(g, r, i, a, m, e, d) {
     componentDidMount() {}
 
     render() {
-      var Notifications = this.props.Notifications;
-      var Member = this.props.Member;
-      var unreadFollow =
-        Notifications == null ||
-        Notifications.notifications == null
+      const Notifications = this.props.Notifications;
+      const Member = this.props.Member;
+      const unreadFollow =
+        Notifications == null || Notifications.notifications == null
           ? undefined
           : Notifications.notifications.comic_follow;
-      var unreadNotice =
-        Notifications == null ||
-        Notifications.notifications == null
+      const unreadNotice =
+        Notifications == null || Notifications.notifications == null
           ? undefined
           : Notifications.notifications.site_notice;
-      var unreadTotal = unreadFollow + unreadNotice || 0;
+      const unreadTotal = unreadFollow + unreadNotice || 0;
       return React.createElement(
         ReactNative.SafeAreaView,
         {
@@ -68,9 +69,8 @@ export default function __module_734__(g, r, i, a, m, e, d) {
             tabBarPosition: "bottom",
             swipeEnabled: false,
             removeClippedSubviews: false,
-            tabBar: function (tabBarProps) {
-              return React.createElement(BottomTabBar, tabBarProps);
-            },
+            tabBar: (tabBarProps) =>
+              React.createElement(BottomTabBar, tabBarProps),
           },
           React.createElement(TopTabNavigator.Screen, {
             name: "Home",
@@ -94,9 +94,7 @@ export default function __module_734__(g, r, i, a, m, e, d) {
               title: lang("遊戲"),
               icon: "gamepad",
             },
-            component: function () {
-              return null;
-            },
+            component: () => null,
           }),
           React.createElement(TopTabNavigator.Screen, {
             name: "Video",
@@ -104,9 +102,7 @@ export default function __module_734__(g, r, i, a, m, e, d) {
               title: lang("小電影"),
               icon: "video",
             },
-            component: function () {
-              return null;
-            },
+            component: () => null,
           }),
           React.createElement(TopTabNavigator.Screen, {
             name: "Forum",
@@ -130,11 +126,9 @@ export default function __module_734__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedMainTabs = reactRedux.connect(function (state) {
-    return {
-      Notifications: state.Notifications,
-      Member: state.Member,
-    };
-  })(MainTabs);
+  const ConnectedMainTabs = reactRedux.connect((state) => ({
+    Notifications: state.Notifications,
+    Member: state.Member,
+  }))(MainTabs);
   e.default = ConnectedMainTabs;
 }

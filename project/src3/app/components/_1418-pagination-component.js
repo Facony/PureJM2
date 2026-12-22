@@ -6,24 +6,25 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    windowDimensions = interopDefault(r(d[8])).default,
-    CarouselModule = r(d[9]),
-    Carousel = CarouselModule.default || CarouselModule,
-    ReactNative = r(d[10]),
-    bannerStyle = r(d[11]).bannerStyle,
-    colors = r(d[12]).colors,
-    urlHelpers = r(d[13]),
-    navigation = r(d[14]),
-    analytics = interopDefault(r(d[15])).default,
-    FastImage = interopDefault(r(d[16])).default,
-    endpoints = r(d[17]),
-    apiClient = interopDefault(r(d[18])).default,
-    appHelpers = r(d[19]);
-  var CarouselPagination =
-    CarouselModule.Pagination || (CarouselModule.default && CarouselModule.default.Pagination);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const windowDimensions = interopDefault(r(d[8])).default;
+  const CarouselModule = r(d[9]);
+  const Carousel = CarouselModule.default || CarouselModule;
+  const ReactNative = r(d[10]);
+  const bannerStyle = r(d[11]).bannerStyle;
+  const colors = r(d[12]).colors;
+  const urlHelpers = r(d[13]);
+  const navigation = r(d[14]);
+  const analytics = interopDefault(r(d[15])).default;
+  const FastImage = interopDefault(r(d[16])).default;
+  const endpoints = r(d[17]);
+  const apiClient = interopDefault(r(d[18])).default;
+  const appHelpers = r(d[19]);
+  const CarouselPagination =
+    CarouselModule.Pagination ||
+    (CarouselModule.default && CarouselModule.default.Pagination);
 
   // 首页广告轮播：优先读本地缓存广告数据并随机排序，无缓存或版本不匹配时请求接口。
   class BannerCarousel extends React.Component {
@@ -35,17 +36,15 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
       };
       this.getAdData = (adConfig) => {
         ReactNative.AsyncStorage.getItem(adConfig.group).then((cachedValue) => {
-          var cache = cachedValue ? JSON.parse(cachedValue) : [];
+          const cache = cachedValue ? JSON.parse(cachedValue) : [];
           if (cache.ad_version && cache.ad_version === g.ad_cache_version) {
-            cache.ad_data.sort(function () {
-              return Math.random() - 0.5;
-            });
+            cache.ad_data.sort(() => Math.random() - 0.5);
             this.setState({
               bannerData: cache.ad_data,
             });
           } else {
-            var type = adConfig.type;
-            var group = adConfig.group;
+            const type = adConfig.type;
+            const group = adConfig.group;
             apiClient.fetchSkipEc(
               endpoints.API_ADVERTISE,
               {
@@ -79,11 +78,14 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
       };
       this.setAdData = (adData) => {
         if (adData !== "") {
-          ReactNative.AsyncStorage.setItem(adData.group, JSON.stringify(adData));
+          ReactNative.AsyncStorage.setItem(
+            adData.group,
+            JSON.stringify(adData)
+          );
         }
       };
       this.onPressLink = (link) => {
-        var parsed = urlHelpers.parseUrl(link, {
+        const parsed = urlHelpers.parseUrl(link, {
           ignoreQueryPrefix: true,
         });
         if (parsed.query != null && parsed.query.search_query) {
@@ -97,9 +99,9 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
         }
       };
       this.renderBannerItem = (renderProps) => {
-        var item = renderProps.item;
-        var imageStyle = this.props.imageStyle;
-        var imageMode = this.props.imageMode;
+        const item = renderProps.item;
+        const imageStyle = this.props.imageStyle;
+        const imageMode = this.props.imageMode;
         return React.createElement(
           ReactNative.View,
           null,
@@ -137,7 +139,10 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
                 uri: item.image,
               },
               resizeMode: "" + (imageMode != null ? imageMode : "cover"),
-              style: [bannerStyle.bannerImage, imageStyle != null ? imageStyle : {}],
+              style: [
+                bannerStyle.bannerImage,
+                imageStyle != null ? imageStyle : {},
+              ],
             })
           )
         );
@@ -151,22 +156,22 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var data = this.props.data;
+      const data = this.props.data;
       if (data) {
         this.getAdData(data);
       }
     }
 
     renderPagination() {
-      var bannerData = this.state.bannerData;
-      var activeTab = this.state.activeTab;
-      var props = this.props;
-      var dotContainerStyle = props.dotContainerStyle;
-      var dotStyle = props.dotStyle;
-      var inactiveDotStyle = props.inactiveDotStyle;
-      var inactiveDotOpacity = props.inactiveDotOpacity;
-      var inactiveDotScale = props.inactiveDotScale;
-      var inactiveDotColor = props.inactiveDotColor;
+      const bannerData = this.state.bannerData;
+      const activeTab = this.state.activeTab;
+      const props = this.props;
+      const dotContainerStyle = props.dotContainerStyle;
+      const dotStyle = props.dotStyle;
+      const inactiveDotStyle = props.inactiveDotStyle;
+      const inactiveDotOpacity = props.inactiveDotOpacity;
+      const inactiveDotScale = props.inactiveDotScale;
+      const inactiveDotColor = props.inactiveDotColor;
       return React.createElement(CarouselPagination, {
         dotsLength: bannerData.length,
         activeDotIndex: activeTab,
@@ -174,7 +179,10 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
           bannerStyle.bannerPagination,
           dotContainerStyle != null ? dotContainerStyle : {},
         ],
-        dotStyle: [bannerStyle.bannerPaginationDots, dotStyle != null ? dotStyle : {}],
+        dotStyle: [
+          bannerStyle.bannerPaginationDots,
+          dotStyle != null ? dotStyle : {},
+        ],
         inactiveDotStyle:
           inactiveDotStyle != null
             ? inactiveDotStyle
@@ -191,9 +199,8 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var containerStyle = this.props.containerStyle;
-      var autoplay = this.props.autoplay;
+      const containerStyle = this.props.containerStyle;
+      const autoplay = this.props.autoplay;
       return React.createElement(
         ReactNative.View,
         {
@@ -206,18 +213,17 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
             autoplayInterval: 5000,
             autoplayDelay: 0,
             layout: "default",
-            ref: function (carousel) {
-              self._carousel = carousel;
+            ref: (carousel) => {
+              this._carousel = carousel;
             },
             data: this.state.bannerData,
             renderItem: this.renderBannerItem,
             sliderWidth: windowDimensions.window.width,
             itemWidth: windowDimensions.window.width,
-            onSnapToItem: function (index) {
-              return self.setState({
+            onSnapToItem: (index) =>
+              this.setState({
                 activeTab: index,
-              });
-            },
+              }),
           },
           this.renderPagination()
         )

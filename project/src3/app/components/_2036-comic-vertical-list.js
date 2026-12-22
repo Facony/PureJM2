@@ -6,17 +6,17 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    verticalListStyle = r(d[8]).comicVerticalListStyle,
-    FastImage = interopDefault(r(d[9])).default,
-    ComicListItem = interopDefault(r(d[10])).default,
-    utils = interopDefault(r(d[11])).default,
-    colors = r(d[12]).colors,
-    lang = r(d[13]).lang,
-    windowDimensions = interopDefault(r(d[14])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const verticalListStyle = r(d[8]).comicVerticalListStyle;
+  const FastImage = interopDefault(r(d[9])).default;
+  const ComicListItem = interopDefault(r(d[10])).default;
+  const utils = interopDefault(r(d[11])).default;
+  const colors = r(d[12]).colors;
+  const lang = r(d[13]).lang;
+  const windowDimensions = interopDefault(r(d[14])).default;
 
   // 三列纵向漫画列表区块：支持标题、右侧按钮、空/到底提示及触底回调。
   class ComicVerticalList extends React.Component {
@@ -24,7 +24,7 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
       super(props);
       this.FlatListRef = React.createRef({});
       this.renderLoadMore = () => {
-        var isDarkMode = g.darkMode === "1";
+        const isDarkMode = g.darkMode === "1";
         return React.createElement(
           ReactNative.View,
           {
@@ -66,8 +66,8 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
         );
       };
       this.renderItem = (renderProps) => {
-        var item = renderProps.item;
-        var index = renderProps.index;
+        const item = renderProps.item;
+        const index = renderProps.index;
         return React.createElement(ComicListItem, {
           key: index,
           item,
@@ -85,15 +85,15 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var list = props.list;
-      var onEndReachedCalledDuringMomentum = props.onEndReachedCalledDuringMomentum;
-      var onEndReached = props.onEndReached;
-      var title = props.title;
-      var rightButton = props.rightButton;
-      var rightButtonFunction = props.rightButtonFunction;
-      var isDarkMode = g.darkMode === "1";
+      const props = this.props;
+      const list = props.list;
+      const onEndReachedCalledDuringMomentum =
+        props.onEndReachedCalledDuringMomentum;
+      const onEndReached = props.onEndReached;
+      const title = props.title;
+      const rightButton = props.rightButton;
+      const rightButtonFunction = props.rightButtonFunction;
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         ReactNative.View,
         {
@@ -143,9 +143,7 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableHighlight,
               {
-                onPress: function () {
-                  return rightButtonFunction();
-                },
+                onPress: () => rightButtonFunction(),
               },
               React.createElement(
                 ReactNative.Text,
@@ -166,7 +164,8 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
           React.createElement(ReactNative.FlatList, {
             style: [
               {
-                paddingLeft: (0.040000000000000036 * windowDimensions.window.width) / 2,
+                paddingLeft:
+                  (0.040000000000000036 * windowDimensions.window.width) / 2,
               },
               isDarkMode
                 ? {
@@ -175,33 +174,24 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
                 : {},
             ],
             scrollEnabled: false,
-            ref: function (listRef) {
-              return (self.FlatListRef = listRef);
-            },
+            ref: (listRef) => (this.FlatListRef = listRef),
             data: list,
             numColumns: 3,
             renderItem: this.renderItem,
-            keyExtractor: function (item) {
-              return item.id;
-            },
-            onEndReached: function () {
+            keyExtractor: (item) => item.id,
+            onEndReached: () => {
               if (onEndReached) {
                 onEndReached();
               }
             },
             onEndReachedThreshold: 1,
-            onEndReachedCalledDuringMomentum: function () {
-              return (
-                (onEndReachedCalledDuringMomentum &&
-                  onEndReachedCalledDuringMomentum(false)) ||
-                null
-              );
-            },
+            onEndReachedCalledDuringMomentum: () =>
+              (onEndReachedCalledDuringMomentum &&
+                onEndReachedCalledDuringMomentum(false)) ||
+              null,
             maxToRenderPerBatchprop: 6,
             windowSize: 10,
-            ListFooterComponent: function () {
-              return self.renderLoadMore();
-            },
+            ListFooterComponent: () => this.renderLoadMore(),
           })
         )
       );

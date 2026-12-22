@@ -6,18 +6,18 @@ export default function __module_2038__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    colors = r(d[8]).colors,
-    memberStyle = r(d[9]).memberStyle,
-    lang = r(d[10]).lang,
-    navigation = r(d[11]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const colors = r(d[8]).colors;
+  const memberStyle = r(d[9]).memberStyle;
+  const lang = r(d[10]).lang;
+  const navigation = r(d[11]);
 
   // 个人中心账号信息面板：展示账号、邮箱，登录后可跳转修改密码。
-  function AccountInfoPanel(props) {
-    var Member = props.Member;
-    var isDarkMode = g.darkMode === "1";
+  const AccountInfoPanel = (props) => {
+    const Member = props.Member;
+    const isDarkMode = g.darkMode === "1";
     return React.createElement(
       ReactNative.View,
       {
@@ -148,9 +148,7 @@ export default function __module_2038__(g, r, i, a, m, e, d) {
               ReactNative.TouchableHighlight,
               {
                 style: memberStyle.infoRowRightButton,
-                onPress: function () {
-                  return navigation.navigate("UserEdit");
-                },
+                onPress: () => navigation.navigate("UserEdit"),
               },
               React.createElement(
                 ReactNative.Text,
@@ -163,7 +161,7 @@ export default function __module_2038__(g, r, i, a, m, e, d) {
           )
       )
     );
-  }
+  };
 
   e.default = AccountInfoPanel;
 }

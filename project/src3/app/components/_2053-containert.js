@@ -6,24 +6,24 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[3]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[4]),
-    WebView = r(d[5]).WebView,
-    colors = r(d[6]).colors,
-    md5 = interopDefault(r(d[7])).default,
-    appMeta = r(d[8]),
-    endpoints = r(d[9]),
-    FastImage = interopDefault(r(d[10])).default,
-    reactRedux = r(d[11]),
-    lang = r(d[12]).lang,
-    Icon = interopDefault(r(d[13])).default,
-    apiClient = interopDefault(r(d[14])).default,
-    HeaderBar = interopDefault(r(d[15])).default,
-    navigation = r(d[16]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[3]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[4]);
+  const WebView = r(d[5]).WebView;
+  const colors = r(d[6]).colors;
+  const md5 = interopDefault(r(d[7])).default;
+  const appMeta = r(d[8]);
+  const endpoints = r(d[9]);
+  const FastImage = interopDefault(r(d[10])).default;
+  const reactRedux = r(d[11]);
+  const lang = r(d[12]).lang;
+  const Icon = interopDefault(r(d[13])).default;
+  const apiClient = interopDefault(r(d[14])).default;
+  const HeaderBar = interopDefault(r(d[15])).default;
+  const navigation = r(d[16]);
 
-  var PLATFORM_COLORS = {
+  const PLATFORM_COLORS = {
     patreon: "#c53e2c",
     fanbox: "#59bde8",
     fantia: "#3f751c",
@@ -33,11 +33,14 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
     subscribestar: "#56b8ae",
   };
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
-      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
     },
     webView: {
       opacity: 0.99,
@@ -94,14 +97,14 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
   });
 
   // 相关作品卡片：作品封面、平台色条与标题。
-  function RelatedWorkCard(props) {
-    var work = props.item;
-    var imgHost = props.imgHost;
-    var platformColor = PLATFORM_COLORS[work.platform_name] || "transparent";
+  const RelatedWorkCard = (props) => {
+    const work = props.item;
+    const imgHost = props.imgHost;
+    const platformColor = PLATFORM_COLORS[work.platform_name] || "transparent";
     return React.createElement(
       ReactNative.Pressable,
       {
-        onPress: function () {
+        onPress: () => {
           navigation.navigate("CreatorView", {
             workId: work.id,
           });
@@ -141,16 +144,14 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
         work.work_title
       )
     );
-  }
+  };
 
   // 相关作品折叠区：默认展开，点击标题可收起。
-  function RelatedWorksSection(props) {
-    var Setting = props.Setting;
-    var workInfo = props.workInfo;
-    var isExpandedState = React.useState(true);
-    var isExpanded = isExpandedState[0];
-    var setIsExpanded = isExpandedState[1];
-    var hasRelatedWorks =
+  const RelatedWorksSection = (props) => {
+    const Setting = props.Setting;
+    const workInfo = props.workInfo;
+    const [isExpanded, setIsExpanded] = React.useState(true);
+    const hasRelatedWorks =
       workInfo != null &&
       workInfo.related_works != null &&
       workInfo.related_works.length > 0;
@@ -161,9 +162,7 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
         ReactNative.Pressable,
         {
           style: styles.pressableContainer,
-          onPress: function () {
-            return setIsExpanded(!isExpanded);
-          },
+          onPress: () => setIsExpanded(!isExpanded),
         },
         React.createElement(
           ReactNative.Text,
@@ -203,15 +202,12 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
           ? React.createElement(ReactNative.FlatList, {
               horizontal: true,
               data: workInfo.related_works,
-              renderItem: function (renderProps) {
-                return React.createElement(RelatedWorkCard, {
+              renderItem: (renderProps) =>
+                React.createElement(RelatedWorkCard, {
                   item: renderProps.item,
                   imgHost: Setting.info.img_host,
-                });
-              },
-              keyExtractor: function (item) {
-                return item.id;
-              },
+                }),
+              keyExtractor: (item) => item.id,
             })
           : React.createElement(
               ReactNative.Text,
@@ -221,29 +217,27 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
               lang("無相關作品")
             ))
     );
-  }
+  };
 
   // 创作者作品详情页：WebView 展示作品内容，底部可展开相关作品列表。
-  function CreatorWorkDetailScreen(props) {
-    var Setting = props.Setting;
-    var route = props.route;
-    var workId =
-      route.params == null || route.params.workId == null ? "" : route.params.workId;
-    var workInfoState = React.useState(null);
-    var workInfo = workInfoState[0];
-    var setWorkInfo = workInfoState[1];
-    var loadingState = React.useState(true);
-    var isLoading = loadingState[0];
-    var setIsLoading = loadingState[1];
+  const CreatorWorkDetailScreen = (props) => {
+    const Setting = props.Setting;
+    const route = props.route;
+    const workId =
+      route.params == null || route.params.workId == null
+        ? ""
+        : route.params.workId;
+    const [workInfo, setWorkInfo] = React.useState(null);
+    const [isLoading, setIsLoading] = React.useState(true);
 
-    function fetchWorkInfo(id) {
-      return new Promise(function (resolve, reject) {
+    const fetchWorkInfo = (id) =>
+      new Promise((resolve, reject) => {
         apiClient.fetchGet(
           endpoints.API_CREATOR_WORK_INFO,
           {
             id,
           },
-          function (response) {
+          (response) => {
             if (response.code === 200) {
               resolve(response.data.data);
             } else {
@@ -252,34 +246,30 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
           }
         );
       });
-    }
 
-    React.useEffect(
-      function () {
-        (async function () {
-          setIsLoading(true);
-          try {
-            var data = await fetchWorkInfo(workId);
-            setWorkInfo(data);
-          } catch (error) {
-          } finally {
-            setIsLoading(false);
-          }
-        })();
-      },
-      [workId]
-    );
+    React.useEffect(() => {
+      (async () => {
+        setIsLoading(true);
+        try {
+          const data = await fetchWorkInfo(workId);
+          setWorkInfo(data);
+        } catch (error) {
+        } finally {
+          setIsLoading(false);
+        }
+      })();
+    }, [workId]);
 
-    var query = "id=" + workId;
-    var webUri = "https://" + g.api_host + "/creator_work_view?" + query;
-    var timestamp = Math.floor(new Date().getTime() / 1000);
+    const query = "id=" + workId;
+    const webUri = "https://" + g.api_host + "/creator_work_view?" + query;
+    const timestamp = Math.floor(new Date().getTime() / 1000);
     return React.createElement(
       ReactNative.SafeAreaView,
       {
         style: styles.AndroidSafeArea,
       },
       React.createElement(HeaderBar, {
-        handleBackButtonClick: function () {},
+        handleBackButtonClick: () => {},
         title: React.createElement(
           ReactNative.Text,
           {
@@ -311,17 +301,15 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
             style: styles.loading,
           })
         : React.createElement(RelatedWorksSection, {
-            Setting: Setting,
+            Setting,
             route,
             workInfo,
           })
     );
-  }
+  };
 
-  var ConnectedCreatorWorkDetailScreen = reactRedux.connect(function (state) {
-    return {
-      Setting: state.Setting,
-    };
-  })(CreatorWorkDetailScreen);
+  const ConnectedCreatorWorkDetailScreen = reactRedux.connect((state) => ({
+    Setting: state.Setting,
+  }))(CreatorWorkDetailScreen);
   e.default = ConnectedCreatorWorkDetailScreen;
 }

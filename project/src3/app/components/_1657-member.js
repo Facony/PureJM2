@@ -6,18 +6,18 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Icon = interopDefault(r(d[8])).default,
-    navigation = r(d[9]),
-    endpoints = r(d[10]),
-    reactRedux = r(d[11]),
-    forumActions = r(d[12]),
-    LoginModal = interopDefault(r(d[13])).default,
-    lang = r(d[14]).lang,
-    colors = r(d[15]).colors;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Icon = interopDefault(r(d[8])).default;
+  const navigation = r(d[9]);
+  const endpoints = r(d[10]);
+  const reactRedux = r(d[11]);
+  const forumActions = r(d[12]);
+  const LoginModal = interopDefault(r(d[13])).default;
+  const lang = r(d[14]).lang;
+  const colors = r(d[15]).colors;
 
   // 讨论区底部评论输入栏：支持普通输入发送或显示“开启新话题”入口，未登录时弹出登录框。
   class CommentFooterInput extends React.Component {
@@ -34,10 +34,10 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
         });
       };
       this.sendComment = () => {
-        var props = this.props;
-        var aid = props.aid;
-        var bid = props.bid;
-        var payload = {
+        const props = this.props;
+        const aid = props.aid;
+        const bid = props.bid;
+        const payload = {
           comment: this.state.commentText,
         };
         if (aid) {
@@ -55,17 +55,17 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Forum = this.props.Forum;
+      const Forum = this.props.Forum;
       if (
         prevProps.Forum.isCommentResultLoading &&
         !Forum.isCommentResultLoading &&
         this.state.isCommentResultLoading === true
       ) {
-        var message =
+        const message =
           Forum.commentResult.code === 200
             ? Forum.commentResult.data.msg
             : Forum.commentResult.errorMsg;
-        var toastOptions = {
+        const toastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -90,25 +90,23 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var self = this;
-      ReactNative.DeviceEventEmitter.addListener("onNewThemeBack", function () {
-        self.props.initData();
+      ReactNative.DeviceEventEmitter.addListener("onNewThemeBack", () => {
+        this.props.initData();
         ReactNative.DeviceEventEmitter.removeCurrentListener();
       });
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var placeholder = props.placeholder;
-      var icon = props.icon;
-      var newTheme = props.newTheme;
-      var aid = props.aid;
-      var bid = props.bid;
-      var Member = props.Member;
-      var footerInputContainerStyle = props.footerInputContainerStyle;
-      var iconName = "" + (icon != null ? icon : "paper-plane");
-      var hint = placeholder != null ? placeholder : lang("開啟新話題");
+      const props = this.props;
+      const placeholder = props.placeholder;
+      const icon = props.icon;
+      const newTheme = props.newTheme;
+      const aid = props.aid;
+      const bid = props.bid;
+      const Member = props.Member;
+      const footerInputContainerStyle = props.footerInputContainerStyle;
+      const iconName = "" + (icon != null ? icon : "paper-plane");
+      const hint = placeholder != null ? placeholder : lang("開啟新話題");
       return React.createElement(
         React.Fragment,
         null,
@@ -120,9 +118,9 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
           ? React.createElement(
               ReactNative.TouchableHighlight,
               {
-                onPress: function () {
+                onPress: () => {
                   if (Member.isLogin === false) {
-                    self.toggleLoginModal();
+                    this.toggleLoginModal();
                   } else {
                     navigation.navigate("NewThemeModal", {
                       aid,
@@ -136,7 +134,9 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
                     bottom: 0,
                     zIndex: 10,
                   },
-                  footerInputContainerStyle != null ? footerInputContainerStyle : {},
+                  footerInputContainerStyle != null
+                    ? footerInputContainerStyle
+                    : {},
                 ],
               },
               React.createElement(
@@ -205,7 +205,9 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
                     bottom: 0,
                     zIndex: 10,
                   },
-                  footerInputContainerStyle != null ? footerInputContainerStyle : {},
+                  footerInputContainerStyle != null
+                    ? footerInputContainerStyle
+                    : {},
                 ],
               },
               React.createElement(
@@ -223,11 +225,10 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
                 },
                 React.createElement(ReactNative.TextInput, {
                   placeholder: hint,
-                  onChangeText: function (text) {
-                    return self.setState({
+                  onChangeText: (text) =>
+                    this.setState({
                       commentText: text,
-                    });
-                  },
+                    }),
                   style: {
                     width: "87%",
                     height: 40,
@@ -241,9 +242,7 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.TouchableOpacity,
                   {
-                    onPress: function () {
-                      return self.sendComment();
-                    },
+                    onPress: () => this.sendComment(),
                   },
                   React.createElement(
                     ReactNative.View,
@@ -273,14 +272,12 @@ export default function __module_1657__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedCommentFooterInput = reactRedux.connect(
-    function (state) {
-      return {
-        Forum: state.Forum,
-        Setting: state.Setting,
-        Member: state.Member,
-      };
-    },
+  const ConnectedCommentFooterInput = reactRedux.connect(
+    (state) => ({
+      Forum: state.Forum,
+      Setting: state.Setting,
+      Member: state.Member,
+    }),
     {
       forum: forumActions.forum,
       comment: forumActions.comment,

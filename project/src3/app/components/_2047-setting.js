@@ -6,40 +6,43 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    PageHeaderBar = interopDefault(r(d[8])).default,
-    reactRedux = r(d[9]),
-    endpoints = r(d[10]),
-    mainListActions = r(d[11]),
-    LoadingSpinner = interopDefault(r(d[12])).default,
-    mainStyle = r(d[13]).mainStyle,
-    ComicListItem = interopDefault(r(d[14])).default,
-    Icon = interopDefault(r(d[15])).default,
-    colors = r(d[16]).colors,
-    largeList = r(d[18]),
-    verticalListStyle = r(d[19]).comicVerticalListStyle,
-    listFooterComponents = r(d[20]),
-    utils = interopDefault(r(d[21])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const PageHeaderBar = interopDefault(r(d[8])).default;
+  const reactRedux = r(d[9]);
+  const endpoints = r(d[10]);
+  const mainListActions = r(d[11]);
+  const LoadingSpinner = interopDefault(r(d[12])).default;
+  const mainStyle = r(d[13]).mainStyle;
+  const ComicListItem = interopDefault(r(d[14])).default;
+  const Icon = interopDefault(r(d[15])).default;
+  const colors = r(d[16]).colors;
+  const largeList = r(d[18]);
+  const verticalListStyle = r(d[19]).comicVerticalListStyle;
+  const listFooterComponents = r(d[20]);
+  const utils = interopDefault(r(d[21])).default;
 
-  var AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
+  const AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
     ReactNative.StatusBar
   );
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
-      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
     },
   });
 
   // 宣传/更多漫画列表分页请求的共享状态（isLoading / isLoadMore / isRefreshing 与页码）。
-  var isLoading = true;
-  var isLoadMore = false;
-  var isRefreshing = false;
-  var pageParams = {
+  let isLoading = true;
+  let isLoadMore = false;
+  let isRefreshing = false;
+  const pageParams = {
     page: 0,
   };
 
@@ -55,8 +58,8 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
         showBanner: true,
       };
       this.initData = () => {
-        var moreList = this.props.moreList;
-        var route = this.props.route;
+        const moreList = this.props.moreList;
+        const route = this.props.route;
         moreList(
           endpoints.API_COMBIC_PROMOTE_LIST,
           {
@@ -69,20 +72,20 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
         );
       };
       this.renderIndexPath = (indexPath) => {
-        var row = indexPath.row;
-        var Main = this.props.Main;
-        var groupedData = utils.modifyData(Main.moreList.list);
-        var cards =
+        const row = indexPath.row;
+        const Main = this.props.Main;
+        const groupedData = utils.modifyData(Main.moreList.list);
+        const cards =
           groupedData &&
           groupedData[row] &&
-          groupedData[row].map(function (item, index) {
-            return React.createElement(ComicListItem, {
+          groupedData[row].map((item, index) =>
+            React.createElement(ComicListItem, {
               key: index,
               item,
               categoryStyle: verticalListStyle.listCategory,
               containerStyle: verticalListStyle.listCardContainer,
-            });
-          });
+            })
+          );
         return React.createElement(
           ReactNative.View,
           {
@@ -95,7 +98,7 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
         );
       };
       this.renderFloatButtons = () => {
-        var opacity = this.scroll.interpolate({
+        const opacity = this.scroll.interpolate({
           inputRange: [200, 300],
           outputRange: [0, 1],
         });
@@ -144,11 +147,11 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
         );
       };
       this.onEndReach = () => {
-        var Main = this.props.Main;
-        var route = this.props.route;
-        var loadedCount =
+        const Main = this.props.Main;
+        const route = this.props.route;
+        const loadedCount =
           Main.moreList == null ? undefined : Main.moreList.list.length;
-        var total = Main.moreList == null ? undefined : Main.moreList.total;
+        const total = Main.moreList == null ? undefined : Main.moreList.total;
         if (loadedCount >= parseInt(total)) {
           this.setState({
             isAllLoaded: true,
@@ -174,20 +177,19 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var self = this;
       this._isMounted = true;
-      this._unsubscribe = this.props.navigation.addListener("focus", function () {
-        if (self._isMounted) {
-          self.setState(
+      this._unsubscribe = this.props.navigation.addListener("focus", () => {
+        if (this._isMounted) {
+          this.setState(
             {
-              showStatusBar: !self.state.showStatusBar,
+              showStatusBar: !this.state.showStatusBar,
               showBanner: false,
             },
-            function () {
-              setTimeout(function () {
-                if (self._isMounted) {
-                  self.setState({
-                    showStatusBar: !self.state.showStatusBar,
+            () => {
+              setTimeout(() => {
+                if (this._isMounted) {
+                  this.setState({
+                    showStatusBar: !this.state.showStatusBar,
                     showBanner: true,
                   });
                 }
@@ -205,12 +207,11 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var Main = this.props.Main;
-      var route = this.props.route;
-      var isAllLoaded = this.state.isAllLoaded;
-      var list = Main ? Main.moreList.list : [];
-      var data = [
+      const Main = this.props.Main;
+      const route = this.props.route;
+      const isAllLoaded = this.state.isAllLoaded;
+      const list = Main ? Main.moreList.list : [];
+      const data = [
         {
           items: utils.modifyData(list),
         },
@@ -256,16 +257,13 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
                   title: route.params.title,
                 }),
                 React.createElement(largeList.LargeList, {
-                  ref: function (listRef) {
-                    self.FlatListRef = listRef;
+                  ref: (listRef) => {
+                    this.FlatListRef = listRef;
                   },
                   data,
-                  heightForSection: function () {
-                    return "ios" === ReactNative.Platform.OS ? 60 : 0;
-                  },
-                  heightForIndexPath: function () {
-                    return 255;
-                  },
+                  heightForSection: () =>
+                    ReactNative.Platform.OS === "ios" ? 60 : 0,
+                  heightForIndexPath: () => 255,
                   renderIndexPath: this.renderIndexPath,
                   loadingFooter: listFooterComponents.ChineseWithLastDateFooter,
                   allLoaded: isAllLoaded,
@@ -293,13 +291,11 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedMoreComicListScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Main: state.Main,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedMoreComicListScreen = reactRedux.connect(
+    (state) => ({
+      Main: state.Main,
+      Setting: state.Setting,
+    }),
     {
       moreList: mainListActions.moreList,
     }

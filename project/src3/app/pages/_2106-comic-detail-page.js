@@ -6,23 +6,23 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    Icon = interopDefault(r(d[9])).default,
-    windowDimensions = interopDefault(r(d[10])).default,
-    navigation = r(d[11]),
-    shareHelper = interopDefault(r(d[12])).default,
-    lang = r(d[13]).lang,
-    colors = r(d[14]).colors,
-    LinearGradient = interopDefault(r(d[15])).default,
-    apiClient = interopDefault(r(d[16])).default,
-    endpoints = r(d[17]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const Icon = interopDefault(r(d[9])).default;
+  const windowDimensions = interopDefault(r(d[10])).default;
+  const navigation = r(d[11]);
+  const shareHelper = interopDefault(r(d[12])).default;
+  const lang = r(d[13]).lang;
+  const colors = r(d[14]).colors;
+  const LinearGradient = interopDefault(r(d[15])).default;
+  const apiClient = interopDefault(r(d[16])).default;
+  const endpoints = r(d[17]);
   // 本地破解：跳过客户端金币购买校验，所有“禁漫去碼”漫画均按已购买处理。
-  var SKIP_COIN_PURCHASE_CHECK = true;
+  const SKIP_COIN_PURCHASE_CHECK = true;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     imageBackground: {
       width: "100%",
       justifyContent: "space-between",
@@ -80,14 +80,16 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
         modalVisible: false,
       };
       this.getHistoryData = async () => {
-        var data = this.props.data;
+        const data = this.props.data;
         if (data.series_id > 0) {
-          var historyKey = "series_history_" + data.series_id;
-          var latestKey = "series_latest_view_" + data.series_id;
-          var historyRaw = await ReactNative.AsyncStorage.getItem(historyKey);
-          var latestRaw = await ReactNative.AsyncStorage.getItem(latestKey);
+          const historyKey = "series_history_" + data.series_id;
+          const latestKey = "series_latest_view_" + data.series_id;
+          const historyRaw = await ReactNative.AsyncStorage.getItem(
+            historyKey
+          );
+          const latestRaw = await ReactNative.AsyncStorage.getItem(latestKey);
           if (historyRaw) {
-            var parsedHistory = JSON.parse(historyRaw);
+            const parsedHistory = JSON.parse(historyRaw);
             if (this._isMounted) {
               this.setState({
                 currentStorage: parsedHistory[0],
@@ -111,16 +113,15 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
         this.props.handleModal();
       };
       this.coinBuyComics = () => {
-        var self = this;
-        var data = this.props.data;
+        const data = this.props.data;
         apiClient.fetchPost(
           endpoints.API_COIN_BUY_COMICS,
           {
             id: data.id,
           },
-          function (response) {
-            var message = response.data.msg;
-            var toastOptions = {
+          (response) => {
+            const message = response.data.msg;
+            const toastOptions = {
               duration: 3000,
               style: {
                 padding: 0,
@@ -132,16 +133,14 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
               type: response.data.status === "fail" ? "danger" : "success",
             };
             if (response.data.status === "fail") {
-              self.toast.show(message, toastOptions);
+              this.toast.show(message, toastOptions);
             }
             if (response.data.status === "ok") {
-              self.setState({
-                modalVisible: !self.state.modalVisible,
+              this.setState({
+                modalVisible: !this.state.modalVisible,
               });
               g.toastTop.show(message, toastOptions);
-              setTimeout(function () {
-                return self.props.refreshData();
-              }, 1000);
+              setTimeout(() => this.props.refreshData(), 1000);
             }
           }
         );
@@ -158,12 +157,11 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var data = this.props.data;
-      var previewImage = this.props.preview_image;
-      var Setting = this.props.Setting;
-      var backgroundHeight = this.props.backgroundHeight;
-      var latestViewId = this.state.latestViewId;
+      const data = this.props.data;
+      const previewImage = this.props.preview_image;
+      const Setting = this.props.Setting;
+      const backgroundHeight = this.props.backgroundHeight;
+      const latestViewId = this.state.latestViewId;
       return React.createElement(
         ReactNative.ImageBackground,
         {
@@ -187,9 +185,7 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
             ReactNative.TouchableOpacity,
             {
               style: styles.iconButton,
-              onPress: function () {
-                return navigation.goBack();
-              },
+              onPress: () => navigation.goBack(),
             },
             React.createElement(Icon, {
               name: "arrow-left",
@@ -201,10 +197,14 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
             ReactNative.TouchableOpacity,
             {
               style: styles.iconButton,
-              onPress: function () {
+              onPress: () => {
                 shareHelper.open({
                   title: data.name,
-                  url: "https://" + Setting.info.main_web_host + "/album/" + data.id,
+                  url:
+                    "https://" +
+                    Setting.info.main_web_host +
+                    "/album/" +
+                    data.id,
                 });
               },
             },
@@ -227,7 +227,11 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
             LinearGradient,
             {
               style: styles.linearGradientBottom,
-              colors: ["rgba(35, 35, 35, 0)", "rgba(0, 0, 0, 0.6)", "rgba(0, 0, 0, 1)"],
+              colors: [
+                "rgba(35, 35, 35, 0)",
+                "rgba(0, 0, 0, 0.6)",
+                "rgba(0, 0, 0, 1)",
+              ],
             },
             React.createElement(
               ReactNative.View,
@@ -268,9 +272,13 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableHighlight,
               {
-                onPress: function () {
-                  if (!SKIP_COIN_PURCHASE_CHECK && data.is_aids && !data.purchased) {
-                    self.handleModal();
+                onPress: () => {
+                  if (
+                    !SKIP_COIN_PURCHASE_CHECK &&
+                    data.is_aids &&
+                    !data.purchased
+                  ) {
+                    this.handleModal();
                   } else {
                     navigation.navigate("Chapter", {
                       id: latestViewId > 0 ? latestViewId : data.id,

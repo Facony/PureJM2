@@ -6,14 +6,14 @@ export default function __module_2152__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    WebView = r(d[8]).WebView,
-    ReactNative = r(d[9]),
-    navigation = r(d[10]),
-    reactRedux = r(d[11]),
-    analytics = interopDefault(r(d[12])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const WebView = r(d[8]).WebView;
+  const ReactNative = r(d[9]);
+  const navigation = r(d[10]);
+  const reactRedux = r(d[11]);
+  const analytics = interopDefault(r(d[12])).default;
 
   // 游戏横幅广告 WebView 页：接收网页消息、拦截外链、记录点击并按返回键关闭广告。
   class GameAdWebViewScreen extends React.Component {
@@ -28,13 +28,13 @@ export default function __module_2152__(g, r, i, a, m, e, d) {
         return true;
       };
       this.viewedFinished = async () => {
-        var now = new Date();
-        var utcDate = new Date(now.toUTCString());
-        var timestamp = Math.floor(utcDate.getTime() / 1000);
+        const now = new Date();
+        const utcDate = new Date(now.toUTCString());
+        const timestamp = Math.floor(utcDate.getTime() / 1000);
         await ReactNative.AsyncStorage.setItem(
           this.props.route.params.ad_idzone,
           String(timestamp)
-        ).then(function () {
+        ).then(() => {
           navigation.goBack();
         });
       };
@@ -44,8 +44,11 @@ export default function __module_2152__(g, r, i, a, m, e, d) {
         });
       };
       this.onShouldStartLoadWithRequest = (request) => {
-        var url = request.url;
-        if (ReactNative.Platform.OS === "ios" && request.navigationType !== "click") {
+        const url = request.url;
+        if (
+          ReactNative.Platform.OS === "ios" &&
+          request.navigationType !== "click"
+        ) {
           return true;
         }
         ReactNative.Linking.openURL(url);
@@ -56,7 +59,7 @@ export default function __module_2152__(g, r, i, a, m, e, d) {
         return false;
       };
       this.onWebViewMessage = (event) => {
-        var message = JSON.parse(event.nativeEvent.data);
+        const message = JSON.parse(event.nativeEvent.data);
         switch (message.type) {
           case "link":
             if (message.href) {
@@ -74,19 +77,24 @@ export default function __module_2152__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      ReactNative.BackHandler.addEventListener("hardwareBackPress", this.backAction);
+      ReactNative.BackHandler.addEventListener(
+        "hardwareBackPress",
+        this.backAction
+      );
     }
 
     componentWillUnmount() {
-      ReactNative.BackHandler.removeEventListener("hardwareBackPress", this.backAction);
+      ReactNative.BackHandler.removeEventListener(
+        "hardwareBackPress",
+        this.backAction
+      );
     }
 
     render() {
-      var self = this;
-      var windowSize = ReactNative.Dimensions.get("window");
-      var height = windowSize.height;
-      var width = windowSize.width;
-      var Setting = this.props.Setting;
+      const windowSize = ReactNative.Dimensions.get("window");
+      const height = windowSize.height;
+      const width = windowSize.width;
+      const Setting = this.props.Setting;
       return React.createElement(
         ReactNative.View,
         {
@@ -96,9 +104,7 @@ export default function __module_2152__(g, r, i, a, m, e, d) {
           },
         },
         React.createElement(WebView, {
-          ref: function (webView) {
-            return (self.web = webView);
-          },
+          ref: (webView) => (this.web = webView),
           style: {
             width,
             height,
@@ -116,10 +122,11 @@ export default function __module_2152__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedGameAdWebViewScreen = reactRedux.connect(function (state) {
-    return {
+  const ConnectedGameAdWebViewScreen = reactRedux.connect(
+    (state) => ({
       Setting: state.Setting,
-    };
-  }, {})(GameAdWebViewScreen);
+    }),
+    {}
+  )(GameAdWebViewScreen);
   e.default = ConnectedGameAdWebViewScreen;
 }

@@ -6,18 +6,18 @@ export default function __module_826__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Icon = interopDefault(r(d[8])).default,
-    Modal = interopDefault(r(d[9])).default,
-    colors = r(d[10]).colors,
-    HtmlContent = interopDefault(r(d[11])).default,
-    windowDimensions = interopDefault(r(d[12])).default,
-    lang = r(d[13]).lang;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Icon = interopDefault(r(d[8])).default;
+  const Modal = interopDefault(r(d[9])).default;
+  const colors = r(d[10]).colors;
+  const HtmlContent = interopDefault(r(d[11])).default;
+  const windowDimensions = interopDefault(r(d[12])).default;
+  const lang = r(d[13]).lang;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     mainContainer: {
       backgroundColor: colors.main,
       maxHeight: "90%",
@@ -111,21 +111,20 @@ export default function __module_826__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var isModalVisible = props.isModalVisible;
-      var containerStyle = props.containerStyle;
-      var titleStyle = props.titleStyle;
-      var toggleModal = props.toggleModal;
-      var options = props.options;
-      var confirmCallback = props.confirmCallback;
-      var confirmText = props.confirmText;
-      var cancelText = props.cancelText;
-      var title = props.title;
-      var content = props.content;
-      var type = props.type;
-      var currentValue = this.state.currentValue;
-      var isHtml = type && type === "html";
+      const props = this.props;
+      const isModalVisible = props.isModalVisible;
+      const containerStyle = props.containerStyle;
+      const titleStyle = props.titleStyle;
+      const toggleModal = props.toggleModal;
+      const options = props.options;
+      const confirmCallback = props.confirmCallback;
+      const confirmText = props.confirmText;
+      const cancelText = props.cancelText;
+      const title = props.title;
+      const content = props.content;
+      const type = props.type;
+      const currentValue = this.state.currentValue;
+      const isHtml = type && type === "html";
       return React.createElement(
         Modal,
         {
@@ -136,7 +135,10 @@ export default function __module_826__(g, r, i, a, m, e, d) {
         React.createElement(
           ReactNative.View,
           {
-            style: [styles.mainContainer, containerStyle != null ? containerStyle : {}],
+            style: [
+              styles.mainContainer,
+              containerStyle != null ? containerStyle : {},
+            ],
           },
           React.createElement(
             ReactNative.TouchableOpacity,
@@ -161,7 +163,10 @@ export default function __module_826__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.Text,
                 {
-                  style: [styles.mainTitle, titleStyle != null ? titleStyle : {}],
+                  style: [
+                    styles.mainTitle,
+                    titleStyle != null ? titleStyle : {},
+                  ],
                 },
                 title
               )
@@ -178,30 +183,30 @@ export default function __module_826__(g, r, i, a, m, e, d) {
                   justifyContent: "center",
                 },
               },
-              options.map(function (option, index) {
-                return React.createElement(
+              options.map((option, index) =>
+                React.createElement(
                   ReactNative.TouchableHighlight,
                   {
                     key: index,
                     style: {
                       margin: 5,
                     },
-                    onPress: function () {
-                      return self.onChangeValue(option.key);
-                    },
+                    onPress: () => this.onChangeValue(option.key),
                   },
                   React.createElement(
                     ReactNative.Text,
                     {
                       style: [
                         styles.optionsButton,
-                        option.key === currentValue ? styles.optionsActiveButton : {},
+                        option.key === currentValue
+                          ? styles.optionsActiveButton
+                          : {},
                       ],
                     },
                     option.title
                   )
-                );
-              })
+                )
+              )
             ),
           isHtml
             ? React.createElement(
@@ -255,9 +260,7 @@ export default function __module_826__(g, r, i, a, m, e, d) {
                     style: {
                       marginHorizontal: 5,
                     },
-                    onPress: function () {
-                      return confirmCallback(currentValue);
-                    },
+                    onPress: () => confirmCallback(currentValue),
                   },
                   React.createElement(
                     ReactNative.Text,

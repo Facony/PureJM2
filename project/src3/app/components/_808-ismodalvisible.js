@@ -6,19 +6,19 @@ export default function __module_808__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    mainStyle = r(d[8]).mainStyle,
-    Icon = interopDefault(r(d[9])).default,
-    navigation = r(d[10]),
-    lang = r(d[11]).lang,
-    reactRedux = r(d[12]),
-    settingActions = r(d[13]),
-    ShuntModal = interopDefault(r(d[14])).default,
-    apiEndpoints = r(d[15]),
-    colors = r(d[16]).colors;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const mainStyle = r(d[8]).mainStyle;
+  const Icon = interopDefault(r(d[9])).default;
+  const navigation = r(d[10]);
+  const lang = r(d[11]).lang;
+  const reactRedux = r(d[12]);
+  const settingActions = r(d[13]);
+  const ShuntModal = interopDefault(r(d[14])).default;
+  const apiEndpoints = r(d[15]);
+  const colors = r(d[16]).colors;
 
   // 页面头部组件：Logo、图源切换弹窗及博客/每周必看/搜索入口。
   class AppHeader extends React.Component {
@@ -32,7 +32,7 @@ export default function __module_808__(g, r, i, a, m, e, d) {
       this.confirmShunt = (shunt) => {
         this.toggleShuntModal();
         ReactNative.AsyncStorage.setItem("shunt", String(shunt)).then(() => {
-          var setting = this.props.setting;
+          const setting = this.props.setting;
           if (this._isMounted) {
             this.setState({
               currentShunt: parseInt(shunt, 10),
@@ -74,15 +74,13 @@ export default function __module_808__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var backgroundOpacity = this.props.backgroundOpacity;
-      var Setting = this.props.Setting;
-      var isShuntVisible = this.state.isShuntVisible;
-      var shunts = Setting.info.app_shunts;
+      const backgroundOpacity = this.props.backgroundOpacity;
+      const Setting = this.props.Setting;
+      const isShuntVisible = this.state.isShuntVisible;
+      const shunts = Setting.info.app_shunts;
 
-      var HeaderIconButton = function (buttonProps) {
-        var onPress = buttonProps.onPress;
-        var icon = buttonProps.icon;
-        return React.createElement(
+      const HeaderIconButton = ({ onPress, icon }) =>
+        React.createElement(
           ReactNative.TouchableOpacity,
           {
             onPress,
@@ -103,7 +101,6 @@ export default function __module_808__(g, r, i, a, m, e, d) {
             })
           )
         );
-      };
 
       return React.createElement(
         ReactNative.Animated.View,
@@ -111,7 +108,8 @@ export default function __module_808__(g, r, i, a, m, e, d) {
           style: [
             mainStyle.header,
             {
-              backgroundColor: backgroundOpacity != null ? backgroundOpacity : colors.main,
+              backgroundColor:
+                backgroundOpacity != null ? backgroundOpacity : colors.main,
               top: 0,
             },
           ],
@@ -136,7 +134,9 @@ export default function __module_808__(g, r, i, a, m, e, d) {
               style: [mainStyle.headerLogo],
               resizeMode: "contain",
               source: {
-                uri: Setting.info.img_host + "/media/logo/new_logo.png?v=2020000813",
+                uri:
+                  Setting.info.img_host +
+                  "/media/logo/new_logo.png?v=2020000813",
               },
             })
         ),
@@ -150,21 +150,15 @@ export default function __module_808__(g, r, i, a, m, e, d) {
             icon: "bolt",
           }),
           React.createElement(HeaderIconButton, {
-            onPress: function () {
-              return navigation.navigate("BlogList");
-            },
+            onPress: () => navigation.navigate("BlogList"),
             icon: "utensils",
           }),
           React.createElement(HeaderIconButton, {
-            onPress: function () {
-              return navigation.navigate("Week");
-            },
+            onPress: () => navigation.navigate("Week"),
             icon: "calendar",
           }),
           React.createElement(HeaderIconButton, {
-            onPress: function () {
-              return navigation.navigate("Search");
-            },
+            onPress: () => navigation.navigate("Search"),
             icon: "search",
           })
         )
@@ -172,12 +166,10 @@ export default function __module_808__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedAppHeader = reactRedux.connect(
-    function (state) {
-      return {
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedAppHeader = reactRedux.connect(
+    (state) => ({
+      Setting: state.Setting,
+    }),
     {
       setting: settingActions.setting,
     }

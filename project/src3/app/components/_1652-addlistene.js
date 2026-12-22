@@ -6,20 +6,20 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    CommentsList = interopDefault(r(d[9])).default,
-    TabViewModule = r(d[10]),
-    HeaderBar = interopDefault(r(d[11])).default,
-    CustomTabBar = interopDefault(r(d[12])).default,
-    lang = r(d[13]).lang,
-    colors = r(d[14]).colors;
-  var Tabs = TabViewModule.Tabs;
-  var Tab = TabViewModule.Tab;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const CommentsList = interopDefault(r(d[9])).default;
+  const TabViewModule = r(d[10]);
+  const HeaderBar = interopDefault(r(d[11])).default;
+  const CustomTabBar = interopDefault(r(d[12])).default;
+  const lang = r(d[13]).lang;
+  const colors = r(d[14]).colors;
+  const Tabs = TabViewModule.Tabs;
+  const Tab = TabViewModule.Tab;
 
-  var TAB_BASE_PROPS = {
+  const TAB_BASE_PROPS = {
     tabStyle: {
       paddingLeft: 10,
       paddingRight: 10,
@@ -48,27 +48,26 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
     componentDidUpdate(prevProps, prevState) {}
 
     componentDidMount() {
-      var self = this;
       this._isMounted = true;
-      var navigation = this.props.navigation;
-      this._unsubscribe = navigation.addListener("focus", function () {
-        self.setState(
+      const navigation = this.props.navigation;
+      this._unsubscribe = navigation.addListener("focus", () => {
+        this.setState(
           {
-            showStatusBar: !self.state.showStatusBar,
+            showStatusBar: !this.state.showStatusBar,
             isBlur: false,
           },
-          function () {
-            setTimeout(function () {
-              self.setState({
-                showStatusBar: !self.state.showStatusBar,
+          () => {
+            setTimeout(() => {
+              this.setState({
+                showStatusBar: !this.state.showStatusBar,
               });
             }, 50);
           }
         );
       });
-      this._onBlur = navigation.addListener("blur", function () {
-        if (self._isMounted) {
-          self.setState({
+      this._onBlur = navigation.addListener("blur", () => {
+        if (this._isMounted) {
+          this.setState({
             isBlur: true,
           });
         }
@@ -82,13 +81,12 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var isDarkMode = g.darkMode === "1";
-      var showStatusBar = this.state.showStatusBar;
+      const isDarkMode = g.darkMode === "1";
+      const showStatusBar = this.state.showStatusBar;
       if (this.state.isBlur) {
         return null;
       }
-      var tabStyle = [
+      const tabStyle = [
         {
           flex: 1,
           paddingTop: 10,
@@ -99,7 +97,7 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
             }
           : {},
       ];
-      var rulesHeader = React.createElement(
+      const rulesHeader = React.createElement(
         ReactNative.View,
         {
           style: [
@@ -137,7 +135,7 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
           )
         )
       );
-      var commentsTabs = [
+      const commentsTabs = [
         {
           heading: lang("顯示全部"),
           mode: "all",
@@ -178,13 +176,13 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
           Tabs,
           {
             locked: true,
-            onChangeTab: function (tab) {
-              self.setState({
+            onChangeTab: (tab) => {
+              this.setState({
                 currentIndex: tab.i,
               });
             },
-            renderTabBar: function () {
-              return React.createElement(CustomTabBar, {
+            renderTabBar: () =>
+              React.createElement(CustomTabBar, {
                 textFontSize: 14,
                 containerStyle: {
                   marginTop: 45,
@@ -202,11 +200,10 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
                   paddingBottom: 3,
                   flexDirection: "row",
                 },
-              });
-            },
+              }),
           },
-          commentsTabs.map(function (config, index) {
-            return React.createElement(
+          commentsTabs.map((config, index) =>
+            React.createElement(
               Tab,
               Object.assign(
                 {
@@ -224,8 +221,8 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
                 mode: config.mode,
                 commentOpenModal: config.commentOpenModal,
               })
-            );
-          })
+            )
+          )
         )
       );
     }

@@ -6,15 +6,15 @@ export default function __module_2046__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    tabBarStyle = r(d[8]).tabBarStyle,
-    PaperComponents = interopDefault(r(d[9])).default,
-    Icon = interopDefault(r(d[10])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const tabBarStyle = r(d[8]).tabBarStyle;
+  const PaperComponents = interopDefault(r(d[9])).default;
+  const Icon = interopDefault(r(d[10])).default;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     unreadBadge: {
       position: "absolute",
       right: 0,
@@ -34,19 +34,19 @@ export default function __module_2046__(g, r, i, a, m, e, d) {
   });
 
   // 底部主 Tab 栏：支持图标、文字、选中配色和未读消息角标。
-  function BottomTabBar(props) {
-    var state = props.state;
-    var descriptors = props.descriptors;
-    var navigation = props.navigation;
-    var textFontSize = props.textFontSize;
-    var activeColor = props.activeColor;
-    var textActiveColor = props.textActiveColor;
-    var inActiveColor = props.inActiveColor;
-    var tabStyle = props.tabStyle;
-    var animatedStyle = props.animatedStyle;
-    var containerStyle = props.containerStyle;
-    var tabsStyle = props.tabsStyle;
-    var iconSize = props.iconSize;
+  const BottomTabBar = (props) => {
+    const state = props.state;
+    const descriptors = props.descriptors;
+    const navigation = props.navigation;
+    const textFontSize = props.textFontSize;
+    const activeColor = props.activeColor;
+    const textActiveColor = props.textActiveColor;
+    const inActiveColor = props.inActiveColor;
+    const tabStyle = props.tabStyle;
+    const animatedStyle = props.animatedStyle;
+    const containerStyle = props.containerStyle;
+    const tabsStyle = props.tabsStyle;
+    const iconSize = props.iconSize;
     return React.createElement(
       React.Fragment,
       null,
@@ -64,22 +64,23 @@ export default function __module_2046__(g, r, i, a, m, e, d) {
           {
             style: tabsStyle != null ? tabsStyle : tabBarStyle.tabs,
           },
-          state.routes.map(function (route, index) {
-            var options = descriptors[route.key].options;
-            var label =
+          state.routes.map((route, index) => {
+            const options = descriptors[route.key].options;
+            const label =
               options.tabBarLabel !== undefined
                 ? options.tabBarLabel
                 : options.title !== undefined
                 ? options.title
                 : route.name;
-            var unreadTotal = options.unreadTotal != null ? options.unreadTotal : 0;
-            var isFocused = state.index === index;
-            var iconColor = isFocused
+            const unreadTotal =
+              options.unreadTotal != null ? options.unreadTotal : 0;
+            const isFocused = state.index === index;
+            const iconColor = isFocused
               ? activeColor != null
                 ? activeColor
                 : "#ff7a00"
               : "#8E8E8E";
-            var textColor = isFocused
+            const textColor = isFocused
               ? textActiveColor != null
                 ? textActiveColor
                 : "#ff7a00"
@@ -93,8 +94,8 @@ export default function __module_2046__(g, r, i, a, m, e, d) {
                 accessibilityStates: isFocused ? ["selected"] : [],
                 accessibilityLabel: options.tabBarAccessibilityLabel,
                 testID: options.tabBarTestID,
-                onPress: function () {
-                  var event = navigation.emit({
+                onPress: () => {
+                  const event = navigation.emit({
                     type: "tabPress",
                     target: route.key,
                   });
@@ -141,7 +142,7 @@ export default function __module_2046__(g, r, i, a, m, e, d) {
         )
       )
     );
-  }
+  };
 
   e.default = BottomTabBar;
 }
