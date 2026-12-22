@@ -1,6 +1,6 @@
 /*!
  * module 2057
- * deps: [1,440,155,156,157,159,162,55,2,810,718,729,2058,2059,1653,829,1640,410,2060,650,1425,651,825,1629,647,536,2158,2165]
+ * deps: [1,440,155,156,157,159,162,55,2,810,718,729,2058,2059,1653,829,1640,410,2060,650,1425,651,825,1629,647,536,2158,2165,2172]
  */
 export default function __module_2057__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -27,7 +27,6 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
   const navigationActions = r(d[22]);
   const AdBanner = interopDefault(r(d[23])).default;
   const settingAction = r(d[24]).setting;
-  const Analytics = interopDefault(r(d[25])).default;
 
   Animatable.initializeRegistryWithDefinitions({
     slideInBottomTab: {
@@ -59,6 +58,15 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
   });
 
   const styles = r(d[27]).styles;
+  const {
+    getShunt,
+    confirmShunt,
+    expressWay,
+    onChangeValue,
+    addEvent,
+    handleBackButton,
+    setShowCurrentPageTimeOut,
+  } = r(d[28]);
 
   // 漫画阅读器底部控制层：阅读进度/翻页滑块、章节列表、评论面板、图源切换、阅读方向与喜欢按钮。
   class ShowChapterList extends React.Component {
@@ -78,90 +86,13 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
         isVisible: false,
         express: "off",
       };
-      this.getShunt = () => {
-        ReactNative.AsyncStorage.getItem("shunt").then((value) => {
-          if (this._isMounted) {
-            this.setState({
-              currentShunt: parseInt(value != null ? value : 1, 10),
-            });
-          }
-        });
-      };
-      this.confirmShunt = (shunt) => {
-        this.setState({
-          isVisible: false,
-        });
-        ReactNative.AsyncStorage.setItem("shunt", String(shunt)).then(() => {
-          const setting = this.props.setting;
-          if (this._isMounted) {
-            this.setState({
-              currentShunt: parseInt(shunt, 10),
-            });
-          }
-          setting(
-            endpoints.API_APP_SETTING,
-            {
-              app_img_shunt: shunt,
-            },
-            true
-          );
-        });
-        this.props.refresh(shunt);
-      };
-      this.expressWay = () => {
-        if (this.state.express === "off") {
-          this.props.expressWayOn("on");
-        }
-        this.setState({
-          express: "on",
-          isVisible: false,
-        });
-        this.addEvent("express");
-      };
-      this.onChangeValue = (shunt) => {
-        this.setState(
-          {
-            currentShunt: shunt,
-          },
-          () => this.addEvent(shunt)
-        );
-        this.props.expressWayOn("off");
-        this.setState({
-          express: "off",
-        });
-        this.confirmShunt(shunt);
-      };
-      this.addEvent = (value) =>
-        Promise.resolve().then(() => {
-          const os = ReactNative.Platform.OS;
-          return Analytics().logEvent("shunt_" + value + "_" + os);
-        });
-      this.handleBackButton = () =>
-        (this.state.showChapterList === true ||
-          this.state.showCommentList === true) &&
-        (this.state.showChapterList &&
-          this.setState(
-            {
-              showChapterList: false,
-            },
-            () => this.handleChapterListRef.animate("slideOutBottomTab")
-          ),
-        this.state.showCommentList &&
-          this.setState(
-            {
-              showCommentList: false,
-            },
-            () => this.handleCommentListRef.animate("slideOutBottomTab")
-          ),
-        true);
-      this.setShowCurrentPageTimeOut = () =>
-        setTimeout(() => {
-          if (this._isMounted) {
-            this.setState({
-              showCurrentPage: false,
-            });
-          }
-        }, 1000);
+      this.getShunt = () => getShunt(this);
+      this.confirmShunt = (shunt) => confirmShunt(this, shunt);
+      this.expressWay = () => expressWay(this);
+      this.onChangeValue = (shunt) => onChangeValue(this, shunt);
+      this.addEvent = (value) => addEvent(this, value);
+      this.handleBackButton = () => handleBackButton(this);
+      this.setShowCurrentPageTimeOut = () => setShowCurrentPageTimeOut(this);
     }
 
     componentDidMount() {

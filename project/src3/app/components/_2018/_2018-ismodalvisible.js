@@ -1,6 +1,6 @@
 /*!
  * module 2018
- * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158]
+ * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158,2173]
  */
 export default function __module_2018__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -8,6 +8,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
   });
   const interopDefault = r(d[0]);
   const uiHelper = r(d[23]);
+  const updateFavoriteList = r(d[24]).updateFavoriteList;
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -309,112 +310,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      const Member = this.props.Member;
-      if (prevProps.Member.isAddFolderLoading && !Member.isAddFolderLoading) {
-        const addMessage =
-          Member.addFolderInfo.code === 200
-            ? Member.addFolderInfo.data.msg
-            : Member.addFolderInfo.errorMsg;
-        const addType =
-          Member.addFolderInfo.code !== 200 ? "danger" : "success";
-        const addToastOptions = uiHelper.createToastOptions(addType);
-        if (addType === "success") {
-          this.setModalState(false);
-          this.setIsEditState(false);
-          this.setState(
-            {
-              folderName: "",
-              selected: 0,
-            },
-            () => {
-              this.props.setFolderId(0, () => {
-                this.props.refreshData();
-              });
-            }
-          );
-        }
-        g.toastTop.show(addMessage, addToastOptions);
-      }
-      if (prevProps.Member.isEditFolderLoading && !Member.isEditFolderLoading) {
-        const editMessage =
-          Member.editFolderInfo.code === 200
-            ? Member.editFolderInfo.data.msg
-            : Member.editFolderInfo.errorMsg;
-        const editType =
-          Member.editFolderInfo.code !== 200 ? "danger" : "success";
-        const editToastOptions = uiHelper.createToastOptions(editType);
-        if (editType === "success") {
-          this.setEditModalFileState(false);
-          this.setIsEditState(false);
-          this.setState(
-            {
-              folderName: "",
-            },
-            () => {
-              this.props.setFolderId(this.state.selected, () => {
-                this.props.refreshData();
-              });
-            }
-          );
-        }
-        g.toastTop.show(editMessage, editToastOptions);
-      }
-      if (
-        prevProps.Member.isDeleteFolderLoading &&
-        !Member.isDeleteFolderLoading
-      ) {
-        const deleteMessage =
-          Member.deleteFolderInfo.code === 200
-            ? Member.deleteFolderInfo.data.msg
-            : Member.deleteFolderInfo.errorMsg;
-        const deleteType =
-          Member.deleteFolderInfo.code !== 200 ? "danger" : "success";
-        const deleteToastOptions = uiHelper.createToastOptions(deleteType);
-        if (deleteType === "success") {
-          this.setModalFileState(false);
-          this.setIsEditState(false);
-          this.setState(
-            {
-              folderName: "",
-              selected: 0,
-            },
-            () => {
-              this.props.setFolderId(0, () => {
-                this.props.refreshData();
-              });
-            }
-          );
-        }
-        g.toastTop.show(deleteMessage, deleteToastOptions);
-      }
-      if (prevProps.Member.isMoveFolderLoading && !Member.isMoveFolderLoading) {
-        const moveMessage =
-          Member.moveFolderInfo.code === 200
-            ? Member.moveFolderInfo.data.msg
-            : Member.moveFolderInfo.errorMsg;
-        const moveType =
-          Member.moveFolderInfo.code !== 200 ? "danger" : "success";
-        const moveToastOptions = uiHelper.createToastOptions(moveType);
-        if (moveType === "success") {
-          this.setModalFileState(false);
-          this.setIsEditState(false);
-          this.setState(
-            {
-              selected: this.state.selectedMove,
-            },
-            () => {
-              this.props.setFolderId(this.state.selectedMove, () => {
-                this.props.refreshData();
-              });
-            }
-          );
-        }
-        g.toastTop.show(moveMessage, moveToastOptions);
-      }
-      const favOnEnd = this.state.favOnEnd;
-      if (!prevState.favOnEnd === favOnEnd) {
-        this.onEndReached();
-      }
+      updateFavoriteList(this, g, prevProps, prevState);
     }
 
     render() {

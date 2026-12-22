@@ -1,6 +1,6 @@
 /*!
  * module 2026
- * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807,2158,2161]
+ * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807,2158,2161,2169]
  */
 export default function __module_2026__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -19,7 +19,6 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
   const reactRedux = r(d[13]);
   const Dimensions = interopDefault(r(d[14])).default;
   const dragSort = r(d[15]);
-  const gestureNative = r(d[16]);
   const Progress = r(d[17]);
   const endpoints = r(d[18]);
   const achievementActions = r(d[19]);
@@ -32,6 +31,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
   const ITEM_WIDTH = 0.25 * (Dimensions.window.width - 10);
 
   const { listStyles, styles } = r(d[28]);
+  const renderAchievementItem = r(d[29]).renderAchievementItem;
 
   // 成就称号/勋章列表：筛选、排序拖拽、购买未完成项、设置当前称号/勋章、金币与经验进度弹层。
   class AchievementPanel extends React.Component {
@@ -778,217 +778,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
     }
 
     renderItem(item) {
-      const Setting = this.props.Setting;
-      return React.createElement(
-        React.Fragment,
-        null,
-        this.state.selected === "badge"
-          ? React.createElement(
-              gestureNative.TouchableWithoutFeedback,
-              {
-                disabled: this.state.filter !== "all",
-                onPress:
-                  item.done === false
-                    ? () => {
-                        this.setState(
-                          {
-                            task_id: item.id,
-                          },
-                          () => {
-                            uiHelper.showConfirmAlert(
-                              lang("提示"),
-                              lang(
-                                "確定花費「" +
-                                  item.coin +
-                                  "」J coin購買「" +
-                                  item.name +
-                                  "」嗎?"
-                              ),
-                              () => this.sendBuyTitleBadge()
-                            );
-                          }
-                        );
-                      }
-                    : () => {},
-                style:
-                  item.done === false
-                    ? [
-                        styles.itemUndone,
-                        g.darkMode === "1"
-                          ? {
-                              backgroundColor: colors.primaryDark,
-                            }
-                          : {},
-                      ]
-                    : [styles.item, uiHelper.getDarkBackgroundStyle(g, colors)],
-              },
-              React.createElement(
-                ReactNative.View,
-                null,
-                React.createElement(FastImage, {
-                  style: styles.item_icon,
-                  source: {
-                    uri: Setting.info.img_host + item.content,
-                  },
-                })
-              ),
-              React.createElement(
-                ReactNative.View,
-                null,
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    style:
-                      item.done === false
-                        ? styles.undoneItem_text
-                        : styles.item_text,
-                  },
-                  item.name
-                )
-              ),
-              item.done === false &&
-                item.coin !== "0" &&
-                React.createElement(
-                  ReactNative.View,
-                  {
-                    style: {
-                      flexDirection: "row",
-                    },
-                  },
-                  React.createElement(FastImage, {
-                    source: r(d[24]),
-                    style: {
-                      width: 15,
-                      height: 15,
-                      alignSelf: "center",
-                      marginRight: 5,
-                    },
-                  }),
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.coinText,
-                    },
-                    item.coin
-                  )
-                )
-            )
-          : React.createElement(
-              ReactNative.View,
-              null,
-              React.createElement(
-                gestureNative.TouchableWithoutFeedback,
-                {
-                  disabled:
-                    !this.state.isSorting && this.state.filter !== "all",
-                  onPress: this.state.isSorting
-                    ? () => {
-                        this.setState({
-                          activeCard: item.content,
-                          task_id: item.id,
-                        });
-                      }
-                    : this.state.filter === "all" && item.done === false
-                    ? () => {
-                        this.setState(
-                          {
-                            task_id: item.id,
-                          },
-                          () => {
-                            uiHelper.showConfirmAlert(
-                              lang("提示"),
-                              lang(
-                                "確定花費「" +
-                                  item.coin +
-                                  "」J coin購買「" +
-                                  item.content +
-                                  "」嗎?"
-                              ),
-                              () => this.sendBuyTitleBadge()
-                            );
-                          }
-                        );
-                      }
-                    : () => {},
-                  style:
-                    item.done === false
-                      ? [
-                          styles.itemUndone,
-                          g.darkMode === "1"
-                            ? {
-                                backgroundColor: colors.primaryDark,
-                              }
-                            : {},
-                        ]
-                      : [
-                          styles.item,
-                          uiHelper.getDarkBackgroundStyle(g, colors),
-                        ],
-                },
-                React.createElement(
-                  ReactNative.View,
-                  {
-                    style: {
-                      alignItems: "center",
-                    },
-                  },
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style:
-                        this.state.activeCard === item.content
-                          ? styles.activeTitle
-                          : item.done === false
-                          ? [styles.undoneTitle]
-                          : [
-                              styles.title,
-                              uiHelper.getDarkTextStyle(g, colors),
-                            ],
-                      numberOfLines: 2,
-                    },
-                    item.content.indexOf("static") < 0 ? item.content : ""
-                  ),
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style:
-                        item.done === false
-                          ? styles.undoneItem_text
-                          : styles.item_text,
-                    },
-                    item.name
-                  )
-                ),
-                item.done === false &&
-                  item.coin !== "0" &&
-                  React.createElement(
-                    ReactNative.View,
-                    {
-                      style: {
-                        flexDirection: "row",
-                        marginTop: 5,
-                      },
-                    },
-                    React.createElement(FastImage, {
-                      source: r(d[24]),
-                      style: {
-                        width: 15,
-                        height: 15,
-                        alignSelf: "center",
-                        marginRight: 5,
-                      },
-                    }),
-                    React.createElement(
-                      ReactNative.Text,
-                      {
-                        style: styles.coinText,
-                      },
-                      item.coin
-                    )
-                  )
-              )
-            )
-      );
+      return renderAchievementItem(this, g, item);
     }
   }
 

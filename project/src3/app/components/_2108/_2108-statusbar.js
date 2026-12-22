@@ -1,6 +1,6 @@
 /*!
  * module 2108
- * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160]
+ * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160,2171]
  */
 export default function __module_2108__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -22,7 +22,6 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
   const endpoints = r(d[15]);
   const FastImage = interopDefault(r(d[16])).default;
   const Loading = interopDefault(r(d[17])).default;
-  const styleList = r(d[18]);
   const listComponents = r(d[19]);
   const dataUtils = interopDefault(r(d[20])).default;
   const LargeList = r(d[21]).LargeList;
@@ -59,6 +58,11 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
   ];
 
   const styles = r(d[32]).styles;
+  const {
+    renderSearchHeader,
+    renderSearchFloatButtons,
+    renderSearchIndexPath,
+  } = r(d[33]);
 
   // 搜索页：漫画搜索（含排序/分页）、视频与小电影跳转、搜索历史与热门标签、随机推荐和搜索技巧弹窗。
   class SearchPage extends React.Component {
@@ -84,120 +88,9 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
           isVisible: visible,
         });
       };
-      this._renderHeader = (subtitle) => {
-        const currentSortTitle = Object.values(sortOptions).filter(
-          (option) => option.key === this.state.sort
-        )[0].title;
-        return React.createElement(
-          ReactNative.View,
-          {
-            style: [
-              {
-                margin: 10,
-              },
-            ],
-          },
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                flexDirection: "row",
-                justifyContent: "space-between",
-                paddingBottom: 10,
-              },
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: [
-                  {
-                    fontSize: 15,
-                    padding: 5,
-                  },
-                  uiHelper.getDarkTextStyle(g, colors),
-                ],
-              },
-              subtitle
-            ),
-            React.createElement(
-              ReactNative.TouchableOpacity,
-              {
-                onPress: this.toggleSortModal,
-                style: {
-                  marginRight: 15,
-                  padding: 5,
-                  borderColor: colors.secondary,
-                  borderWidth: 1,
-                  borderRadius: 5,
-                  flexDirection: "row",
-                  justifyContent: "space-between",
-                },
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    {
-                      marginRight: 10,
-                    },
-                    uiHelper.getDarkTextStyle(g, colors),
-                  ],
-                },
-                currentSortTitle
-              ),
-              React.createElement(Icon, {
-                name: "sort-down",
-                solid: true,
-                color: g.darkMode === "1" ? colors.textPrimaryDark : "black",
-              })
-            )
-          )
-        );
-      };
-      this._renderFloatButtons = () => {
-        const opacity = this.scroll.interpolate({
-          inputRange: [200, 300],
-          outputRange: [0, 1],
-        });
-        return React.createElement(
-          ReactNative.Animated.View,
-          {
-            style: {
-              position: "absolute",
-              right: 10,
-              bottom: 70,
-              width: 50,
-              height: 50,
-              opacity,
-              zIndex: opacity,
-            },
-          },
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                width: 50,
-                height: 50,
-                borderRadius: 25,
-                backgroundColor: colors.secondary,
-                justifyContent: "center",
-                alignItems: "center",
-              },
-            },
-            React.createElement(Icon, {
-              name: "angle-double-up",
-              onPress: () => this.FlatListRef.scrollTo({ x: 0, y: 0 }),
-              color: "white",
-              size: 22,
-              style: {
-                padding: 13,
-                paddingHorizontal: 18,
-                borderRadius: 25,
-              },
-            })
-          )
-        );
-      };
+      this._renderHeader = (subtitle) =>
+        renderSearchHeader(this, g, sortOptions, subtitle);
+      this._renderFloatButtons = () => renderSearchFloatButtons(this);
       this.initData = (showLoading = false) => {
         const { search, randomRecommend, route } = this.props;
         randomRecommend(endpoints.API_COMBIC_RANDOM_RECOMMEND, {}, true);
@@ -261,35 +154,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
           true
         );
       };
-      this._renderIndexPath = ({ row }) => {
-        let content = this.props.Search.searchList.content;
-        content = content && dataUtils.modifyData(content);
-        const rowItems =
-          content &&
-          content[row] &&
-          content[row].map((item, index) =>
-            React.createElement(ComicCard, {
-              key: index,
-              item,
-              categoryStyle: styleList.comicVerticalListStyle.listCategory,
-              containerStyle:
-                styleList.comicVerticalListStyle.listCardContainer,
-              isPushStack: true,
-            })
-          );
-        return React.createElement(
-          ReactNative.View,
-          {
-            style: {
-              flexDirection: "row",
-              justifyContent: "flex-start",
-              alignItems: "center",
-              padding: 6,
-            },
-          },
-          rowItems
-        );
-      };
+      this._renderIndexPath = ({ row }) => renderSearchIndexPath(this, row);
       this.onClear = () => {
         this.setState({
           text: "",
