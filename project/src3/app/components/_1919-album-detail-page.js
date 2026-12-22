@@ -298,9 +298,8 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
       this.getNextQuarter = () => {
         const month = new Date().getMonth() + 1;
         return (
-          ["1月", "4月", "7月", "10月"][
-            (Math.floor((month - 1) / 3) + 1) % 4
-          ] + "重新計算"
+          ["1月", "4月", "7月", "10月"][(Math.floor((month - 1) / 3) + 1) % 4] +
+          "重新計算"
         );
       };
       this.renderHeader = (item, expanded, isOpen) =>
@@ -744,8 +743,8 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                 !isLogin || isRefreshing
                   ? "----"
                   : memberInfo.album_favorites +
-                    "/" +
-                    memberInfo.album_favorites_max
+                      "/" +
+                      memberInfo.album_favorites_max
               )
             )
           ),

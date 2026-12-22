@@ -1,5 +1,8 @@
 node_modules/
-tools/
+tools/*
+!tools/qa/
+!tools/qa/**
+tools/qa/reports/
 *.apk
 *.idsig
 bundle.new.js

@@ -37,17 +37,19 @@ export default function __module_2141__(g, r, i, a, m, e, d) {
   });
 
   // 博客列表；第四个参数为是否加载更多，缺省 false。
-  e.blogs = (url, params, isLoading, isLoadMore = false) => (dispatch) => {
-    dispatch(loadBlogsList(isLoading, isLoadMore));
-    return apiClient.default.fetchGet(
-      url,
-      params,
-      (response) => dispatch(getBlogsList(response.data)),
-      (error) => {
-        dispatch(getBlogsList(error));
-      }
-    );
-  };
+  e.blogs =
+    (url, params, isLoading, isLoadMore = false) =>
+    (dispatch) => {
+      dispatch(loadBlogsList(isLoading, isLoadMore));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        (response) => dispatch(getBlogsList(response.data)),
+        (error) => {
+          dispatch(getBlogsList(error));
+        }
+      );
+    };
 
   // 博客详情（GET）。
   e.blog = (url, params, isLoading) => (dispatch) => {

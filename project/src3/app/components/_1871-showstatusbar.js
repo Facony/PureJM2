@@ -569,7 +569,8 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
     (dispatch) => ({
       login: (url, params, force) =>
         dispatch(memberActions.login(url, params, force)),
-      favorite: (url, params) => dispatch(favoriteActions.favorite(url, params)),
+      favorite: (url, params) =>
+        dispatch(favoriteActions.favorite(url, params)),
       setMemberInfo: (memberInfo) =>
         dispatch(memberActions.setMemberInfo(memberInfo)),
     })

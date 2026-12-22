@@ -408,33 +408,29 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                     this.state.webViewHeight !== undefined &&
                       (gameInfo == null
                         ? undefined
-                        : gameInfo.download_link
-                            .split(",")
-                            .map((link, index) =>
-                              React.createElement(
-                                ReactNative.View,
-                                {
-                                  style: {
-                                    marginTop: 20,
-                                  },
+                        : gameInfo.download_link.split(",").map((link, index) =>
+                            React.createElement(
+                              ReactNative.View,
+                              {
+                                style: {
+                                  marginTop: 20,
                                 },
-                                React.createElement(ReactNative.Button, {
-                                  color: colors.secondary,
-                                  style: {
-                                    width: 100,
-                                  },
-                                  onPress: () =>
-                                    ReactNative.Linking.openURL(link),
-                                  title: lang(
-                                    gameInfo == null
-                                      ? undefined
-                                      : gameInfo.download_title.split(",")[
-                                          index
-                                        ]
-                                  ),
-                                })
-                              )
-                            )),
+                              },
+                              React.createElement(ReactNative.Button, {
+                                color: colors.secondary,
+                                style: {
+                                  width: 100,
+                                },
+                                onPress: () =>
+                                  ReactNative.Linking.openURL(link),
+                                title: lang(
+                                  gameInfo == null
+                                    ? undefined
+                                    : gameInfo.download_title.split(",")[index]
+                                ),
+                              })
+                            )
+                          )),
                     this.state.webViewHeight === undefined &&
                       React.createElement(ReactNative.ActivityIndicator, {
                         size: "small",

@@ -181,7 +181,11 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
             type: "success",
           });
         }
-        if (this.state.selected === "badge" && isSorting && this.state.sortArray) {
+        if (
+          this.state.selected === "badge" &&
+          isSorting &&
+          this.state.sortArray
+        ) {
           this.sendSetTitleBadge();
         }
         if (
@@ -631,9 +635,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                     name: "times",
                     size: 20,
                     color:
-                      g.darkMode === "1"
-                        ? colors.textPrimaryDark
-                        : "black",
+                      g.darkMode === "1" ? colors.textPrimaryDark : "black",
                   })
                 )
               ),
@@ -658,9 +660,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                     name: "redo-alt",
                     size: 20,
                     color:
-                      g.darkMode === "1"
-                        ? colors.textPrimaryDark
-                        : "black",
+                      g.darkMode === "1" ? colors.textPrimaryDark : "black",
                   })
                 )
               )

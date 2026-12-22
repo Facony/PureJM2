@@ -278,8 +278,7 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         const aid = props.aid;
         const bid = props.bid;
         const payload = {
-          comment:
-            explicitText != null ? explicitText : this.state.commentText,
+          comment: explicitText != null ? explicitText : this.state.commentText,
         };
         if (aid) {
           payload.aid = aid;

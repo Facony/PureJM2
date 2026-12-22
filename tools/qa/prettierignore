@@ -1,0 +1,20 @@
+# Third-party / restored vendor modules: do not format.
+project/src3/react/
+project/src3/react-native/
+project/src3/vendor/
+project/src3/babel-helpers/
+
+# Runtime registry/bootstrap and build outputs: not business modules.
+project/src3/registry.js
+project/src3/runtime.js
+
+# Tooling, dependencies, reports and build artifacts.
+tools/
+node_modules/
+_tmp/
+*.apk
+*.idsig
+bundle.new.js
+app-unsigned.apk
+app-aligned.apk
+tools/qa/reports/

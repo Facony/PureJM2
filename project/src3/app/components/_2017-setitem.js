@@ -81,8 +81,7 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
       const Member = this.props.Member;
       if (!prevProps.Favorite.isLoading && Favorite.isLoading === true) {
         const loadedCount =
-          Favorite.favoriteList == null ||
-          Favorite.favoriteList.list == null
+          Favorite.favoriteList == null || Favorite.favoriteList.list == null
             ? undefined
             : Favorite.favoriteList.list.length;
         const total =
@@ -101,11 +100,11 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      ReactNative.AsyncStorage.getItem(
-        "member_album_favorite_sort"
-      ).then((sort) => {
-        this.setSort(sort != null ? sort : "mr");
-      });
+      ReactNative.AsyncStorage.getItem("member_album_favorite_sort").then(
+        (sort) => {
+          this.setSort(sort != null ? sort : "mr");
+        }
+      );
     }
 
     render() {

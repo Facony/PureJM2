@@ -39,13 +39,7 @@ export default function __module_2109__(g, r, i, a, m, e, d) {
   });
 
   // 搜索列表；搜索关键词为空时直接返回空结果，不发起请求。
-  e.search = (
-    url,
-    params,
-    isLoading,
-    isLoadMore,
-    isRefreshing = false
-  ) => {
+  e.search = (url, params, isLoading, isLoadMore, isRefreshing = false) => {
     if (params && params.search_query === "") {
       return (dispatch) => {
         dispatch(loadSearchList(true, isLoadMore, isRefreshing));

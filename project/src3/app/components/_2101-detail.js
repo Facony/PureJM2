@@ -442,8 +442,7 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
                     }
                   : {},
                 tabTextContainerStyle: styles.tabTextContainerStyle,
-                tabTextContainerActiveStyle:
-                  styles.tabTextContainerActiveStyle,
+                tabTextContainerActiveStyle: styles.tabTextContainerActiveStyle,
                 tabTextStyle: isDarkMode
                   ? styles.darkTabText
                   : styles.lightTabText,

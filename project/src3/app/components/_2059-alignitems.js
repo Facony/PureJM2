@@ -12,7 +12,8 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
   const colors = r(d[9]).colors;
   const AnimatedModule = r(d[12]);
   const AnimatedView =
-    AnimatedModule.View || (AnimatedModule.default && AnimatedModule.default.View);
+    AnimatedModule.View ||
+    (AnimatedModule.default && AnimatedModule.default.View);
   const navigation = r(d[13]);
   const lang = r(d[15]).lang;
 
@@ -274,9 +275,11 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
               group.content &&
                 group.content.map((chapter, chapterIndex) => {
                   const isCurrent =
-                    currentChapterId && currentChapterId === parseInt(chapter.id);
+                    currentChapterId &&
+                    currentChapterId === parseInt(chapter.id);
                   const isViewed =
-                    this.state.currentStorage.indexOf(parseInt(chapter.id)) > -1;
+                    this.state.currentStorage.indexOf(parseInt(chapter.id)) >
+                    -1;
                   return React.createElement(
                     ReactNative.TouchableWithoutFeedback,
                     {

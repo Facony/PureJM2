@@ -125,11 +125,7 @@ export default function __module_2048__(g, r, i, a, m, e, d) {
             style: [
               styles.headerTitle,
               {
-                width: checkBox
-                  ? "50%"
-                  : rightButtonFunction
-                  ? "75%"
-                  : "90%",
+                width: checkBox ? "50%" : rightButtonFunction ? "75%" : "90%",
               },
             ],
           },

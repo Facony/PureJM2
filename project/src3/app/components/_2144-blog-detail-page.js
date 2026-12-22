@@ -216,9 +216,7 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
       const webViewHeight = state.webViewHeight;
       const blogInfo = Blogs.blog == null ? undefined : Blogs.blog.info;
       const blogType = route.params.blog_type;
-      const textColor = utils.isDarkMode()
-        ? colors.textPrimaryDark
-        : "black";
+      const textColor = utils.isDarkMode() ? colors.textPrimaryDark : "black";
       const backgroundColor = utils.isDarkMode()
         ? colors.backgroundDark
         : "white";
@@ -703,7 +701,9 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                           marginTop: 10,
                           justifyContent: "center",
                         },
-                        color: utils.isDarkMode() ? colors.primary : colors.main,
+                        color: utils.isDarkMode()
+                          ? colors.primary
+                          : colors.main,
                       }),
                     React.createElement(
                       ReactNative.Text,

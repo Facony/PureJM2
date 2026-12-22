@@ -84,10 +84,7 @@ export default function __module_803__(g, r, i, a, m, e, d) {
                 this.setState({
                   signListVisible: true,
                 });
-                await ReactNative.AsyncStorage.setItem(
-                  "lastOpenedDate",
-                  today
-                );
+                await ReactNative.AsyncStorage.setItem("lastOpenedDate", today);
               }, 5000);
             }
           }
@@ -223,9 +220,7 @@ export default function __module_803__(g, r, i, a, m, e, d) {
         const visible = this.state.visible;
         const hasLatestList = Main.latestList && Main.latestList.length > 0;
         const randomComic = hasLatestList
-          ? Main.latestList[
-              randomUtils.getRandom(0, Main.latestList.length)
-            ]
+          ? Main.latestList[randomUtils.getRandom(0, Main.latestList.length)]
           : undefined;
         const randomComicId = hasLatestList
           ? randomComic == null

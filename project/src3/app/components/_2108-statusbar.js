@@ -435,9 +435,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       this.setHistory = (keyword) => {
         if (keyword !== "") {
           const history = this.state.searchHistory;
-          if (
-            history.filter((item) => item.title === keyword).length === 0
-          ) {
+          if (history.filter((item) => item.title === keyword).length === 0) {
             if (history.length >= 5) {
               history.pop();
             }

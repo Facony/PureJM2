@@ -61,38 +61,36 @@ export default function __module_804__(g, r, i, a, m, e, d) {
   };
 
   // 最新更新列表。
-  e.latest = (url, params, isLoading, isLoadMore, isRefreshing) => (
-    dispatch
-  ) => {
-    dispatch(loadLatestList(isLoading, isLoadMore, isRefreshing));
-    return apiClient.default.fetchGet(
-      url,
-      params,
-      (response) => {
-        dispatch(latestListLoaded(response.data));
-      },
-      (error) => {
-        dispatch(latestListLoaded([]));
-        console.info("error" + error);
-      }
-    );
-  };
+  e.latest =
+    (url, params, isLoading, isLoadMore, isRefreshing) => (dispatch) => {
+      dispatch(loadLatestList(isLoading, isLoadMore, isRefreshing));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        (response) => {
+          dispatch(latestListLoaded(response.data));
+        },
+        (error) => {
+          dispatch(latestListLoaded([]));
+          console.info("error" + error);
+        }
+      );
+    };
 
   // “更多”列表。
-  e.moreList = (url, params, isLoading, isLoadMore, isRefreshing) => (
-    dispatch
-  ) => {
-    dispatch(loadMoreList(isLoading, isLoadMore, isRefreshing));
-    return apiClient.default.fetchGet(
-      url,
-      params,
-      (response) => {
-        dispatch(moreListLoaded(response.data));
-      },
-      (error) => {
-        dispatch(moreListLoaded([]));
-        console.info("error" + error);
-      }
-    );
-  };
+  e.moreList =
+    (url, params, isLoading, isLoadMore, isRefreshing) => (dispatch) => {
+      dispatch(loadMoreList(isLoading, isLoadMore, isRefreshing));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        (response) => {
+          dispatch(moreListLoaded(response.data));
+        },
+        (error) => {
+          dispatch(moreListLoaded([]));
+          console.info("error" + error);
+        }
+      );
+    };
 }

@@ -527,7 +527,10 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.Text,
                   {
-                    style: [styles.headerTabText, isActive ? styles.active : {}],
+                    style: [
+                      styles.headerTabText,
+                      isActive ? styles.active : {},
+                    ],
                     numberOfLines: 1,
                   },
                   label

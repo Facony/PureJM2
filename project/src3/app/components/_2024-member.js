@@ -287,10 +287,7 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
                 },
               },
               lang(
-                "總數：" +
-                  total +
-                  "／" +
-                  Member.memberInfo.album_favorites_max
+                "總數：" + total + "／" + Member.memberInfo.album_favorites_max
               )
             ),
             React.createElement(

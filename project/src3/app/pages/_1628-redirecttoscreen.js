@@ -26,7 +26,12 @@ export default function __module_1628__(g, r, i, a, m, e, d) {
   };
 
   // 将列表按组切分，可按固定间隔插入横幅对象。
-  const modifyData = (data, groupSize = 3, bannerInterval = 6, banners = []) => {
+  const modifyData = (
+    data,
+    groupSize = 3,
+    bannerInterval = 6,
+    banners = []
+  ) => {
     const groups = [];
     let currentGroup = [];
     if (data) {

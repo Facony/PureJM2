@@ -21,15 +21,17 @@ export default function __module_2042__(g, r, i, a, m, e, d) {
   });
 
   // 获取游戏列表；第四个参数为是否加载更多，缺省 false。
-  e.games = (url, params, isLoading, isLoadMore = false) => (dispatch) => {
-    dispatch(loadGamesList(isLoading, isLoadMore));
-    return apiClient.default.fetchGet(
-      url,
-      params,
-      (response) => dispatch(getGamesList(response.data)),
-      (error) => {
-        dispatch(getGamesList(error));
-      }
-    );
-  };
+  e.games =
+    (url, params, isLoading, isLoadMore = false) =>
+    (dispatch) => {
+      dispatch(loadGamesList(isLoading, isLoadMore));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        (response) => dispatch(getGamesList(response.data)),
+        (error) => {
+          dispatch(getGamesList(error));
+        }
+      );
+    };
 }

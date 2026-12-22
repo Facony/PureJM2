@@ -163,10 +163,7 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
         }
       };
       this.toggleModal = (modalKey) => {
-        if (
-          modalKey === "isBulletinVisible" &&
-          !this.state.isBulletinVisible
-        ) {
+        if (modalKey === "isBulletinVisible" && !this.state.isBulletinVisible) {
           this.getAdData({
             type: "text",
             group: "bulletin",

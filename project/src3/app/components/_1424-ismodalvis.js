@@ -135,8 +135,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           },
           (response) => {
             const message = response.data.msg;
-            const type =
-              response.data.status === "fail" ? "danger" : "success";
+            const type = response.data.status === "fail" ? "danger" : "success";
             const toastOptions = {
               duration: 3000,
               style: {
@@ -306,8 +305,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
         this.state.actionId === this.props.item.id
       ) {
         const result = Favorite.addOrRemoveResult;
-        const message =
-          result.code === 200 ? result.data.msg : result.errorMsg;
+        const message = result.code === 200 ? result.data.msg : result.errorMsg;
         const toastOptions = {
           duration: 3000,
           style: {
@@ -420,8 +418,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
       })(item);
       const updatedAt = new Date(1000 * item.update_at);
       const now = new Date();
-      const isRecentlyUpdated =
-        updatedAt > new Date(now.getTime() - 259200000);
+      const isRecentlyUpdated = updatedAt > new Date(now.getTime() - 259200000);
       const isDarkMode = g.darkMode === "1";
       return React.createElement(
         React.Fragment,
@@ -645,16 +642,17 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
                     },
                   },
                   React.createElement(Icon, {
-                    style:
-                      (pressedFavorite === null
+                    style: (
+                      pressedFavorite === null
                         ? item.is_favorite
-                        : pressedFavorite)
-                        ? {
-                            color: colors.secondary,
-                          }
-                        : {
-                            color: "white",
-                          },
+                        : pressedFavorite
+                    )
+                      ? {
+                          color: colors.secondary,
+                        }
+                      : {
+                          color: "white",
+                        },
                     name: "bookmark",
                     size: 17,
                     solid: !(pressedFavorite === null

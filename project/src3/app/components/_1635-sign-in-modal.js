@@ -101,8 +101,7 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
       this.openLink = () => {
         const Setting = this.props.Setting;
         const signList = this.state.signList;
-        const url =
-          "https://" + Setting.info.main_web_host + signList.bonus;
+        const url = "https://" + Setting.info.main_web_host + signList.bonus;
         ReactNative.Linking.openURL(url);
       };
       this.onLayout = (event) => {

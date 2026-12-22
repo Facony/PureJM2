@@ -115,9 +115,13 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
       paddingVertical: 10,
       paddingHorizontal: 20,
     },
-    authorOverlay: Object.assign({}, ReactNative.StyleSheet.absoluteFillObject, {
-      backgroundColor: "rgba(0, 0, 0, 0.6)",
-    }),
+    authorOverlay: Object.assign(
+      {},
+      ReactNative.StyleSheet.absoluteFillObject,
+      {
+        backgroundColor: "rgba(0, 0, 0, 0.6)",
+      }
+    ),
     authorCard: {
       marginVertical: 4,
       flexDirection: "row",
@@ -535,10 +539,8 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
     );
   }
 
-  const ConnectedCreatorWorksByAuthorScreen = reactRedux.connect(
-    (state) => ({
-      Setting: state.Setting,
-    })
-  )(CreatorWorksByAuthorScreen);
+  const ConnectedCreatorWorksByAuthorScreen = reactRedux.connect((state) => ({
+    Setting: state.Setting,
+  }))(CreatorWorksByAuthorScreen);
   e.default = ConnectedCreatorWorksByAuthorScreen;
 }

@@ -338,7 +338,8 @@ export default function __module_439__(g, r, i, a, m, e, d) {
       const modalOptions = () =>
         objectExtend.default({}, baseOptions, {
           cardStyleInterpolator:
-            stackInterpolators.CardStyleInterpolators.forRevealFromBottomAndroid,
+            stackInterpolators.CardStyleInterpolators
+              .forRevealFromBottomAndroid,
         });
       return React.createElement(
         React.Fragment,

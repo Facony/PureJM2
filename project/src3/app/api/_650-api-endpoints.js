@@ -18,7 +18,8 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   // 漫画：搜索、标签、推荐、详情、章节
   e.API_COMBIC_SEARCH = "https://www.cdnxxx-proxy.xyz/search";
   e.API_COMBIC_HOT_TAGS = "https://www.cdnxxx-proxy.xyz/hot_tags";
-  e.API_COMBIC_RANDOM_RECOMMEND = "https://www.cdnxxx-proxy.xyz/random_recommend";
+  e.API_COMBIC_RANDOM_RECOMMEND =
+    "https://www.cdnxxx-proxy.xyz/random_recommend";
   e.API_COMBIC_PROMOTE = "https://www.cdnxxx-proxy.xyz/promote";
   e.API_COMBIC_LATEST = "https://www.cdnxxx-proxy.xyz/latest";
   e.API_COMBIC_PROMOTE_LIST = "https://www.cdnxxx-proxy.xyz/promote_list";
@@ -34,7 +35,8 @@ export default function __module_650__(g, r, i, a, m, e, d) {
 
   // 分类与筛选
   e.API_CATEGORIES_LIST = "https://www.cdnxxx-proxy.xyz/categories";
-  e.API_CATEGORIES_FILTER_LIST = "https://www.cdnxxx-proxy.xyz/categories/filter";
+  e.API_CATEGORIES_FILTER_LIST =
+    "https://www.cdnxxx-proxy.xyz/categories/filter";
 
   // 论坛与评论
   e.API_FORUM_LIST = "https://www.cdnxxx-proxy.xyz/forum";
@@ -49,7 +51,8 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   e.API_LIKE_DATA = "https://www.cdnxxx-proxy.xyz/like";
   e.API_HISTORY_LIST = "https://www.cdnxxx-proxy.xyz/watch_list";
   e.API_TAGS_FAVORITE = "https://www.cdnxxx-proxy.xyz/tags_favorite";
-  e.API_TAGS_FAVORITE_UPDATE = "https://www.cdnxxx-proxy.xyz/tags_favorite_update";
+  e.API_TAGS_FAVORITE_UPDATE =
+    "https://www.cdnxxx-proxy.xyz/tags_favorite_update";
 
   // 游戏、视频
   e.API_GAMES_LIST = "https://www.cdnxxx-proxy.xyz/games";
@@ -78,7 +81,8 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   e.API_ADVERTISE = "https://www.cdnxxx-proxy.xyz/advertise";
   e.API_CREATOR_AUTHOR = "https://www.cdnxxx-proxy.xyz/creator_author";
   e.API_CREATOR_WORK = "https://www.cdnxxx-proxy.xyz/creator_work";
-  e.API_CREATOR_WORK_DETAIL = "https://www.cdnxxx-proxy.xyz/creator_author_work";
+  e.API_CREATOR_WORK_DETAIL =
+    "https://www.cdnxxx-proxy.xyz/creator_author_work";
   e.API_CREATOR_WORK_INFO = "https://www.cdnxxx-proxy.xyz/creator_work_info";
   e.API_LATEST_H_ANIME = "https://www.cdnxxx-proxy.xyz/latest_hanime";
   e.API_NOTIFICATIONS = "https://www.cdnxxx-proxy.xyz/notifications";

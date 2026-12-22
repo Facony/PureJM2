@@ -69,8 +69,7 @@ export default function __module_826__(g, r, i, a, m, e, d) {
       this._isMounted = false;
       this.state = {
         currentValue: "",
-        ignoreConfirm:
-          props.ignoreConfirm != null && props.ignoreConfirm,
+        ignoreConfirm: props.ignoreConfirm != null && props.ignoreConfirm,
       };
       this.onChangeValue = (value) => {
         if (this.state.ignoreConfirm) {

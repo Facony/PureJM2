@@ -275,7 +275,9 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
               ? params.blog_type
               : this.state.blog_type,
           search_query:
-            this.state.blog_type !== params.blog_type ? "" : params.search_query,
+            this.state.blog_type !== params.blog_type
+              ? ""
+              : params.search_query,
         };
         this.setState(nextParams);
         navigation.setParams(nextParams);
@@ -301,9 +303,7 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
       const data = [
         {
           items:
-            Blogs == null || Blogs.blogs == null
-              ? undefined
-              : Blogs.blogs.list,
+            Blogs == null || Blogs.blogs == null ? undefined : Blogs.blogs.list,
         },
       ];
       const isDarkMode = g.darkMode === "1";

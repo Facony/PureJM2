@@ -37,9 +37,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
       },
       to: {
         translateY:
-          -Dimensions.window.height +
-          ReactNative.StatusBar.currentHeight +
-          150,
+          -Dimensions.window.height + ReactNative.StatusBar.currentHeight + 150,
         opacity: 1,
         zIndex: 99,
       },
@@ -47,9 +45,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
     slideOutBottomTab: {
       from: {
         translateY:
-          -Dimensions.window.height +
-          ReactNative.StatusBar.currentHeight +
-          150,
+          -Dimensions.window.height + ReactNative.StatusBar.currentHeight + 150,
         opacity: 1,
         zIndex: 99,
       },
@@ -300,10 +296,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
           isLiked: true,
         });
       }
-      if (
-        prevProps.currentPage !== this.props.currentPage &&
-        this._isMounted
-      ) {
+      if (prevProps.currentPage !== this.props.currentPage && this._isMounted) {
         this.setState({
           footerShowPageNumber: this.props.currentPage,
         });
@@ -330,8 +323,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
       const currentSeriesIndex =
         data.series && data.series.length > 0
           ? Object.values(data.series).findIndex(
-              (chapter) =>
-                parseInt(chapter.id, 10) === parseInt(data.id, 10)
+              (chapter) => parseInt(chapter.id, 10) === parseInt(data.id, 10)
             )
           : -1;
       const appShunts = Setting.info.app_shunts;
@@ -676,7 +668,9 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                   styles.tabsContainer,
                   {
                     height:
-                      (props.paddingTop != null ? props.paddingTop : 0) + 50 - 25,
+                      (props.paddingTop != null ? props.paddingTop : 0) +
+                      50 -
+                      25,
                   },
                 ],
               },
@@ -706,7 +700,9 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                     {
                       style: styles.tabsItemText,
                     },
-                    readMode === "horizontal" ? lang("垂直閱讀") : lang("左右閱讀")
+                    readMode === "horizontal"
+                      ? lang("垂直閱讀")
+                      : lang("左右閱讀")
                   )
                 )
               ),

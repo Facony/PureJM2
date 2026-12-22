@@ -212,8 +212,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
       const videoId = params.id;
       const videoType = params.video_type;
       const windowWidth = ReactNative.Dimensions.get("window").width;
-      const videoInfo =
-        Videos.video == null ? undefined : Videos.video.video;
+      const videoInfo = Videos.video == null ? undefined : Videos.video.video;
       const channel = videoInfo == null ? undefined : videoInfo.channel;
       const relatedVideos =
         Videos.video == null ? undefined : Videos.video.related_videos;
@@ -723,7 +722,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                               },
                               style: {
                                 width: Dimensions.window.width / 2.5,
-                                height: ((Dimensions.window.width / 2.5) * 9) / 16,
+                                height:
+                                  ((Dimensions.window.width / 2.5) * 9) / 16,
                               },
                             }),
                             React.createElement(
@@ -857,8 +857,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         React.createElement(AdBanner, {
                           width: 0.5 * Dimensions.window.width,
-                          height:
-                            ((0.5 * Dimensions.window.width) / 300) * 250,
+                          height: ((0.5 * Dimensions.window.width) / 300) * 250,
                           group: "app_movie_bottom_left_1",
                         })
                       ),
@@ -871,8 +870,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         React.createElement(AdBanner, {
                           width: 0.5 * Dimensions.window.width,
-                          height:
-                            ((0.5 * Dimensions.window.width) / 300) * 250,
+                          height: ((0.5 * Dimensions.window.width) / 300) * 250,
                           group: "app_movie_bottom_right_1",
                         })
                       )
@@ -898,8 +896,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         React.createElement(AdBanner, {
                           width: 0.5 * Dimensions.window.width,
-                          height:
-                            ((0.5 * Dimensions.window.width) / 300) * 250,
+                          height: ((0.5 * Dimensions.window.width) / 300) * 250,
                           group: "app_movie_bottom_left_2",
                         })
                       ),
@@ -912,8 +909,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         React.createElement(AdBanner, {
                           width: 0.5 * Dimensions.window.width,
-                          height:
-                            ((0.5 * Dimensions.window.width) / 300) * 250,
+                          height: ((0.5 * Dimensions.window.width) / 300) * 250,
                           group: "app_movie_bottom_right_2",
                         })
                       )

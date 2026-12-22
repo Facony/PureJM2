@@ -187,11 +187,11 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         isTrackLoading: false,
         isSeries:
           "0" !== (data == null ? undefined : data.series_id) ||
-          ((data == null
+          (data == null
             ? undefined
             : data.series == null
             ? undefined
-            : data.series.length) > 0),
+            : data.series.length) > 0,
         loginModalVisible: false,
       };
       this.getTrackingState = () => {
@@ -223,13 +223,14 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
               id: data.id,
             },
             (response) => {
-              if ((response == null ? undefined : response.data) !== undefined) {
+              if (
+                (response == null ? undefined : response.data) !== undefined
+              ) {
                 this.setState({
                   tracking_state: nextTrackingState,
                   isTrackLoading: false,
                 });
-                const message =
-                  response == null ? undefined : response.data;
+                const message = response == null ? undefined : response.data;
                 g.toastTop.show(message, {
                   duration: 3000,
                   style: {
@@ -258,10 +259,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
           "app_detail_between_author_and_related"
         ).then((cachedValue) => {
           const cached = cachedValue ? JSON.parse(cachedValue) : [];
-          if (
-            cached.ad_version &&
-            cached.ad_version === g.ad_cache_version
-          ) {
+          if (cached.ad_version && cached.ad_version === g.ad_cache_version) {
             this.setState({
               bannerData: cached.ad_data,
             });
@@ -311,8 +309,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
           suffix = "M";
         }
         return (
-          Math.round(value * Math.pow(10, digits)) /
-            Math.pow(10, digits) +
+          Math.round(value * Math.pow(10, digits)) / Math.pow(10, digits) +
           suffix
         );
       };
@@ -501,10 +498,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         }
       }
       const Member = this.props.Member;
-      if (
-        prevProps.Member.isLogin !== Member.isLogin &&
-        Member.isLogin
-      ) {
+      if (prevProps.Member.isLogin !== Member.isLogin && Member.isLogin) {
         this.getTrackingState();
       }
     }
@@ -861,8 +855,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                     React.createElement(ReactNative.Image, {
                       style: {
                         width: 0.6 * Dimensions.window.width,
-                        height:
-                          ((0.6 * Dimensions.window.width) / 1064) * 880,
+                        height: ((0.6 * Dimensions.window.width) / 1064) * 880,
                         marginLeft: "auto",
                         marginRight: "auto",
                       },

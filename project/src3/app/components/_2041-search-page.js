@@ -308,8 +308,7 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
           React.createElement(AppImage, {
             source: {
               uri:
-                Setting.info.img_host +
-                (item == null ? undefined : item.photo),
+                Setting.info.img_host + (item == null ? undefined : item.photo),
             },
             style: [
               {

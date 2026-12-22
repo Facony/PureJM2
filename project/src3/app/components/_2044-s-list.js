@@ -29,17 +29,19 @@ export default function __module_2044__(g, r, i, a, m, e, d) {
   });
 
   // 拉取视频列表；失败时沿用完整响应对象。
-  e.videos = (url, params, isLoading, isLoadMore = false) => (dispatch) => {
-    dispatch(loadVideosList(isLoading, isLoadMore));
-    return apiClient.default.fetchGet(
-      url,
-      params,
-      (response) => dispatch(videosLoaded(response.data)),
-      (response) => {
-        dispatch(videosLoaded(response));
-      }
-    );
-  };
+  e.videos =
+    (url, params, isLoading, isLoadMore = false) =>
+    (dispatch) => {
+      dispatch(loadVideosList(isLoading, isLoadMore));
+      return apiClient.default.fetchGet(
+        url,
+        params,
+        (response) => dispatch(videosLoaded(response.data)),
+        (response) => {
+          dispatch(videosLoaded(response));
+        }
+      );
+    };
 
   // 拉取单个视频详情；失败时沿用完整响应对象。
   e.video = (url, params, isVideoLoading) => (dispatch) => {

@@ -249,13 +249,10 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
       }
       setLoadingMore(true);
       try {
-        const response = await apiClient.fetchGet(
-          endpoints.API_NOTIFICATIONS,
-          {
-            type: selectedType,
-            page: page + 1,
-          }
-        );
+        const response = await apiClient.fetchGet(endpoints.API_NOTIFICATIONS, {
+          type: selectedType,
+          page: page + 1,
+        });
         const newItems =
           response == null || response.data == null
             ? undefined
@@ -394,10 +391,8 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
               const renderers = {
                 img: (node) => {
                   const domNode = node.tnode.domNode;
-                  const attribs =
-                    domNode == null ? undefined : domNode.attribs;
-                  const imageUrl =
-                    attribs == null ? undefined : attribs.src;
+                  const attribs = domNode == null ? undefined : domNode.attribs;
+                  const imageUrl = attribs == null ? undefined : attribs.src;
                   const styleString =
                     attribs == null ? undefined : attribs.style;
                   const imageStyle = styleString
@@ -410,9 +405,8 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
                         if (!property || !value) {
                           return acc;
                         }
-                        const camelProperty = property.replace(
-                          /-./g,
-                          (match) => match[1].toUpperCase()
+                        const camelProperty = property.replace(/-./g, (match) =>
+                          match[1].toUpperCase()
                         );
                         const parsedValue = value.endsWith("px")
                           ? parseInt(value, 10)

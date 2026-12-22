@@ -83,7 +83,8 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
       // 按路由参数（slug/order）与分页状态加载分类列表与筛选列表。
       this.initData = () => {
         const { categories, categoriesFilter, route } = this.props;
-        const slug = route && route.params && route.params.slug ? route.params.slug : 0;
+        const slug =
+          route && route.params && route.params.slug ? route.params.slug : 0;
         const order =
           this.props.route.params && this.props.route.params.order
             ? this.props.route.params.order
@@ -91,7 +92,11 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
         queryState.c = slug;
         queryState.page = 1;
         queryState.o = order;
-        categoriesFilter(apiEndpoints.API_CATEGORIES_FILTER_LIST, queryState, true);
+        categoriesFilter(
+          apiEndpoints.API_CATEGORIES_FILTER_LIST,
+          queryState,
+          true
+        );
         categories(apiEndpoints.API_CATEGORIES_LIST, {}, true);
       };
       this.renderEngSite = () =>
@@ -138,7 +143,8 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
             React.createElement(ComicListItem.default, {
               key: index,
               item,
-              categoryStyle: comicListStyles.comicVerticalListStyle.listCategory,
+              categoryStyle:
+                comicListStyles.comicVerticalListStyle.listCategory,
               containerStyle:
                 comicListStyles.comicVerticalListStyle.listCardContainer,
             })
@@ -205,31 +211,66 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   },
                 },
                 CategoriesState.categoriesList &&
-                  CategoriesState.categoriesList.categories.map((category, index) =>
-                    "doujin" === category.slug
-                      ? React.createElement(
-                          React.Fragment,
-                          {
-                            key: index,
-                          },
-                          React.createElement(
-                            ReactNative.TouchableOpacity,
+                  CategoriesState.categoriesList.categories.map(
+                    (category, index) =>
+                      "doujin" === category.slug
+                        ? React.createElement(
+                            React.Fragment,
                             {
-                              onPress: () => {
-                                this.props.navigation.navigate("Creator");
-                              },
+                              key: index,
                             },
                             React.createElement(
-                              ReactNative.Text,
+                              ReactNative.TouchableOpacity,
                               {
-                                style: styles.filterListItem,
+                                onPress: () => {
+                                  this.props.navigation.navigate("Creator");
+                                },
                               },
-                              lang.lang("禁漫書庫")
+                              React.createElement(
+                                ReactNative.Text,
+                                {
+                                  style: styles.filterListItem,
+                                },
+                                lang.lang("禁漫書庫")
+                              )
+                            ),
+                            React.createElement(
+                              ReactNative.TouchableOpacity,
+                              {
+                                onPress: () => {
+                                  this.props.navigation.navigate("Categories", {
+                                    slug: category.slug,
+                                  });
+                                  this.setState({
+                                    slug: category.slug,
+                                    subSlug: "",
+                                    sub_categories:
+                                      category.sub_categories !== undefined
+                                        ? category.sub_categories
+                                        : [],
+                                  });
+                                },
+                              },
+                              React.createElement(
+                                ReactNative.Text,
+                                {
+                                  style: [
+                                    styles.filterListItem,
+                                    category.slug === slug
+                                      ? styles.active
+                                      : slug || "" !== category.slug
+                                      ? {}
+                                      : styles.active,
+                                  ],
+                                },
+                                category.name
+                              )
                             )
-                          ),
-                          React.createElement(
+                          )
+                        : React.createElement(
                             ReactNative.TouchableOpacity,
                             {
+                              key: index,
                               onPress: () => {
                                 this.props.navigation.navigate("Categories", {
                                   slug: category.slug,
@@ -259,40 +300,6 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                               category.name
                             )
                           )
-                        )
-                      : React.createElement(
-                          ReactNative.TouchableOpacity,
-                          {
-                            key: index,
-                            onPress: () => {
-                              this.props.navigation.navigate("Categories", {
-                                slug: category.slug,
-                              });
-                              this.setState({
-                                slug: category.slug,
-                                subSlug: "",
-                                sub_categories:
-                                  category.sub_categories !== undefined
-                                    ? category.sub_categories
-                                    : [],
-                              });
-                            },
-                          },
-                          React.createElement(
-                            ReactNative.Text,
-                            {
-                              style: [
-                                styles.filterListItem,
-                                category.slug === slug
-                                  ? styles.active
-                                  : slug || "" !== category.slug
-                                  ? {}
-                                  : styles.active,
-                              ],
-                            },
-                            category.name
-                          )
-                        )
                   )
               ),
               React.createElement(
@@ -340,7 +347,8 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                     style: [
                       styles.filterListItem,
                       "" == (route && route.params && route.params.order) ||
-                      (route && route.params && route.params.order) === undefined
+                      (route && route.params && route.params.order) ===
+                        undefined
                         ? styles.active
                         : {},
                     ],
@@ -457,7 +465,8 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                   )
                 )
             ),
-          (this.state.sub_categories && this.state.sub_categories.length) !== 0 &&
+          (this.state.sub_categories && this.state.sub_categories.length) !==
+            0 &&
             !CategoriesState.isLoading &&
             React.createElement(
               ReactNative.View,
@@ -673,8 +682,10 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                                 "1" === g.darkMode
                                   ? {
                                       color: colors.colors.textPrimaryDark,
-                                      backgroundColor: colors.colors.backgroundDark,
-                                      borderColor: colors.colors.textPrimaryDark,
+                                      backgroundColor:
+                                        colors.colors.backgroundDark,
+                                      borderColor:
+                                        colors.colors.textPrimaryDark,
                                     }
                                   : {},
                               ],
@@ -735,8 +746,11 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
           this.FlatListRef.endLoading();
           const { CategoriesState, categoriesFilter, route } = this.props;
           if (
-            (CategoriesState.searchList && CategoriesState.searchList.content.length) >=
-            parseInt(CategoriesState.searchList && CategoriesState.searchList.total)
+            (CategoriesState.searchList &&
+              CategoriesState.searchList.content.length) >=
+            parseInt(
+              CategoriesState.searchList && CategoriesState.searchList.total
+            )
           ) {
             this.setState({
               isAllLoaded: true,
@@ -789,7 +803,12 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
           queryState.c = slug;
           queryState.page = 1;
           queryState.o = order;
-          categoriesFilter(apiEndpoints.API_CATEGORIES_FILTER_LIST, queryState, true, false);
+          categoriesFilter(
+            apiEndpoints.API_CATEGORIES_FILTER_LIST,
+            queryState,
+            true,
+            false
+          );
         }
         if (
           slug !== 0 &&
@@ -905,7 +924,9 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                     ]
                   : data,
               heightForSection: () =>
-                "english_site" === slug ? headerHeight || 40 : headerHeight || 115,
+                "english_site" === slug
+                  ? headerHeight || 40
+                  : headerHeight || 115,
               renderSection: this._renderStickeyHeader,
               renderHeader: this._renderHeader,
               heightForIndexPath:
@@ -915,7 +936,9 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
                     : () => windowDimensions.default.window.height - 230
                   : () => 255,
               renderIndexPath:
-                "english_site" === slug ? this.renderEngSite : this._renderIndexPath,
+                "english_site" === slug
+                  ? this.renderEngSite
+                  : this._renderIndexPath,
               loadingFooter:
                 "english_site" === slug
                   ? () => React.createElement(React.Fragment, null)

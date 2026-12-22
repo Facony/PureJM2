@@ -129,8 +129,7 @@ export default function __module_717__(g, r, i, a, m, e, d) {
               },
               (response) => {
                 const adv =
-                  (response.data == null ? undefined : response.data.adv) ||
-                  [];
+                  (response.data == null ? undefined : response.data.adv) || [];
                 if (adv.length > 0) {
                   const stateUpdate = {};
                   stateUpdate[stateKey] = adv;
@@ -164,14 +163,10 @@ export default function __module_717__(g, r, i, a, m, e, d) {
             (response) => {
               if (
                 response.data &&
-                ((response.data.adv != null &&
-                  response.data.adv.length > 0) ||
+                ((response.data.adv != null && response.data.adv.length > 0) ||
                   response.data.content)
               ) {
-                if (
-                  response.data.adv != null &&
-                  response.data.adv.length > 0
-                ) {
+                if (response.data.adv != null && response.data.adv.length > 0) {
                   this.setState({
                     exchange_link: response.data.adv,
                   });
@@ -475,7 +470,11 @@ export default function __module_717__(g, r, i, a, m, e, d) {
         ),
         windowDimensions.window.height / windowDimensions.window.width > 1.8
           ? renderEnterSection()
-          : React.createElement(ReactNative.ScrollView, null, renderEnterSection()),
+          : React.createElement(
+              ReactNative.ScrollView,
+              null,
+              renderEnterSection()
+            ),
         React.createElement(
           ReactNative.View,
           {

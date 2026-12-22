@@ -287,73 +287,71 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
                       },
                     },
                     item.expinfo.badges &&
-                      item.expinfo.badges
-                        .slice(0, 5)
-                        .map((badge, index) =>
+                      item.expinfo.badges.slice(0, 5).map((badge, index) =>
+                        React.createElement(
+                          ReactNative.View,
+                          {
+                            key: index,
+                            style: {
+                              position: "relative",
+                            },
+                          },
+                          React.createElement(
+                            ReactNative.TouchableWithoutFeedback,
+                            {
+                              onPress: () => {
+                                this.setState({
+                                  isVisible: true,
+                                  active: badge.id,
+                                });
+                              },
+                            },
+                            React.createElement(FastImage, {
+                              source: {
+                                uri: Setting.info.img_host + badge.content,
+                              },
+                              style: {
+                                width: 25,
+                                height: 25,
+                                alignSelf: "center",
+                                marginRight: 10,
+                              },
+                            })
+                          ),
                           React.createElement(
                             ReactNative.View,
                             {
-                              key: index,
                               style: {
-                                position: "relative",
+                                position: "absolute",
+                                left: 26,
+                                top: 26,
                               },
                             },
-                            React.createElement(
-                              ReactNative.TouchableWithoutFeedback,
-                              {
-                                onPress: () => {
-                                  this.setState({
-                                    isVisible: true,
-                                    active: badge.id,
-                                  });
-                                },
-                              },
-                              React.createElement(FastImage, {
-                                source: {
-                                  uri: Setting.info.img_host + badge.content,
-                                },
-                                style: {
-                                  width: 25,
-                                  height: 25,
-                                  alignSelf: "center",
-                                  marginRight: 10,
-                                },
-                              })
-                            ),
-                            React.createElement(
-                              ReactNative.View,
-                              {
-                                style: {
-                                  position: "absolute",
-                                  left: 26,
-                                  top: 26,
-                                },
-                              },
-                              isVisible &&
-                                active === badge.id &&
-                                React.createElement(
-                                  ReactNative.Text,
-                                  {
-                                    style: {
-                                      width: "100%",
-                                      paddingHorizontal: 7,
-                                      fontSize: 14,
-                                      height: 25,
-                                      color: "white",
-                                      borderWidth: 1,
-                                      borderColor: "black",
-                                      borderRadius: 7,
-                                      borderTopLeftRadius: 0,
-                                      backgroundColor: "#232323",
-                                      overflow: "hidden",
-                                      fontWeight: "bold",
-                                    },
+                            isVisible &&
+                              active === badge.id &&
+                              React.createElement(
+                                ReactNative.Text,
+                                {
+                                  style: {
+                                    width: "100%",
+                                    paddingHorizontal: 7,
+                                    fontSize: 14,
+                                    height: 25,
+                                    color: "white",
+                                    borderWidth: 1,
+                                    borderColor: "black",
+                                    borderRadius: 7,
+                                    borderTopLeftRadius: 0,
+                                    backgroundColor: "#232323",
+                                    overflow: "hidden",
+                                    fontWeight: "bold",
                                   },
-                                  badge.name
-                                )
-                            )
+                                },
+                                badge.name
+                              )
                           )
                         )
+                      )
                   ),
                   React.createElement(
                     ReactNative.Text,

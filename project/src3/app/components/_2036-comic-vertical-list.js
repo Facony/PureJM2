@@ -72,7 +72,9 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
           key: index,
           item,
           cardActionType:
-            this.props.cardActionType != null ? this.props.cardActionType : null,
+            this.props.cardActionType != null
+              ? this.props.cardActionType
+              : null,
           categoryStyle: verticalListStyle.listCategory,
           containerStyle: verticalListStyle.listCardContainer,
         });

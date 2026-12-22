@@ -207,10 +207,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
           }
         );
       }
-      if (
-        prevProps.Member.isMoveFolderLoading &&
-        !Member.isMoveFolderLoading
-      ) {
+      if (prevProps.Member.isMoveFolderLoading && !Member.isMoveFolderLoading) {
         const message =
           Member.moveFolderInfo.code === 200
             ? Member.moveFolderInfo.data.msg
@@ -268,10 +265,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
           {
             style,
             onPress: () => {
-              if (
-                Member.isLogin &&
-                this.state.folder_list === undefined
-              ) {
+              if (Member.isLogin && this.state.folder_list === undefined) {
                 apiClient.fetchGet(
                   endpoints.API_FAVORITE_LIST,
                   {},

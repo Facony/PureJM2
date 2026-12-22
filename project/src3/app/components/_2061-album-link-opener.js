@@ -96,7 +96,11 @@ export default function __module_2061__(g, r, i, a, m, e, d) {
             onPress: () =>
               Share.open({
                 title: album.name,
-                url: "https://" + Setting.info.main_web_host + "/album/" + album.id,
+                url:
+                  "https://" +
+                  Setting.info.main_web_host +
+                  "/album/" +
+                  album.id,
               }),
             style: {
               justifyContent: "center",

@@ -106,9 +106,13 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
       paddingVertical: 10,
       paddingHorizontal: 20,
     },
-    authorOverlay: Object.assign({}, ReactNative.StyleSheet.absoluteFillObject, {
-      backgroundColor: "rgba(0, 0, 0, 0.6)",
-    }),
+    authorOverlay: Object.assign(
+      {},
+      ReactNative.StyleSheet.absoluteFillObject,
+      {
+        backgroundColor: "rgba(0, 0, 0, 0.6)",
+      }
+    ),
     authorCard: {
       marginVertical: 4,
       flexDirection: "row",
@@ -236,19 +240,15 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
         params.search_query = searchText;
       }
       return new Promise((resolve, reject) => {
-        apiClient.fetchGet(
-          endpoints.API_CREATOR_AUTHOR,
-          params,
-          (response) => {
-            if (response.code === 200) {
-              resolve(response.data.data);
-              setIsLoading(false);
-            } else {
-              reject("Failed to fetch authors data");
-              setIsLoading(false);
-            }
+        apiClient.fetchGet(endpoints.API_CREATOR_AUTHOR, params, (response) => {
+          if (response.code === 200) {
+            resolve(response.data.data);
+            setIsLoading(false);
+          } else {
+            reject("Failed to fetch authors data");
+            setIsLoading(false);
           }
-        );
+        });
       });
     };
     const fetchWorks = React.useCallback(
@@ -275,25 +275,18 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
           params.source = selectedSource;
         }
         return new Promise((resolve, reject) => {
-          apiClient.fetchGet(
-            endpoints.API_CREATOR_WORK,
-            params,
-            (response) => {
-              if (response.code === 200) {
-                resolve(response.data.data);
-                setIsLoading(false);
-                if (response.data.status === 401) {
-                  ReactNative.Alert.alert(
-                    lang("提示"),
-                    lang("沒有找到相關作品")
-                  );
-                }
-              } else {
-                reject("Failed to fetch works data");
-                setIsLoading(false);
+          apiClient.fetchGet(endpoints.API_CREATOR_WORK, params, (response) => {
+            if (response.code === 200) {
+              resolve(response.data.data);
+              setIsLoading(false);
+              if (response.data.status === 401) {
+                ReactNative.Alert.alert(lang("提示"), lang("沒有找到相關作品"));
               }
+            } else {
+              reject("Failed to fetch works data");
+              setIsLoading(false);
             }
-          );
+          });
         });
       },
       [selectedLang, selectedSource]
@@ -594,10 +587,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
                           setSelectedLang(value);
                           setWorkPage(1);
                         }
-                        if (
-                          workSearchInput !== "" &&
-                          workSearchValue === ""
-                        ) {
+                        if (workSearchInput !== "" && workSearchValue === "") {
                           setWorkSearchInput("");
                         }
                         if (
@@ -648,10 +638,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
                       onValueChange: (value) => {
                         setSelectedSource(value);
                         setWorkPage(1);
-                        if (
-                          workSearchInput !== "" &&
-                          workSearchValue === ""
-                        ) {
+                        if (workSearchInput !== "" && workSearchValue === "") {
                           setWorkSearchInput("");
                         }
                         if (

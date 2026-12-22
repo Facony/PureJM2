@@ -355,17 +355,20 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                           lang("已經到底啦")
                         )
                       ),
-                refreshControl: React.createElement(ReactNative.RefreshControl, {
-                  refreshing: isRefreshing,
-                  onRefresh: () => {
-                    const cacheKey = selectedDay + "_" + selectedType;
-                    setRefreshing(true);
-                    delete cacheRef.current[cacheKey];
-                    delete lastPageCacheRef.current[cacheKey];
-                    fetchList();
-                  },
-                  colors: [colors.secondary],
-                }),
+                refreshControl: React.createElement(
+                  ReactNative.RefreshControl,
+                  {
+                    refreshing: isRefreshing,
+                    onRefresh: () => {
+                      const cacheKey = selectedDay + "_" + selectedType;
+                      setRefreshing(true);
+                      delete cacheRef.current[cacheKey];
+                      delete lastPageCacheRef.current[cacheKey];
+                      fetchList();
+                    },
+                    colors: [colors.secondary],
+                  }
+                ),
                 contentContainerStyle: [
                   styles.scrollViewContainer,
                   isDarkMode && {

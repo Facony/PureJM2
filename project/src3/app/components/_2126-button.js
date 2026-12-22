@@ -123,10 +123,7 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
         if (state.password !== "" && state.password !== null) {
           data.password = state.password;
         }
-        if (
-          state.password_confirm !== "" &&
-          state.password_confirm !== null
-        ) {
+        if (state.password_confirm !== "" && state.password_confirm !== null) {
           data.password_confirm = state.password_confirm;
         }
         const Member = this.props.Member;

@@ -74,9 +74,7 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         if (this.state.readMode === "horizontal") {
           if (this.web) {
             this.web.injectJavaScript(
-              "window.horizontalGotoPage(" +
-                (this.state.currentPage - 1) +
-                ")"
+              "window.horizontalGotoPage(" + (this.state.currentPage - 1) + ")"
             );
           }
           if (this.state.currentPage > 0) {
@@ -97,9 +95,7 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         if (this.state.readMode === "horizontal") {
           if (this.web) {
             this.web.injectJavaScript(
-              "window.horizontalGotoPage(" +
-                (this.state.currentPage + 1) +
-                ")"
+              "window.horizontalGotoPage(" + (this.state.currentPage + 1) + ")"
             );
           }
           if (totalPage > this.state.currentPage + 1) {
@@ -169,10 +165,8 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         const Chapter = this.props.Chapter;
         try {
           if (Chapter.chapter.series_id && Chapter.chapter.series_id > 0) {
-            const historyKey =
-              "series_history_" + Chapter.chapter.series_id;
-            const latestKey =
-              "series_latest_view_" + Chapter.chapter.series_id;
+            const historyKey = "series_history_" + Chapter.chapter.series_id;
+            const latestKey = "series_latest_view_" + Chapter.chapter.series_id;
             const lastViewedKey =
               "last_viewed_chapter_" + Chapter.chapter.series_id;
             const historyRaw = await ReactNative.AsyncStorage.getItem(
@@ -264,9 +258,7 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         if (this._isMounted) {
           this.setState({
             readMode:
-              this.state.readMode === "horizontal"
-                ? "vertical"
-                : "horizontal",
+              this.state.readMode === "horizontal" ? "vertical" : "horizontal",
           });
         }
       };
@@ -297,10 +289,7 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         prevProps.Chapter == null ? undefined : prevProps.Chapter.chapter;
       const currentChapter =
         this.props.Chapter == null ? undefined : this.props.Chapter.chapter;
-      if (
-        !this.props.Chapter.isLoading &&
-        previousChapter !== currentChapter
-      ) {
+      if (!this.props.Chapter.isLoading && previousChapter !== currentChapter) {
         this.setViewHistory();
         this.setState({
           express: "off",

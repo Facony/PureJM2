@@ -448,7 +448,9 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
             },
             lang("未到期再兌換是否累加?")
           ),
-        body: lang("未到期的能量都可以進行累加，但一旦到期便作廢，請注意使用期限"),
+        body: lang(
+          "未到期的能量都可以進行累加，但一旦到期便作廢，請注意使用期限"
+        ),
       },
       {
         id: 4,
@@ -472,32 +474,28 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
           : {
               type: "day",
             };
-      apiClient.fetchPost(
-        endpoints.API_AD_FREE,
-        requestBody,
-        (response) => {
-          const message = response.data.msg;
-          const toastOptions = {
-            duration: 3000,
-            style: {
-              top: 0,
-              zIndex: 9999,
-            },
-            textStyle: {
-              fontSize: 16,
-            },
-            type: response.data.status === "ok" ? "success" : "danger",
-          };
-          if (response.data.status === "fail") {
-            toastRef.current.show(message, toastOptions);
-          }
-          if (response.data.status === "ok") {
-            g.toastTop.show(message, toastOptions);
-            setTimeout(() => toggleModal(), 500);
-            refreshLogin();
-          }
+      apiClient.fetchPost(endpoints.API_AD_FREE, requestBody, (response) => {
+        const message = response.data.msg;
+        const toastOptions = {
+          duration: 3000,
+          style: {
+            top: 0,
+            zIndex: 9999,
+          },
+          textStyle: {
+            fontSize: 16,
+          },
+          type: response.data.status === "ok" ? "success" : "danger",
+        };
+        if (response.data.status === "fail") {
+          toastRef.current.show(message, toastOptions);
         }
-      );
+        if (response.data.status === "ok") {
+          g.toastTop.show(message, toastOptions);
+          setTimeout(() => toggleModal(), 500);
+          refreshLogin();
+        }
+      });
     };
     return React.createElement(
       ReactNative.SafeAreaView,

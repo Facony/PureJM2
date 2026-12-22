@@ -84,9 +84,7 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
         if (data.series_id > 0) {
           const historyKey = "series_history_" + data.series_id;
           const latestKey = "series_latest_view_" + data.series_id;
-          const historyRaw = await ReactNative.AsyncStorage.getItem(
-            historyKey
-          );
+          const historyRaw = await ReactNative.AsyncStorage.getItem(historyKey);
           const latestRaw = await ReactNative.AsyncStorage.getItem(latestKey);
           if (historyRaw) {
             const parsedHistory = JSON.parse(historyRaw);

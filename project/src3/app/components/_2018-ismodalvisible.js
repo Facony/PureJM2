@@ -379,10 +379,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
 
     componentDidUpdate(prevProps, prevState) {
       const Member = this.props.Member;
-      if (
-        prevProps.Member.isAddFolderLoading &&
-        !Member.isAddFolderLoading
-      ) {
+      if (prevProps.Member.isAddFolderLoading && !Member.isAddFolderLoading) {
         const addMessage =
           Member.addFolderInfo.code === 200
             ? Member.addFolderInfo.data.msg
@@ -417,10 +414,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
         g.toastTop.show(addMessage, addToastOptions);
       }
-      if (
-        prevProps.Member.isEditFolderLoading &&
-        !Member.isEditFolderLoading
-      ) {
+      if (prevProps.Member.isEditFolderLoading && !Member.isEditFolderLoading) {
         const editMessage =
           Member.editFolderInfo.code === 200
             ? Member.editFolderInfo.data.msg
@@ -492,10 +486,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
         g.toastTop.show(deleteMessage, deleteToastOptions);
       }
-      if (
-        prevProps.Member.isMoveFolderLoading &&
-        !Member.isMoveFolderLoading
-      ) {
+      if (prevProps.Member.isMoveFolderLoading && !Member.isMoveFolderLoading) {
         const moveMessage =
           Member.moveFolderInfo.code === 200
             ? Member.moveFolderInfo.data.msg
@@ -925,14 +916,11 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                           }),
                           Favorite.folderList &&
                             Favorite.folderList.map((folder, index) =>
-                              React.createElement(
-                                FormComponents.Picker.Item,
-                                {
-                                  key: index,
-                                  label: folder.name,
-                                  value: folder.FID,
-                                }
-                              )
+                              React.createElement(FormComponents.Picker.Item, {
+                                key: index,
+                                label: folder.name,
+                                value: folder.FID,
+                              })
                             )
                         ),
                         ReactNative.Platform.OS === "android" &&

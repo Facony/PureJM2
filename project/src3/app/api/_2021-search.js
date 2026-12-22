@@ -306,10 +306,9 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                 React.default.createElement(
                   ReactNative.Text,
                   {
-                    style:
-                      g.darkMode === "1" && {
-                        color: "white",
-                      },
+                    style: g.darkMode === "1" && {
+                      color: "white",
+                    },
                   },
                   lang.lang("刪除")
                 )

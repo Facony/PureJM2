@@ -190,8 +190,10 @@ export default function __module_1418__(g, r, i, a, m, e, d) {
                 backgroundColor: "white",
               },
         dotColor: "" + colors.secondary,
-        inactiveDotColor: "" + (inactiveDotColor != null ? inactiveDotColor : "white"),
-        inactiveDotOpacity: inactiveDotOpacity != null ? inactiveDotOpacity : 0.4,
+        inactiveDotColor:
+          "" + (inactiveDotColor != null ? inactiveDotColor : "white"),
+        inactiveDotOpacity:
+          inactiveDotOpacity != null ? inactiveDotOpacity : 0.4,
         inactiveDotScale: inactiveDotScale != null ? inactiveDotScale : 0.6,
         animatedDuration: 10,
         animatedTension: 10,
