@@ -40,6 +40,17 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
       lineHeight: 20,
       color: "white",
     },
+    notice: {
+      width: "86%",
+      marginTop: 45,
+      alignItems: "center",
+    },
+    noticeText: {
+      fontSize: 11,
+      lineHeight: 19,
+      color: "rgba(255, 255, 255, 0.68)",
+      textAlign: "center",
+    },
     btn: {
       width: 0.4 * windowDimensions.default.window.width,
       marginTop: 15,
@@ -313,7 +324,23 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
                     )
               )
             );
-          })
+          }),
+          React.default.createElement(
+            ReactNative.View,
+            {
+              style: styles.notice,
+            },
+            React.default.createElement(
+              ReactNative.Text,
+              {
+                style: styles.noticeText,
+              },
+              "本应用可从https://github.com/Facony/PureJM2免费获取, 仅供学习与研究\n" +
+                "本应用不提供更新检测, 如需更新请去手动仓库网站获取\n" +
+                "如有任何人以超过1元的价格向您售卖本应用, 请申请退款\n" +
+                "如对方拒绝退款, 请保留证据并通过平台投诉或支付渠道申诉"
+            )
+          )
         )
       );
     }
