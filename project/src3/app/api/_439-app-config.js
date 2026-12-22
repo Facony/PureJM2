@@ -1,6 +1,6 @@
 /*!
  * module 439
- * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,2135,825,2146,1640,650,607,2147,1628,2153,2154,648,2156,410,649,651,679,683,2053]
+ * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,825,2146,1640,650,607,2147,1628,2153,2154,648,2156,410,649,651,679,683,2053]
  */
 export default function __module_439__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,7 +20,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const SerializationListScreen = interopDefault(r(d[10]));
   const WeekScreen = interopDefault(r(d[11]));
   const ChapterScreen = interopDefault(r(d[12]));
-  const CreatorViewScreen = interopDefault(r(d[40])).default;
+  const CreatorViewScreen = interopDefault(r(d[39])).default;
   const DetailScreen = interopDefault(r(d[13]));
   const MemberScreen = interopDefault(r(d[14]));
   const SearchScreen = interopDefault(r(d[15]));
@@ -31,21 +31,20 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const UpdateVersionScreen = interopDefault(r(d[20]));
   const ApiSwitcherScreen = interopDefault(r(d[21]));
   const UserEditScreen = interopDefault(r(d[22]));
-  const RedeemJChargeScreen = interopDefault(r(d[23]));
-  const navigation = r(d[24]);
-  const AppContent = interopDefault(r(d[25]));
-  const Toast = interopDefault(r(d[26]));
-  const apiEndpoints = r(d[27]);
-  const reactNativeScreens = r(d[28]);
-  const nativeStack = r(d[29]);
-  const utils = interopDefault(r(d[30]));
-  const DownloadPageScreen = interopDefault(r(d[31]));
-  const exceptionHandler = r(d[32]);
-  const apiClient = interopDefault(r(d[33]));
-  const webViewHelper = interopDefault(r(d[34]));
-  const reactRedux = r(d[35]);
-  const appMeta = r(d[36]);
-  const lang_1 = r(d[37]);
+  const navigation = r(d[23]);
+  const AppContent = interopDefault(r(d[24]));
+  const Toast = interopDefault(r(d[25]));
+  const apiEndpoints = r(d[26]);
+  const reactNativeScreens = r(d[27]);
+  const nativeStack = r(d[28]);
+  const utils = interopDefault(r(d[29]));
+  const DownloadPageScreen = interopDefault(r(d[30]));
+  const exceptionHandler = r(d[31]);
+  const apiClient = interopDefault(r(d[32]));
+  const webViewHelper = interopDefault(r(d[33]));
+  const reactRedux = r(d[34]);
+  const appMeta = r(d[35]);
+  const lang_1 = r(d[36]);
 
   g.localStorage = ReactNative.AsyncStorage;
   // 全局导航栈：应用所有页面都注册在这里。
@@ -64,8 +63,8 @@ export default function __module_439__(g, r, i, a, m, e, d) {
 
       // 启动配置加载：优先读取远程线路列表（多个 CDN 源依次回退），再拉取 setting 接口。
       this.getJson = async () => {
-        const CryptoJS = r(d[38]);
-        const aesHelper = r(d[39]);
+        const CryptoJS = r(d[37]);
+        const aesHelper = r(d[38]);
         const setting = this.props.setting;
         const timeout = 15000;
         const fallbackConfig =
@@ -416,12 +415,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               DownloadPageScreen.default,
               baseOptions
             ),
-            this.renderScreen("UserEdit", UserEditScreen.default, baseOptions),
-            this.renderScreen(
-              "RedeemJCharge",
-              RedeemJChargeScreen.default,
-              baseOptions
-            )
+            this.renderScreen("UserEdit", UserEditScreen.default, baseOptions)
           )
         ),
         React.createElement(Toast.default, {

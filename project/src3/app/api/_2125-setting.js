@@ -1,6 +1,6 @@
 /*!
  * module 2125
- * deps: [1,55,2,718,729,651,410,650,647,648,655]
+ * deps: [1,55,2,718,729,651,410,650,647]
  */
 export default function __module_2125__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,8 +20,6 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
   const reactRedux = r(d[6]);
   const apiEndpoints = r(d[7]);
   const apiSettingActions = r(d[8]);
-  const apiClient = interopDefault(r(d[9]));
-  const theme = r(d[10]);
 
   const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
@@ -97,29 +95,6 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
       };
     }
 
-    // 广告位/换链配置：加载完成后异步获取兑换链接。
-    getExchangeLink() {
-      apiClient.default.fetchSkipEc(
-        apiEndpoints.API_ADVERTISE,
-        {
-          type: "link",
-          group: "exchange_link",
-          v: g.ad_cache_version,
-          lang: theme.getLanguage(),
-          ipcountry: theme.getIpCountry(),
-        },
-        (response) => {
-          if (!response.data) return;
-          const adv = response.data.adv;
-          const hasAdv = adv && adv.length > 0;
-          if (hasAdv || response.data.content) {
-            if (hasAdv) g.exchange_link = adv;
-            if (response.data.content) g.exchange_link = response.data.content;
-          }
-        }
-      );
-    }
-
     handlePress(host, index) {
       const Setting = this.props.Setting;
       const setting = this.props.setting;
@@ -144,7 +119,6 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
         Object.keys(prevProps.Setting.info).length === 0 &&
         Object.keys(Setting.info).length !== 0
       ) {
-        this.getExchangeLink();
       }
       const apiData = this.state.API_DATA;
       if (g.api_data !== undefined && Object.keys(apiData).length === 0) {

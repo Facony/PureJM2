@@ -1,6 +1,6 @@
 /*!
  * module 2267
- * deps: [1,55,2,651,730,805,810,2159]
+ * deps: [1,55,2,730,805,810,2159]
  */
 export default function __module_2267__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -10,11 +10,10 @@ export default function __module_2267__(g, r, i, a, m, e, d) {
   const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
-  const lang = r(d[3]).lang;
-  const FastImage = interopDefault(r(d[4])).default;
-  const Loading = interopDefault(r(d[5])).default;
-  const Icon = interopDefault(r(d[6])).default;
-  const { styles } = r(d[7]);
+  const FastImage = interopDefault(r(d[3])).default;
+  const Loading = interopDefault(r(d[4])).default;
+  const Icon = interopDefault(r(d[5])).default;
+  const { styles } = r(d[6]);
 
   // 会员 J罐/充能面板头部：加载占位、头像与二维码入口、用户名/等级、勋章与会员状态。
   const renderChargeJarHeader = ({
@@ -23,8 +22,6 @@ export default function __module_2267__(g, r, i, a, m, e, d) {
     Member,
     isLogin,
     memberInfo,
-    adFree,
-    adFreeBefore,
   }) =>
     React.createElement(
       ReactNative.View,
@@ -113,48 +110,6 @@ export default function __module_2267__(g, r, i, a, m, e, d) {
                     style: styles.badge,
                   })
                 )
-            ),
-            React.createElement(
-              ReactNative.View,
-              {
-                style: styles.statusContainer,
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [styles.memberInfoText, styles.boldText],
-                },
-                lang("狀態：")
-              ),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    styles.memberInfoText,
-                    styles.secondaryText,
-                    styles.boldText,
-                  ],
-                },
-                adFree ? lang("超級JM人") : lang("普通JM人")
-              ),
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: [
-                    styles.statusTimeContainer,
-                    !adFree && {
-                      backgroundColor: "none",
-                    },
-                  ],
-                },
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    style: styles.statusTimeText,
-                  },
-                  adFree ? adFreeBefore : ""
-                )
-              )
             )
           )
         )

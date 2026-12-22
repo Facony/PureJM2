@@ -34,7 +34,7 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
   } = r(d[12]);
   const { didMount, willUnmount, didUpdate } = r(d[13]);
 
-  // 会员设置页：语言、图源、夜间模式、公告、友情链接及退出登录等弹窗与设置项。
+  // 会员设置页：语言、图源、夜间模式、公告及退出登录等弹窗与设置项。
   class SettingsScreen extends React.Component {
     constructor(props) {
       super(props);
@@ -47,7 +47,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
         isDarkModeVisible: false,
         currentShunt: 1,
         currentDarkMode: "0",
-        exchange_link: [],
         bulletin: lang("加載中..."),
       };
       this.getAdData = (adConfig) => getAdData(this, adConfig);
@@ -81,7 +80,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       const isLogoutVisible = state.isLogoutVisible;
       const isBulletinVisible = state.isBulletinVisible;
       const isDarkModeVisible = state.isDarkModeVisible;
-      const exchangeLinks = state.exchange_link;
       const bulletin = state.bulletin;
       const props = this.props;
       const Member = props.Member;
@@ -278,21 +276,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
             })
           )
         ),
-        exchangeLinks.length > 0 &&
-          React.createElement(
-            ReactNative.View,
-            {
-              style: styles.settingRow,
-            },
-            exchangeLinks.map((link, index) =>
-              createSettingRow({
-                key: index,
-                title: index === 0 && lang("友站連結"),
-                onPress: () => ReactNative.Linking.openURL(link.link),
-                content: lang("" + link.title),
-              })
-            )
-          ),
         React.createElement(
           ReactNative.View,
           {
@@ -334,18 +317,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
             onPress: () =>
               ReactNative.Linking.openURL("https://jm365.work/dFTN82"),
             content: lang("打賞禁漫"),
-          })
-        ),
-        React.createElement(
-          ReactNative.View,
-          {
-            style: styles.settingRow,
-          },
-          createSettingRow({
-            title: lang("聯絡禁漫"),
-            onPress: () =>
-              ReactNative.Linking.openURL("mailto:www18comic@gmail.com"),
-            content: lang("廣告洽詢"),
           })
         ),
         isLogin &&

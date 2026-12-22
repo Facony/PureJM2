@@ -59,9 +59,7 @@ export default function __module_2168__(g, r, i, a, m, e, d) {
             lang("?")
           )
         ),
-      body: lang(
-        "J罐是一種禁漫天堂專屬的能源道具，只要將J罐充能至滿後使用就能長時間隱蔽站內所有廣告"
-      ),
+      body: lang("J罐是一種禁漫天堂專屬的能源道具，可與充能搭配用於站內兌換"),
     },
     {
       id: 2,

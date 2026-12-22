@@ -1,6 +1,6 @@
 /*!
  * module 2246
- * deps: [1,55,2,729,651,730,810,825,2159,2168,2014,2015,2253,2267]
+ * deps: [1,55,2,729,651,730,810,2159,2168,2014,2015,2253,2267]
  */
 export default function __module_2246__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -14,13 +14,12 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
   const lang = r(d[4]).lang;
   const FastImage = interopDefault(r(d[5])).default;
   const Icon = interopDefault(r(d[6])).default;
-  const navigationActions = r(d[7]);
-  const { styles } = r(d[8]);
-  const { createFaqList } = r(d[9]);
-  const chargeImage = r(d[10]);
-  const jarImage = r(d[11]);
-  const { renderChargeJarModals } = r(d[12]);
-  const { renderChargeJarHeader } = r(d[13]);
+  const { styles } = r(d[7]);
+  const { createFaqList } = r(d[8]);
+  const chargeImage = r(d[9]);
+  const jarImage = r(d[10]);
+  const { renderChargeJarModals } = r(d[11]);
+  const { renderChargeJarHeader } = r(d[12]);
 
   // 会员 J罐/充能面板渲染：会员信息、充能与 J 罐进度、兑换充能、邀请二维码、FAQ 与兑换确认弹窗。
   const renderChargeJarPanel = (ctx) => {
@@ -35,9 +34,6 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
     const currentModal = state.currentModal;
     const isLogin = Member.isLogin;
     const memberInfo = Member.memberInfo;
-    const adFree = memberInfo == null ? undefined : memberInfo.ad_free;
-    const adFreeBefore =
-      memberInfo == null ? undefined : memberInfo.ad_free_before;
     const jar = memberInfo == null ? undefined : memberInfo.jar;
     const charge = memberInfo == null ? undefined : memberInfo.charge;
     const invitationQrcode =
@@ -55,8 +51,6 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
         Member,
         isLogin,
         memberInfo,
-        adFree,
-        adFreeBefore,
       }),
       React.createElement(
         ReactNative.View,
@@ -315,21 +309,6 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
                   style: styles.actionButtonText,
                 },
                 lang("兌換充能")
-              )
-            ),
-            React.createElement(
-              ReactNative.TouchableOpacity,
-              {
-                disabled: !isLogin || isRefreshing,
-                onPress: () => navigationActions.navigate("RedeemJCharge"),
-                style: styles.actionButton,
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.actionButtonText,
-                },
-                lang("開啟無敵")
               )
             )
           ),
