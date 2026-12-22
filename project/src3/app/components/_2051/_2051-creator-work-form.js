@@ -1,6 +1,6 @@
 /*!
  * module 2051
- * deps: [1,440,448,58,459,55,2,2048,729,651,648,1920,650,718,410,730,805,1429,655,807,2162,2232,2238,2239]
+ * deps: [1,440,448,58,459,55,2,2048,729,651,648,1920,650,718,410,730,805,1429,655,807,2162,2232,2238,2239,2252]
  */
 export default function __module_2051__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -29,6 +29,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
     d[22]
   );
   const { loadMore: loadMoreAction } = r(d[23]);
+  const { renderWorkItem, renderAuthorItem } = r(d[24]);
 
   // 禁漫书库页：创作者/作品 Tab、关键字搜索、语系与来源筛选、分页加载及详情页跳转。
   function CreatorLibraryScreen(props) {
@@ -342,77 +343,16 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               )
             ),
             numColumns: 2,
-            renderItem: (renderProps) => {
-              const item = renderProps.item;
-              const platformColor =
-                platformColors[item.platform_name] || "transparent";
-              return React.createElement(
-                ReactNative.Pressable,
-                {
-                  onPress: () =>
-                    navigation.navigate("CreatorView", {
-                      workId: item.id,
-                    }),
-                  key: item.id,
-                  style: [
-                    styles.workCard,
-                    isDarkMode && {
-                      backgroundColor: colors.backgroundDark,
-                    },
-                  ],
-                },
-                React.createElement(FastImage, {
-                  source: {
-                    uri: Setting.info.img_host + "" + item.work_image,
-                  },
-                  style: styles.workImage,
-                }),
-                React.createElement(
-                  ReactNative.View,
-                  {
-                    style: [
-                      styles.workPlatformName,
-                      {
-                        backgroundColor: platformColor,
-                      },
-                    ],
-                  },
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.workPlatformNameText,
-                    },
-                    item.platform_name
-                  )
-                ),
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    numberOfLines: 1,
-                    style: [
-                      styles.workTitle,
-                      isDarkMode && {
-                        color: colors.textPrimaryDark,
-                      },
-                    ],
-                  },
-                  item.work_title
-                ),
-                React.createElement(
-                  ReactNative.Pressable,
-                  {
-                    onPress: () => navigateAuthor(item.author_id),
-                  },
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.workAuthorName,
-                    },
-                    item.author_name
-                  )
-                )
-              );
-            },
+            renderItem: (renderProps) =>
+              renderWorkItem({
+                item: renderProps.item,
+                Setting,
+                isDarkMode,
+                styles,
+                platformColors,
+                navigation,
+                navigateAuthor,
+              }),
             contentContainerStyle: [
               styles.scrollViewContainer,
               isDarkMode && {
@@ -462,52 +402,13 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               }),
               renderTabs()
             ),
-            renderItem: (renderProps) => {
-              const item = renderProps.item;
-              return React.createElement(
-                ReactNative.Pressable,
-                {
-                  style: styles.authorCard,
-                  onPress: () => navigateAuthor(item.id),
-                },
-                React.createElement(FastImage, {
-                  source: {
-                    uri: Setting.info.img_host + "" + item.background_image,
-                  },
-                  style: styles.authorBackgroundImage,
-                }),
-                React.createElement(ReactNative.View, {
-                  style: styles.authorOverlay,
-                }),
-                React.createElement(FastImage, {
-                  source: {
-                    uri: Setting.info.img_host + "" + item.author_avatar,
-                  },
-                  style: styles.authorAvatar,
-                }),
-                React.createElement(
-                  ReactNative.View,
-                  {
-                    style: styles.authorInfo,
-                  },
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      numberOfLines: 2,
-                      style: styles.authorName,
-                    },
-                    item.author_name
-                  ),
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.authorDate,
-                    },
-                    item.update_date + lang("更新")
-                  )
-                )
-              );
-            },
+            renderItem: (renderProps) =>
+              renderAuthorItem({
+                item: renderProps.item,
+                Setting,
+                styles,
+                navigateAuthor,
+              }),
             contentContainerStyle: [
               styles.scrollViewContainer,
               isDarkMode && {
