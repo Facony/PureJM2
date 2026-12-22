@@ -57,7 +57,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
     if (suppressErrorAlert) {
       return;
     }
-    const strayUrl = "https://" + theme.getCnWebHost() + "/stray";
+    const githubUrl = "https://github.com/Facony/PureJM2";
     const homeUrl =
       "https://" + theme.getCnWebHost() + "/?utm_source=app&utm_medium=app";
     const buttons = [];
@@ -80,8 +80,8 @@ export default function __module_648__(g, r, i, a, m, e, d) {
         onPress: () => ReactNative.Linking.openURL(homeUrl),
       },
       {
-        text: lang.lang("APP更新"),
-        onPress: () => ReactNative.Linking.openURL(strayUrl),
+        text: lang.lang("GitHub"),
+        onPress: () => ReactNative.Linking.openURL(githubUrl),
       },
       {
         text: lang.lang("不再顯示"),
@@ -176,7 +176,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
           ? "" + g.api_source + g.api_line_index
           : "未知";
       const errorInfo = lang.lang(
-        "Get 發生錯誤，請回報管理員 \n\n現在時間：" +
+        "Get 發生錯誤，請到 GitHub 查看相關內容或提交 Issue / PR：\nhttps://github.com/Facony/PureJM2 \n\n現在時間：" +
           requestTime +
           " ,\nsource：" +
           sourceInfo +
@@ -184,9 +184,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
           endpointKey +
           "\n\n＊目前版本為 " +
           appMeta.version +
-          "版，最新版本為 " +
-          g.setting_version +
-          "版\n\n若仍有問題請截圖到官方Discord群\nhttps://discord.gg/V74p7HM\n#網站與app問題回報\n\n"
+          "版\n\n回報時請附上以上資訊。"
       );
       if (params) {
         const queryString = Object.keys(params)
@@ -250,7 +248,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
           ? "" + g.api_source + g.api_line_index
           : "未知";
       const errorInfo = lang.lang(
-        "Post 發生錯誤，請回報管理員 \n\n現在時間：" +
+        "Post 發生錯誤，請到 GitHub 查看相關內容或提交 Issue / PR：\nhttps://github.com/Facony/PureJM2 \n\n現在時間：" +
           requestTime +
           " ,\nsource：" +
           sourceInfo +
@@ -258,9 +256,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
           endpointKey +
           "\n\n＊目前版本為 " +
           appMeta.version +
-          "版，最新版本為 " +
-          g.setting_version +
-          "版\n\n若仍有問題請截圖到官方Discord群\nhttps://discord.gg/V74p7HM\n#網站與app問題回報\n\n"
+          "版\n\n回報時請附上以上資訊。"
       );
       const body = Object.keys(params)
         .reduce((acc, key) => {
@@ -345,7 +341,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
               ? "" + g.api_source + g.api_line_index
               : "未知";
           const errorInfo = lang.lang(
-            "Post 發生錯誤，請回報管理員 \n\n現在時間：" +
+            "Post 發生錯誤，請到 GitHub 查看相關內容或提交 Issue / PR：\nhttps://github.com/Facony/PureJM2 \n\n現在時間：" +
               requestTime +
               " ,\nsource：" +
               sourceInfo +
@@ -353,9 +349,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
               endpointKey +
               "\n\n＊目前版本為 " +
               appMeta.version +
-              "版，最新版本為 " +
-              g.setting_version +
-              "版\n\n若仍有問題請截圖到官方Discord群\nhttps://discord.gg/V74p7HM\n#網站與app問題回報\n\n"
+              "版\n\n回報時請附上以上資訊。"
           );
           const probeResult = await probeServers(url);
           showErrorAlert(

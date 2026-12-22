@@ -1,6 +1,6 @@
 /*!
  * module 439
- * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,825,2146,1640,650,607,2147,1628,2153,2154,648,2156,410,649,651,679,683,2053]
+ * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2054,2101,1871,2108,1661,2111,2112,2113,2125,2126,825,1640,650,607,2147,1628,2153,2154,648,2156,410,649,651,679,683,2053]
  */
 export default function __module_439__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,7 +20,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const SerializationListScreen = interopDefault(r(d[10]));
   const WeekScreen = interopDefault(r(d[11]));
   const ChapterScreen = interopDefault(r(d[12]));
-  const CreatorViewScreen = interopDefault(r(d[39])).default;
+  const CreatorViewScreen = interopDefault(r(d[37])).default;
   const DetailScreen = interopDefault(r(d[13]));
   const MemberScreen = interopDefault(r(d[14]));
   const SearchScreen = interopDefault(r(d[15]));
@@ -28,23 +28,21 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const MoreCategoriesScreen = interopDefault(r(d[17]));
   const CommentModal = interopDefault(r(d[18]));
   const NewThemeModal = interopDefault(r(d[19]));
-  const UpdateVersionScreen = interopDefault(r(d[20]));
-  const ApiSwitcherScreen = interopDefault(r(d[21]));
-  const UserEditScreen = interopDefault(r(d[22]));
-  const navigation = r(d[23]);
-  const AppContent = interopDefault(r(d[24]));
-  const Toast = interopDefault(r(d[25]));
-  const apiEndpoints = r(d[26]);
-  const reactNativeScreens = r(d[27]);
-  const nativeStack = r(d[28]);
-  const utils = interopDefault(r(d[29]));
-  const DownloadPageScreen = interopDefault(r(d[30]));
-  const exceptionHandler = r(d[31]);
-  const apiClient = interopDefault(r(d[32]));
-  const webViewHelper = interopDefault(r(d[33]));
-  const reactRedux = r(d[34]);
-  const appMeta = r(d[35]);
-  const lang_1 = r(d[36]);
+  const ApiSwitcherScreen = interopDefault(r(d[20]));
+  const UserEditScreen = interopDefault(r(d[21]));
+  const navigation = r(d[22]);
+  const Toast = interopDefault(r(d[23]));
+  const apiEndpoints = r(d[24]);
+  const reactNativeScreens = r(d[25]);
+  const nativeStack = r(d[26]);
+  const utils = interopDefault(r(d[27]));
+  const DownloadPageScreen = interopDefault(r(d[28]));
+  const exceptionHandler = r(d[29]);
+  const apiClient = interopDefault(r(d[30]));
+  const webViewHelper = interopDefault(r(d[31]));
+  const reactRedux = r(d[32]);
+  const appMeta = r(d[33]);
+  const lang_1 = r(d[34]);
 
   g.localStorage = ReactNative.AsyncStorage;
   // 全局导航栈：应用所有页面都注册在这里。
@@ -63,8 +61,8 @@ export default function __module_439__(g, r, i, a, m, e, d) {
 
       // 启动配置加载：优先读取远程线路列表（多个 CDN 源依次回退），再拉取 setting 接口。
       this.getJson = async () => {
-        const CryptoJS = r(d[37]);
-        const aesHelper = r(d[38]);
+        const CryptoJS = r(d[35]);
+        const aesHelper = r(d[36]);
         const setting = this.props.setting;
         const timeout = 15000;
         const fallbackConfig =
@@ -193,9 +191,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
                 error.message +
                 "\n\n目前版本為 " +
                 appMeta.version +
-                "版，最新版本為 " +
-                g.setting_version +
-                "版\n\n若仍有問題請截圖到官方Discord群\nhttps://discord.gg/V74p7HM\n#網站與app問題回報\n\n請截圖至網站社群或信箱留言回報問題(Discord 、Telegram ...)\n\n"
+                "版\n\n請到 GitHub 查看相關內容、提交 Issue 或 PR：\nhttps://github.com/Facony/PureJM2\n\n"
             ),
             [
               {
@@ -296,7 +292,6 @@ export default function __module_439__(g, r, i, a, m, e, d) {
       ) {
         const adCacheVersion = this.props.Setting.info.ad_cache_version;
         g.ad_cache_version = adCacheVersion != null ? adCacheVersion : 1;
-        g.setting_version = this.props.Setting.info.version;
       }
     }
 
@@ -352,7 +347,6 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               this.routeNameRef.current = currentName;
             },
           },
-          React.createElement(AppContent.default, null),
           React.createElement(
             StackNavigator.Navigator,
             {
@@ -403,11 +397,6 @@ export default function __module_439__(g, r, i, a, m, e, d) {
             this.renderScreen(
               "NewThemeModal",
               NewThemeModal.default,
-              modalOptions()
-            ),
-            this.renderScreen(
-              "UpdateVersion",
-              UpdateVersionScreen.default,
               modalOptions()
             ),
             this.renderScreen(
