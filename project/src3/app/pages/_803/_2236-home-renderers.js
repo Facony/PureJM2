@@ -108,17 +108,21 @@ export default function __module_2236__(g, r, i, a, m, e, d) {
         })
       ),
       mainList &&
-        mainList.map((entry, index) =>
-          entry.type === "library"
-            ? React.createElement(LibraryEntry, {
-                key: index,
-                item: entry,
-              })
-            : React.createElement(NormalEntry, {
-                key: index,
-                item: entry,
-              })
-        )
+        mainList
+          .filter(
+            (entry) => entry.title !== "禁漫書庫" && entry.title !== "禁漫书库"
+          )
+          .map((entry, index) =>
+            entry.type === "library"
+              ? React.createElement(LibraryEntry, {
+                  key: index,
+                  item: entry,
+                })
+              : React.createElement(NormalEntry, {
+                  key: index,
+                  item: entry,
+                })
+          )
     );
   };
 
