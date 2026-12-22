@@ -348,11 +348,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
         {
           style: [
             listStyles.listBlock,
-            g.darkMode === "1"
-              ? {
-                  backgroundColor: colors.backgroundDark,
-                }
-              : {},
+            uiHelper.getDarkBackgroundStyle(g, colors),
           ],
         },
         React.createElement(
@@ -571,18 +567,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
           React.createElement(
             ReactNative.View,
             {
-              style: [
-                {
-                  backgroundColor: "white",
-                  justifyContent: "center",
-                  padding: 20,
-                },
-                g.darkMode === "1"
-                  ? {
-                      backgroundColor: colors.backgroundDark,
-                    }
-                  : {},
-              ],
+              style: uiHelper.getBottomSheetContainerStyle(g, colors),
             },
             React.createElement(
               ReactNative.View,
@@ -662,11 +647,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                       {
                         style: [
                           styles.titleTitle,
-                          g.darkMode === "1"
-                            ? {
-                                color: colors.textPrimaryDark,
-                              }
-                            : {},
+                          uiHelper.getDarkTextStyle(g, colors),
                         ],
                         numberOfLines: 1,
                       },
@@ -741,11 +722,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                       {
                         style: [
                           styles.titleTitle,
-                          g.darkMode === "1"
-                            ? {
-                                color: colors.textPrimaryDark,
-                              }
-                            : {},
+                          uiHelper.getDarkTextStyle(g, colors),
                         ],
                         numberOfLines: 1,
                       },
@@ -902,7 +879,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                             task_id: item.id,
                           },
                           () => {
-                            ReactNative.Alert.alert(
+                            uiHelper.showConfirmAlert(
                               lang("提示"),
                               lang(
                                 "確定花費「" +
@@ -911,18 +888,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                                   item.name +
                                   "」嗎?"
                               ),
-                              [
-                                {
-                                  text: "Cancel",
-                                },
-                                {
-                                  text: "OK",
-                                  onPress: () => this.sendBuyTitleBadge(),
-                                },
-                              ],
-                              {
-                                cancelable: false,
-                              }
+                              () => this.sendBuyTitleBadge()
                             );
                           }
                         );
@@ -938,14 +904,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                             }
                           : {},
                       ]
-                    : [
-                        styles.item,
-                        g.darkMode === "1"
-                          ? {
-                              backgroundColor: colors.backgroundDark,
-                            }
-                          : {},
-                      ],
+                    : [styles.item, uiHelper.getDarkBackgroundStyle(g, colors)],
               },
               React.createElement(
                 ReactNative.View,
@@ -1020,7 +979,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                             task_id: item.id,
                           },
                           () => {
-                            ReactNative.Alert.alert(
+                            uiHelper.showConfirmAlert(
                               lang("提示"),
                               lang(
                                 "確定花費「" +
@@ -1029,18 +988,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                                   item.content +
                                   "」嗎?"
                               ),
-                              [
-                                {
-                                  text: "Cancel",
-                                },
-                                {
-                                  text: "OK",
-                                  onPress: () => this.sendBuyTitleBadge(),
-                                },
-                              ],
-                              {
-                                cancelable: false,
-                              }
+                              () => this.sendBuyTitleBadge()
                             );
                           }
                         );
@@ -1058,11 +1006,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                         ]
                       : [
                           styles.item,
-                          g.darkMode === "1"
-                            ? {
-                                backgroundColor: colors.backgroundDark,
-                              }
-                            : {},
+                          uiHelper.getDarkBackgroundStyle(g, colors),
                         ],
                 },
                 React.createElement(
@@ -1082,11 +1026,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                           ? [styles.undoneTitle]
                           : [
                               styles.title,
-                              g.darkMode === "1"
-                                ? {
-                                    color: colors.textPrimaryDark,
-                                  }
-                                : {},
+                              uiHelper.getDarkTextStyle(g, colors),
                             ],
                       numberOfLines: 2,
                     },

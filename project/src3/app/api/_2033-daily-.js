@@ -1,6 +1,6 @@
 /*!
  * module 2033
- * deps: [1,155,156,157,159,162,55,2,410,650,651,805,718,729,1429,730,648,2034]
+ * deps: [1,155,156,157,159,162,55,2,410,650,651,805,718,729,1429,730,648,2034,2158]
  */
 export default function __module_2033__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -8,6 +8,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
   });
   e.default = void 0;
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[18]);
   const ReactModule = r(d[6]);
   const React = Object.assign({}, ReactModule, {
     default: ReactModule,
@@ -220,11 +221,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
                 height: 0.4 * windowDimensions.default.window.height,
                 backgroundColor: "white",
               },
-              g.darkMode === "1"
-                ? {
-                    backgroundColor: colors.backgroundDark,
-                  }
-                : {},
+              uiHelper.getDarkBackgroundStyle(g, colors),
             ],
           },
           React.default.createElement(
@@ -234,11 +231,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
                 {
                   fontSize: 16,
                 },
-                g.darkMode === "1"
-                  ? {
-                      color: colors.textPrimaryDark,
-                    }
-                  : {},
+                uiHelper.getDarkTextStyle(g, colors),
               ],
             },
             lang.lang("請先登入")
@@ -255,14 +248,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
       return React.default.createElement(
         ReactNative.View,
         {
-          style: [
-            styles.listBlock,
-            g.darkMode === "1"
-              ? {
-                  backgroundColor: colors.backgroundDark,
-                }
-              : {},
-          ],
+          style: [styles.listBlock, uiHelper.getDarkBackgroundStyle(g, colors)],
         },
         React.default.createElement(
           ReactNative.View,

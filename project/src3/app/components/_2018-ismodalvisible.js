@@ -96,18 +96,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             true
           );
         } else {
-          ReactNative.Alert.alert(
-            lang("提示"),
-            lang("資料夾名稱不得為空"),
-            [
-              {
-                text: "OK",
-              },
-            ],
-            {
-              cancelable: false,
-            }
-          );
+          uiHelper.showOkAlert(lang("提示"), lang("資料夾名稱不得為空"));
         }
       };
       this.sendEditFolder = () => {
@@ -123,62 +112,29 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             true
           );
         } else {
-          ReactNative.Alert.alert(
-            lang("提示"),
-            lang("資料夾名稱不得為空"),
-            [
-              {
-                text: "OK",
-              },
-            ],
-            {
-              cancelable: false,
-            }
-          );
+          uiHelper.showOkAlert(lang("提示"), lang("資料夾名稱不得為空"));
         }
       };
       this.sendDeleteFolder = () => {
         const deleteFolder = this.props.deleteFolder;
         if (this.state.selected !== "") {
-          ReactNative.Alert.alert(
+          uiHelper.showConfirmAlert(
             lang("提示"),
             lang("確定要刪除嗎?"),
-            [
-              {
-                text: "Cancel",
-              },
-              {
-                text: "OK",
-                // 保留原回调的普通函数绑定方式。
-                onPress: function () {
-                  return deleteFolder(
-                    endpoints.API_FAVORITE_FOLDER,
-                    {
-                      type: "del",
-                      folder_id: this.state.selected,
-                    },
-                    true
-                  );
+            // 保留原回调的普通函数绑定方式。
+            function () {
+              return deleteFolder(
+                endpoints.API_FAVORITE_FOLDER,
+                {
+                  type: "del",
+                  folder_id: this.state.selected,
                 },
-              },
-            ],
-            {
-              cancelable: false,
+                true
+              );
             }
           );
         } else {
-          ReactNative.Alert.alert(
-            lang("提示"),
-            lang("資料夾不存在"),
-            [
-              {
-                text: "OK",
-              },
-            ],
-            {
-              cancelable: false,
-            }
-          );
+          uiHelper.showOkAlert(lang("提示"), lang("資料夾不存在"));
         }
       };
       this.sendMoveFolder = () => {
@@ -194,18 +150,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             true
           );
         } else {
-          ReactNative.Alert.alert(
-            lang("提示"),
-            lang("未選取項目"),
-            [
-              {
-                text: "OK",
-              },
-            ],
-            {
-              cancelable: false,
-            }
-          );
+          uiHelper.showOkAlert(lang("提示"), lang("未選取項目"));
         }
       };
       this.sendMoveOutFolder = () => {
@@ -221,18 +166,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             true
           );
         } else {
-          ReactNative.Alert.alert(
-            lang("提示"),
-            lang("未選取項目"),
-            [
-              {
-                text: "OK",
-              },
-            ],
-            {
-              cancelable: false,
-            }
-          );
+          uiHelper.showOkAlert(lang("提示"), lang("未選取項目"));
         }
       };
       this._renderLoadMore = () => {
@@ -257,11 +191,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       justifyContent: "center",
                       marginTop: 20,
                     },
-                    g.darkMode === "1"
-                      ? {
-                          color: colors.textPrimaryDark,
-                        }
-                      : {},
+                    uiHelper.getDarkTextStyle(g, colors),
                   ],
                 },
                 lang("已經到底啦")
@@ -503,11 +433,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         {
           style: [
             favoriteStyles.comicFavoriteListStyle.listBlock,
-            g.darkMode === "1"
-              ? {
-                  backgroundColor: colors.backgroundDark,
-                }
-              : {},
+            uiHelper.getDarkBackgroundStyle(g, colors),
           ],
         },
         React.createElement(
@@ -644,12 +570,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                     React.createElement(
                       ReactNative.Text,
                       {
-                        style:
-                          g.darkMode === "1"
-                            ? {
-                                color: colors.textPrimaryDark,
-                              }
-                            : {},
+                        style: uiHelper.getDarkTextStyle(g, colors),
                         onPress: () => this._onPressButton(isEdit),
                       },
                       lang("取消")
@@ -667,12 +588,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          style:
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                          style: uiHelper.getDarkTextStyle(g, colors),
                           onPress: () => this.sendMoveOutFolder(),
                         },
                         React.createElement(Icon, {
@@ -693,12 +609,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          style:
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                          style: uiHelper.getDarkTextStyle(g, colors),
                           onPress: () => this.setModalFileState(true),
                         },
                         lang("移動")
@@ -716,12 +627,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          style:
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                          style: uiHelper.getDarkTextStyle(g, colors),
                           onPress: () => this.sendDeleteFolder(),
                         },
                         lang("刪除資料夾")
@@ -739,12 +645,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          style:
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                          style: uiHelper.getDarkTextStyle(g, colors),
                           onPress: () => this.setModalFileState(true),
                         },
                         lang("加入資料夾")
@@ -762,12 +663,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          style:
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                          style: uiHelper.getDarkTextStyle(g, colors),
                           onPress: () => this.setModalState(true),
                         },
                         lang("新增資料夾")
@@ -785,12 +681,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          style:
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                          style: uiHelper.getDarkTextStyle(g, colors),
                           onPress: () => this.setEditModalFileState(true),
                         },
                         lang("重新命名")
@@ -805,18 +696,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                     React.createElement(
                       ReactNative.View,
                       {
-                        style: [
-                          {
-                            backgroundColor: "white",
-                            justifyContent: "center",
-                            padding: 20,
-                          },
-                          g.darkMode === "1"
-                            ? {
-                                backgroundColor: colors.backgroundDark,
-                              }
-                            : {},
-                        ],
+                        style: uiHelper.getBottomSheetContainerStyle(g, colors),
                       },
                       React.createElement(
                         ReactNative.TouchableOpacity,
@@ -846,11 +726,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                             {
                               marginBottom: 20,
                             },
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                            uiHelper.getDarkTextStyle(g, colors),
                           ],
                         },
                         lang("選擇資料夾:")
@@ -1033,18 +909,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
           React.createElement(
             ReactNative.View,
             {
-              style: [
-                {
-                  backgroundColor: "white",
-                  justifyContent: "center",
-                  padding: 20,
-                },
-                g.darkMode === "1"
-                  ? {
-                      backgroundColor: colors.backgroundDark,
-                    }
-                  : {},
-              ],
+              style: uiHelper.getBottomSheetContainerStyle(g, colors),
             },
             React.createElement(
               ReactNative.TouchableOpacity,
@@ -1074,11 +939,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                   {
                     marginBottom: 20,
                   },
-                  g.darkMode === "1"
-                    ? {
-                        color: colors.textPrimaryDark,
-                      }
-                    : {},
+                  uiHelper.getDarkTextStyle(g, colors),
                 ],
               },
               lang("重新命名資料夾:")
@@ -1096,11 +957,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                   borderWidth: 1,
                   marginBottom: 20,
                 },
-                g.darkMode === "1"
-                  ? {
-                      color: colors.textPrimaryDark,
-                    }
-                  : {},
+                uiHelper.getDarkTextStyle(g, colors),
               ],
               placeholder: lang("請輸入資料夾名稱"),
               defaultValue: this.state.folderName,
@@ -1125,18 +982,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
           React.createElement(
             ReactNative.View,
             {
-              style: [
-                {
-                  backgroundColor: "white",
-                  justifyContent: "center",
-                  padding: 20,
-                },
-                g.darkMode === "1"
-                  ? {
-                      backgroundColor: colors.backgroundDark,
-                    }
-                  : {},
-              ],
+              style: uiHelper.getBottomSheetContainerStyle(g, colors),
             },
             React.createElement(
               ReactNative.TouchableOpacity,
@@ -1166,11 +1012,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                   {
                     marginBottom: 20,
                   },
-                  g.darkMode === "1"
-                    ? {
-                        color: colors.textPrimaryDark,
-                      }
-                    : {},
+                  uiHelper.getDarkTextStyle(g, colors),
                 ],
               },
               lang("新增資料夾:")
@@ -1188,11 +1030,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                   borderWidth: 1,
                   marginBottom: 20,
                 },
-                g.darkMode === "1"
-                  ? {
-                      color: colors.textPrimaryDark,
-                    }
-                  : {},
+                uiHelper.getDarkTextStyle(g, colors),
               ],
               placeholder: lang("請輸入資料夾名稱"),
               placeholderTextColor: g.darkMode === "1" ? "white" : "black",

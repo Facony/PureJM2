@@ -1,6 +1,6 @@
 /*!
  * module 2050
- * deps: [1,155,156,157,159,162,55,2,2048,650,805,809,1424,810,729,1600,1620,1621,1628,651,1429,648,718]
+ * deps: [1,155,156,157,159,162,55,2,2048,650,805,809,1424,810,729,1600,1620,1621,1628,651,1429,648,718,2158]
  */
 export default function __module_2050__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -8,6 +8,7 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
   });
   e.default = void 0;
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[23]);
   const ReactModule = r(d[6]);
   const React = Object.assign({}, ReactModule, {
     default: ReactModule,
@@ -240,11 +241,7 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
           {
             style: [
               mainStyles.container,
-              g.darkMode === "1"
-                ? {
-                    backgroundColor: colors.backgroundDark,
-                  }
-                : {},
+              uiHelper.getDarkBackgroundStyle(g, colors),
             ],
           },
           weekList === undefined

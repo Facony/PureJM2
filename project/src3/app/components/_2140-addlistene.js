@@ -1,12 +1,13 @@
 /*!
  * module 2140
- * deps: [1,440,155,156,157,159,162,55,2,810,1600,1621,718,729,825,1418,410,2141,650,2142,2143,805,1629,651]
+ * deps: [1,440,155,156,157,159,162,55,2,810,1600,1621,718,729,825,1418,410,2141,650,2142,2143,805,1629,651,2158]
  */
 export default function __module_2140__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[24]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -163,11 +164,7 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
                   paddingLeft: 7,
                   borderLeftColor: colors.secondary,
                 },
-                g.darkMode === "1"
-                  ? {
-                      color: colors.textPrimaryDark,
-                    }
-                  : {},
+                uiHelper.getDarkTextStyle(g, colors),
               ],
             },
             (blogType === "dinner" ? lang("紳夜食堂") : lang("遊戲文庫")) +

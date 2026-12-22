@@ -1,12 +1,13 @@
 /*!
  * module 2047
- * deps: [1,155,156,157,159,162,55,2,2048,410,650,804,805,809,1424,810,729,582,1600,1620,1621,1628]
+ * deps: [1,155,156,157,159,162,55,2,2048,410,650,804,805,809,1424,810,729,582,1600,1620,1621,1628,2158]
  */
 export default function __module_2047__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[22]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -226,11 +227,7 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
           {
             style: [
               mainStyle.container,
-              g.darkMode === "1"
-                ? {
-                    backgroundColor: colors.backgroundDark,
-                  }
-                : {},
+              uiHelper.getDarkBackgroundStyle(g, colors),
             ],
           },
           Main.isMoreListLoading

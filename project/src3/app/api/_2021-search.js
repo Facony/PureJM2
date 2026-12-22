@@ -131,11 +131,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                 height: 0.4 * windowDimensions.default.window.height,
                 backgroundColor: "white",
               },
-              g.darkMode === "1"
-                ? {
-                    backgroundColor: colors.backgroundDark,
-                  }
-                : {},
+              uiHelper.getDarkBackgroundStyle(g, colors),
             ],
           },
           React.default.createElement(
@@ -145,11 +141,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                 {
                   fontSize: 16,
                 },
-                g.darkMode === "1"
-                  ? {
-                      color: colors.textPrimaryDark,
-                    }
-                  : {},
+                uiHelper.getDarkTextStyle(g, colors),
               ],
             },
             lang.lang("請先登入")
@@ -164,11 +156,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
               padding: 20,
               backgroundColor: "white",
             },
-            g.darkMode === "1"
-              ? {
-                  backgroundColor: colors.backgroundDark,
-                }
-              : {},
+            uiHelper.getDarkBackgroundStyle(g, colors),
           ],
         },
         React.default.createElement(

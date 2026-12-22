@@ -549,11 +549,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                 {
                   style: [
                     styles.introIconText,
-                    g.darkMode === "1"
-                      ? {
-                          color: colors.textPrimaryDark,
-                        }
-                      : {},
+                    uiHelper.getDarkTextStyle(g, colors),
                   ],
                 },
                 "" + this.fomatFloat(data.likes, 1)
@@ -584,11 +580,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                 {
                   style: [
                     styles.introIconText,
-                    g.darkMode === "1"
-                      ? {
-                          color: colors.textPrimaryDark,
-                        }
-                      : {},
+                    uiHelper.getDarkTextStyle(g, colors),
                   ],
                 },
                 "" + this.fomatFloat(data.comment_total, 1)
@@ -618,11 +610,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                 {
                   style: [
                     styles.introIconText,
-                    g.darkMode === "1"
-                      ? {
-                          color: colors.textPrimaryDark,
-                        }
-                      : {},
+                    uiHelper.getDarkTextStyle(g, colors),
                   ],
                 },
                 "" + this.fomatFloat(data.total_views, 1)
@@ -664,11 +652,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                 {
                   style: [
                     styles.introIconText,
-                    g.darkMode === "1"
-                      ? {
-                          color: colors.textPrimaryDark,
-                        }
-                      : {},
+                    uiHelper.getDarkTextStyle(g, colors),
                   ],
                 },
                 lang("下載")
@@ -705,11 +689,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                       {
                         style: [
                           styles.introIconText,
-                          g.darkMode === "1"
-                            ? {
-                                color: colors.textPrimaryDark,
-                              }
-                            : {},
+                          uiHelper.getDarkTextStyle(g, colors),
                         ],
                       },
                       trackingState ? lang("已追蹤") : lang("連載通知")
@@ -784,18 +764,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.View,
                 {
-                  style: [
-                    {
-                      backgroundColor: "white",
-                      justifyContent: "center",
-                      padding: 20,
-                    },
-                    g.darkMode === "1"
-                      ? {
-                          backgroundColor: colors.backgroundDark,
-                        }
-                      : {},
-                  ],
+                  style: uiHelper.getBottomSheetContainerStyle(g, colors),
                 },
                 React.createElement(
                   ReactNative.Text,
@@ -807,11 +776,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                         marginLeft: "auto",
                         marginRight: "auto",
                       },
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("收藏正確姿勢")
@@ -854,11 +819,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                     {
                       style: [
                         styles.modalTitle,
-                        g.darkMode === "1"
-                          ? {
-                              color: colors.textPrimaryDark,
-                            }
-                          : {},
+                        uiHelper.getDarkTextStyle(g, colors),
                       ],
                     },
                     lang(
@@ -870,11 +831,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                     {
                       style: [
                         styles.modalTitle,
-                        g.darkMode === "1"
-                          ? {
-                              color: colors.textPrimaryDark,
-                            }
-                          : {},
+                        uiHelper.getDarkTextStyle(g, colors),
                       ],
                     },
                     lang(
@@ -917,11 +874,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.introRowTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("禁漫車")
@@ -946,11 +899,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.introRowTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("描述")
@@ -1007,11 +956,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.introRowTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("作者")
@@ -1038,11 +983,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.introRowTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("登場人物")
@@ -1069,11 +1010,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.introRowTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("作品")

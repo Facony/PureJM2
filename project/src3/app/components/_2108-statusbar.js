@@ -1,12 +1,13 @@
 /*!
  * module 2108
- * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807]
+ * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158]
  */
 export default function __module_2108__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[31]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -203,11 +204,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                     fontSize: 15,
                     padding: 5,
                   },
-                  g.darkMode === "1"
-                    ? {
-                        color: colors.textPrimaryDark,
-                      }
-                    : {},
+                  uiHelper.getDarkTextStyle(g, colors),
                 ],
               },
               subtitle
@@ -233,11 +230,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                     {
                       marginRight: 10,
                     },
-                    g.darkMode === "1"
-                      ? {
-                          color: colors.textPrimaryDark,
-                        }
-                      : {},
+                    uiHelper.getDarkTextStyle(g, colors),
                   ],
                 },
                 currentSortTitle
@@ -619,11 +612,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         {
           style: [
             styles.AndroidSafeArea,
-            g.darkMode === "1"
-              ? {
-                  backgroundColor: colors.backgroundDark,
-                }
-              : {},
+            uiHelper.getDarkBackgroundStyle(g, colors),
           ],
         },
         React.createElement(
@@ -810,18 +799,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.View,
               {
-                style: [
-                  {
-                    backgroundColor: "white",
-                    justifyContent: "center",
-                    padding: 20,
-                  },
-                  g.darkMode === "1"
-                    ? {
-                        backgroundColor: colors.backgroundDark,
-                      }
-                    : {},
-                ],
+                style: uiHelper.getBottomSheetContainerStyle(g, colors),
               },
               React.createElement(
                 ReactNative.Text,
@@ -833,11 +811,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                       marginLeft: "auto",
                       marginRight: "auto",
                     },
-                    g.darkMode === "1"
-                      ? {
-                          color: colors.textPrimaryDark,
-                        }
-                      : {},
+                    uiHelper.getDarkTextStyle(g, colors),
                   ],
                 },
                 lang("搜尋的最佳姿勢？")
@@ -880,11 +854,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("【包含搜尋】")
@@ -894,11 +864,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalContent,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("搜尋全彩[空格][+]人妻,僅顯示全彩且是人妻的本本")
@@ -908,11 +874,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalContent,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("範例:全彩 +人妻")
@@ -922,11 +884,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("【排除搜尋】")
@@ -936,11 +894,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalContent,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("搜尋全彩[空格][-]人妻,顯示全彩並排除人妻的本本")
@@ -950,11 +904,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalContent,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("範例:全彩 -人妻")
@@ -964,11 +914,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalTitle,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("【我都要搜尋】")
@@ -978,11 +924,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalContent,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("搜尋全彩[空格]人妻,會顯示所有包含全彩及人妻的本本")
@@ -992,11 +934,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   {
                     style: [
                       styles.modalContent,
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                      uiHelper.getDarkTextStyle(g, colors),
                     ],
                   },
                   lang("範例:全彩 人妻")
@@ -1028,11 +966,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                   flex: 1,
                   backgroundColor: "white",
                 },
-                g.darkMode === "1"
-                  ? {
-                      backgroundColor: colors.backgroundDark,
-                    }
-                  : {},
+                uiHelper.getDarkBackgroundStyle(g, colors),
               ],
               data: largeListData,
               initialContentOffset: {
@@ -1113,11 +1047,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                     {
                       style: [
                         styles.section,
-                        g.darkMode === "1"
-                          ? {
-                              backgroundColor: colors.backgroundDark,
-                            }
-                          : {},
+                        uiHelper.getDarkBackgroundStyle(g, colors),
                       ],
                     },
                     React.createElement(
@@ -1125,11 +1055,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                       {
                         style: [
                           styles.sectionTitle,
-                          g.darkMode === "1"
-                            ? {
-                                color: colors.textPrimaryDark,
-                              }
-                            : {},
+                          uiHelper.getDarkTextStyle(g, colors),
                         ],
                       },
                       lang("熱門成人主題")
@@ -1175,11 +1101,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                       {
                         style: [
                           styles.section,
-                          g.darkMode === "1"
-                            ? {
-                                backgroundColor: colors.backgroundDark,
-                              }
-                            : {},
+                          uiHelper.getDarkBackgroundStyle(g, colors),
                         ],
                       },
                       React.createElement(
@@ -1187,11 +1109,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                         {
                           style: [
                             styles.sectionTitle,
-                            g.darkMode === "1"
-                              ? {
-                                  color: colors.textPrimaryDark,
-                                }
-                              : {},
+                            uiHelper.getDarkTextStyle(g, colors),
                           ],
                         },
                         lang("搜尋紀錄")
@@ -1289,11 +1207,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                           {
                             style: [
                               styles.section,
-                              g.darkMode === "1"
-                                ? {
-                                    backgroundColor: colors.backgroundDark,
-                                  }
-                                : {},
+                              uiHelper.getDarkBackgroundStyle(g, colors),
                             ],
                           },
                           React.createElement(
@@ -1316,11 +1230,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                             {
                               style: [
                                 styles.randomBlock,
-                                g.darkMode === "1"
-                                  ? {
-                                      backgroundColor: colors.backgroundDark,
-                                    }
-                                  : {},
+                                uiHelper.getDarkBackgroundStyle(g, colors),
                               ],
                             },
                             randomRecommendList.map((item, index) =>
@@ -1368,11 +1278,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                                   borderColor: colors.primary,
                                   borderWidth: 1,
                                 },
-                                g.darkMode === "1"
-                                  ? {
-                                      backgroundColor: colors.backgroundDark,
-                                    }
-                                  : {},
+                                uiHelper.getDarkBackgroundStyle(g, colors),
                               ],
                             },
                             React.createElement(

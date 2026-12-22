@@ -111,11 +111,7 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
               height: 0.4 * windowDimensions.window.height,
               backgroundColor: "white",
             },
-            g.darkMode === "1"
-              ? {
-                  backgroundColor: colors.backgroundDark,
-                }
-              : {},
+            uiHelper.getDarkBackgroundStyle(g, colors),
           ],
         },
         React.createElement(
@@ -125,11 +121,7 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
               {
                 fontSize: 16,
               },
-              g.darkMode === "1"
-                ? {
-                    color: colors.textPrimaryDark,
-                  }
-                : {},
+              uiHelper.getDarkTextStyle(g, colors),
             ],
           },
           lang("請先登入")

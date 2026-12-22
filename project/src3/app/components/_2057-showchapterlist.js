@@ -1,12 +1,13 @@
 /*!
  * module 2057
- * deps: [1,440,155,156,157,159,162,55,2,810,718,729,2058,2059,1653,829,1640,410,2060,650,1425,651,825,1629,647,536]
+ * deps: [1,440,155,156,157,159,162,55,2,810,718,729,2058,2059,1653,829,1640,410,2060,650,1425,651,825,1629,647,536,2158]
  */
 export default function __module_2057__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[26]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -843,11 +844,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                 height: Dimensions.window.height - 80,
                 opacity: 0,
               },
-              g.darkMode === "1"
-                ? {
-                    backgroundColor: colors.backgroundDark,
-                  }
-                : {},
+              uiHelper.getDarkBackgroundStyle(g, colors),
             ],
           },
           React.createElement(
@@ -998,22 +995,13 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                     {
                       padding: 10,
                     },
-                    g.darkMode === "1"
-                      ? {
-                          backgroundColor: colors.backgroundDark,
-                        }
-                      : {},
+                    uiHelper.getDarkBackgroundStyle(g, colors),
                   ],
                 },
                 React.createElement(
                   ReactNative.Text,
                   {
-                    style:
-                      g.darkMode === "1"
-                        ? {
-                            color: colors.textPrimaryDark,
-                          }
-                        : {},
+                    style: uiHelper.getDarkTextStyle(g, colors),
                   },
                   lang("請遵守"),
                   React.createElement(

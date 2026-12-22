@@ -291,11 +291,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
             {
               style: [
                 textStyle != null ? textStyle : {},
-                g.darkMode === "1"
-                  ? {
-                      color: colors.textPrimaryDark,
-                    }
-                  : {},
+                uiHelper.getDarkTextStyle(g, colors),
               ],
             },
             lang("收藏")

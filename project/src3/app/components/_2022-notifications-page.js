@@ -1,12 +1,13 @@
 /*!
  * module 2022
- * deps: [1,440,448,481,58,459,55,2,729,655,651,730,810,410,648,650,852,718,825,732,1629,2023]
+ * deps: [1,440,448,481,58,459,55,2,729,655,651,730,810,410,648,650,852,718,825,732,1629,2023,2158]
  */
 export default function __module_2022__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
+  const uiHelper = r(d[22]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -492,11 +493,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
               height: 0.4 * windowDimensions.window.height,
               backgroundColor: "white",
             },
-            g.darkMode === "1"
-              ? {
-                  backgroundColor: colors.backgroundDark,
-                }
-              : {},
+            uiHelper.getDarkBackgroundStyle(g, colors),
           ],
         },
         React.createElement(
@@ -506,11 +503,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
               {
                 fontSize: 16,
               },
-              g.darkMode === "1"
-                ? {
-                    color: colors.textPrimaryDark,
-                  }
-                : {},
+              uiHelper.getDarkTextStyle(g, colors),
             ],
           },
           lang("請先登入")
