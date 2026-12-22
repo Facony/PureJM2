@@ -7,6 +7,26 @@
 
 ## [Unreleased]
 
+## [1.8.2-r10] - 2026-12-22
+
+### 变更
+
+- **`project/src3/app` 代码质量工具链**：新增 Prettier 配置并统一 136 个业务模块
+  的格式；接入 ESLint（`no-unused-vars`、`no-undef`、`no-implicit-globals`、
+  `no-unreachable`、`react-hooks` 等规则），修复全部 21 个基线问题；新增 AST 旧语法/
+  重复 helper 扫描脚本 `tools/qa/check-legacy-syntax.cjs` 与模块依赖分析脚本
+  `tools/qa/analyze-deps.cjs`，统一通过 `npm run qa:all` 执行检查。
+- **旧 Babel interop 样板清理**：将 5 个 API 模块中约 30 行的内联
+  `interopRequireWildcard` 命名空间拷贝逻辑统一为简洁的 React 模块引用方式。
+- **模块元数据同步**：将 41 个 `app` 模块文件头的 `deps` 注释与 `registry.js`
+  注册依赖保持一致（仅同步注释，不改变运行逻辑）。
+
+### 修复
+
+- **线路状态索引作用域错误**：`api/_2125-setting.js` 的 `matchedIndex` 原先在 `for`
+  初始化块中声明，循环外返回时会触发引用错误；已将其声明移出循环，修复延迟处于
+  中间区间时的线路状态计算。
+
 ## [1.8.2-r9] - 2026-12-22
 
 ### 变更
