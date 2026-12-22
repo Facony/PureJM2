@@ -1,6 +1,6 @@
 /*!
  * module 439
- * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2051,2052,2053,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,2135,2043,2139,2140,2144,825,2146,1640,650,607,2147,1628,2152,2153,2154,2155,648,2156,410,649,651,679,683]
+ * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2051,2052,2053,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,2135,2043,2139,825,2146,1640,650,607,2147,1628,2152,2153,2154,2155,648,2156,410,649,651,679,683]
  */
 export default function __module_439__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -36,24 +36,22 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const RedeemJChargeScreen = interopDefault(r(d[26]));
   const VideoListScreen = interopDefault(r(d[27]));
   const VideoViewScreen = interopDefault(r(d[28]));
-  const BlogListScreen = interopDefault(r(d[29]));
-  const BlogViewScreen = interopDefault(r(d[30]));
-  const navigation = r(d[31]);
-  const AppContent = interopDefault(r(d[32]));
-  const Toast = interopDefault(r(d[33]));
-  const apiEndpoints = r(d[34]);
-  const reactNativeScreens = r(d[35]);
-  const nativeStack = r(d[36]);
-  const utils = interopDefault(r(d[37]));
-  const GameAdScreen = interopDefault(r(d[38]));
-  const DownloadPageScreen = interopDefault(r(d[39]));
-  const exceptionHandler = r(d[40]);
-  const FullScreenAdScreen = interopDefault(r(d[41]));
-  const apiClient = interopDefault(r(d[42]));
-  const webViewHelper = interopDefault(r(d[43]));
-  const reactRedux = r(d[44]);
-  const appMeta = r(d[45]);
-  const lang_1 = r(d[46]);
+  const navigation = r(d[29]);
+  const AppContent = interopDefault(r(d[30]));
+  const Toast = interopDefault(r(d[31]));
+  const apiEndpoints = r(d[32]);
+  const reactNativeScreens = r(d[33]);
+  const nativeStack = r(d[34]);
+  const utils = interopDefault(r(d[35]));
+  const GameAdScreen = interopDefault(r(d[36]));
+  const DownloadPageScreen = interopDefault(r(d[37]));
+  const exceptionHandler = r(d[38]);
+  const FullScreenAdScreen = interopDefault(r(d[39]));
+  const apiClient = interopDefault(r(d[40]));
+  const webViewHelper = interopDefault(r(d[41]));
+  const reactRedux = r(d[42]);
+  const appMeta = r(d[43]);
+  const lang_1 = r(d[44]);
 
   g.localStorage = ReactNative.AsyncStorage;
   // 全局导航栈：应用所有页面都注册在这里。
@@ -72,8 +70,8 @@ export default function __module_439__(g, r, i, a, m, e, d) {
 
       // 启动配置加载：优先读取远程线路列表（多个 CDN 源依次回退），再拉取 setting 接口。
       this.getJson = async () => {
-        const CryptoJS = r(d[47]);
-        const aesHelper = r(d[48]);
+        const CryptoJS = r(d[45]);
+        const aesHelper = r(d[46]);
         const setting = this.props.setting;
         const timeout = 15000;
         const fallbackConfig =
@@ -441,8 +439,6 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               VideoViewScreen.default,
               baseOptions
             ),
-            this.renderScreen("BlogList", BlogListScreen.default, baseOptions),
-            this.renderScreen("BlogView", BlogViewScreen.default, baseOptions),
             this.renderScreen(
               "DownloadPage",
               DownloadPageScreen.default,

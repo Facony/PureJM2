@@ -42,8 +42,6 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   e.API_FORUM_LIST = "https://www.cdnxxx-proxy.xyz/forum";
   e.API_COMMENT_SEND = "https://www.cdnxxx-proxy.xyz/comment";
   e.API_COMMENT_VOTE = "https://www.cdnxxx-proxy.xyz/comment_vote";
-  e.API_BLOGS_LIST = "https://www.cdnxxx-proxy.xyz/blogs";
-  e.API_BLOG_INFO = "https://www.cdnxxx-proxy.xyz/blog";
 
   // 收藏、点赞、历史记录
   e.API_FAVORITE_LIST = "https://www.cdnxxx-proxy.xyz/favorite";

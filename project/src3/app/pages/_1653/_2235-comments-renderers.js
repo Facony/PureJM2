@@ -204,7 +204,6 @@ export default function __module_2235__(g, r, i, a, m, e, d) {
 
   const renderLoadMore = (ctx) => {
     const props = ctx.props;
-    const isBlogView = props.isBlogView;
     const isMemberSite = props.isMemberSite;
     const Forum = props.Forum;
     const isLoadFinishedAll = ctx.state.isLoadFinishedAll;
@@ -282,12 +281,6 @@ export default function __module_2235__(g, r, i, a, m, e, d) {
             alignSelf: "center",
             marginTop: 20,
             marginBottom: 40,
-          },
-          isBlogView && {
-            width: 40,
-            height: 40,
-            marginTop: 10,
-            marginBottom: 0,
           },
         ],
       });

@@ -150,10 +150,6 @@ export default function __module_808__(g, r, i, a, m, e, d) {
             icon: "bolt",
           }),
           React.createElement(HeaderIconButton, {
-            onPress: () => navigation.navigate("BlogList"),
-            icon: "utensils",
-          }),
-          React.createElement(HeaderIconButton, {
             onPress: () => navigation.navigate("Week"),
             icon: "calendar",
           }),
