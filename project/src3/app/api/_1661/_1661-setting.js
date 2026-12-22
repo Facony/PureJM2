@@ -1,6 +1,6 @@
 /*!
  * module 1661
- * deps: [1,155,156,157,159,162,55,2,808,1424,729,1662,810,825,1868,410,650,1620,1621,1628,1600,805,1629,718,809,651,1869,1630,1870,648,2170]
+ * deps: [1,155,156,157,159,162,55,2,808,1424,729,1662,810,825,1868,410,650,1620,1621,1628,1600,805,1629,718,809,651,1869,1630,1870,648,2170,2180]
  */
 export default function __module_1661__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -26,8 +26,8 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
   const commonStyles = r(d[24]);
   const mainScrollHandler = r(d[26]);
   const webView = r(d[27]);
-  const apiClient = interopDefault(r(d[29]));
   const renderStickeyHeader = r(d[30]).renderStickeyHeader;
+  const { initMyTags, initData, onEndReach } = r(d[31]);
 
   // 分类页：展示分类筛选列表，支持排序、收藏标签管理、分页加载与底部广告位。
   // 加载指示器配置与当前列表筛选状态（跨实例共享分页参数）。
@@ -49,41 +49,8 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
         headerHeight: 0,
         myTags: [],
       };
-      // 登录后加载「我的收藏标签」，用于顶部标签快捷筛选。
-      this.initMyTags = () => {
-        this.setState({
-          isLoading: true,
-        });
-        apiClient.default.fetchGet(
-          apiEndpoints.API_TAGS_FAVORITE,
-          "",
-          (response) => {
-            const list = response.data.list;
-            this.setState({
-              myTags: list,
-            });
-          }
-        );
-      };
-      // 按路由参数（slug/order）与分页状态加载分类列表与筛选列表。
-      this.initData = () => {
-        const { categories, categoriesFilter, route } = this.props;
-        const slug =
-          route && route.params && route.params.slug ? route.params.slug : 0;
-        const order =
-          this.props.route.params && this.props.route.params.order
-            ? this.props.route.params.order
-            : "";
-        queryState.c = slug;
-        queryState.page = 1;
-        queryState.o = order;
-        categoriesFilter(
-          apiEndpoints.API_CATEGORIES_FILTER_LIST,
-          queryState,
-          true
-        );
-        categories(apiEndpoints.API_CATEGORIES_LIST, {}, true);
-      };
+      this.initMyTags = () => initMyTags(this);
+      this.initData = () => initData(this, queryState);
       this.renderEngSite = () =>
         React.createElement(
           ReactNative.View,
@@ -159,35 +126,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
         });
       };
       this._renderStickeyHeader = () => renderStickeyHeader(this);
-      this._onEndReach = () => {
-        setTimeout(() => {
-          this.FlatListRef.endLoading();
-          const { CategoriesState, categoriesFilter, route } = this.props;
-          if (
-            (CategoriesState.searchList &&
-              CategoriesState.searchList.content.length) >=
-            parseInt(
-              CategoriesState.searchList && CategoriesState.searchList.total
-            )
-          ) {
-            this.setState({
-              isAllLoaded: true,
-            });
-            return false;
-          }
-          const slug =
-            route && route.params && route.params.slug ? route.params.slug : "";
-          queryState.c = slug;
-          queryState.page += 1;
-          categoriesFilter(
-            apiEndpoints.API_CATEGORIES_FILTER_LIST,
-            queryState,
-            true,
-            true
-          );
-          this.onEndReachedCalledDuringMomentum = true;
-        }, 2000);
-      };
+      this._onEndReach = () => onEndReach(this, queryState);
       this.onEndReachedCalledDuringMomentum = true;
       this.FlatListRef = React.createRef();
       this.headerY = ReactNative.Animated.multiply(

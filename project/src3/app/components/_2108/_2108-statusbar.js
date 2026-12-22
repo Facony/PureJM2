@@ -1,6 +1,6 @@
 /*!
  * module 2108
- * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160,2171]
+ * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160,2171,2177]
  */
 export default function __module_2108__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -32,7 +32,6 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
   const SortModal = interopDefault(r(d[25])).default;
   const BottomSheet = interopDefault(r(d[26])).default;
   const Dimensions = interopDefault(r(d[27])).default;
-  const apiUtils = interopDefault(r(d[28])).default;
 
   const pagination = {
     page: 1,
@@ -63,6 +62,18 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     renderSearchFloatButtons,
     renderSearchIndexPath,
   } = r(d[33]);
+  const {
+    initData,
+    onRefresh,
+    onClear,
+    searchSubmit,
+    onPressTag,
+    onChangeText,
+    setHistory,
+    delHistory,
+    cleanHistory,
+    onEndReach,
+  } = r(d[34]);
 
   // 搜索页：漫画搜索（含排序/分页）、视频与小电影跳转、搜索历史与热门标签、随机推荐和搜索技巧弹窗。
   class SearchPage extends React.Component {
@@ -91,154 +102,16 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       this._renderHeader = (subtitle) =>
         renderSearchHeader(this, g, sortOptions, subtitle);
       this._renderFloatButtons = () => renderSearchFloatButtons(this);
-      this.initData = (showLoading = false) => {
-        const { search, randomRecommend, route } = this.props;
-        randomRecommend(endpoints.API_COMBIC_RANDOM_RECOMMEND, {}, true);
-        const searchText = route.params && route.params.searchText;
-        this.setState({
-          text: searchText != null ? searchText : "",
-          sort: "",
-        });
-        search(
-          endpoints.API_COMBIC_SEARCH,
-          {
-            search_query: searchText != null ? searchText : "",
-            page: 1,
-          },
-          true,
-          false,
-          showLoading
-        );
-        ReactNative.AsyncStorage.getItem("searchHistory").then((raw) => {
-          const searchHistory = raw ? JSON.parse(raw) : [];
-          this.setState(
-            {
-              searchHistory,
-            },
-            () => {
-              if (searchText) {
-                this.setHistory(searchText);
-              }
-            }
-          );
-        });
-        apiUtils.fetchSkipEc(
-          endpoints.API_COMBIC_HOT_TAGS,
-          {},
-          (response) => {
-            if (response.data && response.data.length > 0) {
-              this.setState({
-                hotTags: response.data,
-              });
-            }
-          },
-          () => {}
-        );
-      };
-      this._onRefresh = () => {
-        const { search, route } = this.props;
-        const searchText = route.params && route.params.searchText;
-        this.setState({
-          text: searchText != null ? searchText : "",
-          sort: "",
-        });
-        pagination.page = 1;
-        search(
-          endpoints.API_COMBIC_SEARCH,
-          {
-            search_query: searchText != null ? searchText : "",
-            page: 1,
-          },
-          true,
-          false,
-          true
-        );
-      };
+      this.initData = (showLoading = false) => initData(this, showLoading);
+      this._onRefresh = () => onRefresh(this, pagination);
       this._renderIndexPath = ({ row }) => renderSearchIndexPath(this, row);
-      this.onClear = () => {
-        this.setState({
-          text: "",
-        });
-        navigation.setParams({
-          searchText: "",
-        });
-      };
-      this.searchSubmit = () => {
-        const state = this.state;
-        const searchSelection = state.searchSelection;
-        const text = state.text;
-        if (searchSelection === "comic") {
-          navigation.setParams({
-            searchText: this.state.text,
-          });
-        }
-        if (searchSelection === "video") {
-          navigation.navigate("VideoList", {
-            search_query: text,
-            video_type: "video",
-          });
-        }
-        if (searchSelection === "movie") {
-          navigation.navigate("VideoList", {
-            search_query: text,
-            video_type: "movie",
-          });
-        }
-      };
-      this.onPressTag = (tag) => {
-        this.setState(
-          {
-            text: tag,
-          },
-          () => {
-            this.searchSubmit();
-          }
-        );
-      };
-      this.onChangeText = (text) => {
-        this.setState({
-          text,
-        });
-      };
-      this.setHistory = (keyword) => {
-        if (keyword !== "") {
-          const history = this.state.searchHistory;
-          if (history.filter((item) => item.title === keyword).length === 0) {
-            if (history.length >= 5) {
-              history.pop();
-            }
-            history.unshift({
-              title: keyword,
-            });
-            this.setState({
-              searchHistory: history,
-            });
-            ReactNative.AsyncStorage.setItem(
-              "searchHistory",
-              JSON.stringify(history)
-            );
-          }
-        }
-      };
-      this.delHistory = (keyword) => {
-        if (keyword !== "") {
-          let history = this.state.searchHistory;
-          history = history.filter((item) => item.title !== keyword);
-          this.setState({
-            searchHistory: history,
-          });
-          ReactNative.AsyncStorage.setItem(
-            "searchHistory",
-            JSON.stringify(history)
-          );
-        }
-      };
-      this.cleanHistory = () => {
-        this.setState({
-          searchHistory: [],
-        });
-        ReactNative.AsyncStorage.setItem("searchHistory", JSON.stringify([]));
-      };
+      this.onClear = () => onClear(this);
+      this.searchSubmit = () => searchSubmit(this);
+      this.onPressTag = (tag) => onPressTag(this, tag);
+      this.onChangeText = (text) => onChangeText(this, text);
+      this.setHistory = (keyword) => setHistory(this, keyword);
+      this.delHistory = (keyword) => delHistory(this, keyword);
+      this.cleanHistory = () => cleanHistory(this);
       this.toggleSortModal = () => {
         this.setState({
           showSortModal: !this.state.showSortModal,
@@ -261,35 +134,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
           true
         );
       };
-      this._onEndReach = () => {
-        const search = this.props.search;
-        const Search = this.props.Search;
-        setTimeout(() => {
-          this.FlatListRef.endLoading();
-          if (
-            (Search.searchList == null
-              ? undefined
-              : Search.searchList.content.length) >=
-            parseInt(Search.searchList.total)
-          ) {
-            this.setState({
-              isAllLoaded: true,
-            });
-            return false;
-          }
-          pagination.page += 1;
-          search(
-            endpoints.API_COMBIC_SEARCH,
-            {
-              search_query: this.state.text,
-              page: 1,
-              o: this.state.sort,
-            },
-            false,
-            true
-          );
-        }, 1000);
-      };
+      this._onEndReach = () => onEndReach(this, pagination);
     }
 
     componentDidUpdate(prevProps, prevState) {

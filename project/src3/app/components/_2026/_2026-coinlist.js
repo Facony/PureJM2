@@ -1,6 +1,6 @@
 /*!
  * module 2026
- * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807,2158,2161,2169]
+ * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807,2158,2161,2169,2179,2183]
  */
 export default function __module_2026__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,18 +20,28 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
   const Dimensions = interopDefault(r(d[14])).default;
   const dragSort = r(d[15]);
   const Progress = r(d[17]);
-  const endpoints = r(d[18]);
   const achievementActions = r(d[19]);
   const authActions = r(d[20]);
   const BottomSheet = interopDefault(r(d[21])).default;
   const globalStyles = r(d[22]);
-  const apiClient = interopDefault(r(d[23])).default;
 
   const LIST_WIDTH = Dimensions.window.width - 10;
   const ITEM_WIDTH = 0.25 * (Dimensions.window.width - 10);
 
   const { listStyles, styles } = r(d[28]);
   const renderAchievementItem = r(d[29]).renderAchievementItem;
+  const {
+    getCoinExpList,
+    initData,
+    onPressButton,
+    onPressCancel,
+    sendSetTitleBadge,
+    sendBuyTitleBadge,
+    refresh,
+    setModal,
+    onEndReach,
+  } = r(d[30]);
+  const updateAchievement = r(d[31]).updateAchievement;
 
   // 成就称号/勋章列表：筛选、排序拖拽、购买未完成项、设置当前称号/勋章、金币与经验进度弹层。
   class AchievementPanel extends React.Component {
@@ -46,136 +56,15 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
         coinList: [],
         expList: [],
       };
-      this.getCoinExpList = () => {
-        let query = {
-          type: "coin",
-        };
-        apiClient.fetchGet(endpoints.API_TASKS_LIST, query, (response) => {
-          const list = response.data.list;
-          this.setState({
-            coinList: list,
-          });
-        });
-        query = {
-          type: "exp",
-        };
-        apiClient.fetchGet(endpoints.API_TASKS_LIST, query, (response) => {
-          const list = response.data.list;
-          this.setState({
-            expList: list,
-          });
-        });
-      };
-      this.initData = () => {
-        this.props.achievement(
-          endpoints.API_TASKS_LIST,
-          {
-            task_id: this.state.activeCard,
-            type: this.state.selected,
-          },
-          true
-        );
-      };
-      this._onPressButton = (isSorting) => {
-        this.setState(
-          {
-            isSorting: !isSorting,
-          },
-          () => {
-            this.props.setBadgeSorting(!isSorting);
-          }
-        );
-        if (this.state.selected === "badge" && !isSorting) {
-          g.toastBottom.show(
-            lang("請長按勳章開始排序"),
-            uiHelper.createToastOptions("success", 5000)
-          );
-        }
-        if (
-          this.state.selected === "badge" &&
-          isSorting &&
-          this.state.sortArray
-        ) {
-          this.sendSetTitleBadge();
-        }
-        if (
-          this.state.selected === "title" &&
-          isSorting &&
-          this.props.Member.memberInfo.level_name !== this.state.activeCard
-        ) {
-          this.sendSetTitleBadge();
-        }
-      };
-      this._onPressCancel = (isSorting) => {
-        this.setState(
-          {
-            isSorting: !isSorting,
-          },
-          () => {
-            this.props.setBadgeSorting(!isSorting);
-            if (this.state.selected === "title") {
-              this.setState({
-                activeCard: this.props.Member.memberInfo.level_name,
-              });
-            }
-          }
-        );
-      };
-      this.sendSetTitleBadge = () => {
-        if (this.state.selected === "title") {
-          this.props.setTitle(
-            endpoints.API_TASKS_LIST,
-            {
-              type: "title",
-              uid: this.props.Member.memberInfo.uid,
-              task_id: this.state.task_id,
-            },
-            true
-          );
-        }
-        if (this.state.selected === "badge") {
-          this.props.setTitle(
-            endpoints.API_TASKS_LIST,
-            {
-              type: "badge",
-              uid: this.props.Member.memberInfo.uid,
-              new_sort_ids: this.state.sortArray.toString(),
-            },
-            true
-          );
-        }
-      };
-      this.sendBuyTitleBadge = () => {
-        this.props.buyTitle(
-          endpoints.API_TASKS_BUY_LIST,
-          {
-            uid: this.props.Member.memberInfo.uid,
-            task_id: this.state.task_id,
-          },
-          true
-        );
-      };
-      this.refresh = () => {
-        this.props.login(endpoints.API_MEMBER_LOGIN, {}, true);
-        this.props.achievement(
-          endpoints.API_TASKS_LIST,
-          {
-            filter: this.state.filter,
-            type: this.state.selected,
-          },
-          true
-        );
-      };
-      this.setModal = (visible) => {
-        this.setState({
-          isVisible: visible,
-        });
-      };
-      this._onEndReach = () => {
-        setTimeout(() => {
-          this.props.onEndReached();
-        }, 2000);
-      };
+      this.getCoinExpList = () => getCoinExpList(this);
+      this.initData = () => initData(this);
+      this._onPressButton = (isSorting) => onPressButton(this, isSorting, g);
+      this._onPressCancel = (isSorting) => onPressCancel(this, isSorting);
+      this.sendSetTitleBadge = () => sendSetTitleBadge(this);
+      this.sendBuyTitleBadge = () => sendBuyTitleBadge(this);
+      this.refresh = () => refresh(this);
+      this.setModal = (visible) => setModal(this, visible);
+      this._onEndReach = () => onEndReach(this);
     }
 
     componentDidMount() {
@@ -188,51 +77,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      const Achievement = this.props.Achievement;
-      if (
-        prevProps.Achievement.isLoading === true &&
-        Achievement.isLoading === false &&
-        parseInt(Achievement.achievementList.total, 10) ===
-          (Achievement.achievementList.list == null
-            ? undefined
-            : Achievement.achievementList.list.length)
-      ) {
-        this.setState({
-          isAllLoaded: true,
-        });
-      }
-      if (
-        prevProps.Achievement.isSetTitleLoading &&
-        !Achievement.isSetTitleLoading
-      ) {
-        const titleMessage =
-          Achievement.setTitleInfo.code === 200
-            ? Achievement.setTitleInfo.data.msg
-            : Achievement.setTitleInfo.errorMsg;
-        const titleType =
-          Achievement.setTitleInfo.code !== 200 ? "danger" : "success";
-        const titleToastOptions = uiHelper.createToastOptions(titleType);
-        if (titleType === "success") {
-          setTimeout(() => this.refresh(), 500);
-        }
-        g.toastTop.show(titleMessage, titleToastOptions);
-      }
-      if (
-        prevProps.Achievement.isBuyTitleLoading &&
-        !Achievement.isBuyTitleLoading
-      ) {
-        const buyMessage =
-          Achievement.buyTitleInfo.code === 200
-            ? Achievement.buyTitleInfo.data.msg
-            : Achievement.buyTitleInfo.errorMsg;
-        const buyType =
-          Achievement.buyTitleInfo.code !== 200 ? "danger" : "success";
-        const buyToastOptions = uiHelper.createToastOptions(buyType);
-        if (buyType === "success") {
-          setTimeout(() => this.refresh(), 500);
-        }
-        g.toastTop.show(buyMessage, buyToastOptions);
-      }
+      updateAchievement(this, g, prevProps);
     }
 
     onValueChange(value) {

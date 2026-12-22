@@ -1,6 +1,6 @@
 /*!
  * module 2139
- * deps: [1,440,155,156,157,159,162,55,1630,2,730,2048,650,410,2044,805,2045,1424,729,1629,718,649,651,648,655,679]
+ * deps: [1,440,155,156,157,159,162,55,1630,2,730,2048,650,410,2044,805,2045,1424,729,1629,718,649,651,648,655,679,2184]
  */
 export default function __module_2139__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -24,9 +24,9 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
   const Dimensions = interopDefault(r(d[20])).default;
   const appVersion = r(d[21]);
   const lang = r(d[22]).lang;
-  const apiClient = interopDefault(r(d[23])).default;
   const utils = r(d[24]);
   const sign = r(d[25]);
+  const { handleBackButtonClick, onPressHDBtn } = r(d[26]);
 
   const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
@@ -104,44 +104,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
         showBanner: true,
         showAd: true,
       };
-      this.handleBackButtonClick = () => {
-        this.setState({
-          showAd: false,
-        });
-      };
-      this.onPressHDBtn = (url) => {
-        ReactNative.Linking.openURL(url);
-        ReactNative.AsyncStorage.getItem("movie_url_check")
-          .then(async (cachedTimestamp) => {
-            const now = Date.now();
-            if (
-              cachedTimestamp &&
-              !(now - parseInt(cachedTimestamp, 10) >= 3600000)
-            ) {
-              return;
-            }
-            const newTimestamp = Date.now().toString();
-            try {
-              await ReactNative.AsyncStorage.setItem(
-                "movie_url_check",
-                newTimestamp
-              );
-            } catch (error) {
-              console.error("無法記錄時間戳：", error);
-            }
-            const response = await fetch(url);
-            const responseText = JSON.stringify(response);
-            if (response.status !== 200) {
-              apiClient.fetchPost(apiConfig.API_ERROR_LOG, {
-                message: responseText + ", " + encodeURIComponent(url),
-                user_agent: g.ua,
-              });
-            }
-          })
-          .catch((error) => {
-            console.error("發生錯誤：", error);
-          });
-      };
+      this.handleBackButtonClick = () => handleBackButtonClick(this);
+      this.onPressHDBtn = (url) => onPressHDBtn(this, g, url);
     }
 
     componentDidMount() {

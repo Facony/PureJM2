@@ -1,13 +1,12 @@
 /*!
  * module 2144
- * deps: [1,155,156,157,159,162,55,2,729,2048,1629,718,1630,410,2141,650,805,1628,651,1424,829,810,1653,825,1425,2062,2142,655,2158]
+ * deps: [1,155,156,157,159,162,55,2,729,2048,1629,718,1630,410,2141,650,805,1628,651,1424,829,810,1653,825,1425,2062,2142,655,2158,2185]
  */
 export default function __module_2144__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[28]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -31,6 +30,14 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
   const Share = interopDefault(r(d[25])).default;
   const RelatedBlogCard = interopDefault(r(d[26])).default;
   const utils = r(d[27]);
+  const {
+    handleBackButtonClick,
+    initData,
+    handleWebViewMessage,
+    handleWebViewLoadEnd,
+    injectJS,
+    updateBlogDetail,
+  } = r(d[29]);
 
   const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
@@ -93,69 +100,15 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
         reload: false,
         webViewHeight: 0,
       };
-      this.handleBackButtonClick = () => {
-        this.setState({
-          showAd: false,
-        });
-      };
-      this.initData = () => {
-        const props = this.props;
-        const loadBlog = props.blog;
-        const blogId = props.route.params.id;
-        loadBlog(
-          endpoints.API_BLOG_INFO,
-          {
-            id: blogId,
-          },
-          true
-        );
-      };
-      this.handleWebViewMessage = (event) => {
-        const height = Number(event.nativeEvent.data);
-        if (!isNaN(height) && height > 0) {
-          this.setState({
-            webViewHeight: height,
-          });
-        }
-      };
-      this.handleWebViewLoadEnd = () => {
-        this.webViewRef.injectJavaScript(
-          "window.ReactNativeWebView.postMessage(document.body.scrollHeight)"
-        );
-        this.setState({
-          loadEnd: true,
-        });
-      };
-      this.injectJS = () =>
-        "\n            setTimeout(function () {\n                window.ReactNativeWebView.postMessage(document.getElementById('blog_content').offsetHeight);\n            }, 500);\n            ";
+      this.handleBackButtonClick = () => handleBackButtonClick(this);
+      this.initData = () => initData(this);
+      this.handleWebViewMessage = (event) => handleWebViewMessage(this, event);
+      this.handleWebViewLoadEnd = () => handleWebViewLoadEnd(this);
+      this.injectJS = () => injectJS();
     }
 
     componentDidUpdate(prevProps) {
-      const props = this.props;
-      const Favorite = props.Favorite;
-      const Blogs = props.Blogs;
-      if (prevProps.Blogs.isBlogLoading && !this.props.Blogs.isBlogLoading) {
-        this.setState({
-          isLiked: Blogs.blog == null ? undefined : Blogs.blog.info.is_liked,
-        });
-      }
-      if (
-        prevProps.Favorite.isLikeLoading === true &&
-        Favorite.isLikeLoading === false
-      ) {
-        const message =
-          Favorite.likeResult.code === 200
-            ? Favorite.likeResult.data.msg
-            : Favorite.likeResult.errorMsg;
-        const type = Favorite.likeResult.code !== 200 ? "danger" : "success";
-        const toastOptions = uiHelper.createToastOptions(type);
-        if (type === "success") {
-          this.setState({
-            isLiked: true,
-          });
-        }
-        g.toastTop.show(message, toastOptions);
-      }
+      updateBlogDetail(this, g, prevProps);
     }
 
     componentDidMount() {

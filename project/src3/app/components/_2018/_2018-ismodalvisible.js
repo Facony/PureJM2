@@ -1,6 +1,6 @@
 /*!
  * module 2018
- * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158,2173]
+ * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158,2173,2178,2182]
  */
 export default function __module_2018__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -9,12 +9,19 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
   const interopDefault = r(d[0]);
   const uiHelper = r(d[23]);
   const updateFavoriteList = r(d[24]).updateFavoriteList;
+  const {
+    sendAddFolder,
+    sendEditFolder,
+    sendDeleteFolder,
+    sendMoveFolder,
+    sendMoveOutFolder,
+  } = r(d[25]);
+  const { renderLoadMore, renderItem } = r(d[26]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
   const favoriteStyles = r(d[8]);
   const FastImage = interopDefault(r(d[9])).default;
-  const FavoriteCard = interopDefault(r(d[10])).default;
   const colors = r(d[11]).colors;
   const lang = r(d[12]).lang;
   const Icon = interopDefault(r(d[13])).default;
@@ -85,156 +92,12 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
           isEdit: !isEdit,
         });
       };
-      this.sendAddFolder = () => {
-        const addFolder = this.props.addFolder;
-        if (this.state.folderName !== "") {
-          addFolder(
-            endpoints.API_FAVORITE_FOLDER,
-            {
-              type: "add",
-              folder_name: this.state.folderName,
-            },
-            true
-          );
-        } else {
-          uiHelper.showOkAlert(lang("提示"), lang("資料夾名稱不得為空"));
-        }
-      };
-      this.sendEditFolder = () => {
-        const editFolder = this.props.editFolder;
-        if (this.state.folderName !== "") {
-          editFolder(
-            endpoints.API_FAVORITE_FOLDER,
-            {
-              type: "edit",
-              folder_id: this.state.selected,
-              folder_name: this.state.folderName,
-            },
-            true
-          );
-        } else {
-          uiHelper.showOkAlert(lang("提示"), lang("資料夾名稱不得為空"));
-        }
-      };
-      this.sendDeleteFolder = () => {
-        const deleteFolder = this.props.deleteFolder;
-        if (this.state.selected !== "") {
-          uiHelper.showConfirmAlert(
-            lang("提示"),
-            lang("確定要刪除嗎?"),
-            // 保留原回调的普通函数绑定方式。
-            function () {
-              return deleteFolder(
-                endpoints.API_FAVORITE_FOLDER,
-                {
-                  type: "del",
-                  folder_id: this.state.selected,
-                },
-                true
-              );
-            }
-          );
-        } else {
-          uiHelper.showOkAlert(lang("提示"), lang("資料夾不存在"));
-        }
-      };
-      this.sendMoveFolder = () => {
-        const moveFolder = this.props.moveFolder;
-        if (this.state.itemSelectedList.join(",") !== "") {
-          moveFolder(
-            endpoints.API_FAVORITE_FOLDER,
-            {
-              type: "move",
-              folder_id: this.state.selectedMove,
-              aid: this.state.itemSelectedList.join(","),
-            },
-            true
-          );
-        } else {
-          uiHelper.showOkAlert(lang("提示"), lang("未選取項目"));
-        }
-      };
-      this.sendMoveOutFolder = () => {
-        const moveFolder = this.props.moveFolder;
-        if (this.state.itemSelectedList.join(",") !== "") {
-          moveFolder(
-            endpoints.API_FAVORITE_FOLDER,
-            {
-              type: "move",
-              folder_id: 0,
-              aid: this.state.itemSelectedList.join(","),
-            },
-            true
-          );
-        } else {
-          uiHelper.showOkAlert(lang("提示"), lang("未選取項目"));
-        }
-      };
-      this._renderLoadMore = () => {
-        const favOnEnd = this.state.favOnEnd;
-        return React.createElement(
-          ReactNative.View,
-          {
-            style: {
-              flex: 1,
-              paddingBottom: 20,
-            },
-          },
-          this.state.isAllLoaded
-            ? React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    {
-                      flex: 1,
-                      alignSelf: "center",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      marginTop: 20,
-                    },
-                    uiHelper.getDarkTextStyle(g, colors),
-                  ],
-                },
-                lang("已經到底啦")
-              )
-            : this.props.Favorite.isLoading && this.props.Favorite.isLoadMore
-            ? React.createElement(FastImage, {
-                source: r(d[22]),
-                style: {
-                  width: 50,
-                  height: 50,
-                  alignSelf: "center",
-                  marginTop: 20,
-                },
-              })
-            : React.createElement(
-                ReactNative.View,
-                {
-                  style: {
-                    alignItems: "center",
-                  },
-                },
-                React.createElement(
-                  ReactNative.TouchableOpacity,
-                  {
-                    onPress: () => {
-                      this.setState({
-                        favOnEnd: !favOnEnd,
-                      });
-                    },
-                    style: styles.loadMoreButton,
-                  },
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.loadMoreText,
-                    },
-                    lang("加載更多")
-                  )
-                )
-              )
-        );
-      };
+      this.sendAddFolder = () => sendAddFolder(this);
+      this.sendEditFolder = () => sendEditFolder(this);
+      this.sendDeleteFolder = () => sendDeleteFolder(this);
+      this.sendMoveFolder = () => sendMoveFolder(this);
+      this.sendMoveOutFolder = () => sendMoveOutFolder(this);
+      this._renderLoadMore = () => renderLoadMore(this, g, styles);
       this.setItemSelectedList = (action, id) => {
         const list = this.state.itemSelectedList;
         if (action === "add") {
@@ -249,20 +112,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
           });
         }
       };
-      this._renderItem = ({ item, index }) => {
-        const cardActionType = this.props.cardActionType;
-        return React.createElement(FavoriteCard, {
-          isEdit: this.state.isEdit,
-          is_favorite: true,
-          key: index,
-          item,
-          cardActionType: cardActionType != null ? cardActionType : null,
-          categoryStyle: favoriteStyles.comicFavoriteListStyle.listCategory,
-          containerStyle:
-            favoriteStyles.comicFavoriteListStyle.listCardContainer,
-          setItemSelectedList: this.setItemSelectedList,
-        });
-      };
+      this._renderItem = ({ item, index }) => renderItem(this, item, index);
       this.onEndReached = () => {
         const props = this.props;
         const Favorite = props.Favorite;

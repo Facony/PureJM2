@@ -1,6 +1,6 @@
 /*!
  * module 2103
- * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158,2166]
+ * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158,2166,2174,2175,2176,2186]
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
@@ -11,13 +11,16 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   const interopDefault = r(d[0]);
   const uiHelper = r(d[27]);
   const TagList = interopDefault(r(d[28])).default;
+  const renderAdvBanner = r(d[29]).renderAdvBanner;
+  const { getAdData, setAdData } = r(d[30]);
+  const { getTrackingState, handleTracking, toggleModal } = r(d[31]);
+  const { fomatFloat, setModalState, handleModal, handleDownload } = r(d[32]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
   const likeAction = r(d[8]).like;
   const RelatedList = interopDefault(r(d[9])).default;
   const Icon = interopDefault(r(d[10])).default;
-  const navigationActions = r(d[11]);
   const reactRedux = r(d[12]);
   const endpoints = r(d[13]);
   const ActionButton = interopDefault(r(d[14])).default;
@@ -27,10 +30,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   const Dimensions = interopDefault(r(d[18])).default;
   const ChapterSelectList = interopDefault(r(d[19])).default;
   const colors = r(d[20]).colors;
-  const HtmlView = interopDefault(r(d[21])).default;
-  const apiClient = interopDefault(r(d[22])).default;
   const uiElements = r(d[23]);
-  const AppInfo = r(d[24]);
   const LoginModal = interopDefault(r(d[25])).default;
 
   const styles = ReactNative.StyleSheet.create({
@@ -106,268 +106,17 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
             : data.series.length) > 0,
         loginModalVisible: false,
       };
-      this.getTrackingState = () => {
-        const data = this.props.data;
-        apiClient.fetchGet(
-          endpoints.API_ALBUM_SET_TRACKING,
-          {
-            id: data.id,
-          },
-          (response) => {
-            if ((response == null ? undefined : response.data) !== undefined) {
-              this.setState({
-                tracking_state: response.data,
-              });
-            }
-          }
-        );
-      };
-      this.handleTracking = () => {
-        if (this.props.Member.isLogin) {
-          this.setState({
-            isTrackLoading: true,
-          });
-          const data = this.props.data;
-          const nextTrackingState = !this.state.tracking_state;
-          apiClient.fetchPost(
-            endpoints.API_ALBUM_SET_TRACKING,
-            {
-              id: data.id,
-            },
-            (response) => {
-              if (
-                (response == null ? undefined : response.data) !== undefined
-              ) {
-                this.setState({
-                  tracking_state: nextTrackingState,
-                  isTrackLoading: false,
-                });
-                const message = response == null ? undefined : response.data;
-                g.toastTop.show(
-                  message,
-                  uiHelper.createToastOptions(
-                    nextTrackingState ? "success" : "danger"
-                  )
-                );
-              }
-            }
-          );
-        } else {
-          this.toggleModal();
-        }
-      };
-      this.toggleModal = () => {
-        this.setState({
-          loginModalVisible: !this.state.loginModalVisible,
-        });
-      };
-      this.getAdData = () => {
-        ReactNative.AsyncStorage.getItem(
-          "app_detail_between_author_and_related"
-        ).then((cachedValue) => {
-          const cached = cachedValue ? JSON.parse(cachedValue) : [];
-          if (cached.ad_version && cached.ad_version === g.ad_cache_version) {
-            this.setState({
-              bannerData: cached.ad_data,
-            });
-          } else {
-            apiClient.fetchSkipEc(
-              endpoints.API_ADVERTISE,
-              {
-                type: "stype",
-                group: "app_detail_between_author_and_related",
-                v: g.ad_cache_version,
-                lang: AppInfo.getLanguage(),
-                ipcountry: AppInfo.getIpCountry(),
-              },
-              (response) => {
-                if (response.data && response.data.adv.length > 0) {
-                  this.setState({
-                    bannerData: response.data.adv,
-                  });
-                  const cacheData = {
-                    ad_version: g.ad_cache_version,
-                    ad_data: response.data.adv,
-                  };
-                  this.setAdData(cacheData);
-                }
-              }
-            );
-          }
-        });
-      };
-      this.setAdData = (cacheData) => {
-        if (cacheData !== "") {
-          ReactNative.AsyncStorage.setItem(
-            "app_detail_between_author_and_related",
-            JSON.stringify(cacheData)
-          );
-        }
-      };
-      this.fomatFloat = (value, digits) => {
-        let suffix = "";
-        if (value < 1000) {
-          return value;
-        }
-        suffix = "K";
-        value /= 1000;
-        if (value > 100) {
-          value /= 100;
-          suffix = "M";
-        }
-        return (
-          Math.round(value * Math.pow(10, digits)) / Math.pow(10, digits) +
-          suffix
-        );
-      };
-      this.setModalState = (visible) => {
-        this.setState({
-          isModalVisible: visible,
-        });
-      };
-      this.handleModal = () => {
-        this.props.handleModal();
-      };
-      this.handleDownload = () => {
-        const data = this.props.data;
-        if (!SKIP_COIN_PURCHASE_CHECK && data.is_aids && !data.purchased) {
-          this.handleModal();
-        } else if (data.series.length === 0) {
-          navigationActions.navigate("DownloadPage", {
-            id: data.id,
-          });
-        } else {
-          this.setState({
-            isModalVisible: true,
-            currentModal: 0,
-          });
-        }
-      };
-      this.renderAdvBanner = () => {
-        const bannerData = this.state.bannerData;
-        const banner =
-          bannerData[Math.floor(Math.random() * bannerData.length)] || {};
-        const title = banner.title;
-        const text = banner.text;
-        const recommend = banner.recommend;
-        const image = banner.image;
-        const link = banner.link;
-        const screenWidth = Dimensions.window.width;
-        const bannerHeight = (5 * screenWidth) / 9 / 3;
-        const badgeSize = Dimensions.window.width / 8;
-        const recommendText = recommend
-          ? recommend.length > 2
-            ? recommend.substring(0, 2) + "\n" + recommend.substring(2)
-            : recommend
-          : "";
-        return React.createElement(
-          ReactNative.TouchableOpacity,
-          {
-            onPress: () => ReactNative.Linking.openURL(link),
-            style: {
-              flexDirection: "row",
-              flex: 1,
-              height: bannerHeight,
-            },
-          },
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                flex: 4,
-                backgroundColor: "white",
-                overflow: "hidden",
-              },
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  padding: 8,
-                  paddingRight: 0.1 * screenWidth + 8,
-                },
-              },
-              React.createElement(HtmlView, {
-                source: {
-                  html: title,
-                },
-                contentWidth: Dimensions.window.width,
-              }),
-              React.createElement(HtmlView, {
-                source: {
-                  html: text,
-                },
-                contentWidth: Dimensions.window.width,
-              })
-            )
-          ),
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                flex: 5,
-              },
-            },
-            React.createElement(ReactNative.Image, {
-              style: {
-                width: "100%",
-                height: "100%",
-              },
-              resizeMode: "cover",
-              source: {
-                uri: image,
-              },
-            })
-          ),
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                width: badgeSize,
-                height: badgeSize,
-                backgroundColor: "white",
-                position: "absolute",
-                left: (4 * screenWidth) / 9 - (badgeSize / 4) * 3,
-                top: bannerHeight / 2 - badgeSize / 2,
-                borderRadius: badgeSize / 2,
-                alignItems: "center",
-                justifyContent: "center",
-                shadowColor: "#000",
-                shadowOffset: {
-                  width: 0,
-                  height: 5,
-                },
-                shadowOpacity: 0.34,
-                shadowRadius: 6.27,
-                elevation: 10,
-              },
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  width: badgeSize - 4,
-                  height: badgeSize - 4,
-                  backgroundColor: colors.secondary,
-                  borderRadius: badgeSize / 2,
-                  alignItems: "center",
-                  justifyContent: "center",
-                },
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: {
-                    color: "white",
-                    fontSize: 13,
-                  },
-                },
-                recommendText
-              )
-            )
-          )
-        );
-      };
+      this.getTrackingState = () => getTrackingState(this);
+      this.handleTracking = () => handleTracking(this, g);
+      this.toggleModal = () => toggleModal(this);
+      this.getAdData = () => getAdData(this, g);
+      this.setAdData = (cacheData) => setAdData(cacheData);
+      this.fomatFloat = (value, digits) => fomatFloat(value, digits);
+      this.setModalState = (visible) => setModalState(this, visible);
+      this.handleModal = () => handleModal(this);
+      this.handleDownload = () =>
+        handleDownload(this, SKIP_COIN_PURCHASE_CHECK);
+      this.renderAdvBanner = () => renderAdvBanner(this);
     }
 
     componentDidMount() {

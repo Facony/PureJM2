@@ -1,13 +1,12 @@
 /*!
  * module 1919
- * deps: [1,459,155,156,157,159,162,55,2,729,1870,651,730,810,827,1920,825,2008,1640,648,650,2014,2015,1650,2016,2158,2159,2168]
+ * deps: [1,459,155,156,157,159,162,55,2,729,1870,651,730,810,827,1920,825,2008,1640,648,650,2014,2015,1650,2016,2158,2159,2168,2181]
  */
 export default function __module_1919__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[25]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
@@ -21,8 +20,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
   const navigationActions = r(d[16]);
   const AccordionList = r(d[17]).AccordionList;
   const Toast = interopDefault(r(d[18])).default;
-  const apiClient = interopDefault(r(d[19])).default;
-  const endpoints = r(d[20]);
+  const { toggleModal, onPressCopy, getNextQuarter, coinBuyCharge } = r(d[28]);
 
   const styles = r(d[26]).styles;
 
@@ -34,32 +32,9 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
         modalVisible: false,
         currentModal: 0,
       };
-      this.toggleModal = (modalIndex) => {
-        this.setState((state) => ({
-          modalVisible: !state.modalVisible,
-          currentModal:
-            modalIndex !== undefined ? modalIndex : state.currentModal,
-        }));
-      };
-      this.onPressCopy = () => {
-        const Member = this.props.Member;
-        ReactNative.Clipboard.setString(
-          Member.memberInfo == null
-            ? undefined
-            : Member.memberInfo.invitation_url
-        );
-        this.toast.show("已複製到剪貼板", {
-          duration: 1000,
-          type: "normal",
-        });
-      };
-      this.getNextQuarter = () => {
-        const month = new Date().getMonth() + 1;
-        return (
-          ["1月", "4月", "7月", "10月"][(Math.floor((month - 1) / 3) + 1) % 4] +
-          "重新計算"
-        );
-      };
+      this.toggleModal = (modalIndex) => toggleModal(this, modalIndex);
+      this.onPressCopy = () => onPressCopy(this);
+      this.getNextQuarter = () => getNextQuarter();
       this.renderHeader = (item, expanded, isOpen) =>
         React.createElement(
           ReactNative.View,
@@ -87,22 +62,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
             item.body
           )
         );
-      this.coinBuyCharge = () => {
-        apiClient.fetchPost(endpoints.API_COIN_BUY_CHARGE, {}, (response) => {
-          const message = response.data.msg;
-          const toastOptions = uiHelper.createToastOptions(
-            response.data.status === "fail" ? "danger" : "success"
-          );
-          if (response.data.status === "fail") {
-            this.toast.show(message, toastOptions);
-          }
-          if (response.data.status === "ok") {
-            this.toggleModal();
-            g.toastTop.show(message, toastOptions);
-            setTimeout(() => this.props.refreshData(), 1000);
-          }
-        });
-      };
+      this.coinBuyCharge = () => coinBuyCharge(this, g);
     }
 
     render() {
