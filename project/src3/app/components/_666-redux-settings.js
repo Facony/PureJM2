@@ -21,12 +21,17 @@ export default function __module_666__(g, r, i, a, m, e, d) {
           ...state,
           isLoading: action.isLoading,
         };
-      case actionTypes.GET_SETTING_INFO:
+      case actionTypes.GET_SETTING_INFO: {
+        const nextInfo =
+          action.info && typeof action.info === "object" ? action.info : {};
+        const hasOldInfo = state.info && state.info.img_host;
         return {
           ...state,
           isLoading: false,
-          info: action.info,
+          // 上游设置接口失败时会传入错误对象；保留上次有效配置，避免 img_host 丢失导致封面空白。
+          info: nextInfo.img_host || !hasOldInfo ? nextInfo : state.info,
         };
+      }
       case actionTypes.SET_SETTING_LANG:
         return {
           ...state,

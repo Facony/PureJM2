@@ -1,6 +1,6 @@
 /*!
  * module 647
- * deps: [1,648,662]
+ * deps: [1,648,662,2]
  */
 export default function __module_647__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -9,6 +9,7 @@ export default function __module_647__(g, r, i, a, m, e, d) {
   const interopDefault = r(d[0]);
   const apiClient = interopDefault(r(d[1]));
   const actionTypes = r(d[2]);
+  const ReactNative = r(d[3]);
 
   // 设置加载状态 / 设置内容。
   const loadSettingInfo = (isLoading) => ({
@@ -20,14 +21,43 @@ export default function __module_647__(g, r, i, a, m, e, d) {
     info,
   });
 
-  // 拉取远程配置：先切加载态，再按 GET 结果更新；失败时把错误对象当作 info 传入（保持上游行为）。
+  // 拉取远程配置：成功结果缓存到本地；失败时回退到上次有效配置，避免 img_host 丢失导致封面空白。
   e.setting = (url, params, isLoading) => (dispatch) => {
     dispatch(loadSettingInfo(isLoading));
+    ReactNative.AsyncStorage.getItem("cached_setting_info").then((cached) => {
+      if (!cached) return;
+      try {
+        const parsed = JSON.parse(cached);
+        if (parsed && parsed.img_host) dispatch(getSettingInfo(parsed));
+      } catch (e) {}
+    });
     return apiClient.default.fetchGet(
       url,
       params,
-      (response) => dispatch(getSettingInfo(response.data)),
-      (error) => dispatch(getSettingInfo(error))
+      (response) => {
+        const data = response && response.data;
+        dispatch(getSettingInfo(data));
+        if (data && typeof data === "object" && data.img_host) {
+          ReactNative.AsyncStorage.setItem(
+            "cached_setting_info",
+            JSON.stringify(data)
+          );
+        }
+      },
+      (error) => {
+        ReactNative.AsyncStorage.getItem("cached_setting_info").then(
+          (cached) => {
+            let fallback = error;
+            if (cached) {
+              try {
+                const parsed = JSON.parse(cached);
+                if (parsed && parsed.img_host) fallback = parsed;
+              } catch (e) {}
+            }
+            dispatch(getSettingInfo(fallback));
+          }
+        );
+      }
     );
   };
 

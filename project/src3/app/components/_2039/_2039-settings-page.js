@@ -1,6 +1,6 @@
 /*!
  * module 2039
- * deps: [1,440,481,155,156,157,159,162,55,2,810,827,729,826,2040,647,731,410,650,1629,651,825,648,655]
+ * deps: [1,440,481,155,156,157,159,162,55,2,810,827,729,826,2040,647,731,410,650,1629,651,825,648,655,2205,2206,2207]
  */
 export default function __module_2039__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -18,69 +18,24 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
   const apiSettingActions = r(d[15]);
   const memberActions = r(d[16]);
   const reactRedux = r(d[17]);
-  const endpoints = r(d[18]);
   const AdBanner = interopDefault(r(d[19])).default;
   const lang = r(d[20]).lang;
-  const navigation = r(d[21]);
-  const apiClient = interopDefault(r(d[22])).default;
-  const appHelpers = r(d[23]);
 
-  const styles = ReactNative.StyleSheet.create({
-    infoPanel: {
-      backgroundColor: "#ececec",
-      flex: 1,
-      paddingTop: 15,
-      paddingBottom: 40,
-    },
-    infoRow: {
-      flexDirection: "row",
-      marginBottom: 1,
-      backgroundColor: "white",
-      paddingLeft: 5,
-      paddingRight: 5,
-      justifyContent: "space-between",
-    },
-    infoRowLeft: {
-      padding: 10,
-      fontSize: 14,
-    },
-    infoRowRight: {
-      padding: 10,
-      fontSize: 14,
-    },
-    infoRowRightButton: {
-      marginLeft: 10,
-    },
-    infoRowRightButtonText: {
-      fontSize: 14,
-      padding: 10,
-      color: colors.secondary,
-    },
-    settingRowRightText: {
-      fontSize: 14,
-      padding: 10,
-      color: "#7F7F7F",
-    },
-    settingRow: {
-      marginBottom: 15,
-    },
-    logoutRow: {
-      backgroundColor: "white",
-      justifyContent: "center",
-      flexDirection: "row",
-    },
-    logoutItem: {
-      justifyContent: "center",
-      alignItems: "stretch",
-      alignSelf: "stretch",
-      flex: 1,
-    },
-    logoutText: {
-      color: colors.secondary,
-      textAlign: "center",
-      padding: 15,
-    },
-  });
+  const styles = r(d[24]).styles;
+  const {
+    getAdData,
+    setAdData,
+    toggleModal,
+    confirmLangs,
+    getShunt,
+    confirmShunt,
+    getDarkMode,
+    confirmDarkMode,
+    confirmLogout,
+    removeAccount,
+    closePopBanner,
+  } = r(d[25]);
+  const { didMount, willUnmount, didUpdate } = r(d[26]);
 
   // 会员设置页：语言、图源、夜间模式、公告、友情链接、广告入口及退出登录等弹窗与设置项。
   class SettingsScreen extends React.Component {
@@ -99,194 +54,29 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
         exchange_link: [],
         bulletin: lang("加載中..."),
       };
-      this.getAdData = (adConfig) => {
-        ReactNative.AsyncStorage.getItem(adConfig.group).then((cachedValue) => {
-          const cache = cachedValue ? JSON.parse(cachedValue) : [];
-          if (cache.ad_version && cache.ad_version === g.ad_cache_version) {
-            const cachedUpdate = {};
-            cachedUpdate[adConfig.group] = cache.ad_data;
-            this.setState(cachedUpdate);
-          } else {
-            const type = adConfig.type;
-            const group = adConfig.group;
-            apiClient.fetchSkipEc(
-              endpoints.API_ADVERTISE,
-              {
-                type,
-                group,
-                v: g.ad_cache_version,
-                lang: appHelpers.getLanguage(),
-                ipcountry: appHelpers.getIpCountry(),
-              },
-              (response) => {
-                if (
-                  response.data &&
-                  ((response.data.adv != null &&
-                    response.data.adv.length > 0) ||
-                    response.data.content)
-                ) {
-                  if (
-                    response.data.adv != null &&
-                    response.data.adv.length > 0
-                  ) {
-                    const advUpdate = {};
-                    advUpdate[group] = response.data.adv;
-                    this.setState(advUpdate);
-                    this.setAdData({
-                      ad_version: g.ad_cache_version,
-                      ad_data: response.data.adv,
-                      group,
-                    });
-                  }
-                  if (response.data.content) {
-                    const contentUpdate = {};
-                    contentUpdate[group] = response.data.content;
-                    this.setState(contentUpdate);
-                    this.setAdData({
-                      ad_version: g.ad_cache_version,
-                      ad_data: response.data.content,
-                      group,
-                    });
-                  }
-                }
-              }
-            );
-          }
-        });
-      };
-      this.setAdData = (adData) => {
-        if (adData !== "") {
-          ReactNative.AsyncStorage.setItem(
-            adData.group,
-            JSON.stringify(adData)
-          );
-        }
-      };
-      this.toggleModal = (modalKey) => {
-        if (modalKey === "isBulletinVisible" && !this.state.isBulletinVisible) {
-          this.getAdData({
-            type: "text",
-            group: "bulletin",
-            v: g.ad_cache_version,
-          });
-        }
-        this.setState((previousState) => {
-          const update = {};
-          update[modalKey] = !previousState[modalKey];
-          return update;
-        });
-      };
-      this.confirmLangs = (langCode) => {
-        ReactNative.AsyncStorage.setItem("lang", langCode).then(() => {
-          g.currentLang = langCode;
-          this.forceUpdate();
-          this.props.onRefresh();
-          navigation.navigate("Member");
-          const setLang = this.props.setLang;
-          const languageParam = langCode === "zh_CN" ? "cn_CS" : "cn_CT";
-          setLang(
-            endpoints.API_APP_SETTING,
-            {
-              language: languageParam,
-            },
-            langCode
-          );
-        });
-      };
-      this.getShunt = () => {
-        ReactNative.AsyncStorage.getItem("shunt").then((storedShunt) => {
-          if (this._isMounted) {
-            this.setState({
-              currentShunt: parseInt(storedShunt != null ? storedShunt : 1),
-            });
-          }
-        });
-      };
-      this.confirmShunt = (shunt) => {
-        ReactNative.AsyncStorage.setItem("shunt", String(shunt)).then(() => {
-          const setting = this.props.setting;
-          if (this._isMounted) {
-            this.setState({
-              currentShunt: parseInt(shunt),
-            });
-          }
-          setting(
-            endpoints.API_APP_SETTING,
-            {
-              app_img_shunt: shunt,
-            },
-            true
-          );
-        });
-      };
-      this.getDarkMode = () => {
-        ReactNative.AsyncStorage.getItem("dark_mode").then((storedMode) => {
-          if (this._isMounted) {
-            this.setState({
-              currentDarkMode: storedMode != null ? storedMode : "0",
-            });
-          }
-        });
-      };
-      this.confirmDarkMode = (mode) => {
-        g.darkMode = mode;
-        this.forceUpdate();
-        this.props.onRefresh();
-        navigation.navigate("Splash");
-        ReactNative.AsyncStorage.setItem("dark_mode", String(mode)).then(() => {
-          if (this._isMounted) {
-            this.setState({
-              currentDarkMode: mode,
-            });
-          }
-          this.props.setDark(
-            endpoints.API_APP_SETTING,
-            {
-              darkMode: mode,
-            },
-            mode
-          );
-        });
-      };
-      this.confirmLogout = () => {
-        const props = this.props;
-        const logout = props.logout;
-        const setMemberInfo = props.setMemberInfo;
-        logout(endpoints.API_MEMBER_LOOUT, {}, true);
-        props.onRefresh();
-        this.removeAccount();
-        setMemberInfo({});
-      };
-      this.removeAccount = async () => {
-        await ReactNative.AsyncStorage.removeItem("loginInfo");
-      };
-      this.closePopBanner = () => {
-        this.setState({
-          isAdShow: false,
-        });
-      };
+      this.getAdData = (adConfig) => getAdData(this, adConfig);
+      this.setAdData = (adData) => setAdData(adData);
+      this.toggleModal = (modalKey) => toggleModal(this, modalKey);
+      this.confirmLangs = (langCode) => confirmLangs(this, langCode);
+      this.getShunt = () => getShunt(this);
+      this.confirmShunt = (shunt) => confirmShunt(this, shunt);
+      this.getDarkMode = () => getDarkMode(this);
+      this.confirmDarkMode = (mode) => confirmDarkMode(this, mode);
+      this.confirmLogout = () => confirmLogout(this);
+      this.removeAccount = async () => removeAccount();
+      this.closePopBanner = () => closePopBanner(this);
     }
 
     componentDidMount() {
-      this._isMounted = true;
-      this.getShunt();
-      this.getAdData({
-        type: "link",
-        group: "exchange_link",
-        v: g.ad_cache_version,
-      });
+      didMount(this);
     }
 
     componentWillUnmount() {
-      this._isMounted = false;
+      willUnmount(this);
     }
 
     componentDidUpdate(prevProps) {
-      const Logout = this.props.Logout;
-      const setMemberInfo = this.props.setMemberInfo;
-      if (prevProps.Logout.isLoading === true && Logout.isLoading) {
-        setMemberInfo({});
-      }
+      didUpdate(this, prevProps);
     }
 
     render() {

@@ -1,13 +1,12 @@
 /*!
  * module 1639
- * deps: [1,440,481,58,155,156,157,159,162,55,2,810,827,729,410,731,650,1640,651,648,732,2158,2199]
+ * deps: [1,440,481,58,155,156,157,159,162,55,2,810,827,729,410,731,650,1640,651,648,732,2158,2199,2200]
  */
 export default function __module_1639__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[21]);
   const ReactModule = r(d[9]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[10]);
@@ -16,15 +15,14 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
   const colors = r(d[13]).colors;
   const reactRedux = r(d[14]);
   const memberActions = r(d[15]);
-  const endpoints = r(d[16]);
   const Toast = interopDefault(r(d[17])).default;
   const lang = r(d[18]).lang;
-  const apiClient = interopDefault(r(d[19])).default;
   const notificationActions = r(d[20]);
 
   const styles = r(d[22]).styles;
-
-  let requestParams = {};
+  const { saveAccount, submitLogin, submitLost, submitRegister, didUpdate } = r(
+    d[23]
+  );
 
   // 登录/注册/找回密码底部弹层：表单切换、协议与年龄校验、登录成功后保存账号并刷新未读数。
   class LoginModal extends React.Component {
@@ -45,131 +43,14 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
         age: false,
         terms: false,
       };
-      this.saveAccount = async () => {
-        await ReactNative.AsyncStorage.setItem(
-          "loginInfo",
-          JSON.stringify({
-            username: this.state.username,
-            password: this.state.password,
-          }),
-          () => {
-            this.props.toggleModal();
-          }
-        );
-      };
-      this.submitLogin = () => {
-        const username = this.state.username;
-        const password = this.state.password;
-        requestParams = {
-          username,
-          password,
-        };
-        this.props.login(endpoints.API_MEMBER_LOGIN, requestParams, true);
-      };
-      this.submitLost = () => {
-        const lostMail = this.state.lostMail;
-        requestParams = {
-          email: lostMail,
-        };
-        apiClient.fetchPost(
-          endpoints.API_MEMBER_FORGOT,
-          requestParams,
-          (response) => {
-            const message = response.data.msg;
-            const toastOptions = uiHelper.createToastOptions(
-              response.data.status === "ok" ? "success" : "danger"
-            );
-            this.toast.show(message, toastOptions);
-            if (response.data.status === "ok") {
-              this.setState({
-                lostMail: "",
-              });
-            }
-          }
-        );
-      };
-      this.submitRegister = () => {
-        const registerUsername = this.state.registerUsername;
-        const registerPassword = this.state.registerPassword;
-        const passwordConfirm = this.state.password_confirm;
-        const email = this.state.email;
-        const gender = this.state.gender;
-        const age = this.state.age;
-        const terms = this.state.terms;
-        requestParams = {
-          username: registerUsername,
-          password: registerPassword,
-          password_confirm: passwordConfirm,
-          email,
-          gender,
-        };
-        if (age) {
-          if (terms) {
-            apiClient.fetchPost(
-              endpoints.API_MEMBER_REGISTER,
-              requestParams,
-              (response) => {
-                const message = response.data.msg;
-                this.toast.show(
-                  message,
-                  uiHelper.createToastOptions(
-                    response.data.status === "ok" ? "success" : "danger"
-                  )
-                );
-                if (response.data.status === "ok") {
-                  this.setState({
-                    registerMode: false,
-                    registerUsername: "",
-                    registerPassword: "",
-                    password_confirm: "",
-                    email: "",
-                    gender: "",
-                    age: false,
-                    terms: false,
-                  });
-                }
-              }
-            );
-          } else {
-            this.toast.show(
-              lang("請確認同意使用條款和隱私政策"),
-              uiHelper.createToastOptions("danger")
-            );
-          }
-        } else {
-          this.toast.show(
-            lang("請確認已滿１８歲"),
-            uiHelper.createToastOptions("danger")
-          );
-        }
-      };
+      this.saveAccount = async () => saveAccount(this);
+      this.submitLogin = () => submitLogin(this);
+      this.submitLost = () => submitLost(this);
+      this.submitRegister = () => submitRegister(this);
     }
 
     componentDidUpdate(prevProps) {
-      const Member = this.props.Member;
-      const notifications = this.props.notifications;
-      if (
-        this.props.isModalVisible &&
-        prevProps.Member.isLoading === true &&
-        Member.isLoading === false
-      ) {
-        const message =
-          Member.memberInfo.errorMsg != null
-            ? Member.memberInfo.errorMsg
-            : lang("登入成功!");
-        const toastOptions = uiHelper.createToastOptions(
-          Member.memberInfo.errorMsg ? "danger" : "success",
-          Member.memberInfo.errorMsg ? 5000 : 3000
-        );
-        if (Member.memberInfo.errorMsg) {
-          this.toast.show(message, toastOptions);
-        } else {
-          this.toast.show(message, toastOptions);
-          g.toastTop.show(message, toastOptions);
-          this.saveAccount();
-          notifications(endpoints.API_API_NOTIFICATIONS_UNREAD, {}, true);
-        }
-      }
+      didUpdate(this, g, prevProps);
     }
 
     render() {

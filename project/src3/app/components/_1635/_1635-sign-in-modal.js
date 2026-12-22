@@ -1,48 +1,26 @@
 /*!
  * module 1635
- * deps: [1,155,156,157,159,162,55,2,410,729,650,648,651,730,1636,1638,1639,1646,1647,1648,1649,1650,2158]
+ * deps: [1,155,156,157,159,162,55,2,410,729,650,648,651,730,1636,1638,1639,1646,1647,1648,1649,1650,2158,2201,2202,2203]
  */
 export default function __module_1635__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[22]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
   const reactRedux = r(d[8]);
   const colors = r(d[9]).colors;
-  const endpoints = r(d[10]);
-  const apiClient = interopDefault(r(d[11])).default;
   const lang = r(d[12]).lang;
   const FastImage = interopDefault(r(d[13])).default;
   const LinearGradient = interopDefault(r(d[14])).default;
   const calendarBackground = interopDefault(r(d[15])).default;
   const LoginModal = interopDefault(r(d[16])).default;
+  const { getSignList, sign, openLink, onLayout, toggleModal } = r(d[24]);
+  const { didMount, didUpdate } = r(d[25]);
 
-  const styles = ReactNative.StyleSheet.create({
-    mainContainer: {
-      width: "100%",
-      height: "100%",
-      zIndex: 10,
-      backgroundColor: colors.main,
-      padding: 20,
-      borderRadius: 8,
-      overflow: "hidden",
-      position: "absolute",
-      display: "flex",
-    },
-    mainContent: {
-      flex: 1,
-      justifyContent: "center",
-    },
-    button: {
-      padding: 6,
-      paddingHorizontal: 35,
-      borderRadius: 5,
-    },
-  });
+  const styles = r(d[23]).styles;
 
   // 每日签到日历：月度签到格状态、连续签到进度、奖励展示、立即签到/登录与补签链接。
   class SignInModal extends React.Component {
@@ -52,78 +30,19 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
         signList: [],
         calendarHeight: 0,
       };
-      this.getSignList = () => {
-        const Member = this.props.Member;
-        apiClient.fetchGet(
-          endpoints.API_DAILY,
-          {
-            user_id: Member.memberInfo.uid,
-          },
-          (response) => {
-            const data = response.data;
-            this.setState({
-              signList: data,
-            });
-          }
-        );
-      };
-      this.sign = () => {
-        const Member = this.props.Member;
-        const dailyId = this.state.signList.daily_id;
-        if (Member.isLogin) {
-          apiClient.fetchPost(
-            endpoints.API_DAILY_CHECK,
-            {
-              user_id: Member.memberInfo.uid,
-              daily_id: dailyId,
-            },
-            (response) => {
-              if (response.code === 200) {
-                const message = response.data.msg;
-                g.toastTop.show(
-                  message,
-                  uiHelper.createToastOptions("success")
-                );
-                this.getSignList();
-              }
-            }
-          );
-        } else {
-          this.toggleModal();
-        }
-      };
-      this.openLink = () => {
-        const Setting = this.props.Setting;
-        const signList = this.state.signList;
-        const url = "https://" + Setting.info.main_web_host + signList.bonus;
-        ReactNative.Linking.openURL(url);
-      };
-      this.onLayout = (event) => {
-        const layout = event.nativeEvent.layout;
-        this.setState({
-          width: layout.width,
-          calendarHeight: layout.height,
-        });
-      };
-      this.toggleModal = () => {
-        this.setState({
-          isModalVisible: !this.state.isModalVisible,
-        });
-      };
+      this.getSignList = () => getSignList(this);
+      this.sign = () => sign(this);
+      this.openLink = () => openLink(this);
+      this.onLayout = (event) => onLayout(this, event);
+      this.toggleModal = () => toggleModal(this);
     }
 
     componentDidUpdate(prevProps) {
-      const Member = this.props.Member;
-      if (prevProps.Member.isLogin !== Member.isLogin) {
-        this.getSignList();
-      }
+      didUpdate(this, prevProps);
     }
 
     componentDidMount() {
-      const Member = this.props.Member;
-      if (Member.isLogin && this.state.signList.length === 0) {
-        this.getSignList();
-      }
+      didMount(this);
     }
 
     render() {
