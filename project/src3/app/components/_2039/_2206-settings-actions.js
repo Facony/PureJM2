@@ -147,7 +147,7 @@ export default function __module_2206__(g, r, i, a, m, e, d) {
     g.darkMode = mode;
     ctx.forceUpdate();
     ctx.props.onRefresh();
-    navigation.navigate("Splash");
+    navigation.navigate("Main");
     ReactNative.AsyncStorage.setItem("dark_mode", String(mode)).then(() => {
       if (ctx._isMounted) {
         ctx.setState({

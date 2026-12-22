@@ -81,9 +81,7 @@ export default function __module_662__(g, r, i, a, m, e, d) {
   e.LOAD_REMOVE_HISTORY_LIST = "LOAD_REMOVE_HISTORY_LIST";
   e.GET_REMOVE_HISTORY_LIST = "GET_REMOVE_HISTORY_LIST";
 
-  // 游戏、视频、博客。
-  e.LOAD_GAMES_LIST = "LOAD_GAMES_LIST";
-  e.GET_GAMES_LIST = "GET_GAMES_LIST";
+  // 视频、博客。
   e.LOAD_VIDEOS_LIST = "LOAD_VIDEOS_LIST";
   e.GET_VIDEOS_LIST = "GET_VIDEOS_LIST";
   e.LOAD_VIDEO_INFO = "LOAD_VIDEO_INFO";
@@ -92,8 +90,6 @@ export default function __module_662__(g, r, i, a, m, e, d) {
   e.GET_BLOGS_LIST = "GET_BLOGS_LIST";
   e.LOAD_BLOG_INFO = "LOAD_BLOG_INFO";
   e.GET_BLOG_INFO = "GET_BLOG_INFO";
-  e.LOAD_GAME_INFO = "LOAD_GAME_INFO";
-  e.GET_GAME_INFO = "GET_GAME_INFO";
 
   // 收藏夹增删改移。
   e.LOAD_ADD_FOLDER = "LOAD_ADD_FOLDER";

@@ -58,12 +58,6 @@ export default function __module_1420__(g, r, i, a, m, e, d) {
           }),
       },
       {
-        icon: "gamepad",
-        title: lang("遊戲"),
-        color: "#027db4",
-        navigator: () => navigation.navigate("Games"),
-      },
-      {
         icon: "video",
         title: lang("小電影"),
         color: "#555555",

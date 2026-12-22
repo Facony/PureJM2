@@ -76,11 +76,11 @@ export default function __module_2155__(g, r, i, a, m, e, d) {
             ]
           );
         } else {
-          this.props.navigation.navigate("Splash");
+          this.props.navigation.navigate("Main");
         }
       }
       if (ReactNative.Platform.OS === "android") {
-        this.props.navigation.navigate("Splash");
+        this.props.navigation.navigate("Main");
       }
     }
 

@@ -27,14 +27,6 @@ export default function __module_2141__(g, r, i, a, m, e, d) {
     type: actionTypes.GET_BLOG_INFO,
     blog,
   });
-  const loadGameInfo = (isLoading) => ({
-    type: actionTypes.LOAD_GAME_INFO,
-    isGameLoading: isLoading,
-  });
-  const getGameInfo = (game) => ({
-    type: actionTypes.GET_GAME_INFO,
-    game,
-  });
 
   // 博客列表；第四个参数为是否加载更多，缺省 false。
   e.blogs =
@@ -60,19 +52,6 @@ export default function __module_2141__(g, r, i, a, m, e, d) {
       (response) => dispatch(getBlogInfo(response.data)),
       (error) => {
         dispatch(getBlogInfo(error));
-      }
-    );
-  };
-
-  // 游戏详情（GET）。
-  e.game = (url, params, isLoading) => (dispatch) => {
-    dispatch(loadGameInfo(isLoading));
-    return apiClient.default.fetchGet(
-      url,
-      params,
-      (response) => dispatch(getGameInfo(response.data)),
-      (error) => {
-        dispatch(getGameInfo(error));
       }
     );
   };

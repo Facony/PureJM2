@@ -1,6 +1,6 @@
 /*!
  * module 660
- * deps: [1,658,661,663,664,665,666,667,668,669,670,671,672,673,674,675,676,677,678]
+ * deps: [1,658,661,663,664,665,666,667,668,669,670,671,672,673,675,676,677,678]
  */
 export default function __module_660__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,11 +20,10 @@ export default function __module_660__(g, r, i, a, m, e, d) {
   const forumReducer = interopDefault(r(d[11]));
   const favoriteReducer = interopDefault(r(d[12]));
   const historyReducer = interopDefault(r(d[13]));
-  const gamesReducer = interopDefault(r(d[14]));
-  const videosReducer = interopDefault(r(d[15]));
-  const blogsReducer = interopDefault(r(d[16]));
-  const achievementReducer = interopDefault(r(d[17]));
-  const notificationsReducer = interopDefault(r(d[18]));
+  const videosReducer = interopDefault(r(d[14]));
+  const blogsReducer = interopDefault(r(d[15]));
+  const achievementReducer = interopDefault(r(d[16]));
+  const notificationsReducer = interopDefault(r(d[17]));
 
   // 各 slice 的 key 会被组件通过 state.<Key> 读取，名称必须保持不变。
   const rootReducer = redux.combineReducers({
@@ -40,7 +39,6 @@ export default function __module_660__(g, r, i, a, m, e, d) {
     Forum: forumReducer.default,
     Favorite: favoriteReducer.default,
     History: historyReducer.default,
-    Games: gamesReducer.default,
     Videos: videosReducer.default,
     Blogs: blogsReducer.default,
     Achievement: achievementReducer.default,

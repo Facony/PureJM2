@@ -13,10 +13,8 @@ export default function __module_676__(g, r, i, a, m, e, d) {
     isLoadMore: false,
     blog: {},
     isBlogLoading: true,
-    isGameLoading: true,
-    game: {},
   };
-  // 博客列表、博客详情与游戏详情 reducer。
+  // 博客列表与博客详情 reducer。
   e.default = (state = initialState, action) => {
     switch (action.type) {
       case actionTypes.LOAD_BLOGS_LIST:
@@ -48,17 +46,6 @@ export default function __module_676__(g, r, i, a, m, e, d) {
           ...state,
           isBlogLoading: false,
           blog: action.blog,
-        };
-      case actionTypes.LOAD_GAME_INFO:
-        return {
-          ...state,
-          isGameLoading: action.isGameLoading,
-        };
-      case actionTypes.GET_GAME_INFO:
-        return {
-          ...state,
-          isGameLoading: false,
-          game: action.game,
         };
       default:
         return state;

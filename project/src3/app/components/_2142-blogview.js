@@ -1,6 +1,6 @@
 /*!
  * module 2142
- * deps: [1,55,2,730,651,1628,825,810,729]
+ * deps: [1,55,2,730,651,1628,825]
  */
 export default function __module_2142__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -14,10 +14,8 @@ export default function __module_2142__(g, r, i, a, m, e, d) {
   const lang = r(d[4]).lang;
   const utils = interopDefault(r(d[5])).default;
   const navigation = r(d[6]);
-  const Icon = interopDefault(r(d[7])).default;
-  const colors = r(d[8]).colors;
 
-  // 博客卡片：作者头像、标题、是否直接游玩入口、封面图以及点赞/评论/日期信息。
+  // 博客卡片：作者头像、标题、封面图以及点赞/评论/日期信息。
   const BlogCard = (props) => {
     const blog = props.data;
     const Setting = props.Setting;
@@ -105,47 +103,7 @@ export default function __module_2142__(g, r, i, a, m, e, d) {
               blog.title
             )
           )
-        ),
-        blog.category.slug === "raiders" &&
-          blog.gid !== "0" &&
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              onPress: () =>
-                navigation.navigate("GameView", {
-                  gid: blog.gid,
-                }),
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  flexDirection: "row",
-                },
-              },
-              React.createElement(Icon, {
-                style: {
-                  marginRight: 5,
-                },
-                name: "gamepad",
-                color: colors.secondary,
-                size: 20,
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    {
-                      fontSize: 14,
-                    },
-                    titleStyle != null ? titleStyle : {},
-                  ],
-                  numberOfLines: 1,
-                },
-                lang("直接遊玩")
-              )
-            )
-          )
+        )
       ),
       React.createElement(
         ReactNative.View,
