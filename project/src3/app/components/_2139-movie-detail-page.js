@@ -6,29 +6,29 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    WebView = r(d[8]).WebView,
-    ReactNative = r(d[9]),
-    FastImage = interopDefault(r(d[10])).default,
-    Header = interopDefault(r(d[11])).default,
-    apiConfig = r(d[12]),
-    reactRedux = r(d[13]),
-    videoActions = r(d[14]),
-    Loading = interopDefault(r(d[15])).default,
-    VideoCard = interopDefault(r(d[16])).default,
-    ComicCard = interopDefault(r(d[17])).default,
-    colors = r(d[18]).colors,
-    AdBanner = interopDefault(r(d[19])).default,
-    Dimensions = interopDefault(r(d[20])).default,
-    appVersion = r(d[21]),
-    lang = r(d[22]).lang,
-    apiClient = interopDefault(r(d[23])).default,
-    utils = r(d[24]),
-    sign = r(d[25]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const WebView = r(d[8]).WebView;
+  const ReactNative = r(d[9]);
+  const FastImage = interopDefault(r(d[10])).default;
+  const Header = interopDefault(r(d[11])).default;
+  const apiConfig = r(d[12]);
+  const reactRedux = r(d[13]);
+  const videoActions = r(d[14]);
+  const Loading = interopDefault(r(d[15])).default;
+  const VideoCard = interopDefault(r(d[16])).default;
+  const ComicCard = interopDefault(r(d[17])).default;
+  const colors = r(d[18]).colors;
+  const AdBanner = interopDefault(r(d[19])).default;
+  const Dimensions = interopDefault(r(d[20])).default;
+  const appVersion = r(d[21]);
+  const lang = r(d[22]).lang;
+  const apiClient = interopDefault(r(d[23])).default;
+  const utils = r(d[24]);
+  const sign = r(d[25]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
@@ -112,46 +112,43 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
       this.onPressHDBtn = (url) => {
         ReactNative.Linking.openURL(url);
         ReactNative.AsyncStorage.getItem("movie_url_check")
-          .then(function (cachedTimestamp) {
-            return (async function () {
-              var now = Date.now();
-              if (
-                cachedTimestamp &&
-                !(now - parseInt(cachedTimestamp, 10) >= 3600000)
-              ) {
-                return;
-              }
-              var newTimestamp = Date.now().toString();
-              try {
-                await ReactNative.AsyncStorage.setItem(
-                  "movie_url_check",
-                  newTimestamp
-                );
-              } catch (error) {
-                console.error("無法記錄時間戳：", error);
-              }
-              var response = await fetch(url);
-              var responseText = JSON.stringify(response);
-              if (response.status !== 200) {
-                apiClient.fetchPost(apiConfig.API_ERROR_LOG, {
-                  message: responseText + ", " + encodeURIComponent(url),
-                  user_agent: g.ua,
-                });
-              }
-            })();
+          .then(async (cachedTimestamp) => {
+            const now = Date.now();
+            if (
+              cachedTimestamp &&
+              !(now - parseInt(cachedTimestamp, 10) >= 3600000)
+            ) {
+              return;
+            }
+            const newTimestamp = Date.now().toString();
+            try {
+              await ReactNative.AsyncStorage.setItem(
+                "movie_url_check",
+                newTimestamp
+              );
+            } catch (error) {
+              console.error("無法記錄時間戳：", error);
+            }
+            const response = await fetch(url);
+            const responseText = JSON.stringify(response);
+            if (response.status !== 200) {
+              apiClient.fetchPost(apiConfig.API_ERROR_LOG, {
+                message: responseText + ", " + encodeURIComponent(url),
+                user_agent: g.ua,
+              });
+            }
           })
-          .catch(function (error) {
+          .catch((error) => {
             console.error("發生錯誤：", error);
           });
       };
     }
 
     componentDidMount() {
-      var self = this;
-      var props = this.props;
-      var video = props.video;
-      var route = props.route;
-      var navigation = props.navigation;
+      const props = this.props;
+      const video = props.video;
+      const route = props.route;
+      const navigation = props.navigation;
       video(
         apiConfig.API_VIDEO_INFO,
         {
@@ -160,16 +157,16 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
         },
         true
       );
-      this._unsubscribe = navigation.addListener("focus", function () {
-        self.setState(
+      this._unsubscribe = navigation.addListener("focus", () => {
+        this.setState(
           {
-            showStatusBar: !self.state.showStatusBar,
+            showStatusBar: !this.state.showStatusBar,
             showBanner: false,
           },
-          function () {
-            setTimeout(function () {
-              self.setState({
-                showStatusBar: !self.state.showStatusBar,
+          () => {
+            setTimeout(() => {
+              this.setState({
+                showStatusBar: !this.state.showStatusBar,
                 showBanner: true,
               });
             }, 100);
@@ -192,9 +189,9 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
 
     componentDidUpdate(prevProps) {
       if (prevProps.route.params.id !== this.props.route.params.id) {
-        var props = this.props;
-        var video = props.video;
-        var route = props.route;
+        const props = this.props;
+        const video = props.video;
+        const route = props.route;
         video(
           apiConfig.API_VIDEO_INFO,
           {
@@ -207,28 +204,27 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var Videos = props.Videos;
-      var Setting = props.Setting;
-      var showStatusBar = this.state.showStatusBar;
-      var params = this.props.route.params;
-      var videoId = params.id;
-      var videoType = params.video_type;
-      var windowWidth = ReactNative.Dimensions.get("window").width;
-      var videoInfo =
+      const props = this.props;
+      const Videos = props.Videos;
+      const Setting = props.Setting;
+      const showStatusBar = this.state.showStatusBar;
+      const params = this.props.route.params;
+      const videoId = params.id;
+      const videoType = params.video_type;
+      const windowWidth = ReactNative.Dimensions.get("window").width;
+      const videoInfo =
         Videos.video == null ? undefined : Videos.video.video;
-      var channel = videoInfo == null ? undefined : videoInfo.channel;
-      var relatedVideos =
+      const channel = videoInfo == null ? undefined : videoInfo.channel;
+      const relatedVideos =
         Videos.video == null ? undefined : Videos.video.related_videos;
-      var videoSeries =
+      const videoSeries =
         Videos.video == null ? undefined : Videos.video.videoSeries;
-      var originalManga =
+      const originalManga =
         Videos.video == null ? undefined : Videos.video.originalManga;
-      var now = new Date();
-      var utcDate = new Date(now.toUTCString());
-      var timestamp = Math.floor(utcDate.getTime() / 1000);
-      var videoUrl =
+      const now = new Date();
+      const utcDate = new Date(now.toUTCString());
+      const timestamp = Math.floor(utcDate.getTime() / 1000);
+      const videoUrl =
         "https://" +
         g.api_host +
         "/video_template?id=" +
@@ -292,9 +288,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                     },
                     scalesPageToFit: false,
                     scrollEnable: false,
-                    ref: function (node) {
-                      return (self.webViewRef = node);
-                    },
+                    ref: (node) => (this.webViewRef = node),
                     javaScriptEnabled: true,
                     domStorageEnabled: true,
                     allowsFullscreenVideo: true,
@@ -304,9 +298,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                   React.createElement(
                     ReactNative.TouchableOpacity,
                     {
-                      onPress: function () {
-                        return self.onPressHDBtn(videoInfo.full_url);
-                      },
+                      onPress: () => this.onPressHDBtn(videoInfo.full_url),
                     },
                     React.createElement(
                       ReactNative.View,
@@ -376,15 +368,11 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                           ? React.createElement(
                               ReactNative.TouchableOpacity,
                               {
-                                onPress: function () {
-                                  return self.props.navigation.navigate(
-                                    "VideoList",
-                                    {
-                                      search_query: videoInfo.factory,
-                                      video_type: videoType,
-                                    }
-                                  );
-                                },
+                                onPress: () =>
+                                  this.props.navigation.navigate("VideoList", {
+                                    search_query: videoInfo.factory,
+                                    video_type: videoType,
+                                  }),
                               },
                               React.createElement(
                                 ReactNative.Text,
@@ -431,21 +419,17 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         lang("女優 :")
                       ),
-                      videoInfo.girls.map(function (name, index) {
-                        return name !== "無資料"
+                      videoInfo.girls.map((name, index) =>
+                        name !== "無資料"
                           ? React.createElement(
                               ReactNative.TouchableOpacity,
                               {
                                 key: index,
-                                onPress: function () {
-                                  return self.props.navigation.navigate(
-                                    "VideoList",
-                                    {
-                                      search_query: name,
-                                      video_type: videoType,
-                                    }
-                                  );
-                                },
+                                onPress: () =>
+                                  this.props.navigation.navigate("VideoList", {
+                                    search_query: name,
+                                    video_type: videoType,
+                                  }),
                               },
                               React.createElement(
                                 ReactNative.Text,
@@ -472,14 +456,12 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                                 ],
                               },
                               name
-                            );
-                      })
+                            )
+                      )
                     ),
                   Boolean(videoInfo.works) &&
                     videoInfo.works.length > 0 &&
-                    videoInfo.works.some(function (work) {
-                      return work.trim() !== "";
-                    }) &&
+                    videoInfo.works.some((work) => work.trim() !== "") &&
                     React.createElement(
                       ReactNative.View,
                       {
@@ -497,21 +479,17 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         lang("作品 :")
                       ),
-                      videoInfo.works.map(function (work, index) {
-                        return work
+                      videoInfo.works.map((work, index) =>
+                        work
                           ? React.createElement(
                               ReactNative.TouchableOpacity,
                               {
                                 key: index,
-                                onPress: function () {
-                                  return self.props.navigation.navigate(
-                                    "VideoList",
-                                    {
-                                      search_query: work,
-                                      video_type: videoType,
-                                    }
-                                  );
-                                },
+                                onPress: () =>
+                                  this.props.navigation.navigate("VideoList", {
+                                    search_query: work,
+                                    video_type: videoType,
+                                  }),
                               },
                               React.createElement(
                                 ReactNative.Text,
@@ -526,14 +504,14 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                                 work
                               )
                             )
-                          : null;
-                      })
+                          : null
+                      )
                     ),
                   Boolean(videoInfo.characters) &&
                     videoInfo.characters.length > 0 &&
-                    videoInfo.characters.some(function (character) {
-                      return character.trim() !== "";
-                    }) &&
+                    videoInfo.characters.some(
+                      (character) => character.trim() !== ""
+                    ) &&
                     React.createElement(
                       ReactNative.View,
                       {
@@ -551,21 +529,17 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         lang("角色 :")
                       ),
-                      videoInfo.characters.map(function (character, index) {
-                        return character
+                      videoInfo.characters.map((character, index) =>
+                        character
                           ? React.createElement(
                               ReactNative.TouchableOpacity,
                               {
                                 key: index,
-                                onPress: function () {
-                                  return self.props.navigation.navigate(
-                                    "VideoList",
-                                    {
-                                      search_query: character,
-                                      video_type: videoType,
-                                    }
-                                  );
-                                },
+                                onPress: () =>
+                                  this.props.navigation.navigate("VideoList", {
+                                    search_query: character,
+                                    video_type: videoType,
+                                  }),
                               },
                               React.createElement(
                                 ReactNative.Text,
@@ -580,8 +554,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                                 character
                               )
                             )
-                          : null;
-                      })
+                          : null
+                      )
                     ),
                   videoInfo.description && videoInfo.description.length > 0
                     ? React.createElement(
@@ -629,23 +603,19 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         },
                         lang("標籤 :")
                       ),
-                      videoInfo.tags.map(function (tag, index) {
-                        return React.createElement(
+                      videoInfo.tags.map((tag, index) =>
+                        React.createElement(
                           ReactNative.TouchableOpacity,
                           {
                             style: {
                               marginBottom: 5,
                             },
                             key: index,
-                            onPress: function () {
-                              return self.props.navigation.navigate(
-                                "VideoList",
-                                {
-                                  search_query: tag,
-                                  video_type: videoType,
-                                }
-                              );
-                            },
+                            onPress: () =>
+                              this.props.navigation.navigate("VideoList", {
+                                search_query: tag,
+                                video_type: videoType,
+                              }),
                           },
                           React.createElement(
                             ReactNative.Text,
@@ -660,8 +630,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                             },
                             "#" + tag
                           )
-                        );
-                      })
+                        )
+                      )
                     )
                 ),
                 (videoSeries == null ? undefined : videoSeries.length) > 0 &&
@@ -727,8 +697,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                           },
                           nestedScrollEnabled: true,
                         },
-                        videoSeries.map(function (seriesItem, index) {
-                          var photoUri =
+                        videoSeries.map((seriesItem, index) => {
+                          const photoUri =
                             Setting.info.img_host +
                             seriesItem.photo +
                             g.ad_cache_version;
@@ -741,15 +711,11 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                                 padding: 10,
                                 alignItems: "center",
                               },
-                              onPress: function () {
-                                return self.props.navigation.navigate(
-                                  "VideoView",
-                                  {
-                                    id: seriesItem.vid,
-                                    video_type: "video",
-                                  }
-                                );
-                              },
+                              onPress: () =>
+                                this.props.navigation.navigate("VideoView", {
+                                  id: seriesItem.vid,
+                                  video_type: "video",
+                                }),
                             },
                             React.createElement(FastImage, {
                               source: {
@@ -757,8 +723,7 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                               },
                               style: {
                                 width: Dimensions.window.width / 2.5,
-                                height:
-                                  ((Dimensions.window.width / 2.5) * 9) / 16,
+                                height: ((Dimensions.window.width / 2.5) * 9) / 16,
                               },
                             }),
                             React.createElement(
@@ -778,7 +743,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                       )
                     )
                   ),
-                (originalManga == null ? undefined : originalManga.length) > 0 &&
+                (originalManga == null ? undefined : originalManga.length) >
+                  0 &&
                   React.createElement(
                     ReactNative.View,
                     {
@@ -807,15 +773,16 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         horizontal: true,
                         showsHorizontalScrollIndicator: false,
                       },
-                      relatedVideos.map(function (comic, index) {
-                        return React.createElement(ComicCard, {
+                      relatedVideos.map((comic, index) =>
+                        React.createElement(ComicCard, {
                           item: comic,
                           key: index,
-                        });
-                      })
+                        })
+                      )
                     )
                   ),
-                (relatedVideos == null ? undefined : relatedVideos.length) > 0 &&
+                (relatedVideos == null ? undefined : relatedVideos.length) >
+                  0 &&
                   React.createElement(
                     ReactNative.View,
                     {
@@ -844,8 +811,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                         horizontal: true,
                         showsHorizontalScrollIndicator: false,
                       },
-                      relatedVideos.map(function (item, index) {
-                        return React.createElement(VideoCard, {
+                      relatedVideos.map((item, index) =>
+                        React.createElement(VideoCard, {
                           video_type: videoType,
                           key: index,
                           Setting,
@@ -866,8 +833,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
                               color: colors.textPrimaryDark,
                             },
                           ],
-                        });
-                      })
+                        })
+                      )
                     )
                   ),
                 this.state.showAd &&
@@ -978,13 +945,11 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedMovieDetailPage = reactRedux.connect(
-    function (state) {
-      return {
-        Videos: state.Videos,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedMovieDetailPage = reactRedux.connect(
+    (state) => ({
+      Videos: state.Videos,
+      Setting: state.Setting,
+    }),
     {
       video: videoActions.video,
     }

@@ -6,31 +6,31 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    FastImage = interopDefault(r(d[8])).default,
-    colors = r(d[9]).colors,
-    lang = r(d[10]).lang,
-    Icon = interopDefault(r(d[11])).default,
-    FormComponents = r(d[12]),
-    reactRedux = r(d[13]),
-    Dimensions = interopDefault(r(d[14])).default,
-    dragSort = r(d[15]),
-    gestureNative = r(d[16]),
-    Progress = r(d[17]),
-    endpoints = r(d[18]),
-    achievementActions = r(d[19]),
-    authActions = r(d[20]),
-    BottomSheet = interopDefault(r(d[21])).default,
-    globalStyles = r(d[22]),
-    apiClient = interopDefault(r(d[23])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const FastImage = interopDefault(r(d[8])).default;
+  const colors = r(d[9]).colors;
+  const lang = r(d[10]).lang;
+  const Icon = interopDefault(r(d[11])).default;
+  const FormComponents = r(d[12]);
+  const reactRedux = r(d[13]);
+  const Dimensions = interopDefault(r(d[14])).default;
+  const dragSort = r(d[15]);
+  const gestureNative = r(d[16]);
+  const Progress = r(d[17]);
+  const endpoints = r(d[18]);
+  const achievementActions = r(d[19]);
+  const authActions = r(d[20]);
+  const BottomSheet = interopDefault(r(d[21])).default;
+  const globalStyles = r(d[22]);
+  const apiClient = interopDefault(r(d[23])).default;
 
-  var LIST_WIDTH = Dimensions.window.width - 10;
-  var ITEM_WIDTH = 0.25 * (Dimensions.window.width - 10);
+  const LIST_WIDTH = Dimensions.window.width - 10;
+  const ITEM_WIDTH = 0.25 * (Dimensions.window.width - 10);
 
-  var listStyles = ReactNative.StyleSheet.create({
+  const listStyles = ReactNative.StyleSheet.create({
     listBlock: {
       backgroundColor: "white",
       flex: 1,
@@ -40,7 +40,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
     },
   });
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       flex: 1,
     },
@@ -130,11 +130,11 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
         expList: [],
       };
       this.getCoinExpList = () => {
-        var query = {
+        let query = {
           type: "coin",
         };
         apiClient.fetchGet(endpoints.API_TASKS_LIST, query, (response) => {
-          var list = response.data.list;
+          const list = response.data.list;
           this.setState({
             coinList: list,
           });
@@ -143,7 +143,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
           type: "exp",
         };
         apiClient.fetchGet(endpoints.API_TASKS_LIST, query, (response) => {
-          var list = response.data.list;
+          const list = response.data.list;
           this.setState({
             expList: list,
           });
@@ -168,10 +168,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
             this.props.setBadgeSorting(!isSorting);
           }
         );
-        if (
-          this.state.selected === "badge" &&
-          !isSorting
-        ) {
+        if (this.state.selected === "badge" && !isSorting) {
           g.toastBottom.show(lang("請長按勳章開始排序"), {
             duration: 5000,
             style: {
@@ -184,11 +181,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
             type: "success",
           });
         }
-        if (
-          this.state.selected === "badge" &&
-          isSorting &&
-          this.state.sortArray
-        ) {
+        if (this.state.selected === "badge" && isSorting && this.state.sortArray) {
           this.sendSetTitleBadge();
         }
         if (
@@ -281,8 +274,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var self = this;
-      var Achievement = this.props.Achievement;
+      const Achievement = this.props.Achievement;
       if (
         prevProps.Achievement.isLoading === true &&
         Achievement.isLoading === false &&
@@ -299,13 +291,13 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
         prevProps.Achievement.isSetTitleLoading &&
         !Achievement.isSetTitleLoading
       ) {
-        var titleMessage =
+        const titleMessage =
           Achievement.setTitleInfo.code === 200
             ? Achievement.setTitleInfo.data.msg
             : Achievement.setTitleInfo.errorMsg;
-        var titleType =
+        const titleType =
           Achievement.setTitleInfo.code !== 200 ? "danger" : "success";
-        var titleToastOptions = {
+        const titleToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -317,9 +309,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
           type: titleType,
         };
         if (titleType === "success") {
-          setTimeout(function () {
-            return self.refresh();
-          }, 500);
+          setTimeout(() => this.refresh(), 500);
         }
         g.toastTop.show(titleMessage, titleToastOptions);
       }
@@ -327,13 +317,13 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
         prevProps.Achievement.isBuyTitleLoading &&
         !Achievement.isBuyTitleLoading
       ) {
-        var buyMessage =
+        const buyMessage =
           Achievement.buyTitleInfo.code === 200
             ? Achievement.buyTitleInfo.data.msg
             : Achievement.buyTitleInfo.errorMsg;
-        var buyType =
+        const buyType =
           Achievement.buyTitleInfo.code !== 200 ? "danger" : "success";
-        var buyToastOptions = {
+        const buyToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -345,9 +335,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
           type: buyType,
         };
         if (buyType === "success") {
-          setTimeout(function () {
-            return self.refresh();
-          }, 500);
+          setTimeout(() => this.refresh(), 500);
         }
         g.toastTop.show(buyMessage, buyToastOptions);
       }
@@ -370,14 +358,13 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var Achievement = this.props.Achievement;
-      var state = this.state;
-      var isSorting = state.isSorting;
-      var isVisible = state.isVisible;
-      var coinList = state.coinList;
-      var expList = state.expList;
-      var achievementList = Achievement.achievementList.list;
+      const Achievement = this.props.Achievement;
+      const state = this.state;
+      const isSorting = state.isSorting;
+      const isVisible = state.isVisible;
+      const coinList = state.coinList;
+      const expList = state.expList;
+      const achievementList = Achievement.achievementList.list;
       return React.createElement(
         ReactNative.View,
         {
@@ -531,9 +518,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                         React.createElement(
                           ReactNative.Text,
                           {
-                            onPress: function () {
-                              return self._onPressButton(isSorting);
-                            },
+                            onPress: () => this._onPressButton(isSorting),
                           },
                           lang("完成")
                         )
@@ -550,9 +535,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                         React.createElement(
                           ReactNative.Text,
                           {
-                            onPress: function () {
-                              return self._onPressCancel(isSorting);
-                            },
+                            onPress: () => this._onPressCancel(isSorting),
                           },
                           lang("取消")
                         )
@@ -568,9 +551,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          onPress: function () {
-                            return self.setModal(true);
-                          },
+                          onPress: () => this.setModal(true),
                           style: {
                             color: colors.secondary,
                             marginRight: 24,
@@ -586,9 +567,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                       React.createElement(
                         ReactNative.Text,
                         {
-                          onPress: function () {
-                            return self._onPressButton(isSorting);
-                          },
+                          onPress: () => this._onPressButton(isSorting),
                           style: {
                             color: colors.secondary,
                             marginRight: 10,
@@ -609,9 +588,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
           BottomSheet,
           {
             isVisible: isVisible,
-            onSwipeComplete: function () {
-              return self.setModal(false);
-            },
+            onSwipeComplete: () => this.setModal(false),
           },
           React.createElement(
             ReactNative.View,
@@ -640,9 +617,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                 ReactNative.TouchableOpacity,
                 {
                   title: "Hide modal",
-                  onPress: function () {
-                    return self.setModal(false);
-                  },
+                  onPress: () => this.setModal(false),
                 },
                 React.createElement(
                   ReactNative.Text,
@@ -669,9 +644,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                     marginRight: 30,
                   },
                   title: "Hide modal",
-                  onPress: function () {
-                    return self.getCoinExpList();
-                  },
+                  onPress: () => this.getCoinExpList(),
                 },
                 React.createElement(
                   ReactNative.Text,
@@ -696,8 +669,8 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
               ReactNative.ScrollView,
               null,
               coinList &&
-                coinList.map(function (item, index) {
-                  return React.createElement(
+                coinList.map((item, index) =>
+                  React.createElement(
                     ReactNative.View,
                     {
                       key: index,
@@ -772,11 +745,11 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                         item.content
                       )
                     )
-                  );
-                }),
+                  )
+                ),
               expList &&
-                expList.map(function (item, index) {
-                  return React.createElement(
+                expList.map((item, index) =>
+                  React.createElement(
                     ReactNative.View,
                     {
                       key: index,
@@ -851,8 +824,8 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                         item.content
                       )
                     )
-                  );
-                })
+                  )
+                )
             )
           )
         ),
@@ -893,48 +866,44 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                   parentWidth: LIST_WIDTH,
                   childrenWidth: ITEM_WIDTH,
                   childrenHeight: 130,
-                  onDragStart: function (item, index) {
-                    self.setState(
+                  onDragStart: (item, index) => {
+                    this.setState(
                       {
                         isDragging: true,
                       },
-                      function () {
-                        self.props.setIsDragging(true);
+                      () => {
+                        this.props.setIsDragging(true);
                       }
                     );
                   },
-                  onDragEnd: function (oldIndex, newIndex) {
-                    var data = achievementList;
-                    var movedItem = data[oldIndex];
+                  onDragEnd: (oldIndex, newIndex) => {
+                    const data = achievementList;
+                    const movedItem = data[oldIndex];
                     data.splice(oldIndex, 1);
                     data.splice(newIndex, 0, movedItem);
-                    self.setState(
+                    this.setState(
                       {
                         isDragging: false,
                         listData: data,
                       },
-                      function () {
-                        self.props.setIsDragging(false);
-                        var ids = [];
+                      () => {
+                        this.props.setIsDragging(false);
+                        const ids = [];
                         for (
-                          var index = 0;
+                          let index = 0;
                           index < achievementList.length;
                           index++
                         ) {
                           ids.push(achievementList[index].id);
                         }
-                        self.setState({
+                        this.setState({
                           sortArray: ids,
                         });
                       }
                     );
                   },
-                  keyExtractor: function (item, index) {
-                    return item.id;
-                  },
-                  renderItem: function (item, index) {
-                    return self.renderItem(item, index);
-                  },
+                  keyExtractor: (item, index) => item.id,
+                  renderItem: (item, index) => this.renderItem(item, index),
                 })
               )
             )
@@ -942,8 +911,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
     }
 
     renderItem(item, index) {
-      var self = this;
-      var Setting = this.props.Setting;
+      const Setting = this.props.Setting;
       return React.createElement(
         React.Fragment,
         null,
@@ -954,12 +922,12 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                 disabled: this.state.filter !== "all",
                 onPress:
                   item.done === false
-                    ? function () {
-                        return self.setState(
+                    ? () => {
+                        this.setState(
                           {
                             task_id: item.id,
                           },
-                          function () {
+                          () => {
                             ReactNative.Alert.alert(
                               lang("提示"),
                               lang(
@@ -975,9 +943,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                                 },
                                 {
                                   text: "OK",
-                                  onPress: function () {
-                                    return self.sendBuyTitleBadge();
-                                  },
+                                  onPress: () => this.sendBuyTitleBadge(),
                                 },
                               ],
                               {
@@ -987,7 +953,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                           }
                         );
                       }
-                    : function () {},
+                    : () => {},
                 style:
                   item.done === false
                     ? [
@@ -1067,19 +1033,19 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                   disabled:
                     !this.state.isSorting && this.state.filter !== "all",
                   onPress: this.state.isSorting
-                    ? function () {
-                        return self.setState({
+                    ? () => {
+                        this.setState({
                           activeCard: item.content,
                           task_id: item.id,
                         });
                       }
                     : this.state.filter === "all" && item.done === false
-                    ? function () {
-                        return self.setState(
+                    ? () => {
+                        this.setState(
                           {
                             task_id: item.id,
                           },
-                          function () {
+                          () => {
                             ReactNative.Alert.alert(
                               lang("提示"),
                               lang(
@@ -1095,9 +1061,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                                 },
                                 {
                                   text: "OK",
-                                  onPress: function () {
-                                    return self.sendBuyTitleBadge();
-                                  },
+                                  onPress: () => this.sendBuyTitleBadge(),
                                 },
                               ],
                               {
@@ -1107,7 +1071,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                           }
                         );
                       }
-                    : function () {},
+                    : () => {},
                   style:
                     item.done === false
                       ? [
@@ -1198,15 +1162,13 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedAchievementPanel = reactRedux.connect(
-    function (state) {
-      return {
-        Member: state.Member,
-        Favorite: state.Favorite,
-        Achievement: state.Achievement,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedAchievementPanel = reactRedux.connect(
+    (state) => ({
+      Member: state.Member,
+      Favorite: state.Favorite,
+      Achievement: state.Achievement,
+      Setting: state.Setting,
+    }),
     {
       achievement: achievementActions.achievement,
       setTitle: achievementActions.setTitle,

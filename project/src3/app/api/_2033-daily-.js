@@ -5,38 +5,65 @@
 export default function __module_2033__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var interopDefault = r(d[0]),
-    React = (function (module) {
-      if (module && module.__esModule) return module;
-      if (null === module || ("object" != typeof module && "function" != typeof module))
-        return { default: module };
-      var namespace = {},
-        getOwnPropertyDescriptor = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var key in module)
-        if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
-          var descriptor = getOwnPropertyDescriptor
-            ? Object.getOwnPropertyDescriptor(module, key)
-            : null;
-          descriptor && (descriptor.get || descriptor.set)
-            ? Object.defineProperty(namespace, key, descriptor)
-            : (namespace[key] = module[key]);
+  });
+  e.default = void 0;
+  const interopDefault = r(d[0]);
+  const React = (() => {
+    const module = r(d[6]);
+    if (module && module.__esModule) return module;
+    if (
+      module === null ||
+      (typeof module !== "object" && typeof module !== "function")
+    ) {
+      return {
+        default: module,
+      };
+    }
+    const namespace = {};
+    const getOwnPropertyDescriptor =
+      Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (const key in module) {
+      if (
+        key !== "default" &&
+        Object.prototype.hasOwnProperty.call(module, key)
+      ) {
+        const descriptor = getOwnPropertyDescriptor
+          ? Object.getOwnPropertyDescriptor(module, key)
+          : null;
+        if (descriptor && (descriptor.get || descriptor.set)) {
+          Object.defineProperty(namespace, key, descriptor);
+        } else {
+          namespace[key] = module[key];
         }
-      namespace.default = module;
-      return namespace;
-    })(r(d[6])),
-    ReactNative = r(d[7]),
-    reactRedux = r(d[8]),
-    apiEndpoints = r(d[9]),
-    lang = r(d[10]),
-    LoadingSpinner = interopDefault(r(d[11])),
-    windowDimensions = interopDefault(r(d[12])),
-    colors = r(d[13]).colors,
-    pickerLib = r(d[14]),
-    FastImage = interopDefault(r(d[15])),
-    apiClient = interopDefault(r(d[16])),
-    placeholderImage = r(d[17]);
+      }
+    }
+    namespace.default = module;
+    return namespace;
+  })();
+  const ReactNative = r(d[7]);
+  const reactRedux = r(d[8]);
+  const apiEndpoints = r(d[9]);
+  const lang = r(d[10]);
+  const LoadingSpinner = interopDefault(r(d[11]));
+  const windowDimensions = interopDefault(r(d[12]));
+  const colors = r(d[13]).colors;
+  const pickerLib = r(d[14]);
+  const FastImage = interopDefault(r(d[15]));
+  const apiClient = interopDefault(r(d[16]));
+  const placeholderImage = r(d[17]);
+
+  const styles = ReactNative.StyleSheet.create({
+    listBlock: {
+      backgroundColor: "white",
+      padding: 20,
+    },
+    button: {
+      padding: 10,
+      paddingHorizontal: 12,
+      borderRadius: 5,
+      marginLeft: "auto",
+    },
+  });
 
   // 历年全签礼物页：登录后拉取历年可领礼物，按年份筛选并展示对应图片。
   class DailyGiftScreen extends React.Component {
@@ -56,7 +83,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
     }
 
     initData() {
-      var Member = this.props.Member;
+      const Member = this.props.Member;
       apiClient.default.fetchGet(
         apiEndpoints.API_DAILY_LIST,
         {
@@ -64,7 +91,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
         },
         (response) => {
           response.data.list = response.data.list.reverse();
-          var giftList = response.data.list;
+          const giftList = response.data.list;
           apiClient.default.fetchPost(
             apiEndpoints.API_DAILY_LIST_FILTER,
             {
@@ -92,17 +119,14 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
 
     // 渲染当前年份的所有礼物卡片。
     SignGift() {
-      var self = this;
-      var height = this.state.height,
-        giftList = this.state.giftList;
-      var GiftCard = function (gift) {
-        return React.default.createElement(
+      const height = this.state.height;
+      const giftList = this.state.giftList;
+      const GiftCard = (gift) =>
+        React.default.createElement(
           ReactNative.TouchableOpacity,
           {
             disabled: !gift.img,
-            onPress: function () {
-              return self.openLink(gift.img);
-            },
+            onPress: () => this.openLink(gift.img),
             style: {
               width: "100%",
               borderRadius: 5,
@@ -157,7 +181,6 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
               : placeholderImage,
           })
         );
-      };
       return React.default.createElement(
         ReactNative.View,
         {
@@ -165,18 +188,18 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
             paddingVertical: 10,
           },
         },
-        giftList.map(function (gift) {
-          return React.default.createElement(GiftCard, {
+        giftList.map((gift) =>
+          React.default.createElement(GiftCard, {
             key: gift.id,
             month: gift.month,
             img: gift.img,
-          });
-        })
+          })
+        )
       );
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var Member = this.props.Member;
+      const Member = this.props.Member;
       if (!prevProps.Member.isLogin && Member.isLogin) this.initData();
       if (prevState.selected !== this.state.selected) {
         apiClient.default.fetchPost(
@@ -194,7 +217,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var cardHeight = 0.6 * (windowDimensions.default.window.width - 40);
+      const cardHeight = 0.6 * (windowDimensions.default.window.width - 40);
       this.setState({
         height: cardHeight,
       });
@@ -209,10 +232,10 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var Member = this.props.Member,
-        selected = this.state.selected,
-        pickerItem = this.state.pickerItem,
-        giftList = this.state.giftList;
+      const Member = this.props.Member;
+      const selected = this.state.selected;
+      const pickerItem = this.state.pickerItem;
+      const giftList = this.state.giftList;
       if (!Member.isLogin) {
         return React.default.createElement(
           ReactNative.View,
@@ -225,7 +248,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
                 height: 0.4 * windowDimensions.default.window.height,
                 backgroundColor: "white",
               },
-              "1" === g.darkMode
+              g.darkMode === "1"
                 ? {
                     backgroundColor: colors.backgroundDark,
                   }
@@ -239,7 +262,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
                 {
                   fontSize: 16,
                 },
-                "1" === g.darkMode
+                g.darkMode === "1"
                   ? {
                       color: colors.textPrimaryDark,
                     }
@@ -250,7 +273,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
           )
         );
       }
-      if (0 === giftList.length) {
+      if (giftList.length === 0) {
         return React.default.createElement(LoadingSpinner.default, {
           customStyle: {
             top: 200,
@@ -262,7 +285,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
         {
           style: [
             styles.listBlock,
-            "1" === g.darkMode
+            g.darkMode === "1"
               ? {
                   backgroundColor: colors.backgroundDark,
                 }
@@ -285,7 +308,7 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
                   fontSize: 20,
                   fontWeight: "bold",
                 },
-                "1" === g.darkMode && {
+                g.darkMode === "1" && {
                   color: "white",
                 },
               ],
@@ -306,15 +329,15 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
                 selectedValue: selected,
                 onValueChange: this.onValueChange,
               },
-              pickerItem.map(function (item) {
-                return React.default.createElement(pickerLib.Picker.Item, {
+              pickerItem.map((item) =>
+                React.default.createElement(pickerLib.Picker.Item, {
                   label: item.title + lang.lang("年"),
                   value: item.title,
                   key: item.title,
-                });
-              })
+                })
+              )
             ),
-            "android" === ReactNative.Platform.OS &&
+            ReactNative.Platform.OS === "android" &&
               React.default.createElement(
                 ReactNative.Text,
                 {
@@ -357,23 +380,8 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedDailyGiftScreen = reactRedux.connect(function (state) {
-    return {
-      Member: state.Member,
-    };
-  })(DailyGiftScreen);
+  const ConnectedDailyGiftScreen = reactRedux.connect((state) => ({
+    Member: state.Member,
+  }))(DailyGiftScreen);
   e.default = ConnectedDailyGiftScreen;
-
-  var styles = ReactNative.StyleSheet.create({
-    listBlock: {
-      backgroundColor: "white",
-      padding: 20,
-    },
-    button: {
-      padding: 10,
-      paddingHorizontal: 12,
-      borderRadius: 5,
-      marginLeft: "auto",
-    },
-  });
 }

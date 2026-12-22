@@ -6,26 +6,26 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[8]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[9]),
-    Icon = interopDefault(r(d[10])).default,
-    BottomSheetModal = interopDefault(r(d[11])).default,
-    colors = r(d[12]).colors,
-    OptionsDialog = interopDefault(r(d[13])).default,
-    logoutActions = r(d[14]),
-    apiSettingActions = r(d[15]),
-    memberActions = r(d[16]),
-    reactRedux = r(d[17]),
-    endpoints = r(d[18]),
-    AdBanner = interopDefault(r(d[19])).default,
-    lang = r(d[20]).lang,
-    navigation = r(d[21]),
-    apiClient = interopDefault(r(d[22])).default,
-    appHelpers = r(d[23]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[8]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[9]);
+  const Icon = interopDefault(r(d[10])).default;
+  const BottomSheetModal = interopDefault(r(d[11])).default;
+  const colors = r(d[12]).colors;
+  const OptionsDialog = interopDefault(r(d[13])).default;
+  const logoutActions = r(d[14]);
+  const apiSettingActions = r(d[15]);
+  const memberActions = r(d[16]);
+  const reactRedux = r(d[17]);
+  const endpoints = r(d[18]);
+  const AdBanner = interopDefault(r(d[19])).default;
+  const lang = r(d[20]).lang;
+  const navigation = r(d[21]);
+  const apiClient = interopDefault(r(d[22])).default;
+  const appHelpers = r(d[23]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     infoPanel: {
       backgroundColor: "#ececec",
       flex: 1,
@@ -101,14 +101,14 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       };
       this.getAdData = (adConfig) => {
         ReactNative.AsyncStorage.getItem(adConfig.group).then((cachedValue) => {
-          var cache = cachedValue ? JSON.parse(cachedValue) : [];
+          const cache = cachedValue ? JSON.parse(cachedValue) : [];
           if (cache.ad_version && cache.ad_version === g.ad_cache_version) {
-            var cachedUpdate = {};
+            const cachedUpdate = {};
             cachedUpdate[adConfig.group] = cache.ad_data;
             this.setState(cachedUpdate);
           } else {
-            var type = adConfig.type;
-            var group = adConfig.group;
+            const type = adConfig.type;
+            const group = adConfig.group;
             apiClient.fetchSkipEc(
               endpoints.API_ADVERTISE,
               {
@@ -121,11 +121,15 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
               (response) => {
                 if (
                   response.data &&
-                  ((response.data.adv != null && response.data.adv.length > 0) ||
+                  ((response.data.adv != null &&
+                    response.data.adv.length > 0) ||
                     response.data.content)
                 ) {
-                  if (response.data.adv != null && response.data.adv.length > 0) {
-                    var advUpdate = {};
+                  if (
+                    response.data.adv != null &&
+                    response.data.adv.length > 0
+                  ) {
+                    const advUpdate = {};
                     advUpdate[group] = response.data.adv;
                     this.setState(advUpdate);
                     this.setAdData({
@@ -135,7 +139,7 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
                     });
                   }
                   if (response.data.content) {
-                    var contentUpdate = {};
+                    const contentUpdate = {};
                     contentUpdate[group] = response.data.content;
                     this.setState(contentUpdate);
                     this.setAdData({
@@ -152,7 +156,10 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       };
       this.setAdData = (adData) => {
         if (adData !== "") {
-          ReactNative.AsyncStorage.setItem(adData.group, JSON.stringify(adData));
+          ReactNative.AsyncStorage.setItem(
+            adData.group,
+            JSON.stringify(adData)
+          );
         }
       };
       this.toggleModal = (modalKey) => {
@@ -166,8 +173,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
             v: g.ad_cache_version,
           });
         }
-        this.setState(function (previousState) {
-          var update = {};
+        this.setState((previousState) => {
+          const update = {};
           update[modalKey] = !previousState[modalKey];
           return update;
         });
@@ -178,8 +185,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           this.forceUpdate();
           this.props.onRefresh();
           navigation.navigate("Member");
-          var setLang = this.props.setLang;
-          var languageParam = langCode === "zh_CN" ? "cn_CS" : "cn_CT";
+          const setLang = this.props.setLang;
+          const languageParam = langCode === "zh_CN" ? "cn_CS" : "cn_CT";
           setLang(
             endpoints.API_APP_SETTING,
             {
@@ -200,7 +207,7 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       };
       this.confirmShunt = (shunt) => {
         ReactNative.AsyncStorage.setItem("shunt", String(shunt)).then(() => {
-          var setting = this.props.setting;
+          const setting = this.props.setting;
           if (this._isMounted) {
             this.setState({
               currentShunt: parseInt(shunt),
@@ -245,9 +252,9 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
         });
       };
       this.confirmLogout = () => {
-        var props = this.props;
-        var logout = props.logout;
-        var setMemberInfo = props.setMemberInfo;
+        const props = this.props;
+        const logout = props.logout;
+        const setMemberInfo = props.setMemberInfo;
         logout(endpoints.API_MEMBER_LOOUT, {}, true);
         props.onRefresh();
         this.removeAccount();
@@ -278,28 +285,27 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Logout = this.props.Logout;
-      var setMemberInfo = this.props.setMemberInfo;
+      const Logout = this.props.Logout;
+      const setMemberInfo = this.props.setMemberInfo;
       if (prevProps.Logout.isLoading === true && Logout.isLoading) {
         setMemberInfo({});
       }
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var isLangsModalVisible = state.isLangsModalVisible;
-      var isShuntVisible = state.isShuntVisible;
-      var isLogoutVisible = state.isLogoutVisible;
-      var isBulletinVisible = state.isBulletinVisible;
-      var isAdShow = state.isAdShow;
-      var isDarkModeVisible = state.isDarkModeVisible;
-      var exchangeLinks = state.exchange_link;
-      var bulletin = state.bulletin;
-      var props = this.props;
-      var Member = props.Member;
-      var Setting = props.Setting;
-      var languages = [
+      const state = this.state;
+      const isLangsModalVisible = state.isLangsModalVisible;
+      const isShuntVisible = state.isShuntVisible;
+      const isLogoutVisible = state.isLogoutVisible;
+      const isBulletinVisible = state.isBulletinVisible;
+      const isAdShow = state.isAdShow;
+      const isDarkModeVisible = state.isDarkModeVisible;
+      const exchangeLinks = state.exchange_link;
+      const bulletin = state.bulletin;
+      const props = this.props;
+      const Member = props.Member;
+      const Setting = props.Setting;
+      const languages = [
         {
           title: lang("繁體中文"),
           key: "zh_TW",
@@ -309,34 +315,32 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           key: "zh_CN",
         },
       ];
-      var shunts = Setting.info.app_shunts;
-      var isLogin = Member.isLogin;
-      var bulletinRows = [
+      const shunts = Setting.info.app_shunts;
+      const isLogin = Member.isLogin;
+      const bulletinRows = [
         {
           title: lang("查看進版文章"),
-          onPress: function () {
-            self.toggleModal("isBulletinVisible");
+          onPress: () => {
+            this.toggleModal("isBulletinVisible");
           },
         },
         {
           title: lang("查看JM公告"),
-          onPress: function () {
-            return ReactNative.Linking.openURL("https://trello.com/b/McDZAm8C/");
-          },
+          onPress: () =>
+            ReactNative.Linking.openURL("https://trello.com/b/McDZAm8C/"),
         },
         {
           title: lang("查看網址發布頁"),
-          onPress: function () {
-            return ReactNative.Linking.openURL("https://jm365.work/AwNzE2");
-          },
+          onPress: () =>
+            ReactNative.Linking.openURL("https://jm365.work/AwNzE2"),
         },
       ];
-      var createSettingRow = function (row) {
-        var title = row.title;
-        var onPress = row.onPress;
-        var content = row.content;
-        var icon = row.icon;
-        var isDarkMode = g.darkMode === "1";
+      const createSettingRow = (row) => {
+        const title = row.title;
+        const onPress = row.onPress;
+        const content = row.content;
+        const icon = row.icon;
+        const isDarkMode = g.darkMode === "1";
         return React.createElement(
           ReactNative.View,
           {
@@ -381,7 +385,9 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.Text,
                 {
-                  style: icon ? styles.infoRowRightButtonText : styles.settingRowRightText,
+                  style: icon
+                    ? styles.infoRowRightButtonText
+                    : styles.settingRowRightText,
                 },
                 content
               ),
@@ -398,7 +404,7 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           )
         );
       };
-      var isDarkMode = g.darkMode === "1";
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         ReactNative.View,
         {
@@ -416,8 +422,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           currentValue: "" + g.currentLang,
           isModalVisible: isLangsModalVisible,
           options: languages,
-          toggleModal: function () {
-            self.toggleModal("isLangsModalVisible");
+          toggleModal: () => {
+            this.toggleModal("isLangsModalVisible");
           },
           confirmCallback: this.confirmLangs,
         }),
@@ -428,8 +434,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           ignoreConfirm: true,
           isModalVisible: isShuntVisible,
           options: shunts,
-          toggleModal: function () {
-            self.toggleModal("isShuntVisible");
+          toggleModal: () => {
+            this.toggleModal("isShuntVisible");
           },
           confirmCallback: this.confirmShunt,
         }),
@@ -447,17 +453,15 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
               title: lang("開啟"),
             },
           ],
-          toggleModal: function () {
-            return self.toggleModal("isDarkModeVisible");
-          },
+          toggleModal: () => this.toggleModal("isDarkModeVisible"),
           confirmCallback: this.confirmDarkMode,
         }),
         React.createElement(OptionsDialog, {
           cancelText: "" + lang("沒事"),
           isModalVisible: isLogoutVisible,
           content: "" + lang("確認要登出帳號嗎?"),
-          toggleModal: function () {
-            self.toggleModal("isLogoutVisible");
+          toggleModal: () => {
+            this.toggleModal("isLogoutVisible");
           },
           confirmCallback: this.confirmLogout,
         }),
@@ -475,8 +479,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           content: {
             html: bulletin,
           },
-          toggleModal: function () {
-            self.toggleModal("isBulletinVisible");
+          toggleModal: () => {
+            this.toggleModal("isBulletinVisible");
           },
         }),
         React.createElement(
@@ -509,14 +513,14 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           {
             style: styles.settingRow,
           },
-          bulletinRows.map(function (row, index) {
-            return createSettingRow({
+          bulletinRows.map((row, index) =>
+            createSettingRow({
               key: index,
               title: index === 0 && lang("最新消息"),
               onPress: row.onPress,
               content: lang("" + row.title),
-            });
-          })
+            })
+          )
         ),
         exchangeLinks.length > 0 &&
           React.createElement(
@@ -524,16 +528,14 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
             {
               style: styles.settingRow,
             },
-            exchangeLinks.map(function (link, index) {
-              return createSettingRow({
+            exchangeLinks.map((link, index) =>
+              createSettingRow({
                 key: index,
                 title: index === 0 && lang("友站連結"),
-                onPress: function () {
-                  return ReactNative.Linking.openURL(link.link);
-                },
+                onPress: () => ReactNative.Linking.openURL(link.link),
                 content: lang("" + link.title),
-              });
-            })
+              })
+            )
           ),
         React.createElement(
           ReactNative.View,
@@ -542,8 +544,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           },
           createSettingRow({
             title: lang("使用語言"),
-            onPress: function () {
-              self.toggleModal("isLangsModalVisible");
+            onPress: () => {
+              this.toggleModal("isLangsModalVisible");
             },
             content:
               g.currentLang === "zh_CN" ? lang("簡體中文") : lang("繁體中文"),
@@ -551,16 +553,16 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           }),
           createSettingRow({
             title: lang("切換圖源"),
-            onPress: function () {
-              self.toggleModal("isShuntVisible");
+            onPress: () => {
+              this.toggleModal("isShuntVisible");
             },
             content: lang("切換圖源"),
             icon: true,
           }),
           createSettingRow({
             title: lang("夜間模式"),
-            onPress: function () {
-              self.toggleModal("isDarkModeVisible");
+            onPress: () => {
+              this.toggleModal("isDarkModeVisible");
             },
             content: g.darkMode === "0" ? lang("關閉") : lang("開啟"),
             icon: true,
@@ -573,15 +575,14 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           },
           createSettingRow({
             title: lang("贊助禁漫"),
-            onPress: function () {
-              return ReactNative.Linking.openURL("https://jm365.work/dFTN82");
-            },
+            onPress: () =>
+              ReactNative.Linking.openURL("https://jm365.work/dFTN82"),
             content: lang("打賞禁漫"),
           }),
           createSettingRow({
             title: lang(""),
-            onPress: function () {
-              return self.setState({
+            onPress: () => {
+              this.setState({
                 isAdShow: true,
               });
             },
@@ -595,9 +596,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           },
           createSettingRow({
             title: lang("聯絡禁漫"),
-            onPress: function () {
-              return ReactNative.Linking.openURL("mailto:www18comic@gmail.com");
-            },
+            onPress: () =>
+              ReactNative.Linking.openURL("mailto:www18comic@gmail.com"),
             content: lang("廣告洽詢"),
           })
         ),
@@ -618,8 +618,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
               ReactNative.TouchableHighlight,
               {
                 style: styles.logoutItem,
-                onPress: function () {
-                  self.toggleModal("isLogoutVisible");
+                onPress: () => {
+                  this.toggleModal("isLogoutVisible");
                 },
               },
               React.createElement(
@@ -635,14 +635,12 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedSettingsScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Logout: state.Logout,
-        Member: state.Member,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedSettingsScreen = reactRedux.connect(
+    (state) => ({
+      Logout: state.Logout,
+      Member: state.Member,
+      Setting: state.Setting,
+    }),
     {
       logout: logoutActions.logout,
       setMemberInfo: memberActions.setMemberInfo,

@@ -6,21 +6,21 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    reactRedux = r(d[8]),
-    colors = r(d[9]).colors,
-    endpoints = r(d[10]),
-    apiClient = interopDefault(r(d[11])).default,
-    lang = r(d[12]).lang,
-    FastImage = interopDefault(r(d[13])).default,
-    LinearGradient = interopDefault(r(d[14])).default,
-    calendarBackground = interopDefault(r(d[15])).default,
-    LoginModal = interopDefault(r(d[16])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const reactRedux = r(d[8]);
+  const colors = r(d[9]).colors;
+  const endpoints = r(d[10]);
+  const apiClient = interopDefault(r(d[11])).default;
+  const lang = r(d[12]).lang;
+  const FastImage = interopDefault(r(d[13])).default;
+  const LinearGradient = interopDefault(r(d[14])).default;
+  const calendarBackground = interopDefault(r(d[15])).default;
+  const LoginModal = interopDefault(r(d[16])).default;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     mainContainer: {
       width: "100%",
       height: "100%",
@@ -52,14 +52,14 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
         calendarHeight: 0,
       };
       this.getSignList = () => {
-        var Member = this.props.Member;
+        const Member = this.props.Member;
         apiClient.fetchGet(
           endpoints.API_DAILY,
           {
             user_id: Member.memberInfo.uid,
           },
           (response) => {
-            var data = response.data;
+            const data = response.data;
             this.setState({
               signList: data,
             });
@@ -67,8 +67,8 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
         );
       };
       this.sign = () => {
-        var Member = this.props.Member;
-        var dailyId = this.state.signList.daily_id;
+        const Member = this.props.Member;
+        const dailyId = this.state.signList.daily_id;
         if (Member.isLogin) {
           apiClient.fetchPost(
             endpoints.API_DAILY_CHECK,
@@ -78,7 +78,7 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
             },
             (response) => {
               if (response.code === 200) {
-                var message = response.data.msg;
+                const message = response.data.msg;
                 g.toastTop.show(message, {
                   duration: 3000,
                   style: {
@@ -99,13 +99,14 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
         }
       };
       this.openLink = () => {
-        var Setting = this.props.Setting;
-        var signList = this.state.signList;
-        var url = "https://" + Setting.info.main_web_host + signList.bonus;
+        const Setting = this.props.Setting;
+        const signList = this.state.signList;
+        const url =
+          "https://" + Setting.info.main_web_host + signList.bonus;
         ReactNative.Linking.openURL(url);
       };
       this.onLayout = (event) => {
-        var layout = event.nativeEvent.layout;
+        const layout = event.nativeEvent.layout;
         this.setState({
           width: layout.width,
           calendarHeight: layout.height,
@@ -119,36 +120,36 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Member = this.props.Member;
+      const Member = this.props.Member;
       if (prevProps.Member.isLogin !== Member.isLogin) {
         this.getSignList();
       }
     }
 
     componentDidMount() {
-      var Member = this.props.Member;
+      const Member = this.props.Member;
       if (Member.isLogin && this.state.signList.length === 0) {
         this.getSignList();
       }
     }
 
     render() {
-      var props = this.props;
-      var isVisible = props.isVisible;
-      var Member = props.Member;
-      var Setting = props.Setting;
-      var state = this.state;
-      var signList = state.signList;
-      var isModalVisible = state.isModalVisible;
-      var now = new Date();
-      var records = signList.record || [];
-      var backgroundSource = {
+      const props = this.props;
+      const isVisible = props.isVisible;
+      const Member = props.Member;
+      const Setting = props.Setting;
+      const state = this.state;
+      const signList = state.signList;
+      const isModalVisible = state.isModalVisible;
+      const now = new Date();
+      const records = signList.record || [];
+      const backgroundSource = {
         uri: Setting.info.img_host + signList.background_phone,
       };
       if (!isVisible) {
         return null;
       }
-      var calendarWidth = ((this.state.calendarHeight + 10) / 375) * 294;
+      const calendarWidth = ((this.state.calendarHeight + 10) / 375) * 294;
       return React.createElement(
         ReactNative.ImageBackground,
         {
@@ -308,9 +309,9 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
                 },
                 opacity: 0.5,
               },
-              records.map(function (week, weekIndex) {
+              records.map((week, weekIndex) => {
                 if (week.length < 7) {
-                  for (var padIndex = week.length; padIndex < 7; padIndex++) {
+                  for (let padIndex = week.length; padIndex < 7; padIndex++) {
                     week.push({
                       date: "00",
                       signed: null,
@@ -327,15 +328,15 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
                       justifyContent: "space-between",
                     },
                   },
-                  week.map(function (day, dayIndex) {
-                    var boxStyle = {};
-                    var textStyle = {};
-                    var icon = null;
-                    var baseStyle = {
+                  week.map((day, dayIndex) => {
+                    let boxStyle = {};
+                    let textStyle = {};
+                    let icon = null;
+                    const baseStyle = {
                       borderWidth: 2,
                       borderRadius: 8,
                     };
-                    var hiddenStyle =
+                    const hiddenStyle =
                       day.date === "00"
                         ? {
                             opacity: 0,
@@ -758,12 +759,10 @@ export default function __module_1635__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedSignInModal = reactRedux.connect(function (state) {
-    return {
-      Main: state.Main,
-      Setting: state.Setting,
-      Member: state.Member,
-    };
-  })(SignInModal);
+  const ConnectedSignInModal = reactRedux.connect((state) => ({
+    Main: state.Main,
+    Setting: state.Setting,
+    Member: state.Member,
+  }))(SignInModal);
   e.default = ConnectedSignInModal;
 }

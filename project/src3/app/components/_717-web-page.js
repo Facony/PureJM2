@@ -6,28 +6,29 @@ export default function __module_717__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[8]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[9]),
-    windowDimensions = interopDefault(r(d[10])).default,
-    carouselModule = r(d[11]),
-    Carousel = carouselModule.default || carouselModule,
-    Pagination = carouselModule.Pagination || (Carousel && Carousel.Pagination),
-    colors = r(d[12]).colors,
-    FastImage = interopDefault(r(d[13])).default,
-    reactRedux = r(d[14]),
-    appMeta = r(d[15]),
-    endpoints = r(d[16]),
-    memberActions = r(d[17]),
-    notificationActions = r(d[18]),
-    lang = r(d[19]).lang,
-    apiClient = interopDefault(r(d[20])).default,
-    appHelpers = r(d[21]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[8]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[9]);
+  const windowDimensions = interopDefault(r(d[10])).default;
+  const carouselModule = r(d[11]);
+  const Carousel = carouselModule.default || carouselModule;
+  const Pagination =
+    carouselModule.Pagination || (Carousel && Carousel.Pagination);
+  const colors = r(d[12]).colors;
+  const FastImage = interopDefault(r(d[13])).default;
+  const reactRedux = r(d[14]);
+  const appMeta = r(d[15]);
+  const endpoints = r(d[16]);
+  const memberActions = r(d[17]);
+  const notificationActions = r(d[18]);
+  const lang = r(d[19]).lang;
+  const apiClient = interopDefault(r(d[20])).default;
+  const appHelpers = r(d[21]);
 
-  var BANNER_ITEM_HEIGHT = 80;
+  const BANNER_ITEM_HEIGHT = 80;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.tertiary,
@@ -105,14 +106,15 @@ export default function __module_717__(g, r, i, a, m, e, d) {
       this.flowBackgroundRef = {};
       this.fetchLocalAdData = (group, stateKey) => {
         ReactNative.AsyncStorage.getItem(group).then((cachedValue) => {
-          var cache = cachedValue ? JSON.parse(cachedValue) : [];
-          if ((cache == null ? undefined : cache.ad_version) === g.ad_cache_version) {
+          const cache = cachedValue ? JSON.parse(cachedValue) : [];
+          if (
+            (cache == null ? undefined : cache.ad_version) ===
+            g.ad_cache_version
+          ) {
             if (group === "pop1_list") {
-              cache.ad_data.sort(function () {
-                return Math.random() - 0.5;
-              });
+              cache.ad_data.sort(() => Math.random() - 0.5);
             }
-            var stateUpdate = {};
+            const stateUpdate = {};
             stateUpdate[stateKey] = cache.ad_data;
             this.setState(stateUpdate);
           } else {
@@ -126,10 +128,11 @@ export default function __module_717__(g, r, i, a, m, e, d) {
                 ipcountry: appHelpers.getIpCountry(),
               },
               (response) => {
-                var adv =
-                  (response.data == null ? undefined : response.data.adv) || [];
+                const adv =
+                  (response.data == null ? undefined : response.data.adv) ||
+                  [];
                 if (adv.length > 0) {
-                  var stateUpdate = {};
+                  const stateUpdate = {};
                   stateUpdate[stateKey] = adv;
                   this.setState(stateUpdate);
                   ReactNative.AsyncStorage.setItem(
@@ -161,10 +164,14 @@ export default function __module_717__(g, r, i, a, m, e, d) {
             (response) => {
               if (
                 response.data &&
-                ((response.data.adv != null && response.data.adv.length > 0) ||
+                ((response.data.adv != null &&
+                  response.data.adv.length > 0) ||
                   response.data.content)
               ) {
-                if (response.data.adv != null && response.data.adv.length > 0) {
+                if (
+                  response.data.adv != null &&
+                  response.data.adv.length > 0
+                ) {
                   this.setState({
                     exchange_link: response.data.adv,
                   });
@@ -181,22 +188,30 @@ export default function __module_717__(g, r, i, a, m, e, d) {
       };
       this.getInitialURL = () => {
         if (ReactNative.Platform.OS !== "android") {
-          ReactNative.Linking.getInitialURL().then((url) => {
-            return url && this.redirectToScreen(url);
-          });
+          ReactNative.Linking.getInitialURL().then(
+            (url) => url && this.redirectToScreen(url)
+          );
         }
       };
       this.checkLogin = async () => {
         try {
-          var stored = await ReactNative.AsyncStorage.getItem("loginInfo");
-          var loginInfo = stored ? JSON.parse(stored) : {};
-          var props = this.props;
-          var login = props.login;
-          var notifications = props.notifications;
+          const stored = await ReactNative.AsyncStorage.getItem("loginInfo");
+          const loginInfo = stored ? JSON.parse(stored) : {};
+          const props = this.props;
+          const login = props.login;
+          const notifications = props.notifications;
           if (loginInfo && loginInfo.username && loginInfo.password) {
-            var response = await login(endpoints.API_MEMBER_LOGIN, loginInfo, true);
+            const response = await login(
+              endpoints.API_MEMBER_LOGIN,
+              loginInfo,
+              true
+            );
             if (response && response.code === 200) {
-              await notifications(endpoints.API_API_NOTIFICATIONS_UNREAD, {}, true);
+              await notifications(
+                endpoints.API_API_NOTIFICATIONS_UNREAD,
+                {},
+                true
+              );
             } else {
               console.warn("Login failed, skipping notifications.");
             }
@@ -209,16 +224,14 @@ export default function __module_717__(g, r, i, a, m, e, d) {
         ReactNative.Linking.openURL(url);
       };
       this.renderBannerItem = (renderProps) => {
-        var item = renderProps.item;
+        const item = renderProps.item;
         return React.createElement(
           ReactNative.TouchableOpacity,
           {
             style: {
               padding: 10,
             },
-            onPress: function () {
-              return ReactNative.Linking.openURL(item.link);
-            },
+            onPress: () => ReactNative.Linking.openURL(item.link),
           },
           parseInt(item.adv_type, 10) === 1 &&
             React.createElement(
@@ -263,9 +276,9 @@ export default function __module_717__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var links = this.state.exchange_link;
+      const links = this.state.exchange_link;
       if (prevState.exchange_link.length === 0 && links.length > 0) {
-        var count = links.length;
+        const count = links.length;
         this.setState({
           randomSix: links.slice(0, count),
         });
@@ -273,11 +286,11 @@ export default function __module_717__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var Setting = this.props.Setting;
+      const Setting = this.props.Setting;
       this.checkLogin();
       this.getInitialURL();
       this.getAdData();
-      setTimeout(function () {
+      setTimeout(() => {
         if (Setting.info.length === 0) {
           alert(lang("獲取數據失敗，請退回重新選擇線路"));
         }
@@ -290,16 +303,15 @@ export default function __module_717__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var activeTab = state.activeTab;
-      var bannerData = state.bannerData;
-      var randomSix = state.randomSix;
-      var splashTopData = state.splashTopData;
-      var Setting = this.props.Setting;
-      var currentDate = new Date();
-      var renderEnterSection = function () {
-        var linkRows = randomSix.reduce(function (rows, link, index) {
+      const state = this.state;
+      const activeTab = state.activeTab;
+      const bannerData = state.bannerData;
+      const randomSix = state.randomSix;
+      const splashTopData = state.splashTopData;
+      const Setting = this.props.Setting;
+      const currentDate = new Date();
+      const renderEnterSection = () => {
+        const linkRows = randomSix.reduce((rows, link, index) => {
           if (index % 3 == 0) {
             rows.push([]);
           }
@@ -330,9 +342,7 @@ export default function __module_717__(g, r, i, a, m, e, d) {
             ReactNative.TouchableOpacity,
             {
               disabled: Setting.isLoading,
-              onPress: function () {
-                return self.props.navigation.navigate("Main");
-              },
+              onPress: () => this.props.navigation.navigate("Main"),
               style: styles.enterButton,
             },
             Setting.isLoading &&
@@ -361,21 +371,19 @@ export default function __module_717__(g, r, i, a, m, e, d) {
             {
               style: styles.exchangeLinkContainer,
             },
-            linkRows.map(function (row, rowIndex) {
-              return React.createElement(
+            linkRows.map((row, rowIndex) =>
+              React.createElement(
                 ReactNative.View,
                 {
                   key: rowIndex,
                   style: styles.rowContainer,
                 },
-                row.map(function (link, linkIndex) {
-                  return React.createElement(
+                row.map((link, linkIndex) =>
+                  React.createElement(
                     ReactNative.TouchableOpacity,
                     {
                       key: linkIndex,
-                      onPress: function () {
-                        return self.openURL(link.link);
-                      },
+                      onPress: () => this.openURL(link.link),
                       style: styles.exchangeLinkText,
                     },
                     React.createElement(
@@ -388,14 +396,14 @@ export default function __module_717__(g, r, i, a, m, e, d) {
                       },
                       link.title
                     )
-                  );
-                })
-              );
-            })
+                  )
+                )
+              )
+            )
           )
         );
       };
-      var topAd = splashTopData[0];
+      const topAd = splashTopData[0];
       return React.createElement(
         ReactNative.SafeAreaView,
         {
@@ -410,9 +418,7 @@ export default function __module_717__(g, r, i, a, m, e, d) {
               marginTop: 40,
             },
             disabled: !(topAd != null && topAd.link),
-            onPress: function () {
-              return self.openURL(topAd == null ? undefined : topAd.link);
-            },
+            onPress: () => this.openURL(topAd == null ? undefined : topAd.link),
           },
           parseInt(topAd == null ? undefined : topAd.adv_type, 10) === 1 &&
             React.createElement(
@@ -449,15 +455,15 @@ export default function __module_717__(g, r, i, a, m, e, d) {
           bannerData &&
             React.createElement(Carousel, {
               layout: "default",
-              ref: function (carousel) {
-                self._carousel = carousel;
+              ref: (carousel) => {
+                this._carousel = carousel;
               },
               data: bannerData,
               renderItem: this.renderBannerItem,
               sliderWidth: windowDimensions.window.width,
               itemWidth: windowDimensions.window.width,
-              onSnapToItem: function (index) {
-                return self.setState({
+              onSnapToItem: (index) => {
+                return this.setState({
                   activeTab: index,
                 });
               },
@@ -512,13 +518,11 @@ export default function __module_717__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedLaunchSplashScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Setting: state.Setting,
-        Member: state.Member,
-      };
-    },
+  const ConnectedLaunchSplashScreen = reactRedux.connect(
+    (state) => ({
+      Setting: state.Setting,
+      Member: state.Member,
+    }),
     {
       login: memberActions.login,
       notifications: notificationActions.notifications,

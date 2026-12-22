@@ -6,22 +6,22 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[9]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[10]),
-    Icon = interopDefault(r(d[11])).default,
-    BottomSheetModal = interopDefault(r(d[12])).default,
-    colors = r(d[13]).colors,
-    reactRedux = r(d[14]),
-    memberActions = r(d[15]),
-    endpoints = r(d[16]),
-    Toast = interopDefault(r(d[17])).default,
-    lang = r(d[18]).lang,
-    apiClient = interopDefault(r(d[19])).default,
-    notificationActions = r(d[20]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[9]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[10]);
+  const Icon = interopDefault(r(d[11])).default;
+  const BottomSheetModal = interopDefault(r(d[12])).default;
+  const colors = r(d[13]).colors;
+  const reactRedux = r(d[14]);
+  const memberActions = r(d[15]);
+  const endpoints = r(d[16]);
+  const Toast = interopDefault(r(d[17])).default;
+  const lang = r(d[18]).lang;
+  const apiClient = interopDefault(r(d[19])).default;
+  const notificationActions = r(d[20]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     mainContainer: {
       backgroundColor: "rgba(50, 50, 50, 1)",
       padding: 10,
@@ -77,7 +77,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
     },
   });
 
-  var requestParams = {};
+  let requestParams = {};
 
   // 登录/注册/找回密码底部弹层：表单切换、协议与年龄校验、登录成功后保存账号并刷新未读数。
   class LoginModal extends React.Component {
@@ -111,8 +111,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
         );
       };
       this.submitLogin = () => {
-        var username = this.state.username;
-        var password = this.state.password;
+        const username = this.state.username;
+        const password = this.state.password;
         requestParams = {
           username,
           password,
@@ -120,7 +120,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
         this.props.login(endpoints.API_MEMBER_LOGIN, requestParams, true);
       };
       this.submitLost = () => {
-        var lostMail = this.state.lostMail;
+        const lostMail = this.state.lostMail;
         requestParams = {
           email: lostMail,
         };
@@ -128,8 +128,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           endpoints.API_MEMBER_FORGOT,
           requestParams,
           (response) => {
-            var message = response.data.msg;
-            var toastOptions = {
+            const message = response.data.msg;
+            const toastOptions = {
               duration: 3000,
               style: {
                 padding: 0,
@@ -150,13 +150,13 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
         );
       };
       this.submitRegister = () => {
-        var registerUsername = this.state.registerUsername;
-        var registerPassword = this.state.registerPassword;
-        var passwordConfirm = this.state.password_confirm;
-        var email = this.state.email;
-        var gender = this.state.gender;
-        var age = this.state.age;
-        var terms = this.state.terms;
+        const registerUsername = this.state.registerUsername;
+        const registerPassword = this.state.registerPassword;
+        const passwordConfirm = this.state.password_confirm;
+        const email = this.state.email;
+        const gender = this.state.gender;
+        const age = this.state.age;
+        const terms = this.state.terms;
         requestParams = {
           username: registerUsername,
           password: registerPassword,
@@ -164,7 +164,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           email,
           gender,
         };
-        var baseToastOptions = {
+        const baseToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -180,7 +180,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
               endpoints.API_MEMBER_REGISTER,
               requestParams,
               (response) => {
-                var message = response.data.msg;
+                const message = response.data.msg;
                 this.toast.show(
                   message,
                   Object.assign({}, baseToastOptions, {
@@ -221,18 +221,18 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Member = this.props.Member;
-      var notifications = this.props.notifications;
+      const Member = this.props.Member;
+      const notifications = this.props.notifications;
       if (
         this.props.isModalVisible &&
         prevProps.Member.isLoading === true &&
         Member.isLoading === false
       ) {
-        var message =
+        const message =
           Member.memberInfo.errorMsg != null
             ? Member.memberInfo.errorMsg
             : lang("登入成功!");
-        var toastOptions = {
+        const toastOptions = {
           duration: Member.memberInfo.errorMsg ? 5000 : 3000,
           style: {
             padding: 0,
@@ -250,29 +250,24 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           this.toast.show(message, toastOptions);
           g.toastTop.show(message, toastOptions);
           this.saveAccount();
-          notifications(
-            endpoints.API_API_NOTIFICATIONS_UNREAD,
-            {},
-            true
-          );
+          notifications(endpoints.API_API_NOTIFICATIONS_UNREAD, {}, true);
         }
       }
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var isModalVisible = props.isModalVisible;
-      var toggleModal = props.toggleModal;
-      var Member = props.Member;
-      var state = this.state;
-      var registerMode = state.registerMode;
-      var lostMode = state.lostMode;
-      var lostMail = state.lostMail;
-      var gender = state.gender;
-      var age = state.age;
-      var terms = state.terms;
-      var fields = [
+      const props = this.props;
+      const isModalVisible = props.isModalVisible;
+      const toggleModal = props.toggleModal;
+      const Member = props.Member;
+      const state = this.state;
+      const registerMode = state.registerMode;
+      const lostMode = state.lostMode;
+      const lostMail = state.lostMail;
+      const gender = state.gender;
+      const age = state.age;
+      const terms = state.terms;
+      const fields = [
         {
           key: lang("用戶名"),
           value: "username",
@@ -304,7 +299,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           registerModeOnly: true,
         },
       ];
-      var genderOptions = [
+      const genderOptions = [
         {
           key: lang("男"),
           value: "Male",
@@ -323,9 +318,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
           useNativeDriver: true,
         },
         React.createElement(Toast, {
-          ref: function (toast) {
-            return (self.toast = toast);
-          },
+          ref: (toast) => (this.toast = toast),
           placement: "top",
         }),
         React.createElement(
@@ -380,9 +373,9 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
               ReactNative.ScrollView,
               null,
               !lostMode &&
-                fields.map(function (field, index) {
-                  var currentRegisterMode = self.state.registerMode;
-                  var fieldName = "" + field.value;
+                fields.map((field, index) => {
+                  const currentRegisterMode = this.state.registerMode;
+                  const fieldName = "" + field.value;
                   return currentRegisterMode === field.registerModeOnly
                     ? React.createElement(
                         ReactNative.View,
@@ -406,8 +399,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                           field.key
                         ),
                         React.createElement(ReactNative.TextInput, {
-                          onChangeText: function (text) {
-                            return self.setState({
+                          onChangeText: (text) => {
+                            this.setState({
                               [fieldName]: text,
                             });
                           },
@@ -439,8 +432,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                     lang("請輸入註冊時的EMAIL")
                   ),
                   React.createElement(ReactNative.TextInput, {
-                    onChangeText: function (text) {
-                      return self.setState({
+                    onChangeText: (text) => {
+                      this.setState({
                         lostMail: text,
                       });
                     },
@@ -482,13 +475,13 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                           flexDirection: "row",
                         },
                       },
-                      genderOptions.map(function (option, index) {
-                        return React.createElement(
+                      genderOptions.map((option, index) =>
+                        React.createElement(
                           ReactNative.TouchableOpacity,
                           {
                             key: index,
-                            onPress: function () {
-                              return self.setState({
+                            onPress: () => {
+                              this.setState({
                                 gender: option.value,
                               });
                             },
@@ -531,15 +524,15 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                             },
                             option.key
                           )
-                        );
-                      })
+                        )
+                      )
                     )
                   ),
                   React.createElement(
                     ReactNative.TouchableOpacity,
                     {
-                      onPress: function () {
-                        return self.setState({
+                      onPress: () => {
+                        this.setState({
                           age: !age,
                         });
                       },
@@ -584,8 +577,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                   React.createElement(
                     ReactNative.TouchableOpacity,
                     {
-                      onPress: function () {
-                        return self.setState({
+                      onPress: () => {
+                        this.setState({
                           terms: !terms,
                         });
                       },
@@ -641,8 +634,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.TouchableOpacity,
                   {
-                    onPress: function () {
-                      return self.setState({
+                    onPress: () => {
+                      this.setState({
                         lostMode: !lostMode,
                       });
                     },
@@ -676,9 +669,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.TouchableHighlight,
                   {
-                    onPress: function () {
-                      return self.submitLost();
-                    },
+                    onPress: () => this.submitLost(),
                     style: styles.btn,
                     disabled: Member.isLoading,
                   },
@@ -706,8 +697,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.TouchableHighlight,
                   {
-                    onPress: function () {
-                      return self.setState({
+                    onPress: () => {
+                      this.setState({
                         registerMode: true,
                       });
                     },
@@ -730,9 +721,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.TouchableHighlight,
                   {
-                    onPress: function () {
-                      return self.submitLogin();
-                    },
+                    onPress: () => this.submitLogin(),
                     style: styles.btn,
                     disabled: Member.isLoading,
                   },
@@ -759,8 +748,8 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.TouchableHighlight,
                   {
-                    onPress: function () {
-                      return self.setState({
+                    onPress: () => {
+                      this.setState({
                         registerMode: false,
                       });
                     },
@@ -783,9 +772,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.TouchableHighlight,
                   {
-                    onPress: function () {
-                      return self.submitRegister();
-                    },
+                    onPress: () => this.submitRegister(),
                     style: styles.btn,
                     disabled: Member.isLoading,
                   },
@@ -804,13 +791,11 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedLoginModal = reactRedux.connect(
-    function (state) {
-      return {
-        Member: state.Member,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedLoginModal = reactRedux.connect(
+    (state) => ({
+      Member: state.Member,
+      Setting: state.Setting,
+    }),
     {
       login: memberActions.login,
       notifications: notificationActions.notifications,

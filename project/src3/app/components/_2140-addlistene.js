@@ -6,39 +6,42 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    Icon = interopDefault(r(d[9])).default,
-    largeList = r(d[10]),
-    listFooterComponents = r(d[11]),
-    windowDimensions = interopDefault(r(d[12])).default,
-    colors = r(d[13]).colors,
-    navigation = r(d[14]),
-    BannerCarousel = interopDefault(r(d[15])).default,
-    reactRedux = r(d[16]),
-    blogActions = r(d[17]),
-    endpoints = r(d[18]),
-    BlogCard = interopDefault(r(d[19])).default,
-    InlineAdSlot = interopDefault(r(d[20])).default,
-    LoadingSpinner = interopDefault(r(d[21])).default,
-    FixedBottomAd = interopDefault(r(d[22])).default,
-    lang = r(d[23]).lang;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const Icon = interopDefault(r(d[9])).default;
+  const largeList = r(d[10]);
+  const listFooterComponents = r(d[11]);
+  const windowDimensions = interopDefault(r(d[12])).default;
+  const colors = r(d[13]).colors;
+  const navigation = r(d[14]);
+  const BannerCarousel = interopDefault(r(d[15])).default;
+  const reactRedux = r(d[16]);
+  const blogActions = r(d[17]);
+  const endpoints = r(d[18]);
+  const BlogCard = interopDefault(r(d[19])).default;
+  const InlineAdSlot = interopDefault(r(d[20])).default;
+  const LoadingSpinner = interopDefault(r(d[21])).default;
+  const FixedBottomAd = interopDefault(r(d[22])).default;
+  const lang = r(d[23]).lang;
 
-  var listParams = {
+  const listParams = {
     page: 1,
   };
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
-      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
     },
   });
 
-  var headerStyles = ReactNative.StyleSheet.create({
+  const headerStyles = ReactNative.StyleSheet.create({
     header: {
       position: "absolute",
       zIndex: 2,
@@ -116,12 +119,12 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
         await this.FlatListRef.endLoading();
       };
       this.onEndReach = () => {
-        var props = this.props;
-        var Blogs = props.Blogs;
-        var blogs = props.blogs;
-        var loadedCount =
+        const props = this.props;
+        const Blogs = props.Blogs;
+        const blogs = props.blogs;
+        const loadedCount =
           Blogs.blogs == null ? undefined : Blogs.blogs.list.length;
-        var total = Blogs.blogs == null ? undefined : Blogs.blogs.total;
+        const total = Blogs.blogs == null ? undefined : Blogs.blogs.total;
         if (loadedCount >= parseInt(total)) {
           this.setState({
             isAllLoaded: true,
@@ -134,8 +137,8 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
         blogs(endpoints.API_BLOGS_LIST, listParams, true, true);
       };
       this.renderHeader = () => {
-        var blogType = this.state.blog_type;
-        var searchQuery = this.state.search_query;
+        const blogType = this.state.blog_type;
+        const searchQuery = this.state.search_query;
         return React.createElement(
           ReactNative.View,
           null,
@@ -173,12 +176,12 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
         );
       };
       this.renderIndexPath = (indexPath) => {
-        var row = indexPath.row;
-        var props = this.props;
-        var Setting = props.Setting;
-        var blog = props.Blogs.blogs.list[row];
-        var isDarkMode = g.darkMode === "1";
-        var rowStyle = {
+        const row = indexPath.row;
+        const props = this.props;
+        const Setting = props.Setting;
+        const blog = props.Blogs.blogs.list[row];
+        const isDarkMode = g.darkMode === "1";
+        const rowStyle = {
           flex: 1,
           flexDirection: "row",
           justifyContent: "space-between",
@@ -218,9 +221,8 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
             );
       };
       this.initData = () => {
-        var self = this;
-        var props = this.props;
-        var nav = props.navigation;
+        const props = this.props;
+        const nav = props.navigation;
         props.blogs(
           endpoints.API_BLOGS_LIST,
           {
@@ -230,16 +232,16 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
           },
           true
         );
-        this._unsubscribe = nav.addListener("focus", function () {
-          self.setState(
+        this._unsubscribe = nav.addListener("focus", () => {
+          this.setState(
             {
-              showStatusBar: !self.state.showStatusBar,
+              showStatusBar: !this.state.showStatusBar,
               showBanner: false,
             },
-            function () {
-              setTimeout(function () {
-                self.setState({
-                  showStatusBar: !self.state.showStatusBar,
+            () => {
+              setTimeout(() => {
+                this.setState({
+                  showStatusBar: !this.state.showStatusBar,
                   showBanner: true,
                 });
               }, 100);
@@ -250,8 +252,8 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var route = this.props.route;
-      var params = route == null ? undefined : route.params;
+      const route = this.props.route;
+      const params = route == null ? undefined : route.params;
       if (
         prevState.blog_type === this.state.blog_type &&
         prevState.search_query === this.state.search_query &&
@@ -266,9 +268,10 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
         (this.state.blog_type !== params.blog_type ||
           this.state.search_query !== params.search_query)
       ) {
-        var nextParams = {
+        const nextParams = {
           blog_type:
-            this.state.blog_type !== (params == null ? undefined : params.blog_type)
+            this.state.blog_type !==
+            (params == null ? undefined : params.blog_type)
               ? params.blog_type
               : this.state.blog_type,
           search_query:
@@ -291,17 +294,19 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var isAllLoaded = state.isAllLoaded;
-      var blogType = state.blog_type;
-      var Blogs = this.props.Blogs;
-      var data = [
+      const state = this.state;
+      const isAllLoaded = state.isAllLoaded;
+      const blogType = state.blog_type;
+      const Blogs = this.props.Blogs;
+      const data = [
         {
-          items: Blogs == null || Blogs.blogs == null ? undefined : Blogs.blogs.list,
+          items:
+            Blogs == null || Blogs.blogs == null
+              ? undefined
+              : Blogs.blogs.list,
         },
       ];
-      var isDarkMode = g.darkMode === "1";
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         ReactNative.SafeAreaView,
         {
@@ -341,7 +346,7 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
               ReactNative.TouchableOpacity,
               {
                 style: headerStyles.headerLeft,
-                onPress: function () {
+                onPress: () => {
                   navigation.goBack();
                 },
               },
@@ -362,14 +367,15 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: function () {
-                    return navigation.navigate("BlogList", {
+                  onPress: () =>
+                    navigation.navigate("BlogList", {
                       blog_type: "dinner",
-                    });
-                  },
+                    }),
                   style: [
                     headerStyles.headerTabButton,
-                    blogType === "dinner" ? headerStyles.headerTabButtonActive : {},
+                    blogType === "dinner"
+                      ? headerStyles.headerTabButtonActive
+                      : {},
                     {
                       color: colors.secondary,
                     },
@@ -390,14 +396,15 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: function () {
-                    return navigation.navigate("BlogList", {
+                  onPress: () =>
+                    navigation.navigate("BlogList", {
                       blog_type: "raiders",
-                    });
-                  },
+                    }),
                   style: [
                     headerStyles.headerTabButton,
-                    blogType === "raiders" ? headerStyles.headerTabButtonActive : {},
+                    blogType === "raiders"
+                      ? headerStyles.headerTabButtonActive
+                      : {},
                   ],
                 },
                 React.createElement(
@@ -420,13 +427,11 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
                 style: {
                   flex: 1,
                 },
-                ref: function (listRef) {
-                  return (self.FlatListRef = listRef);
-                },
+                ref: (listRef) => (this.FlatListRef = listRef),
                 data,
                 renderHeader: this.renderHeader,
-                renderFooter: function () {
-                  return React.createElement(
+                renderFooter: () =>
+                  React.createElement(
                     ReactNative.View,
                     null,
                     React.createElement(
@@ -453,12 +458,12 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
                       height: (windowDimensions.window.width / 300) * 250,
                       group: "app_blogs_bottom",
                     })
-                  );
-                },
-                heightForIndexPath: function (indexPath) {
-                  var row = indexPath.row;
+                  ),
+                heightForIndexPath: (indexPath) => {
+                  const row = indexPath.row;
                   return row > 0 && row % 5 == 0
-                    ? (ReactNative.Platform.OS, 90 * ReactNative.PixelRatio.get())
+                    ? (ReactNative.Platform.OS,
+                      90 * ReactNative.PixelRatio.get())
                     : ReactNative.Platform.OS === "android"
                     ? 150 * ReactNative.PixelRatio.get()
                     : 210 * ReactNative.PixelRatio.get();
@@ -468,9 +473,9 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
                 allLoaded: isAllLoaded,
                 onLoading: this.onEndReach,
                 refreshHeader: listFooterComponents.ChineseWithLastDateHeader,
-                onRefresh: function () {
-                  setTimeout(function () {
-                    return self.initData();
+                onRefresh: () => {
+                  setTimeout(() => {
+                    return this.initData();
                   }, 500);
                 },
               }),
@@ -485,13 +490,11 @@ export default function __module_2140__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedBlogListScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Setting: state.Setting,
-        Blogs: state.Blogs,
-      };
-    },
+  const ConnectedBlogListScreen = reactRedux.connect(
+    (state) => ({
+      Setting: state.Setting,
+      Blogs: state.Blogs,
+    }),
     {
       blogs: blogActions.blogs,
     }

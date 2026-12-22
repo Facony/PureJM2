@@ -6,22 +6,22 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Icon = interopDefault(r(d[8])).default,
-    FastImage = interopDefault(r(d[9])).default,
-    colors = r(d[10]).colors,
-    navigation = r(d[11]),
-    endpoints = r(d[12]),
-    reactRedux = r(d[13]),
-    forumActions = r(d[14]),
-    windowDimensions = interopDefault(r(d[15])).default,
-    lang = r(d[16]).lang,
-    HtmlContent = interopDefault(r(d[17])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Icon = interopDefault(r(d[8])).default;
+  const FastImage = interopDefault(r(d[9])).default;
+  const colors = r(d[10]).colors;
+  const navigation = r(d[11]);
+  const endpoints = r(d[12]);
+  const reactRedux = r(d[13]);
+  const forumActions = r(d[14]);
+  const windowDimensions = interopDefault(r(d[15])).default;
+  const lang = r(d[16]).lang;
+  const HtmlContent = interopDefault(r(d[17])).default;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       paddingTop: 10,
       paddingBottom: 10,
@@ -98,7 +98,7 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
   class ForumPostListItem extends React.Component {
     constructor(props) {
       super(props);
-      var item = props.item;
+      const item = props.item;
       this.state = {
         voteLoading: false,
         isLiked: item.liked != null && item.liked,
@@ -107,8 +107,8 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
         spoiled: item.spoiler,
       };
       this.votingComment = () => {
-        var vote = this.props.vote;
-        var comment = this.props.item;
+        const vote = this.props.vote;
+        const comment = this.props.item;
         this.setState(
           {
             voteLoading: true,
@@ -132,13 +132,13 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
         this.props.Forum.isVoteLoading === false &&
         this.state.voteLoading === true
       ) {
-        var Forum = this.props.Forum;
-        var message =
+        const Forum = this.props.Forum;
+        const message =
           Forum.voteData.code === 200
             ? Forum.voteData.data.msg
             : Forum.voteData.errorMsg;
-        var type = Forum.voteData.code !== 200 ? "danger" : "success";
-        var toastOptions = {
+        const type = Forum.voteData.code !== 200 ? "danger" : "success";
+        const toastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -149,7 +149,7 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
           },
           type,
         };
-        var nextState = {
+        const nextState = {
           voteLoading: false,
           isLiked: type === "success",
         };
@@ -162,19 +162,18 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var item = props.item;
-      var isReply = props.isReply;
-      var hideAvatar = props.hideAvatar;
-      var avatarBasePath = props.avatarBasePath;
-      var Setting = props.Setting;
-      var state = this.state;
-      var isVisible = state.isVisible;
-      var active = state.active;
-      var isDarkMode = g.darkMode === "1";
-      var textColor = isDarkMode ? colors.textPrimaryDark : "black";
-      var tagsStyles = {
+      const props = this.props;
+      const item = props.item;
+      const isReply = props.isReply;
+      const hideAvatar = props.hideAvatar;
+      const avatarBasePath = props.avatarBasePath;
+      const Setting = props.Setting;
+      const state = this.state;
+      const isVisible = state.isVisible;
+      const active = state.active;
+      const isDarkMode = g.darkMode === "1";
+      const textColor = isDarkMode ? colors.textPrimaryDark : "black";
+      const tagsStyles = {
         img: {
           height: "auto",
         },
@@ -288,71 +287,73 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
                       },
                     },
                     item.expinfo.badges &&
-                      item.expinfo.badges.slice(0, 5).map(function (badge, index) {
-                        return React.createElement(
-                          ReactNative.View,
-                          {
-                            key: index,
-                            style: {
-                              position: "relative",
-                            },
-                          },
-                          React.createElement(
-                            ReactNative.TouchableWithoutFeedback,
-                            {
-                              onPress: function () {
-                                self.setState({
-                                  isVisible: true,
-                                  active: badge.id,
-                                });
-                              },
-                            },
-                            React.createElement(FastImage, {
-                              source: {
-                                uri: Setting.info.img_host + badge.content,
-                              },
-                              style: {
-                                width: 25,
-                                height: 25,
-                                alignSelf: "center",
-                                marginRight: 10,
-                              },
-                            })
-                          ),
+                      item.expinfo.badges
+                        .slice(0, 5)
+                        .map((badge, index) =>
                           React.createElement(
                             ReactNative.View,
                             {
+                              key: index,
                               style: {
-                                position: "absolute",
-                                left: 26,
-                                top: 26,
+                                position: "relative",
                               },
                             },
-                            isVisible &&
-                              active === badge.id &&
-                              React.createElement(
-                                ReactNative.Text,
-                                {
-                                  style: {
-                                    width: "100%",
-                                    paddingHorizontal: 7,
-                                    fontSize: 14,
-                                    height: 25,
-                                    color: "white",
-                                    borderWidth: 1,
-                                    borderColor: "black",
-                                    borderRadius: 7,
-                                    borderTopLeftRadius: 0,
-                                    backgroundColor: "#232323",
-                                    overflow: "hidden",
-                                    fontWeight: "bold",
-                                  },
+                            React.createElement(
+                              ReactNative.TouchableWithoutFeedback,
+                              {
+                                onPress: () => {
+                                  this.setState({
+                                    isVisible: true,
+                                    active: badge.id,
+                                  });
                                 },
-                                badge.name
-                              )
+                              },
+                              React.createElement(FastImage, {
+                                source: {
+                                  uri: Setting.info.img_host + badge.content,
+                                },
+                                style: {
+                                  width: 25,
+                                  height: 25,
+                                  alignSelf: "center",
+                                  marginRight: 10,
+                                },
+                              })
+                            ),
+                            React.createElement(
+                              ReactNative.View,
+                              {
+                                style: {
+                                  position: "absolute",
+                                  left: 26,
+                                  top: 26,
+                                },
+                              },
+                              isVisible &&
+                                active === badge.id &&
+                                React.createElement(
+                                  ReactNative.Text,
+                                  {
+                                    style: {
+                                      width: "100%",
+                                      paddingHorizontal: 7,
+                                      fontSize: 14,
+                                      height: 25,
+                                      color: "white",
+                                      borderWidth: 1,
+                                      borderColor: "black",
+                                      borderRadius: 7,
+                                      borderTopLeftRadius: 0,
+                                      backgroundColor: "#232323",
+                                      overflow: "hidden",
+                                      fontWeight: "bold",
+                                    },
+                                  },
+                                  badge.name
+                                )
+                            )
                           )
-                        );
-                      })
+                        )
                   ),
                   React.createElement(
                     ReactNative.Text,
@@ -408,8 +409,8 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
                       zIndex: 0,
                       color: colors.secondary,
                     },
-                    onPress: function () {
-                      self.setState({
+                    onPress: () => {
+                      this.setState({
                         spoiled: "1",
                       });
                     },
@@ -445,7 +446,9 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
                       ReactNative.Text,
                       {
                         style: {
-                          color: this.state.voteLoading ? colors.primary : "#6d6d6d",
+                          color: this.state.voteLoading
+                            ? colors.primary
+                            : "#6d6d6d",
                           paddingLeft: 5,
                           position: "relative",
                           top: -4,
@@ -470,11 +473,10 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
                       marginLeft: "auto",
                       maxWidth: 0.5 * windowDimensions.window.width,
                     },
-                    onPress: function () {
-                      return navigation.navigate("Detail", {
+                    onPress: () =>
+                      navigation.navigate("Detail", {
                         id: item.AID,
-                      });
-                    },
+                      }),
                   },
                   React.createElement(
                     ReactNative.Text,
@@ -492,13 +494,11 @@ export default function __module_1654__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedForumPostListItem = reactRedux.connect(
-    function (state) {
-      return {
-        Forum: state.Forum,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedForumPostListItem = reactRedux.connect(
+    (state) => ({
+      Forum: state.Forum,
+      Setting: state.Setting,
+    }),
     {
       vote: forumActions.vote,
     }

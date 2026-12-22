@@ -6,25 +6,25 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    colors = r(d[8]).colors,
-    theme = r(d[9]),
-    lang = r(d[10]).lang,
-    FastImage = interopDefault(r(d[11])).default,
-    Icon = interopDefault(r(d[12])).default,
-    reactRedux = r(d[13]),
-    apiClient = interopDefault(r(d[14])).default,
-    endpoints = r(d[15]),
-    HtmlContent = interopDefault(r(d[16])).default,
-    windowDimensions = interopDefault(r(d[17])).default,
-    navigation = r(d[18]),
-    notificationActions = r(d[19]),
-    AdBanner = interopDefault(r(d[20])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const colors = r(d[8]).colors;
+  const theme = r(d[9]);
+  const lang = r(d[10]).lang;
+  const FastImage = interopDefault(r(d[11])).default;
+  const Icon = interopDefault(r(d[12])).default;
+  const reactRedux = r(d[13]);
+  const apiClient = interopDefault(r(d[14])).default;
+  const endpoints = r(d[15]);
+  const HtmlContent = interopDefault(r(d[16])).default;
+  const windowDimensions = interopDefault(r(d[17])).default;
+  const navigation = r(d[18]);
+  const notificationActions = r(d[19]);
+  const AdBanner = interopDefault(r(d[20])).default;
 
-  var filterTypes = [
+  const filterTypes = [
     {
       key: "all",
       label: "全部",
@@ -39,7 +39,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
     },
   ];
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       flex: 1,
       paddingBottom: 50,
@@ -132,56 +132,36 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
 
   // 站内通知页：分类筛选与未读角标、通知展开/已读切换、追踪漫画更新列表、HTML 站内公告与分页加载。
   function NotificationsScreen(props) {
-    var Notifications = props.Notifications;
-    var Member = props.Member;
-    var notifications = props.notifications;
-    var selectedState = React.useState("all");
-    var selectedType = selectedState[0];
-    var setSelectedType = selectedState[1];
-    var listState = React.useState([]);
-    var list = listState[0];
-    var setList = listState[1];
-    var expandedState = React.useState({});
-    var expandedMap = expandedState[0];
-    var setExpandedMap = expandedState[1];
-    var readState = React.useState({});
-    var readMap = readState[0];
-    var setReadMap = readState[1];
-    var unreadCounts =
+    const Notifications = props.Notifications;
+    const Member = props.Member;
+    const notifications = props.notifications;
+    const [selectedType, setSelectedType] = React.useState("all");
+    const [list, setList] = React.useState([]);
+    const [expandedMap, setExpandedMap] = React.useState({});
+    const [readMap, setReadMap] = React.useState({});
+    const unreadCounts =
       (Notifications == null ? undefined : Notifications.notifications) || {};
-    var brokenState = React.useState({});
-    var brokenImages = brokenState[0];
-    var setBrokenImages = brokenState[1];
-    var loadingState = React.useState(false);
-    var isLoadingMore = loadingState[0];
-    var setLoadingMore = loadingState[1];
-    var pageState = React.useState(1);
-    var page = pageState[0];
-    var setPage = pageState[1];
-    var hasMoreState = React.useState(true);
-    var hasMore = hasMoreState[0];
-    var setHasMore = hasMoreState[1];
-    var adState = React.useState(false);
-    var showAd = adState[0];
-    var setShowAd = adState[1];
-    var adCloseState = React.useState(false);
-    var canCloseAd = adCloseState[0];
-    var setCanCloseAd = adCloseState[1];
+    const [brokenImages, setBrokenImages] = React.useState({});
+    const [isLoadingMore, setLoadingMore] = React.useState(false);
+    const [page, setPage] = React.useState(1);
+    const [hasMore, setHasMore] = React.useState(true);
+    const [showAd, setShowAd] = React.useState(false);
+    const [canCloseAd, setCanCloseAd] = React.useState(false);
 
-    var markImageBroken = function (imageUrl) {
-      setBrokenImages(function (previous) {
-        return Object.assign({}, previous, {
+    const markImageBroken = (imageUrl) => {
+      setBrokenImages((previous) =>
+        Object.assign({}, previous, {
           [imageUrl]: true,
-        });
-      });
+        })
+      );
     };
-    var fetchNotifications = async function (type) {
+    const fetchNotifications = async (type) => {
       apiClient.fetchGet(
         endpoints.API_NOTIFICATIONS,
         {
           type,
         },
-        function (response) {
+        (response) => {
           if (response && Array.isArray(response.data)) {
             setList(response.data);
           }
@@ -189,51 +169,40 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
       );
     };
 
-    React.useEffect(
-      function () {
-        if (showAd) {
-          setCanCloseAd(false);
-          var timer = setTimeout(function () {
-            setCanCloseAd(true);
-          }, 3000);
-          return function () {
-            return clearTimeout(timer);
-          };
-        }
-      },
-      [showAd]
-    );
+    React.useEffect(() => {
+      if (showAd) {
+        setCanCloseAd(false);
+        const timer = setTimeout(() => {
+          setCanCloseAd(true);
+        }, 3000);
+        return () => clearTimeout(timer);
+      }
+    }, [showAd]);
 
-    React.useEffect(
-      function () {
-        if (Member != null && Member.isLogin) {
-          fetchNotifications(selectedType).then(function () {});
-          return function () {};
-        }
-      },
-      [selectedType, Member == null ? undefined : Member.isLogin]
-    );
+    React.useEffect(() => {
+      if (Member != null && Member.isLogin) {
+        fetchNotifications(selectedType).then(() => {});
+        return () => {};
+      }
+    }, [selectedType, Member == null ? undefined : Member.isLogin]);
 
-    React.useEffect(
-      function () {
-        var nextReadMap = {};
-        if (Array.isArray(list)) {
-          list.forEach(function (item) {
-            nextReadMap[item.id] = item.read;
-          });
-        }
-        setReadMap(nextReadMap);
-      },
-      [list]
-    );
+    React.useEffect(() => {
+      const nextReadMap = {};
+      if (Array.isArray(list)) {
+        list.forEach((item) => {
+          nextReadMap[item.id] = item.read;
+        });
+      }
+      setReadMap(nextReadMap);
+    }, [list]);
 
-    var toggleExpand = function (id) {
-      setExpandedMap(function (previous) {
-        var nextExpanded = !previous[id];
+    const toggleExpand = (id) => {
+      setExpandedMap((previous) => {
+        const nextExpanded = !previous[id];
         if (nextExpanded) {
           markExpanded(id);
           setShowAd(false);
-          setTimeout(function () {
+          setTimeout(() => {
             setShowAd(true);
           }, 0);
         }
@@ -242,23 +211,23 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         });
       });
     };
-    var toggleRead = function (id) {
-      setReadMap(function (previous) {
-        var nextRead = previous[id] ? 0 : 1;
+    const toggleRead = (id) => {
+      setReadMap((previous) => {
+        const nextRead = previous[id] ? 0 : 1;
         updateReadStatus(id, nextRead);
         return Object.assign({}, previous, {
           [id]: nextRead,
         });
       });
     };
-    var markExpanded = function (id) {
-      setReadMap(function (previous) {
-        return Object.assign({}, previous, {
+    const markExpanded = (id) => {
+      setReadMap((previous) =>
+        Object.assign({}, previous, {
           [id]: true,
-        });
-      });
+        })
+      );
     };
-    var updateReadStatus = async function (id, read) {
+    const updateReadStatus = async (id, read) => {
       try {
         await apiClient.fetchPost(
           endpoints.API_NOTIFICATIONS,
@@ -266,7 +235,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
             id,
             read,
           },
-          function () {
+          () => {
             notifications(endpoints.API_API_NOTIFICATIONS_UNREAD, {}, true);
           }
         );
@@ -274,17 +243,20 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         console.error("更新通知已讀狀態失敗:", error);
       }
     };
-    var loadMore = async function () {
+    const loadMore = async () => {
       if (isLoadingMore || !hasMore) {
         return;
       }
       setLoadingMore(true);
       try {
-        var response = await apiClient.fetchGet(endpoints.API_NOTIFICATIONS, {
-          type: selectedType,
-          page: page + 1,
-        });
-        var newItems =
+        const response = await apiClient.fetchGet(
+          endpoints.API_NOTIFICATIONS,
+          {
+            type: selectedType,
+            page: page + 1,
+          }
+        );
+        const newItems =
           response == null || response.data == null
             ? undefined
             : response.data.length;
@@ -293,12 +265,8 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
             ? undefined
             : response.data.length) > 0
         ) {
-          setList(function (previous) {
-            return [].concat(previous, response.data);
-          });
-          setPage(function (previous) {
-            return previous + 1;
-          });
+          setList((previous) => [].concat(previous, response.data));
+          setPage((previous) => previous + 1);
         } else {
           setHasMore(false);
         }
@@ -308,24 +276,22 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         setLoadingMore(false);
       }
     };
-    var renderNotification = function (renderProps) {
-      var item = renderProps.item;
-      var isExpanded = expandedMap[item.id];
-      var typeLabels = {
+    const renderNotification = (renderProps) => {
+      const item = renderProps.item;
+      const isExpanded = expandedMap[item.id];
+      const typeLabels = {
         comic_follow: lang("漫畫追蹤通知．"),
         site_notice: lang("站內通知．"),
       };
-      var notificationTitle =
+      const notificationTitle =
         item.type === "comic_follow"
           ? lang("[連載更新]你追蹤的漫畫有" + item.content.length + "本更新")
           : item.title || "";
-      var isDarkMode = theme.isDarkMode();
+      const isDarkMode = theme.isDarkMode();
       return React.createElement(
         ReactNative.TouchableOpacity,
         {
-          onPress: function () {
-            return toggleExpand(item.id);
-          },
+          onPress: () => toggleExpand(item.id),
           style: [
             styles.notificationItem,
             isDarkMode && {
@@ -364,9 +330,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.Pressable,
               {
-                onPress: function () {
-                  return toggleRead(item.id);
-                },
+                onPress: () => toggleRead(item.id),
               },
               React.createElement(Icon, {
                 name: readMap[item.id] ? "envelope-open" : "envelope",
@@ -385,23 +349,22 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
             },
             notificationTitle
           ),
-          (function () {
+          (() => {
             if (item.type === "comic_follow") {
               return (
                 isExpanded &&
                 React.createElement(
                   ReactNative.View,
                   null,
-                  item.content.map(function (comic) {
-                    return React.createElement(
+                  item.content.map((comic) =>
+                    React.createElement(
                       ReactNative.Pressable,
                       {
                         key: comic.comicId,
-                        onPress: function () {
-                          return navigation.navigate("Detail", {
+                        onPress: () =>
+                          navigation.navigate("Detail", {
                             id: comic.comicId,
-                          });
-                        },
+                          }),
                       },
                       React.createElement(
                         ReactNative.Text,
@@ -421,36 +384,37 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
                         },
                         comic.comicTitle
                       )
-                    );
-                  })
+                    )
+                  )
                 )
               );
             }
             if (item.type === "site_notice") {
-              var html = item.content;
-              var renderers = {
-                img: function (node) {
-                  var domNode = node.tnode.domNode;
-                  var attribs = domNode == null ? undefined : domNode.attribs;
-                  var imageUrl = attribs == null ? undefined : attribs.src;
-                  var styleString = attribs == null ? undefined : attribs.style;
-                  var imageStyle = styleString
-                    ? styleString.split(";").reduce(function (acc, declaration) {
-                        var parts = declaration.split(":").map(function (value) {
-                          return value.trim();
-                        });
-                        var property = parts[0];
-                        var value = parts[1];
+              const html = item.content;
+              const renderers = {
+                img: (node) => {
+                  const domNode = node.tnode.domNode;
+                  const attribs =
+                    domNode == null ? undefined : domNode.attribs;
+                  const imageUrl =
+                    attribs == null ? undefined : attribs.src;
+                  const styleString =
+                    attribs == null ? undefined : attribs.style;
+                  const imageStyle = styleString
+                    ? styleString.split(";").reduce((acc, declaration) => {
+                        const parts = declaration
+                          .split(":")
+                          .map((value) => value.trim());
+                        const property = parts[0];
+                        const value = parts[1];
                         if (!property || !value) {
                           return acc;
                         }
-                        var camelProperty = property.replace(
+                        const camelProperty = property.replace(
                           /-./g,
-                          function (match) {
-                            return match[1].toUpperCase();
-                          }
+                          (match) => match[1].toUpperCase()
                         );
-                        var parsedValue = value.endsWith("px")
+                        const parsedValue = value.endsWith("px")
                           ? parseInt(value, 10)
                           : value;
                         acc[camelProperty] = parsedValue;
@@ -469,9 +433,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
                       aspectRatio: imageStyle.width / imageStyle.height,
                     }),
                     resizeMode: "contain",
-                    onError: function () {
-                      return markImageBroken(imageUrl);
-                    },
+                    onError: () => markImageBroken(imageUrl),
                   });
                 },
               };
@@ -504,9 +466,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.Pressable,
               {
-                onPress: function () {
-                  return toggleRead(item.id);
-                },
+                onPress: () => toggleRead(item.id),
               },
               React.createElement(
                 ReactNative.Text,
@@ -527,7 +487,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         )
       );
     };
-    var isDarkMode = theme.isDarkMode();
+    const isDarkMode = theme.isDarkMode();
     if (!Member.isLogin) {
       return React.createElement(
         ReactNative.View,
@@ -585,14 +545,15 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
             },
           ],
         },
-        filterTypes.map(function (filter) {
-          var key = filter.key;
-          var label = filter.label;
-          var unreadCount =
+        filterTypes.map((filter) => {
+          const key = filter.key;
+          const label = filter.label;
+          const unreadCount =
             key === "all"
-              ? Object.values(unreadCounts).reduce(function (total, count) {
-                  return total + count;
-                }, 0)
+              ? Object.values(unreadCounts).reduce(
+                  (total, count) => total + count,
+                  0
+                )
               : unreadCounts[key];
           return React.createElement(
             ReactNative.TouchableOpacity,
@@ -602,9 +563,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
                 selectedType === key && styles.selectedButton,
               ],
               key,
-              onPress: function () {
-                return setSelectedType(key);
-              },
+              onPress: () => setSelectedType(key),
             },
             React.createElement(
               ReactNative.Text,
@@ -641,14 +600,11 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
       ),
       React.createElement(ReactNative.FlatList, {
         data: list,
-        keyExtractor: function (item) {
-          return item.id;
-        },
-        renderItem: function (renderProps) {
-          return renderNotification({
+        keyExtractor: (item) => item.id,
+        renderItem: (renderProps) =>
+          renderNotification({
             item: renderProps.item,
-          });
-        },
+          }),
         scrollEnabled: false,
         ListFooterComponent: hasMore
           ? React.createElement(
@@ -719,15 +675,14 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
             },
             React.createElement(AdBanner, {
               width: 0.8 * windowDimensions.window.width - 40,
-              height:
-                ((0.8 * windowDimensions.window.width - 40) / 300) * 250,
+              height: ((0.8 * windowDimensions.window.width - 40) / 300) * 250,
               group: "app_user_notice",
             }),
             React.createElement(
               ReactNative.TouchableOpacity,
               {
                 disabled: !canCloseAd,
-                onPress: function () {
+                onPress: () => {
                   if (canCloseAd) {
                     setShowAd(false);
                   }
@@ -756,13 +711,11 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
     );
   }
 
-  var ConnectedNotificationsScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Notifications: state.Notifications,
-        Member: state.Member,
-      };
-    },
+  const ConnectedNotificationsScreen = reactRedux.connect(
+    (state) => ({
+      Notifications: state.Notifications,
+      Member: state.Member,
+    }),
     {
       notifications: notificationActions.notifications,
     }

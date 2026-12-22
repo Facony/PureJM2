@@ -6,27 +6,27 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    Icon = interopDefault(r(d[9])).default,
-    Dimensions = interopDefault(r(d[10])).default,
-    colors = r(d[11]).colors,
-    Slider = interopDefault(r(d[12])).default,
-    ChapterListModal = interopDefault(r(d[13])).default,
-    CommentList = interopDefault(r(d[14])).default,
-    Animatable = r(d[15]),
-    Toast = interopDefault(r(d[16])).default,
-    reactRedux = r(d[17]),
-    FavoriteButton = interopDefault(r(d[18])).default,
-    endpoints = r(d[19]),
-    likeAction = r(d[20]).like,
-    lang = r(d[21]).lang,
-    navigationActions = r(d[22]),
-    AdBanner = interopDefault(r(d[23])).default,
-    settingAction = r(d[24]).setting,
-    Analytics = interopDefault(r(d[25])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const Icon = interopDefault(r(d[9])).default;
+  const Dimensions = interopDefault(r(d[10])).default;
+  const colors = r(d[11]).colors;
+  const Slider = interopDefault(r(d[12])).default;
+  const ChapterListModal = interopDefault(r(d[13])).default;
+  const CommentList = interopDefault(r(d[14])).default;
+  const Animatable = r(d[15]);
+  const Toast = interopDefault(r(d[16])).default;
+  const reactRedux = r(d[17]);
+  const FavoriteButton = interopDefault(r(d[18])).default;
+  const endpoints = r(d[19]);
+  const likeAction = r(d[20]).like;
+  const lang = r(d[21]).lang;
+  const navigationActions = r(d[22]);
+  const AdBanner = interopDefault(r(d[23])).default;
+  const settingAction = r(d[24]).setting;
+  const Analytics = interopDefault(r(d[25])).default;
 
   Animatable.initializeRegistryWithDefinitions({
     slideInBottomTab: {
@@ -61,7 +61,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
     },
   });
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       bottom: 0,
       position: "absolute",
@@ -197,7 +197,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
           isVisible: false,
         });
         ReactNative.AsyncStorage.setItem("shunt", String(shunt)).then(() => {
-          var setting = this.props.setting;
+          const setting = this.props.setting;
           if (this._isMounted) {
             this.setState({
               currentShunt: parseInt(shunt, 10),
@@ -238,7 +238,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
       };
       this.addEvent = (value) =>
         Promise.resolve().then(() => {
-          var os = ReactNative.Platform.OS;
+          const os = ReactNative.Platform.OS;
           return Analytics().logEvent("shunt_" + value + "_" + os);
         });
       this.handleBackButton = () =>
@@ -288,7 +288,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
 
     componentDidUpdate(prevProps) {
       this.render();
-      var Favorite = this.props.Favorite;
+      const Favorite = this.props.Favorite;
       if (
         prevProps.Favorite.isLikeLoading === true &&
         Favorite.isLikeLoading === false &&
@@ -311,30 +311,30 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var data = props.data;
-      var like = props.like;
-      var IsShow = props.IsShow;
-      var onReadModeChange = props.onReadModeChange;
-      var readMode = props.readMode;
-      var totalPage = props.totalPage;
-      var onPageChange = props.onPageChange;
-      var setChangeVerticalPage = props.setChangeVerticalPage;
-      var canHorizontal = props.canHorizontal;
-      var Setting = props.Setting;
-      var state = this.state;
-      var footerShowPageNumber = state.footerShowPageNumber;
-      var isVisible = state.isVisible;
-      var currentShunt = state.currentShunt;
-      var express = state.express;
-      var currentSeriesIndex =
+      const props = this.props;
+      const data = props.data;
+      const like = props.like;
+      const IsShow = props.IsShow;
+      const onReadModeChange = props.onReadModeChange;
+      const readMode = props.readMode;
+      const totalPage = props.totalPage;
+      const onPageChange = props.onPageChange;
+      const setChangeVerticalPage = props.setChangeVerticalPage;
+      const canHorizontal = props.canHorizontal;
+      const Setting = props.Setting;
+      const state = this.state;
+      const footerShowPageNumber = state.footerShowPageNumber;
+      const isVisible = state.isVisible;
+      const currentShunt = state.currentShunt;
+      const express = state.express;
+      const currentSeriesIndex =
         data.series && data.series.length > 0
-          ? Object.values(data.series).findIndex(function (chapter) {
-              return parseInt(chapter.id, 10) === parseInt(data.id, 10);
-            })
+          ? Object.values(data.series).findIndex(
+              (chapter) =>
+                parseInt(chapter.id, 10) === parseInt(data.id, 10)
+            )
           : -1;
-      var appShunts = Setting.info.app_shunts;
+      const appShunts = Setting.info.app_shunts;
       return React.createElement(
         React.Fragment,
         null,
@@ -450,15 +450,15 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                       )
                     ),
                   appShunts &&
-                    appShunts.map(function (shunt, index) {
-                      return React.createElement(
+                    appShunts.map((shunt, index) =>
+                      React.createElement(
                         ReactNative.TouchableHighlight,
                         {
                           key: index,
                           style: {
                             marginBottom: 10,
                           },
-                          onPress: () => self.onChangeValue(shunt.key),
+                          onPress: () => this.onChangeValue(shunt.key),
                         },
                         React.createElement(
                           ReactNative.Text,
@@ -472,8 +472,8 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                           },
                           shunt.title
                         )
-                      );
-                    })
+                      )
+                    )
                 )
               )
             )
@@ -545,7 +545,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                     style: {
                       flex: 1,
                     },
-                    onPress: function () {
+                    onPress: () => {
                       navigationActions.navigate("Chapter", {
                         id: data.series[currentSeriesIndex - 1].id,
                       });
@@ -591,18 +591,18 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                   minimumTrackTintColor: colors.secondary,
                   thumbTintColor: colors.secondary,
                   step: 1,
-                  onValueChange: function (value) {
-                    self.setState({
+                  onValueChange: (value) => {
+                    this.setState({
                       footerShowPageNumber: value,
                     });
                   },
-                  onSlidingStart: function () {
-                    self.setState({
+                  onSlidingStart: () => {
+                    this.setState({
                       showCurrentPage: true,
                     });
                   },
-                  onSlidingComplete: function (value) {
-                    self.setState({
+                  onSlidingComplete: (value) => {
+                    this.setState({
                       showCurrentPage: false,
                     });
                     if (setChangeVerticalPage) {
@@ -644,7 +644,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                     style: {
                       flex: 1,
                     },
-                    onPress: function () {
+                    onPress: () => {
                       navigationActions.navigate("Chapter", {
                         id: data.series[currentSeriesIndex + 1].id,
                       });
@@ -667,9 +667,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                 )
             ),
             React.createElement(Toast, {
-              ref: function (node) {
-                return (self.toast = node);
-              },
+              ref: (node) => (this.toast = node),
             }),
             React.createElement(
               ReactNative.View,
@@ -677,18 +675,19 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                 style: [
                   styles.tabsContainer,
                   {
-                    height: (props.paddingTop != null ? props.paddingTop : 0) + 50 - 25,
+                    height:
+                      (props.paddingTop != null ? props.paddingTop : 0) + 50 - 25,
                   },
                 ],
               },
               React.createElement(
                 ReactNative.TouchableWithoutFeedback,
                 {
-                  onPress: function () {
+                  onPress: () => {
                     if (canHorizontal) {
                       onReadModeChange();
                     } else {
-                      self.toast.show(lang("條漫無法使用左右閱讀"));
+                      this.toast.show(lang("條漫無法使用左右閱讀"));
                     }
                   },
                 },
@@ -714,13 +713,13 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableWithoutFeedback,
                 {
-                  onPress: function () {
-                    self.setState(
+                  onPress: () => {
+                    this.setState(
                       {
                         showChapterList: true,
                       },
-                      function () {
-                        self.handleChapterListRef.animate("slideInBottomTab");
+                      () => {
+                        this.handleChapterListRef.animate("slideInBottomTab");
                       }
                     );
                   },
@@ -747,13 +746,13 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableWithoutFeedback,
                 {
-                  onPress: function () {
-                    self.setState(
+                  onPress: () => {
+                    this.setState(
                       {
                         showCommentList: true,
                       },
-                      function () {
-                        self.handleCommentListRef.animate("slideInBottomTab");
+                      () => {
+                        this.handleCommentListRef.animate("slideInBottomTab");
                       }
                     );
                   },
@@ -794,7 +793,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
                 ReactNative.TouchableOpacity,
                 {
                   style: styles.tabsItem,
-                  onPress: function () {
+                  onPress: () => {
                     like(
                       endpoints.API_LIKE_DATA,
                       {
@@ -836,9 +835,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
         React.createElement(
           Animatable.View,
           {
-            ref: function (node) {
-              return (self.handleChapterListRef = node);
-            },
+            ref: (node) => (this.handleChapterListRef = node),
             useNativeDriver: true,
             style: [
               {
@@ -874,12 +871,12 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableWithoutFeedback,
               {
-                onPress: function () {
-                  self.setState(
+                onPress: () => {
+                  this.setState(
                     {
                       showChapterList: false,
                     },
-                    () => self.handleChapterListRef.animate("slideOutBottomTab")
+                    () => this.handleChapterListRef.animate("slideOutBottomTab")
                   );
                 },
               },
@@ -925,9 +922,7 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
         React.createElement(
           Animatable.View,
           {
-            ref: function (node) {
-              return (self.handleCommentListRef = node);
-            },
+            ref: (node) => (this.handleCommentListRef = node),
             useNativeDriver: true,
             style: {
               position: "absolute",
@@ -957,13 +952,13 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableWithoutFeedback,
               {
-                onPress: function () {
-                  self.setState(
+                onPress: () => {
+                  this.setState(
                     {
                       showCommentList: false,
                     },
-                    function () {
-                      self.handleCommentListRef.animate("slideOutBottomTab");
+                    () => {
+                      this.handleCommentListRef.animate("slideOutBottomTab");
                     }
                   );
                 },
@@ -1051,13 +1046,11 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedShowChapterList = reactRedux.connect(
-    function (state) {
-      return {
-        Favorite: state.Favorite,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedShowChapterList = reactRedux.connect(
+    (state) => ({
+      Favorite: state.Favorite,
+      Setting: state.Setting,
+    }),
     {
       like: likeAction,
       setting: settingAction,

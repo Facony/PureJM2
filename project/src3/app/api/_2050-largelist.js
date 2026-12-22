@@ -5,50 +5,99 @@
 export default function __module_2050__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var interopDefault = r(d[0]),
-    React = (function (module) {
-      if (module && module.__esModule) return module;
-      if (null === module || ("object" != typeof module && "function" != typeof module))
-        return { default: module };
-      var namespace = {},
-        getOwnPropertyDescriptor = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var key in module)
-        if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
-          var descriptor = getOwnPropertyDescriptor
-            ? Object.getOwnPropertyDescriptor(module, key)
-            : null;
-          descriptor && (descriptor.get || descriptor.set)
-            ? Object.defineProperty(namespace, key, descriptor)
-            : (namespace[key] = module[key]);
+  });
+  e.default = void 0;
+  const interopDefault = r(d[0]);
+  const React = (() => {
+    const module = r(d[6]);
+    if (module && module.__esModule) return module;
+    if (
+      module === null ||
+      (typeof module !== "object" && typeof module !== "function")
+    ) {
+      return {
+        default: module,
+      };
+    }
+    const namespace = {};
+    const getOwnPropertyDescriptor =
+      Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (const key in module) {
+      if (
+        key !== "default" &&
+        Object.prototype.hasOwnProperty.call(module, key)
+      ) {
+        const descriptor = getOwnPropertyDescriptor
+          ? Object.getOwnPropertyDescriptor(module, key)
+          : null;
+        if (descriptor && (descriptor.get || descriptor.set)) {
+          Object.defineProperty(namespace, key, descriptor);
+        } else {
+          namespace[key] = module[key];
         }
-      namespace.default = module;
-      return namespace;
-    })(r(d[6])),
-    ReactNative = r(d[7]),
-    HeaderBar = interopDefault(r(d[8])),
-    apiEndpoints = r(d[9]),
-    LoadingSpinner = interopDefault(r(d[10])),
-    mainStyles = r(d[11]).mainStyle,
-    ComicListItem = interopDefault(r(d[12])),
-    Icon = interopDefault(r(d[13])),
-    colors = r(d[14]).colors,
-    largeList = r(d[15]),
-    comicVerticalListStyle = r(d[16]).comicVerticalListStyle,
-    listIndicators = r(d[17]),
-    utils = interopDefault(r(d[18])),
-    lang = r(d[19]),
-    pickerLib = r(d[20]),
-    apiClient = interopDefault(r(d[21])),
-    windowDimensions = interopDefault(r(d[22]));
+      }
+    }
+    namespace.default = module;
+    return namespace;
+  })();
+  const ReactNative = r(d[7]);
+  const HeaderBar = interopDefault(r(d[8]));
+  const apiEndpoints = r(d[9]);
+  const LoadingSpinner = interopDefault(r(d[10]));
+  const mainStyles = r(d[11]).mainStyle;
+  const ComicListItem = interopDefault(r(d[12]));
+  const Icon = interopDefault(r(d[13]));
+  const colors = r(d[14]).colors;
+  const largeList = r(d[15]);
+  const comicVerticalListStyle = r(d[16]).comicVerticalListStyle;
+  const listIndicators = r(d[17]);
+  const utils = interopDefault(r(d[18]));
+  const lang = r(d[19]);
+  const pickerLib = r(d[20]);
+  const apiClient = interopDefault(r(d[21]));
+  const windowDimensions = interopDefault(r(d[22]));
 
-  var AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(ReactNative.StatusBar);
+  const AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
+    ReactNative.StatusBar
+  );
 
   // 每周更新数据的筛选条件，跨页面实例共享。
-  var filterState = {
+  const filterState = {
     page: 0,
   };
+
+  const styles = ReactNative.StyleSheet.create({
+    AndroidSafeArea: {
+      flex: 1,
+      backgroundColor: colors.main,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
+    },
+    headerTitle: {
+      color: colors.secondary,
+      fontSize: 20,
+    },
+    headerSubtitle: {
+      color: "white",
+      marginLeft: 20,
+    },
+    typeBox: {
+      flexDirection: "row",
+      marginHorizontal: 10,
+      marginBottom: 5,
+    },
+    type: {
+      marginHorizontal: 20,
+      paddingVertical: 5,
+    },
+    typeActive: {
+      color: colors.secondary,
+      borderBottomWidth: 2,
+      borderBottomColor: colors.secondary,
+    },
+  });
 
   // 每周必看列表页：按时间段与类型（漫画/动画等）筛选每周更新内容。
   class WeeklyListScreen extends React.Component {
@@ -68,19 +117,23 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
     }
 
     getWeekData() {
-      apiClient.default.fetchGet(apiEndpoints.API_WEEK, filterState, (firstResponse) => {
-        var week = firstResponse.data;
-        this.setState({
-          week: week,
-          selected: week.categories[0].id,
-        });
-        filterState.id = week.categories[0].id;
-      });
+      apiClient.default.fetchGet(
+        apiEndpoints.API_WEEK,
+        filterState,
+        (firstResponse) => {
+          const week = firstResponse.data;
+          this.setState({
+            week: week,
+            selected: week.categories[0].id,
+          });
+          filterState.id = week.categories[0].id;
+        }
+      );
       apiClient.default.fetchGet(
         apiEndpoints.API_WEEK__FILTER_LIST,
         filterState,
         (listResponse) => {
-          var weekList = listResponse.data.list;
+          const weekList = listResponse.data.list;
           this.setState({
             weekList: weekList,
           });
@@ -94,7 +147,7 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
         apiEndpoints.API_WEEK__FILTER_LIST,
         filterState,
         (listResponse) => {
-          var weekList = listResponse.data.list;
+          const weekList = listResponse.data.list;
           this.setState({
             weekList: weekList,
           });
@@ -103,25 +156,25 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
     }
 
     _renderIndexPath(indexPathInfo) {
-      var row = indexPathInfo.row,
-        weekList = this.state.weekList,
-        groupedList = utils.default.modifyData(weekList);
-      var rowItems =
+      const row = indexPathInfo.row;
+      const weekList = this.state.weekList;
+      const groupedList = utils.default.modifyData(weekList);
+      const rowItems =
         groupedList &&
         groupedList[row] &&
-        groupedList[row].map(function (item, index) {
-          return React.default.createElement(ComicListItem.default, {
+        groupedList[row].map((item, index) =>
+          React.default.createElement(ComicListItem.default, {
             key: index,
             item: item,
             categoryStyle: comicVerticalListStyle.listCategory,
             containerStyle: comicVerticalListStyle.listCardContainer,
-          });
-        });
+          })
+        );
       return React.default.createElement(
         ReactNative.View,
         {
           style:
-            "1" === g.darkMode
+            g.darkMode === "1"
               ? mainStyles.newestColumnDark
               : mainStyles.newestColumn,
         },
@@ -131,7 +184,7 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
 
     // 右侧悬浮的回到顶部按钮：滚动 200-300 之间渐显。
     _renderFloatButtons() {
-      var opacity = this.scroll.interpolate({
+      const opacity = this.scroll.interpolate({
         inputRange: [200, 300],
         outputRange: [0, 1],
       });
@@ -189,7 +242,7 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
         apiEndpoints.API_WEEK__FILTER_LIST,
         filterState,
         (listResponse) => {
-          var weekList = listResponse.data.list;
+          const weekList = listResponse.data.list;
           this.setState({
             weekList: weekList,
           });
@@ -198,13 +251,13 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var week = this.state.week,
-        weekList = this.state.weekList,
-        listData = [
-          {
-            items: utils.default.modifyData(weekList),
-          },
-        ];
+      const week = this.state.week;
+      const weekList = this.state.weekList;
+      const listData = [
+        {
+          items: utils.default.modifyData(weekList),
+        },
+      ];
       return React.default.createElement(
         ReactNative.SafeAreaView,
         {
@@ -215,20 +268,20 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
           {
             style: [
               mainStyles.container,
-              "1" === g.darkMode
+              g.darkMode === "1"
                 ? {
                     backgroundColor: colors.backgroundDark,
                   }
                 : {},
             ],
           },
-          void 0 === weekList
+          weekList === undefined
             ? React.default.createElement(LoadingSpinner.default, null)
             : React.default.createElement(
                 ReactNative.View,
                 {
                   style:
-                    "1" === g.darkMode
+                    g.darkMode === "1"
                       ? mainStyles.contentContainerDark
                       : mainStyles.contentContainer,
                 },
@@ -294,15 +347,15 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
                       },
                       week == null
                         ? void 0
-                        : week.categories.map(function (category, index) {
-                            return React.default.createElement(pickerLib.Picker.Item, {
+                        : week.categories.map((category, index) =>
+                            React.default.createElement(pickerLib.Picker.Item, {
                               key: index,
                               label: category.time + " - " + category.title,
                               value: category.id,
-                            });
-                          })
+                            })
+                          )
                     ),
-                    "android" === ReactNative.Platform.OS &&
+                    ReactNative.Platform.OS === "android" &&
                       React.default.createElement(
                         ReactNative.Text,
                         {
@@ -330,7 +383,8 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
                           ReactNative.TouchableOpacity,
                           {
                             style:
-                              typeItem.id === this.state.type && styles.typeActive,
+                              typeItem.id === this.state.type &&
+                              styles.typeActive,
                             key: index,
                             onPress: () => {
                               this.setState(
@@ -350,7 +404,7 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
                                   ? {
                                       color: colors.secondary,
                                     }
-                                  : "1" === g.darkMode
+                                  : g.darkMode === "1"
                                   ? {
                                       color: "white",
                                     }
@@ -369,12 +423,8 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
                     this.FlatListRef = ref;
                   },
                   data: listData,
-                  heightForSection: function () {
-                    return 0;
-                  },
-                  heightForIndexPath: function () {
-                    return 255;
-                  },
+                  heightForSection: () => 0,
+                  heightForIndexPath: () => 255,
                   renderIndexPath: this._renderIndexPath,
                   loadingFooter: listIndicators.ChineseWithLastDateFooter,
                   refreshHeader: listIndicators.ChineseWithLastDateHeader,
@@ -401,35 +451,4 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
   }
 
   e.default = WeeklyListScreen;
-
-  var styles = ReactNative.StyleSheet.create({
-    AndroidSafeArea: {
-      flex: 1,
-      backgroundColor: colors.main,
-      paddingTop:
-        "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
-    },
-    headerTitle: {
-      color: colors.secondary,
-      fontSize: 20,
-    },
-    headerSubtitle: {
-      color: "white",
-      marginLeft: 20,
-    },
-    typeBox: {
-      flexDirection: "row",
-      marginHorizontal: 10,
-      marginBottom: 5,
-    },
-    type: {
-      marginHorizontal: 20,
-      paddingVertical: 5,
-    },
-    typeActive: {
-      color: colors.secondary,
-      borderBottomWidth: 2,
-      borderBottomColor: colors.secondary,
-    },
-  });
 }

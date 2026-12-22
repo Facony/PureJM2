@@ -6,26 +6,26 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    favoriteStyles = r(d[8]),
-    FastImage = interopDefault(r(d[9])).default,
-    FavoriteCard = interopDefault(r(d[10])).default,
-    colors = r(d[11]).colors,
-    lang = r(d[12]).lang,
-    Icon = interopDefault(r(d[13])).default,
-    BottomSheet = interopDefault(r(d[14])).default,
-    globalStyles = r(d[15]),
-    FormComponents = r(d[16]),
-    reactRedux = r(d[17]),
-    favoriteFolderActions = r(d[18]),
-    endpoints = r(d[19]),
-    Dimensions = interopDefault(r(d[20])).default,
-    favoriteAction = r(d[21]).favorite;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const favoriteStyles = r(d[8]);
+  const FastImage = interopDefault(r(d[9])).default;
+  const FavoriteCard = interopDefault(r(d[10])).default;
+  const colors = r(d[11]).colors;
+  const lang = r(d[12]).lang;
+  const Icon = interopDefault(r(d[13])).default;
+  const BottomSheet = interopDefault(r(d[14])).default;
+  const globalStyles = r(d[15]);
+  const FormComponents = r(d[16]);
+  const reactRedux = r(d[17]);
+  const favoriteFolderActions = r(d[18]);
+  const endpoints = r(d[19]);
+  const Dimensions = interopDefault(r(d[20])).default;
+  const favoriteAction = r(d[21]).favorite;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     loadMoreButton: {
       padding: 10,
       backgroundColor: colors.secondary,
@@ -84,7 +84,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         });
       };
       this.sendAddFolder = () => {
-        var addFolder = this.props.addFolder;
+        const addFolder = this.props.addFolder;
         if (this.state.folderName !== "") {
           addFolder(
             endpoints.API_FAVORITE_FOLDER,
@@ -110,7 +110,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
       };
       this.sendEditFolder = () => {
-        var editFolder = this.props.editFolder;
+        const editFolder = this.props.editFolder;
         if (this.state.folderName !== "") {
           editFolder(
             endpoints.API_FAVORITE_FOLDER,
@@ -137,7 +137,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
       };
       this.sendDeleteFolder = () => {
-        var deleteFolder = this.props.deleteFolder;
+        const deleteFolder = this.props.deleteFolder;
         if (this.state.selected !== "") {
           ReactNative.Alert.alert(
             lang("提示"),
@@ -148,6 +148,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               },
               {
                 text: "OK",
+                // 保留原回调的普通函数绑定方式。
                 onPress: function () {
                   return deleteFolder(
                     endpoints.API_FAVORITE_FOLDER,
@@ -180,7 +181,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
       };
       this.sendMoveFolder = () => {
-        var moveFolder = this.props.moveFolder;
+        const moveFolder = this.props.moveFolder;
         if (this.state.itemSelectedList.join(",") !== "") {
           moveFolder(
             endpoints.API_FAVORITE_FOLDER,
@@ -207,7 +208,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
       };
       this.sendMoveOutFolder = () => {
-        var moveFolder = this.props.moveFolder;
+        const moveFolder = this.props.moveFolder;
         if (this.state.itemSelectedList.join(",") !== "") {
           moveFolder(
             endpoints.API_FAVORITE_FOLDER,
@@ -234,7 +235,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
       };
       this._renderLoadMore = () => {
-        var favOnEnd = this.state.favOnEnd;
+        const favOnEnd = this.state.favOnEnd;
         return React.createElement(
           ReactNative.View,
           {
@@ -303,7 +304,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         );
       };
       this.setItemSelectedList = (action, id) => {
-        var list = this.state.itemSelectedList;
+        const list = this.state.itemSelectedList;
         if (action === "add") {
           list.push(id);
           this.setState({
@@ -317,30 +318,29 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         }
       };
       this._renderItem = ({ item, index }) => {
-        var cardActionType = this.props.cardActionType;
+        const cardActionType = this.props.cardActionType;
         return React.createElement(FavoriteCard, {
           isEdit: this.state.isEdit,
           is_favorite: true,
           key: index,
           item,
           cardActionType: cardActionType != null ? cardActionType : null,
-          categoryStyle:
-            favoriteStyles.comicFavoriteListStyle.listCategory,
+          categoryStyle: favoriteStyles.comicFavoriteListStyle.listCategory,
           containerStyle:
             favoriteStyles.comicFavoriteListStyle.listCardContainer,
           setItemSelectedList: this.setItemSelectedList,
         });
       };
       this.onEndReached = () => {
-        var props = this.props;
-        var Favorite = props.Favorite;
-        var favorite = props.favorite;
-        var total = parseInt(
+        const props = this.props;
+        const Favorite = props.Favorite;
+        const favorite = props.favorite;
+        const total = parseInt(
           Favorite.favoriteList == null
             ? undefined
             : Favorite.favoriteList.total
         );
-        var listLength =
+        const listLength =
           Favorite.favoriteList == null
             ? undefined
             : Favorite.favoriteList.list.length;
@@ -350,7 +350,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
           });
           return false;
         }
-        var params = {
+        const params = {
           page: this.state.page + 1,
           folder_id: this.state.selected,
           o: this.props.sort,
@@ -378,19 +378,18 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var self = this;
-      var Member = this.props.Member;
+      const Member = this.props.Member;
       if (
         prevProps.Member.isAddFolderLoading &&
         !Member.isAddFolderLoading
       ) {
-        var addMessage =
+        const addMessage =
           Member.addFolderInfo.code === 200
             ? Member.addFolderInfo.data.msg
             : Member.addFolderInfo.errorMsg;
-        var addType =
+        const addType =
           Member.addFolderInfo.code !== 200 ? "danger" : "success";
-        var addToastOptions = {
+        const addToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -409,9 +408,9 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               folderName: "",
               selected: 0,
             },
-            function () {
-              self.props.setFolderId(0, function () {
-                self.props.refreshData();
+            () => {
+              this.props.setFolderId(0, () => {
+                this.props.refreshData();
               });
             }
           );
@@ -422,13 +421,13 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         prevProps.Member.isEditFolderLoading &&
         !Member.isEditFolderLoading
       ) {
-        var editMessage =
+        const editMessage =
           Member.editFolderInfo.code === 200
             ? Member.editFolderInfo.data.msg
             : Member.editFolderInfo.errorMsg;
-        var editType =
+        const editType =
           Member.editFolderInfo.code !== 200 ? "danger" : "success";
-        var editToastOptions = {
+        const editToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -446,9 +445,9 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             {
               folderName: "",
             },
-            function () {
-              self.props.setFolderId(self.state.selected, function () {
-                self.props.refreshData();
+            () => {
+              this.props.setFolderId(this.state.selected, () => {
+                this.props.refreshData();
               });
             }
           );
@@ -459,13 +458,13 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         prevProps.Member.isDeleteFolderLoading &&
         !Member.isDeleteFolderLoading
       ) {
-        var deleteMessage =
+        const deleteMessage =
           Member.deleteFolderInfo.code === 200
             ? Member.deleteFolderInfo.data.msg
             : Member.deleteFolderInfo.errorMsg;
-        var deleteType =
+        const deleteType =
           Member.deleteFolderInfo.code !== 200 ? "danger" : "success";
-        var deleteToastOptions = {
+        const deleteToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -484,9 +483,9 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               folderName: "",
               selected: 0,
             },
-            function () {
-              self.props.setFolderId(0, function () {
-                self.props.refreshData();
+            () => {
+              this.props.setFolderId(0, () => {
+                this.props.refreshData();
               });
             }
           );
@@ -497,13 +496,13 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         prevProps.Member.isMoveFolderLoading &&
         !Member.isMoveFolderLoading
       ) {
-        var moveMessage =
+        const moveMessage =
           Member.moveFolderInfo.code === 200
             ? Member.moveFolderInfo.data.msg
             : Member.moveFolderInfo.errorMsg;
-        var moveType =
+        const moveType =
           Member.moveFolderInfo.code !== 200 ? "danger" : "success";
-        var moveToastOptions = {
+        const moveToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -521,34 +520,32 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             {
               selected: this.state.selectedMove,
             },
-            function () {
-              self.props.setFolderId(self.state.selectedMove, function () {
-                self.props.refreshData();
+            () => {
+              this.props.setFolderId(this.state.selectedMove, () => {
+                this.props.refreshData();
               });
             }
           );
         }
         g.toastTop.show(moveMessage, moveToastOptions);
       }
-      var favOnEnd = this.state.favOnEnd;
+      const favOnEnd = this.state.favOnEnd;
       if (!prevState.favOnEnd === favOnEnd) {
         this.onEndReached();
       }
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var list = props.list;
-      var rightButton = props.rightButton;
-      var rightButtonFunction = props.rightButtonFunction;
-      var Favorite = props.Favorite;
-      var state = this.state;
-      var isModalVisible = state.isModalVisible;
-      var isModalFileVisible = state.isModalFileVisible;
-      var isEdit = state.isEdit;
-      var isEditModalFileState = state.isEditModalFileState;
-      var buttonIconDarkStyle = {};
+      const props = this.props;
+      const list = props.list;
+      const rightButton = props.rightButton;
+      const rightButtonFunction = props.rightButtonFunction;
+      const Favorite = props.Favorite;
+      const state = this.state;
+      const isModalVisible = state.isModalVisible;
+      const isModalFileVisible = state.isModalFileVisible;
+      const isEdit = state.isEdit;
+      const isEditModalFileState = state.isEditModalFileState;
       return React.createElement(
         ReactNative.View,
         {
@@ -600,13 +597,13 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                     value: 0,
                   }),
                   Favorite.folderList &&
-                    Favorite.folderList.map(function (folder, index) {
-                      return React.createElement(FormComponents.Picker.Item, {
+                    Favorite.folderList.map((folder, index) =>
+                      React.createElement(FormComponents.Picker.Item, {
                         key: index,
                         label: folder.name,
                         value: folder.FID,
-                      });
-                    })
+                      })
+                    )
                 ),
               ReactNative.Platform.OS === "android" &&
                 React.createElement(
@@ -644,7 +641,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                     React.createElement(
                       ReactNative.Text,
                       {
-                        onPress: () => self.props.refreshData(),
+                        onPress: () => this.props.refreshData(),
                         style: {
                           color: colors.secondary,
                           marginRight: 24,
@@ -660,7 +657,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                   React.createElement(
                     ReactNative.Text,
                     {
-                      onPress: () => self._onPressButton(isEdit),
+                      onPress: () => this._onPressButton(isEdit),
                       style: {
                         color: colors.secondary,
                         marginRight: 10,
@@ -681,7 +678,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                       flexDirection: "row-reverse",
                       flex: 2,
                     },
-                    onPress: () => self._onPressButton(isEdit),
+                    onPress: () => this._onPressButton(isEdit),
                   },
                   React.createElement(
                     ReactNative.TouchableOpacity,
@@ -701,7 +698,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                                 color: colors.textPrimaryDark,
                               }
                             : {},
-                        onPress: () => self._onPressButton(isEdit),
+                        onPress: () => this._onPressButton(isEdit),
                       },
                       lang("取消")
                     )
@@ -724,7 +721,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                                   color: colors.textPrimaryDark,
                                 }
                               : {},
-                          onPress: () => self.sendMoveOutFolder(),
+                          onPress: () => this.sendMoveOutFolder(),
                         },
                         React.createElement(Icon, {
                           name: "trash-alt",
@@ -750,7 +747,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                                   color: colors.textPrimaryDark,
                                 }
                               : {},
-                          onPress: () => self.setModalFileState(true),
+                          onPress: () => this.setModalFileState(true),
                         },
                         lang("移動")
                       )
@@ -773,7 +770,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                                   color: colors.textPrimaryDark,
                                 }
                               : {},
-                          onPress: () => self.sendDeleteFolder(),
+                          onPress: () => this.sendDeleteFolder(),
                         },
                         lang("刪除資料夾")
                       )
@@ -796,7 +793,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                                   color: colors.textPrimaryDark,
                                 }
                               : {},
-                          onPress: () => self.setModalFileState(true),
+                          onPress: () => this.setModalFileState(true),
                         },
                         lang("加入資料夾")
                       )
@@ -819,7 +816,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                                   color: colors.textPrimaryDark,
                                 }
                               : {},
-                          onPress: () => self.setModalState(true),
+                          onPress: () => this.setModalState(true),
                         },
                         lang("新增資料夾")
                       )
@@ -842,7 +839,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                                   color: colors.textPrimaryDark,
                                 }
                               : {},
-                          onPress: () => self.setEditModalFileState(true),
+                          onPress: () => this.setEditModalFileState(true),
                         },
                         lang("重新命名")
                       )
@@ -851,9 +848,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                     BottomSheet,
                     {
                       isVisible: isModalFileVisible,
-                      onSwipeComplete: function () {
-                        return self.setModalFileState(false);
-                      },
+                      onSwipeComplete: () => this.setModalFileState(false),
                     },
                     React.createElement(
                       ReactNative.View,
@@ -875,9 +870,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                         ReactNative.TouchableOpacity,
                         {
                           title: "Hide modal",
-                          onPress: function () {
-                            return self.setModalFileState(false);
-                          },
+                          onPress: () => this.setModalFileState(false),
                         },
                         React.createElement(
                           ReactNative.Text,
@@ -931,16 +924,16 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                             value: lang("選擇資料夾"),
                           }),
                           Favorite.folderList &&
-                            Favorite.folderList.map(function (folder, index) {
-                              return React.createElement(
+                            Favorite.folderList.map((folder, index) =>
+                              React.createElement(
                                 FormComponents.Picker.Item,
                                 {
                                   key: index,
                                   label: folder.name,
                                   value: folder.FID,
                                 }
-                              );
-                            })
+                              )
+                            )
                         ),
                         ReactNative.Platform.OS === "android" &&
                           React.createElement(
@@ -962,9 +955,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                         style: {
                           width: 100,
                         },
-                        onPress: function () {
-                          return self.sendMoveFolder();
-                        },
+                        onPress: () => this.sendMoveFolder(),
                         title: lang("確認"),
                       })
                     )
@@ -1000,7 +991,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableOpacity,
               {
-                onPress: () => self.props.setSort("mr"),
+                onPress: () => this.props.setSort("mr"),
               },
               React.createElement(
                 ReactNative.Text,
@@ -1033,7 +1024,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableOpacity,
               {
-                onPress: () => self.props.setSort("mp"),
+                onPress: () => this.props.setSort("mp"),
               },
               React.createElement(
                 ReactNative.Text,
@@ -1074,27 +1065,21 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
                   (0.040000000000000036 * Dimensions.window.width) / 2,
               },
               scrollEnabled: false,
-              ref: function (node) {
-                return (self.FlatListRef = node);
+              ref: (node) => {
+                this.FlatListRef = node;
               },
               data: list,
               numColumns: 3,
               renderItem: this._renderItem,
-              keyExtractor: function (item) {
-                return item.id;
-              },
+              keyExtractor: (item) => item.id,
               windowSize: 10,
-              ListFooterComponent: function () {
-                return self._renderLoadMore();
-              },
+              ListFooterComponent: () => this._renderLoadMore(),
             }),
         React.createElement(
           BottomSheet,
           {
             isVisible: isEditModalFileState,
-            onSwipeComplete: function () {
-              return self.setEditModalFileState(false);
-            },
+            onSwipeComplete: () => this.setEditModalFileState(false),
           },
           React.createElement(
             ReactNative.View,
@@ -1116,9 +1101,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               ReactNative.TouchableOpacity,
               {
                 title: "Hide modal",
-                onPress: function () {
-                  return self.setEditModalFileState(false);
-                },
+                onPress: () => this.setEditModalFileState(false),
               },
               React.createElement(
                 ReactNative.Text,
@@ -1152,8 +1135,8 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               lang("重新命名資料夾:")
             ),
             React.createElement(ReactNative.TextInput, {
-              onChangeText: function (value) {
-                self.setState({
+              onChangeText: (value) => {
+                this.setState({
                   folderName: value,
                 });
               },
@@ -1179,9 +1162,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               style: {
                 width: 100,
               },
-              onPress: function () {
-                return self.sendEditFolder();
-              },
+              onPress: () => this.sendEditFolder(),
               title: lang("確認"),
             })
           )
@@ -1190,9 +1171,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
           BottomSheet,
           {
             isVisible: isModalVisible,
-            onSwipeComplete: function () {
-              return self.setModalState(false);
-            },
+            onSwipeComplete: () => this.setModalState(false),
           },
           React.createElement(
             ReactNative.View,
@@ -1214,9 +1193,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               ReactNative.TouchableOpacity,
               {
                 title: "Hide modal",
-                onPress: function () {
-                  return self.setModalState(false);
-                },
+                onPress: () => this.setModalState(false),
               },
               React.createElement(
                 ReactNative.Text,
@@ -1250,8 +1227,8 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               lang("新增資料夾:")
             ),
             React.createElement(ReactNative.TextInput, {
-              onChangeText: function (value) {
-                self.setState({
+              onChangeText: (value) => {
+                this.setState({
                   folderName: value,
                 });
               },
@@ -1276,9 +1253,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
               style: {
                 width: 100,
               },
-              onPress: function () {
-                return self.sendAddFolder();
-              },
+              onPress: () => this.sendAddFolder(),
               title: lang("確認"),
             })
           )
@@ -1298,9 +1273,7 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableHighlight,
               {
-                onPress: function () {
-                  return rightButtonFunction();
-                },
+                onPress: () => rightButtonFunction(),
               },
               React.createElement(
                 ReactNative.Text,
@@ -1317,13 +1290,11 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedFavoriteList = reactRedux.connect(
-    function (state) {
-      return {
-        Member: state.Member,
-        Favorite: state.Favorite,
-      };
-    },
+  const ConnectedFavoriteList = reactRedux.connect(
+    (state) => ({
+      Member: state.Member,
+      Favorite: state.Favorite,
+    }),
     {
       addFolder: favoriteFolderActions.addFolder,
       editFolder: favoriteFolderActions.editFolder,

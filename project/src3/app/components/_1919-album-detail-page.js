@@ -6,24 +6,24 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    colors = r(d[9]).colors,
-    Loading = interopDefault(r(d[10])).default,
-    lang = r(d[11]).lang,
-    FastImage = interopDefault(r(d[12])).default,
-    Icon = interopDefault(r(d[13])).default,
-    Modal = interopDefault(r(d[14])).default,
-    Divider = r(d[15]).Divider,
-    navigationActions = r(d[16]),
-    AccordionList = r(d[17]).AccordionList,
-    Toast = interopDefault(r(d[18])).default,
-    apiClient = interopDefault(r(d[19])).default,
-    endpoints = r(d[20]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const colors = r(d[9]).colors;
+  const Loading = interopDefault(r(d[10])).default;
+  const lang = r(d[11]).lang;
+  const FastImage = interopDefault(r(d[12])).default;
+  const Icon = interopDefault(r(d[13])).default;
+  const Modal = interopDefault(r(d[14])).default;
+  const Divider = r(d[15]).Divider;
+  const navigationActions = r(d[16]);
+  const AccordionList = r(d[17]).AccordionList;
+  const Toast = interopDefault(r(d[18])).default;
+  const apiClient = interopDefault(r(d[19])).default;
+  const endpoints = r(d[20]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     headerPerson: {
       flex: 1,
       flexDirection: "row",
@@ -277,16 +277,14 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
         currentModal: 0,
       };
       this.toggleModal = (modalIndex) => {
-        this.setState(function (state) {
-          return {
-            modalVisible: !state.modalVisible,
-            currentModal:
-              modalIndex !== undefined ? modalIndex : state.currentModal,
-          };
-        });
+        this.setState((state) => ({
+          modalVisible: !state.modalVisible,
+          currentModal:
+            modalIndex !== undefined ? modalIndex : state.currentModal,
+        }));
       };
       this.onPressCopy = () => {
-        var Member = this.props.Member;
+        const Member = this.props.Member;
         ReactNative.Clipboard.setString(
           Member.memberInfo == null
             ? undefined
@@ -298,15 +296,15 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
         });
       };
       this.getNextQuarter = () => {
-        var month = new Date().getMonth() + 1;
+        const month = new Date().getMonth() + 1;
         return (
           ["1月", "4月", "7月", "10月"][
             (Math.floor((month - 1) / 3) + 1) % 4
           ] + "重新計算"
         );
       };
-      this.renderHeader = (item, expanded, isOpen) => {
-        return React.createElement(
+      this.renderHeader = (item, expanded, isOpen) =>
+        React.createElement(
           ReactNative.View,
           {
             style: styles.headContainer,
@@ -318,9 +316,8 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
             color: "white",
           })
         );
-      };
-      this.renderBody = (item) => {
-        return React.createElement(
+      this.renderBody = (item) =>
+        React.createElement(
           ReactNative.View,
           {
             style: styles.body,
@@ -333,11 +330,10 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
             item.body
           )
         );
-      };
       this.coinBuyCharge = () => {
         apiClient.fetchPost(endpoints.API_COIN_BUY_CHARGE, {}, (response) => {
-          var message = response.data.msg;
-          var toastOptions = {
+          const message = response.data.msg;
+          const toastOptions = {
             duration: 3000,
             style: {
               padding: 0,
@@ -361,12 +357,11 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var faqList = [
+      const faqList = [
         {
           id: 1,
-          title: function () {
-            return React.createElement(
+          title: () =>
+            React.createElement(
               ReactNative.View,
               {
                 style: {
@@ -403,16 +398,15 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                 },
                 lang("?")
               )
-            );
-          },
+            ),
           body: lang(
             "J罐是一種禁漫天堂專屬的能源道具，只要將J罐充能至滿後使用就能長時間隱蔽站內所有廣告"
           ),
         },
         {
           id: 2,
-          title: function () {
-            return React.createElement(
+          title: () =>
+            React.createElement(
               ReactNative.View,
               {
                 style: {
@@ -449,58 +443,55 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                 },
                 lang("?")
               )
-            );
-          },
+            ),
           body: lang("能量能藉由完成站內任務獲得後進行充能"),
         },
         {
           id: 3,
-          title: function () {
-            return React.createElement(
+          title: () =>
+            React.createElement(
               ReactNative.Text,
               {
                 style: styles.headText,
               },
               lang("未到期再兌換是否累加?")
-            );
-          },
+            ),
           body: lang(
             "未到期的能量都可以進行累加，但一旦到期便作廢，請注意使用期限"
           ),
         },
         {
           id: 4,
-          title: function () {
-            return React.createElement(
+          title: () =>
+            React.createElement(
               ReactNative.Text,
               {
                 style: styles.headText,
               },
               lang("APP和網頁是否需要分開兌換?")
-            );
-          },
+            ),
           body: lang("APP和網頁可以合併使用喔"),
         },
       ];
-      var props = this.props;
-      var Setting = props.Setting;
-      var Member = props.Member;
-      var isRefreshing = props.isRefreshing;
-      var state = this.state;
-      var modalVisible = state.modalVisible;
-      var currentModal = state.currentModal;
-      var isLogin = Member.isLogin;
-      var memberInfo = Member.memberInfo;
-      var adFree = memberInfo == null ? undefined : memberInfo.ad_free;
-      var adFreeBefore =
+      const props = this.props;
+      const Setting = props.Setting;
+      const Member = props.Member;
+      const isRefreshing = props.isRefreshing;
+      const state = this.state;
+      const modalVisible = state.modalVisible;
+      const currentModal = state.currentModal;
+      const isLogin = Member.isLogin;
+      const memberInfo = Member.memberInfo;
+      const adFree = memberInfo == null ? undefined : memberInfo.ad_free;
+      const adFreeBefore =
         memberInfo == null ? undefined : memberInfo.ad_free_before;
-      var jar = memberInfo == null ? undefined : memberInfo.jar;
-      var charge = memberInfo == null ? undefined : memberInfo.charge;
-      var invitationQrcode =
+      const jar = memberInfo == null ? undefined : memberInfo.jar;
+      const charge = memberInfo == null ? undefined : memberInfo.charge;
+      const invitationQrcode =
         memberInfo == null ? undefined : memberInfo.invitation_qrcode;
-      var invitationUrl =
+      const invitationUrl =
         memberInfo == null ? undefined : memberInfo.invitation_url;
-      var invitedCount =
+      const invitedCount =
         memberInfo == null ? undefined : memberInfo.invited_cnt;
       return React.createElement(
         ReactNative.View,
@@ -520,13 +511,16 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: function () {
-                    self.toggleModal(2);
+                  onPress: () => {
+                    this.toggleModal(2);
                   },
                 },
                 React.createElement(ReactNative.Image, {
                   source: {
-                    uri: Setting.info.img_host + "/media/users/" + memberInfo.photo,
+                    uri:
+                      Setting.info.img_host +
+                      "/media/users/" +
+                      memberInfo.photo,
                   },
                   style: styles.headerPersonRowAvatar,
                   resizeMode: "cover",
@@ -583,15 +577,15 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                     style: styles.badgesContainer,
                   },
                   Member.memberInfo.badges &&
-                    Member.memberInfo.badges.map(function (badge, index) {
-                      return React.createElement(FastImage, {
+                    Member.memberInfo.badges.map((badge, index) =>
+                      React.createElement(FastImage, {
                         key: index,
                         source: {
                           uri: Setting.info.img_host + badge.content,
                         },
                         style: styles.badge,
-                      });
-                    })
+                      })
+                    )
                 ),
                 React.createElement(
                   ReactNative.View,
@@ -765,13 +759,13 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
               {
                 style: styles.chargeAndJarWrapper,
               },
-              (function () {
-                var progressPercent = 0;
+              (() => {
+                let progressPercent = 0;
                 if (charge && typeof charge === "string") {
-                  var parts = charge.split("/").map(Number);
+                  const parts = charge.split("/").map(Number);
                   progressPercent = (parts[0] / parts[1]) * 100;
                 }
-                var progressWidth = progressPercent.toFixed(2) + "%";
+                const progressWidth = progressPercent.toFixed(2) + "%";
                 return React.createElement(
                   ReactNative.View,
                   {
@@ -886,9 +880,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                 ReactNative.TouchableOpacity,
                 {
                   disabled: !isLogin || isRefreshing,
-                  onPress: function () {
-                    return self.toggleModal(0);
-                  },
+                  onPress: () => this.toggleModal(0),
                   style: styles.actionButton,
                 },
                 React.createElement(
@@ -903,9 +895,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                 ReactNative.TouchableOpacity,
                 {
                   disabled: !isLogin || isRefreshing,
-                  onPress: function () {
-                    return navigationActions.navigate("RedeemJCharge");
-                  },
+                  onPress: () => navigationActions.navigate("RedeemJCharge"),
                   style: styles.actionButton,
                 },
                 React.createElement(
@@ -926,9 +916,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                 ReactNative.TouchableOpacity,
                 {
                   style: styles.helpButton,
-                  onPress: function () {
-                    return self.toggleModal(1);
-                  },
+                  onPress: () => this.toggleModal(1),
                 },
                 React.createElement(Icon, {
                   name: "question-circle",
@@ -953,9 +941,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
             isVisible: modalVisible,
           },
           React.createElement(Toast, {
-            ref: function (node) {
-              return (self.toast = node);
-            },
+            ref: (node) => (this.toast = node),
             placement: "top",
           }),
           currentModal === 2 &&
@@ -972,9 +958,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: function () {
-                    return self.toggleModal();
-                  },
+                  onPress: () => this.toggleModal(),
                   style: styles.modalCloseButton,
                 },
                 React.createElement(Icon, {
@@ -1128,9 +1112,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: function () {
-                    return self.toggleModal();
-                  },
+                  onPress: () => this.toggleModal(),
                   style: styles.modalCloseButton,
                 },
                 React.createElement(Icon, {
@@ -1150,9 +1132,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
                 list: faqList,
                 header: this.renderHeader,
                 body: this.renderBody,
-                keyExtractor: function (item) {
-                  return "" + item.id;
-                },
+                keyExtractor: (item) => "" + item.id,
               })
             ),
           currentModal === 0 &&
@@ -1169,9 +1149,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: function () {
-                    return self.toggleModal();
-                  },
+                  onPress: () => this.toggleModal(),
                   style: styles.modalCloseButton,
                 },
                 React.createElement(Icon, {

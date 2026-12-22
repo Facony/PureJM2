@@ -6,17 +6,17 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    colors = r(d[9]).colors,
-    AnimatedModule = r(d[12]),
-    AnimatedView =
-      AnimatedModule.View || (AnimatedModule.default && AnimatedModule.default.View),
-    navigation = r(d[13]),
-    lang = r(d[15]).lang;
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const colors = r(d[9]).colors;
+  const AnimatedModule = r(d[12]);
+  const AnimatedView =
+    AnimatedModule.View || (AnimatedModule.default && AnimatedModule.default.View);
+  const navigation = r(d[13]);
+  const lang = r(d[15]).lang;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     viewedStyle: {
       backgroundColor: "white",
       color: colors.secondary,
@@ -64,9 +64,8 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
     },
   });
 
-  function truncateText(text, maxLength) {
-    return text.length <= maxLength ? text : text.substring(0, maxLength);
-  }
+  const truncateText = (text, maxLength) =>
+    text.length <= maxLength ? text : text.substring(0, maxLength);
 
   // 章节切换弹层：每 10 话分组，标记当前章节与已读章节，点击跳转 Chapter 页。
   class EpisodeSelectorModal extends React.Component {
@@ -86,11 +85,11 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
         });
       };
       this.getHistoryData = async () => {
-        var data = this.props.data;
-        var storageKey = "series_history_" + data.series_id;
-        var storedValue = await ReactNative.AsyncStorage.getItem(storageKey);
+        const data = this.props.data;
+        const storageKey = "series_history_" + data.series_id;
+        const storedValue = await ReactNative.AsyncStorage.getItem(storageKey);
         if (storedValue) {
-          var parsed = JSON.parse(storedValue);
+          const parsed = JSON.parse(storedValue);
           if (this._isMounted) {
             this.setState({
               currentStorage: parsed[0],
@@ -99,20 +98,19 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
         }
       };
       this.initData = () => {
-        var self = this;
-        var props = this.props;
-        var data = props.data;
-        var currentChapterId = props.currentChapterId;
-        var showDefault = props.showDefault;
-        var selectedGroup = this.state.selectedGroup;
-        var firstLoad = this.state.firstLoad;
-        var series = data && data.series ? data.series : [];
-        var groups = new Array(Math.ceil(series.length / 10)).fill({});
-        var menus = [];
+        const props = this.props;
+        const data = props.data;
+        const currentChapterId = props.currentChapterId;
+        const showDefault = props.showDefault;
+        const selectedGroup = this.state.selectedGroup;
+        const firstLoad = this.state.firstLoad;
+        const series = data && data.series ? data.series : [];
+        const groups = new Array(Math.ceil(series.length / 10)).fill({});
+        const menus = [];
         if (groups.length > 0) {
-          groups.map(function (_, groupIndex) {
-            var chapters = [];
-            var groupSize = 10;
+          groups.map((_, groupIndex) => {
+            const chapters = [];
+            let groupSize = 10;
             if (groupIndex === groups.length - 1) {
               groupSize =
                 series.length <= 10
@@ -121,21 +119,21 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
                   ? 10
                   : series.length % 10;
             }
-            for (var offset = 0; offset < groupSize; offset++) {
-              var chapterIndex = offset + 10 * groupIndex;
-              var chapter = series[chapterIndex];
-              var shortName = "";
+            for (let offset = 0; offset < groupSize; offset++) {
+              const chapterIndex = offset + 10 * groupIndex;
+              const chapter = series[chapterIndex];
+              let shortName = "";
               if (chapter && chapter.name) {
                 shortName = truncateText(chapter.name, 4);
               }
-              var chapterId = chapter && chapter.id;
+              const chapterId = chapter && chapter.id;
               if (
                 firstLoad &&
                 currentChapterId &&
                 parseInt(chapterId) === parseInt(currentChapterId) &&
                 selectedGroup !== groupIndex
               ) {
-                self.setState({
+                this.setState({
                   selectedGroup: groupIndex,
                   firstLoad: false,
                 });
@@ -149,16 +147,23 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
                     (chapter ? chapter.name : "")
                 ),
                 episode:
-                  shortName || lang("第" + (offset + 1 + 10 * groupIndex) + "話"),
+                  shortName ||
+                  lang("第" + (offset + 1 + 10 * groupIndex) + "話"),
               });
             }
             menus.push({
-              title: lang("第" + (10 * groupIndex + 1) + "話 ~ 第" + 10 * (groupIndex + 1) + "話"),
+              title: lang(
+                "第" +
+                  (10 * groupIndex + 1) +
+                  "話 ~ 第" +
+                  10 * (groupIndex + 1) +
+                  "話"
+              ),
               content: chapters,
             });
           });
         }
-        var nextState = {
+        const nextState = {
           menus,
           groups,
         };
@@ -182,11 +187,10 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var menus = this.state.menus;
-      var selectedGroup = this.state.selectedGroup;
-      var currentChapterId = this.props.currentChapterId;
-      var isDarkMode = g.darkMode === "1";
+      const menus = this.state.menus;
+      const selectedGroup = this.state.selectedGroup;
+      const currentChapterId = this.props.currentChapterId;
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         ReactNative.View,
         {
@@ -225,8 +229,8 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
               "！"
             )
           ),
-        menus.map(function (group, groupIndex) {
-          return React.createElement(
+        menus.map((group, groupIndex) =>
+          React.createElement(
             ReactNative.View,
             {
               key: groupIndex,
@@ -235,9 +239,7 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableOpacity,
               {
-                onPress: function () {
-                  return self.setSelectedGroup(groupIndex);
-                },
+                onPress: () => this.setSelectedGroup(groupIndex),
               },
               React.createElement(
                 ReactNative.Text,
@@ -270,16 +272,16 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
                 ],
               },
               group.content &&
-                group.content.map(function (chapter, chapterIndex) {
-                  var isCurrent =
+                group.content.map((chapter, chapterIndex) => {
+                  const isCurrent =
                     currentChapterId && currentChapterId === parseInt(chapter.id);
-                  var isViewed =
-                    self.state.currentStorage.indexOf(parseInt(chapter.id)) > -1;
+                  const isViewed =
+                    this.state.currentStorage.indexOf(parseInt(chapter.id)) > -1;
                   return React.createElement(
                     ReactNative.TouchableWithoutFeedback,
                     {
                       key: chapterIndex,
-                      onPress: function () {
+                      onPress: () => {
                         navigation.navigate("Chapter", {
                           id: chapter.id,
                           episode: chapter.episode,
@@ -314,8 +316,8 @@ export default function __module_2059__(g, r, i, a, m, e, d) {
                   );
                 })
             )
-          );
-        })
+          )
+        )
       );
     }
   }

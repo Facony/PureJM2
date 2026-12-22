@@ -6,32 +6,32 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    LoadingSpinner = interopDefault(r(d[9])).default,
-    BannerCarousel = interopDefault(r(d[10])).default,
-    largeList = r(d[11]),
-    listFooterComponents = r(d[12]),
-    AppHeader = interopDefault(r(d[13])).default,
-    AdBanner = interopDefault(r(d[14])).default,
-    reactRedux = r(d[15]),
-    endpoints = r(d[16]),
-    AppImage = interopDefault(r(d[17])).default,
-    Icon = interopDefault(r(d[18])).default,
-    gamesModule = r(d[19]),
-    windowDimensions = interopDefault(r(d[20])).default,
-    colors = r(d[21]).colors,
-    lang = r(d[22]).lang,
-    theme = r(d[23]),
-    apiClient = interopDefault(r(d[24])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const LoadingSpinner = interopDefault(r(d[9])).default;
+  const BannerCarousel = interopDefault(r(d[10])).default;
+  const largeList = r(d[11]);
+  const listFooterComponents = r(d[12]);
+  const AppHeader = interopDefault(r(d[13])).default;
+  const AdBanner = interopDefault(r(d[14])).default;
+  const reactRedux = r(d[15]);
+  const endpoints = r(d[16]);
+  const AppImage = interopDefault(r(d[17])).default;
+  const Icon = interopDefault(r(d[18])).default;
+  const gamesModule = r(d[19]);
+  const windowDimensions = interopDefault(r(d[20])).default;
+  const colors = r(d[21]).colors;
+  const lang = r(d[22]).lang;
+  const theme = r(d[23]);
+  const apiClient = interopDefault(r(d[24])).default;
 
-  var listParams = {
+  let listParams = {
     page: 1,
   };
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     container: {
       flex: 1,
       alignItems: "center",
@@ -91,9 +91,9 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
           isLoading: true,
           isLoadMore: false,
         });
-        var state = this.state;
-        var currentSlug = state.currentSlug;
-        var currentSubType = state.currentSubType;
+        const state = this.state;
+        const currentSlug = state.currentSlug;
+        const currentSubType = state.currentSubType;
         listParams = currentSubType
           ? {
               page: 1,
@@ -141,9 +141,9 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
         );
       };
       this.renderIndexPath = (indexPath) => {
-        var row = indexPath.row;
-        var gameData = this.state.gameData;
-        var games = (gameData == null ? undefined : gameData.games) || [];
+        const row = indexPath.row;
+        const gameData = this.state.gameData;
+        const games = (gameData == null ? undefined : gameData.games) || [];
         return React.createElement(
           ReactNative.View,
           null,
@@ -175,12 +175,12 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
         );
       };
       this.renderRankHeader = () => {
-        var gameData = this.state.gameData;
-        var hotGames = [].concat(
+        const gameData = this.state.gameData;
+        const hotGames = [].concat(
           gameData == null ? undefined : gameData.hot_games
         );
-        var firstGame = hotGames[0];
-        var isDarkMode = theme.isDarkMode();
+        const firstGame = hotGames[0];
+        const isDarkMode = theme.isDarkMode();
         return React.createElement(
           ReactNative.View,
           {
@@ -220,8 +220,8 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
               horizontal: true,
               showsHorizontalScrollIndicator: false,
             },
-            hotGames.map(function (item, index) {
-              return index === 0
+            hotGames.map((item, index) =>
+              index === 0
                 ? null
                 : React.createElement(
                     ReactNative.View,
@@ -236,8 +236,8 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
                       index,
                       rank: index,
                     })
-                  );
-            }, this)
+                  )
+            )
           ),
           (gameData == null || gameData.games == null
             ? undefined
@@ -264,32 +264,30 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
         );
       };
       this.renderItem = (renderProps) => {
-        var item = renderProps.item;
-        var index = renderProps.index;
-        var rank = renderProps.rank;
-        var Setting = this.props.Setting;
-        var rankColors = [
+        const item = renderProps.item;
+        const index = renderProps.index;
+        const rank = renderProps.rank;
+        const Setting = this.props.Setting;
+        const rankColors = [
           "rgba(215, 0, 26, 0.8)",
           "rgba(255, 122, 0, 0.8)",
           "rgba(112, 182, 3, 0.8)",
           "rgba(0, 0, 0, 0.8)",
         ];
-        var rankColor = rankColors[index] || rankColors[3];
-        var platformIcons = {
+        const rankColor = rankColors[index] || rankColors[3];
+        const platformIcons = {
           Android: "android",
           iOS: "apple",
           PC: "laptop",
         };
-        var description =
+        const description =
           (item == null ? undefined : item.description) || null;
-        var isDarkMode = theme.isDarkMode();
+        const isDarkMode = theme.isDarkMode();
         return React.createElement(
           ReactNative.TouchableOpacity,
           {
             key: index,
-            onPress: function () {
-              return ReactNative.Linking.openURL(item.link);
-            },
+            onPress: () => ReactNative.Linking.openURL(item.link),
             style: {
               margin: 10,
             },
@@ -359,8 +357,8 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
                 item == null ? undefined : item.title
               ),
               (item == null ? undefined : item.type) &&
-                Object.keys(platformIcons).map(function (platform) {
-                  return item.type.indexOf(platform) > -1
+                Object.keys(platformIcons).map((platform) =>
+                  item.type.indexOf(platform) > -1
                     ? React.createElement(Icon, {
                         key: platform,
                         name: platformIcons[platform],
@@ -370,8 +368,8 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
                         color: "#ababab",
                         size: 18,
                       })
-                    : null;
-                })
+                    : null
+                )
             ),
             description &&
               React.createElement(
@@ -388,19 +386,19 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
         );
       };
       this.renderStickyHeader = () => {
-        var state = this.state;
-        var gameData = state.gameData;
-        var currentSlug = state.currentSlug;
-        var currentSubType = state.currentSubType;
-        var onSearch = state.onSearch;
-        var categories =
+        const state = this.state;
+        const gameData = state.gameData;
+        const currentSlug = state.currentSlug;
+        const currentSubType = state.currentSubType;
+        const onSearch = state.onSearch;
+        const categories =
           (gameData == null ? undefined : gameData.categories) || [];
-        var activeCategory = categories.find(function (category) {
-          return category.slug === currentSlug;
-        });
-        var isDarkMode = theme.isDarkMode();
-        var panelBackground = isDarkMode ? "#323232" : "white";
-        var textColor = isDarkMode ? "white" : "black";
+        const activeCategory = categories.find(
+          (category) => category.slug === currentSlug
+        );
+        const isDarkMode = theme.isDarkMode();
+        const panelBackground = isDarkMode ? "#323232" : "white";
+        const textColor = isDarkMode ? "white" : "black";
         return React.createElement(
           ReactNative.View,
           {
@@ -465,7 +463,7 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
                         },
                         placeholder: lang("搜尋遊戲"),
                         placeholderTextColor: "#7F7F7F",
-                        onChangeText: function (text) {
+                        onChangeText: (text) => {
                           listParams = {
                             page: 1,
                             search: text,
@@ -536,8 +534,8 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
                         marginHorizontal: 10,
                       },
                     },
-                    activeCategory.game_types.map(function (gameType) {
-                      var isActive = currentSubType === gameType.slug;
+                    activeCategory.game_types.map((gameType) => {
+                      const isActive = currentSubType === gameType.slug;
                       return React.createElement(
                         ReactNative.Pressable,
                         {
@@ -583,9 +581,9 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
           isLoadMore: true,
         });
         setTimeout(() => {
-          var state = this.state;
-          var gameData = state.gameData;
-          var currentSlug = state.currentSlug;
+          const state = this.state;
+          const gameData = state.gameData;
+          const currentSlug = state.currentSlug;
           this.FlatListRef.endLoading();
           listParams.page += 1;
           if (currentSlug !== "") {
@@ -596,7 +594,7 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
             listParams,
             (response) => {
               if (response != null && response.data) {
-                var existingGames =
+                const existingGames =
                   (gameData == null ? undefined : gameData.games) || [];
                 if (existingGames.length < 18) {
                   this.setState({
@@ -616,17 +614,17 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var state = this.state;
-      var currentSlug = state.currentSlug;
-      var currentSubType = state.currentSubType;
-      var gameData = state.gameData;
-      var activeCategory =
+      const state = this.state;
+      const currentSlug = state.currentSlug;
+      const currentSubType = state.currentSubType;
+      const gameData = state.gameData;
+      const activeCategory =
         gameData == null || gameData.categories == null
           ? undefined
-          : gameData.categories.find(function (category) {
-              return category.slug === currentSlug;
-            });
-      var hasGameTypes =
+          : gameData.categories.find(
+              (category) => category.slug === currentSlug
+            );
+      const hasGameTypes =
         (activeCategory == null || activeCategory.game_types == null
           ? undefined
           : activeCategory.game_types.length) > 0;
@@ -680,27 +678,26 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var showStatusBar = state.showStatusBar;
-      var isAllLoaded = state.isAllLoaded;
-      var gameData = state.gameData;
-      var isLoading = state.isLoading;
-      var isLoadMore = state.isLoadMore;
-      var currentSlug = state.currentSlug;
-      var data = [
+      const state = this.state;
+      const showStatusBar = state.showStatusBar;
+      const isAllLoaded = state.isAllLoaded;
+      const gameData = state.gameData;
+      const isLoading = state.isLoading;
+      const isLoadMore = state.isLoadMore;
+      const currentSlug = state.currentSlug;
+      const data = [
         {
           items: gameData == null ? undefined : gameData.games,
         },
       ];
-      var hasGameTypes =
+      const hasGameTypes =
         currentSlug &&
         gameData != null &&
         gameData.categories != null &&
-        gameData.categories.some(function (category) {
-          return category.slug === currentSlug && category.game_types;
-        });
-      var listMarginTop = hasGameTypes
+        gameData.categories.some(
+          (category) => category.slug === currentSlug && category.game_types
+        );
+      const listMarginTop = hasGameTypes
         ? 170 + (windowDimensions.window.width / 850) * 250
         : 140 + (windowDimensions.window.width / 850) * 250;
       return React.createElement(
@@ -735,22 +732,18 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
                   marginTop: listMarginTop,
                 },
               ],
-              ref: function (listRef) {
-                return (self.FlatListRef = listRef);
-              },
+              ref: (listRef) => (this.FlatListRef = listRef),
               data,
               renderHeader: this.renderRankHeader,
               renderIndexPath: this.renderIndexPath,
               onLoading: this.onEndReach,
-              heightForIndexPath: function () {
-                return 270;
-              },
+              heightForIndexPath: () => 270,
               allLoaded: isAllLoaded,
               loadingFooter: listFooterComponents.ChineseWithLastDateFooter,
               refreshHeader: listFooterComponents.ChineseWithLastDateHeader,
-              onRefresh: function () {
-                setTimeout(function () {
-                  return self.refreshData();
+              onRefresh: () => {
+                setTimeout(() => {
+                  return this.refreshData();
                 }, 500);
               },
             }),
@@ -766,12 +759,10 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedGameSearchScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedGameSearchScreen = reactRedux.connect(
+    (state) => ({
+      Setting: state.Setting,
+    }),
     {
       games: gamesModule.games,
     }

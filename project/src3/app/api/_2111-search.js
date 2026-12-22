@@ -5,38 +5,88 @@
 export default function __module_2111__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var interopDefault = r(d[0]),
-    React = (function (module) {
-      if (module && module.__esModule) return module;
-      if (null === module || ("object" != typeof module && "function" != typeof module))
-        return { default: module };
-      var namespace = {},
-        getOwnPropertyDescriptor = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var key in module)
-        if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
-          var descriptor = getOwnPropertyDescriptor
-            ? Object.getOwnPropertyDescriptor(module, key)
-            : null;
-          descriptor && (descriptor.get || descriptor.set)
-            ? Object.defineProperty(namespace, key, descriptor)
-            : (namespace[key] = module[key]);
+  });
+  e.default = void 0;
+  const interopDefault = r(d[0]);
+  const React = (() => {
+    const module = r(d[6]);
+    if (module && module.__esModule) return module;
+    if (
+      module === null ||
+      (typeof module !== "object" && typeof module !== "function")
+    ) {
+      return {
+        default: module,
+      };
+    }
+    const namespace = {};
+    const getOwnPropertyDescriptor =
+      Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (const key in module) {
+      if (
+        key !== "default" &&
+        Object.prototype.hasOwnProperty.call(module, key)
+      ) {
+        const descriptor = getOwnPropertyDescriptor
+          ? Object.getOwnPropertyDescriptor(module, key)
+          : null;
+        if (descriptor && (descriptor.get || descriptor.set)) {
+          Object.defineProperty(namespace, key, descriptor);
+        } else {
+          namespace[key] = module[key];
         }
-      namespace.default = module;
-      return namespace;
-    })(r(d[6])),
-    ReactNative = r(d[7]),
-    colors = r(d[8]).colors,
-    windowDimensions = interopDefault(r(d[9])),
-    navigation = r(d[10]),
-    HeaderBar = interopDefault(r(d[11])),
-    apiEndpoints = r(d[12]),
-    LoadingSpinner = interopDefault(r(d[13])),
-    categoryActions = r(d[14]),
-    reactRedux = r(d[15]),
-    lang = r(d[16]),
-    apiClient = interopDefault(r(d[17]));
+      }
+    }
+    namespace.default = module;
+    return namespace;
+  })();
+  const ReactNative = r(d[7]);
+  const colors = r(d[8]).colors;
+  const windowDimensions = interopDefault(r(d[9]));
+  const navigation = r(d[10]);
+  const HeaderBar = interopDefault(r(d[11]));
+  const apiEndpoints = r(d[12]);
+  const LoadingSpinner = interopDefault(r(d[13]));
+  const categoryActions = r(d[14]);
+  const reactRedux = r(d[15]);
+  const lang = r(d[16]);
+  const apiClient = interopDefault(r(d[17]));
+
+  const styles = ReactNative.StyleSheet.create({
+    container: {
+      backgroundColor: colors.primary,
+    },
+    row: {
+      backgroundColor: "white",
+      padding: 10,
+      marginTop: 10,
+    },
+    itemBlock: {
+      flexDirection: "row",
+      flexWrap: "wrap",
+    },
+    item: {
+      borderWidth: 1,
+      borderRadius: 5,
+      borderColor: colors.primary,
+      fontSize: 12,
+      padding: 10,
+      marginTop: 5,
+      marginRight: 5,
+      width: windowDimensions.default.window.width / 4 - 10,
+      textAlign: "center",
+    },
+  });
+  const safeAreaStyles = ReactNative.StyleSheet.create({
+    AndroidSafeArea: {
+      flex: 1,
+      backgroundColor: colors.main,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
+    },
+  });
 
   // 更多分类页：热门标签、分类入口、排行榜入口以及后台配置的自定义分类块。
   class MoreCategoriesScreen extends React.Component {
@@ -58,7 +108,7 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
             });
           }
         },
-        function () {}
+        () => {}
       );
     }
 
@@ -68,11 +118,13 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var CategoriesState = this.props.CategoriesState,
-        hotTags = this.state.hotTags,
-        isDark = "1" === g.darkMode;
-      var darkRowStyle = isDark ? { backgroundColor: colors.backgroundDark } : {};
-      var darkTextStyle = isDark ? { color: colors.textPrimaryDark } : {};
+      const CategoriesState = this.props.CategoriesState;
+      const hotTags = this.state.hotTags;
+      const isDark = g.darkMode === "1";
+      const darkRowStyle = isDark
+        ? { backgroundColor: colors.backgroundDark }
+        : {};
+      const darkTextStyle = isDark ? { color: colors.textPrimaryDark } : {};
       return React.default.createElement(
         ReactNative.SafeAreaView,
         {
@@ -116,16 +168,15 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
                       style: styles.itemBlock,
                     },
                     (hotTags == null ? void 0 : hotTags.length) > 0 &&
-                      hotTags.map(function (tag, index) {
-                        return React.default.createElement(
+                      hotTags.map((tag, index) =>
+                        React.default.createElement(
                           ReactNative.TouchableOpacity,
                           {
                             key: tag + "_" + index,
-                            onPress: function () {
-                              return navigation.navigate("Search", {
+                            onPress: () =>
+                              navigation.navigate("Search", {
                                 searchText: tag,
-                              });
-                            },
+                              }),
                           },
                           React.default.createElement(
                             ReactNative.Text,
@@ -135,8 +186,8 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
                             },
                             tag
                           )
-                        );
-                      })
+                        )
+                      )
                   )
                 ),
                 React.default.createElement(
@@ -157,30 +208,31 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
                       style: styles.itemBlock,
                     },
                     CategoriesState.categoriesList &&
-                      CategoriesState.categoriesList.categories.map(function (category, index) {
-                        return React.default.createElement(
-                          ReactNative.TouchableOpacity,
-                          {
-                            key: category + "_" + index,
-                            onPress: function () {
-                              "search" === category.type
-                                ? navigation.navigate("Search", {
-                                    searchText: category.slug,
-                                  })
-                                : navigation.navigate("Categories", {
-                                    slug: category.slug,
-                                  });
-                            },
-                          },
+                      CategoriesState.categoriesList.categories.map(
+                        (category, index) =>
                           React.default.createElement(
-                            ReactNative.Text,
+                            ReactNative.TouchableOpacity,
                             {
-                              style: [styles.item, darkTextStyle],
+                              key: category + "_" + index,
+                              onPress: () => {
+                                category.type === "search"
+                                  ? navigation.navigate("Search", {
+                                      searchText: category.slug,
+                                    })
+                                  : navigation.navigate("Categories", {
+                                      slug: category.slug,
+                                    });
+                              },
                             },
-                            category.name
+                            React.default.createElement(
+                              ReactNative.Text,
+                              {
+                                style: [styles.item, darkTextStyle],
+                              },
+                              category.name
+                            )
                           )
-                        );
-                      })
+                      )
                   )
                 ),
                 React.default.createElement(
@@ -205,16 +257,15 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
                       { key: "mv_m", order: "mv_m", label: "月排行" },
                       { key: "mv_w", order: "mv_w", label: "週排行" },
                       { key: "mv_t", order: "mv_t", label: "日排行" },
-                    ].map(function (ranking) {
-                      return React.default.createElement(
+                    ].map((ranking) =>
+                      React.default.createElement(
                         ReactNative.TouchableOpacity,
                         {
                           key: ranking.key,
-                          onPress: function () {
-                            return navigation.navigate("Categories", {
+                          onPress: () =>
+                            navigation.navigate("Categories", {
                               order: ranking.order,
-                            });
-                          },
+                            }),
                         },
                         React.default.createElement(
                           ReactNative.Text,
@@ -223,13 +274,13 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
                           },
                           lang.lang(ranking.label)
                         )
-                      );
-                    })
+                      )
+                    )
                   )
                 ),
                 CategoriesState.categoriesList &&
-                  CategoriesState.categoriesList.blocks.map(function (block, index) {
-                    return React.default.createElement(
+                  CategoriesState.categoriesList.blocks.map((block, index) =>
+                    React.default.createElement(
                       ReactNative.View,
                       {
                         style: [styles.row, darkRowStyle],
@@ -247,16 +298,15 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
                         {
                           style: styles.itemBlock,
                         },
-                        block.content.map(function (tag, tagIndex) {
-                          return React.default.createElement(
+                        block.content.map((tag, tagIndex) =>
+                          React.default.createElement(
                             ReactNative.TouchableOpacity,
                             {
                               key: tag + "_" + tagIndex,
-                              onPress: function () {
-                                return navigation.navigate("Search", {
+                              onPress: () =>
+                                navigation.navigate("Search", {
                                   searchText: tag,
-                                });
-                              },
+                                }),
                             },
                             React.default.createElement(
                               ReactNative.Text,
@@ -265,61 +315,25 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
                               },
                               tag
                             )
-                          );
-                        })
+                          )
+                        )
                       )
-                    );
-                  })
+                    )
+                  )
               )
         )
       );
     }
   }
 
-  var ConnectedMoreCategoriesScreen = reactRedux.connect(
-    function (state) {
-      return {
-        CategoriesState: state.CategoriesState,
-        Search: state.Search,
-      };
-    },
+  const ConnectedMoreCategoriesScreen = reactRedux.connect(
+    (state) => ({
+      CategoriesState: state.CategoriesState,
+      Search: state.Search,
+    }),
     {
       categories: categoryActions.categories,
     }
   )(MoreCategoriesScreen);
   e.default = ConnectedMoreCategoriesScreen;
-
-  var styles = ReactNative.StyleSheet.create({
-      container: {
-        backgroundColor: colors.primary,
-      },
-      row: {
-        backgroundColor: "white",
-        padding: 10,
-        marginTop: 10,
-      },
-      itemBlock: {
-        flexDirection: "row",
-        flexWrap: "wrap",
-      },
-      item: {
-        borderWidth: 1,
-        borderRadius: 5,
-        borderColor: colors.primary,
-        fontSize: 12,
-        padding: 10,
-        marginTop: 5,
-        marginRight: 5,
-        width: windowDimensions.default.window.width / 4 - 10,
-        textAlign: "center",
-      },
-    }),
-    safeAreaStyles = ReactNative.StyleSheet.create({
-      AndroidSafeArea: {
-        flex: 1,
-        backgroundColor: colors.main,
-        paddingTop:
-          "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
-      },
-    });
 }

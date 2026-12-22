@@ -6,36 +6,36 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    ParallaxView = interopDefault(r(d[8])).default,
-    reactRedux = r(d[9]),
-    memberActions = r(d[10]),
-    favoriteActions = r(d[11]),
-    memberStyle = r(d[12]).memberStyle,
-    colors = r(d[13]).colors,
-    windowDimensions = interopDefault(r(d[14])).default,
-    MemberHeader = interopDefault(r(d[15])).default,
-    FavoriteList = interopDefault(r(d[16])).default,
-    FavoriteTags = interopDefault(r(d[17])).default,
-    NotificationsScreen = interopDefault(r(d[18])).default,
-    FollowingSerial = interopDefault(r(d[19])).default,
-    AchievementsScreen = interopDefault(r(d[20])).default,
-    SignActivity = interopDefault(r(d[21])).default,
-    History = interopDefault(r(d[22])).default,
-    CommentHistory = interopDefault(r(d[23])).default,
-    UserProfile = interopDefault(r(d[24])).default,
-    SettingsScreen = interopDefault(r(d[25])).default,
-    AdBanner = interopDefault(r(d[26])).default,
-    FastImage = interopDefault(r(d[27])).default,
-    endpoints = r(d[28]),
-    LoadingSpinner = interopDefault(r(d[29])).default,
-    lang = r(d[30]).lang,
-    SignListModal = interopDefault(r(d[31])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const ParallaxView = interopDefault(r(d[8])).default;
+  const reactRedux = r(d[9]);
+  const memberActions = r(d[10]);
+  const favoriteActions = r(d[11]);
+  const memberStyle = r(d[12]).memberStyle;
+  const colors = r(d[13]).colors;
+  const windowDimensions = interopDefault(r(d[14])).default;
+  const MemberHeader = interopDefault(r(d[15])).default;
+  const FavoriteList = interopDefault(r(d[16])).default;
+  const FavoriteTags = interopDefault(r(d[17])).default;
+  const NotificationsScreen = interopDefault(r(d[18])).default;
+  const FollowingSerial = interopDefault(r(d[19])).default;
+  const AchievementsScreen = interopDefault(r(d[20])).default;
+  const SignActivity = interopDefault(r(d[21])).default;
+  const History = interopDefault(r(d[22])).default;
+  const CommentHistory = interopDefault(r(d[23])).default;
+  const UserProfile = interopDefault(r(d[24])).default;
+  const SettingsScreen = interopDefault(r(d[25])).default;
+  const AdBanner = interopDefault(r(d[26])).default;
+  const FastImage = interopDefault(r(d[27])).default;
+  const endpoints = r(d[28]);
+  const LoadingSpinner = interopDefault(r(d[29])).default;
+  const lang = r(d[30]).lang;
+  const SignListModal = interopDefault(r(d[31])).default;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     headerWrapper: {
       width: windowDimensions.window.width,
       height: 79,
@@ -154,10 +154,10 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
         });
       };
       this.initData = () => {
-        var login = this.props.login;
-        ReactNative.AsyncStorage.getItem("loginInfo").then(function (stored) {
+        const login = this.props.login;
+        ReactNative.AsyncStorage.getItem("loginInfo").then((stored) => {
           if (stored) {
-            var loginInfo = JSON.parse(stored);
+            const loginInfo = JSON.parse(stored);
             login(endpoints.API_MEMBER_LOGIN, loginInfo, true);
           }
         });
@@ -192,7 +192,7 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
         );
       };
       this.renderContent = (ContentComponent, contentProps = {}) => {
-        var backgroundColor =
+        const backgroundColor =
           g.darkMode === "1"
             ? {
                 backgroundColor: colors.backgroundDark,
@@ -214,10 +214,10 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
         );
       };
       this.renderHeader = () => {
-        var props = this.props;
-        var Member = props.Member;
-        var Setting = props.Setting;
-        var headerOpacity = this.state.scroll.interpolate({
+        const props = this.props;
+        const Member = props.Member;
+        const Setting = props.Setting;
+        const headerOpacity = this.state.scroll.interpolate({
           inputRange: [0, 50, 100],
           outputRange: [0, 0, 1],
           extrapolate: "clamp",
@@ -243,7 +243,10 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
                   },
                   React.createElement(ReactNative.Image, {
                     source: {
-                      uri: Setting.info.img_host + "/media/users/" + Member.memberInfo.photo,
+                      uri:
+                        Setting.info.img_host +
+                        "/media/users/" +
+                        Member.memberInfo.photo,
                     },
                     style: memberStyle.headerPersonRowAvatar,
                     resizeMode: "cover",
@@ -284,15 +287,15 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
                         style: styles.headerBadgeContainer,
                       },
                       Member.memberInfo.badges &&
-                        Member.memberInfo.badges.map(function (badge, index) {
-                          return React.createElement(FastImage, {
+                        Member.memberInfo.badges.map((badge, index) =>
+                          React.createElement(FastImage, {
                             key: index,
                             source: {
                               uri: Setting.info.img_host + badge.content,
                             },
                             style: styles.headerBadge,
-                          });
-                        })
+                          })
+                        )
                     )
                   )
                 )
@@ -311,29 +314,28 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var self = this;
-      this.state.scroll.addListener(function (event) {
-        var value = event.value;
-        return (self._value = value);
+      this.state.scroll.addListener((event) => {
+        const value = event.value;
+        return (this._value = value);
       });
-      var nav = this.props.navigation;
+      const nav = this.props.navigation;
       this._unsubscribe = nav.addListener("focus", this.toggleStatusBar);
       if (!this.props.Member.isLogin) {
         this.initData();
       }
-      var Notifications = this.props.Notifications;
-      var followCount =
+      const Notifications = this.props.Notifications;
+      const followCount =
         Notifications == null || Notifications.notifications == null
           ? undefined
           : Notifications.notifications.comic_follow;
-      var noticeCount =
+      const noticeCount =
         Notifications == null || Notifications.notifications == null
           ? undefined
           : Notifications.notifications.site_notice;
-      var unreadCount = followCount + noticeCount || 0;
-      setTimeout(function () {
+      const unreadCount = followCount + noticeCount || 0;
+      setTimeout(() => {
         if (unreadCount > 0) {
-          self.stickyParallax.goToPage(2);
+          this.stickyParallax.goToPage(2);
         }
       }, 1000);
     }
@@ -351,28 +353,27 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var showStatusBar = state.showStatusBar;
-      var scroll = state.scroll;
-      var isDragging = state.isDragging;
-      var signListVisible = state.signListVisible;
-      var isRefreshing = state.isRefreshing;
-      var logoutRefreshing = state.logoutRefreshing;
-      var props = this.props;
-      var Member = props.Member;
-      var Setting = props.Setting;
-      var Logout = props.Logout;
-      var Notifications = props.Notifications;
-      var followCount =
+      const state = this.state;
+      const showStatusBar = state.showStatusBar;
+      const scroll = state.scroll;
+      const isDragging = state.isDragging;
+      const signListVisible = state.signListVisible;
+      const isRefreshing = state.isRefreshing;
+      const logoutRefreshing = state.logoutRefreshing;
+      const props = this.props;
+      const Member = props.Member;
+      const Setting = props.Setting;
+      const Logout = props.Logout;
+      const Notifications = props.Notifications;
+      const followCount =
         Notifications == null || Notifications.notifications == null
           ? undefined
           : Notifications.notifications.comic_follow;
-      var noticeCount =
+      const noticeCount =
         Notifications == null || Notifications.notifications == null
           ? undefined
           : Notifications.notifications.site_notice;
-      var unreadCount = followCount + noticeCount || 0;
+      const unreadCount = followCount + noticeCount || 0;
       return React.createElement(
         ReactNative.View,
         {
@@ -399,11 +400,11 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
             ? React.createElement(LoadingSpinner, null)
             : React.createElement(ParallaxView, {
                 snapToEdge: false,
-                onRef: function (ref) {
-                  self.stickyParallax = ref;
+                onRef: (ref) => {
+                  this.stickyParallax = ref;
                 },
-                scrollRef: function (ref) {
-                  self.parallax = ref;
+                scrollRef: (ref) => {
+                  this.parallax = ref;
                 },
                 foreground: React.createElement(MemberHeader, {
                   Member,
@@ -415,7 +416,7 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
                 header: this.renderHeader(),
                 parallaxHeight: 300,
                 headerHeight: 79,
-                headerSize: function () {},
+                headerSize: () => {},
                 disableScroll: isDragging,
                 bounces: false,
                 scrollEvent: ReactNative.Animated.event(
@@ -558,28 +559,20 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedMemberCenterScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Member: state.Member,
-        Setting: state.Setting,
-        Favorite: state.Favorite,
-        Notifications: state.Notifications,
-      };
-    },
-    function (dispatch) {
-      return {
-        login: function (url, params, force) {
-          return dispatch(memberActions.login(url, params, force));
-        },
-        favorite: function (url, params) {
-          return dispatch(favoriteActions.favorite(url, params));
-        },
-        setMemberInfo: function (memberInfo) {
-          return dispatch(memberActions.setMemberInfo(memberInfo));
-        },
-      };
-    }
+  const ConnectedMemberCenterScreen = reactRedux.connect(
+    (state) => ({
+      Member: state.Member,
+      Setting: state.Setting,
+      Favorite: state.Favorite,
+      Notifications: state.Notifications,
+    }),
+    (dispatch) => ({
+      login: (url, params, force) =>
+        dispatch(memberActions.login(url, params, force)),
+      favorite: (url, params) => dispatch(favoriteActions.favorite(url, params)),
+      setMemberInfo: (memberInfo) =>
+        dispatch(memberActions.setMemberInfo(memberInfo)),
+    })
   )(MemberCenterScreen);
   e.default = ConnectedMemberCenterScreen;
 }

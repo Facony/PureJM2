@@ -6,27 +6,30 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[3]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[4]),
-    PageHeaderBar = interopDefault(r(d[5])).default,
-    endpoints = r(d[6]),
-    LoadingSpinner = interopDefault(r(d[7])).default,
-    mainStyle = r(d[8]).mainStyle,
-    ComicListItem = interopDefault(r(d[9])).default,
-    colors = r(d[10]).colors,
-    verticalListStyle = r(d[11]).comicVerticalListStyle,
-    lang = r(d[12]).lang,
-    apiClient = interopDefault(r(d[13])).default,
-    windowDimensions = interopDefault(r(d[14])).default,
-    theme = r(d[15]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[3]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[4]);
+  const PageHeaderBar = interopDefault(r(d[5])).default;
+  const endpoints = r(d[6]);
+  const LoadingSpinner = interopDefault(r(d[7])).default;
+  const mainStyle = r(d[8]).mainStyle;
+  const ComicListItem = interopDefault(r(d[9])).default;
+  const colors = r(d[10]).colors;
+  const verticalListStyle = r(d[11]).comicVerticalListStyle;
+  const lang = r(d[12]).lang;
+  const apiClient = interopDefault(r(d[13])).default;
+  const windowDimensions = interopDefault(r(d[14])).default;
+  const theme = r(d[15]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
-      paddingTop: "android" === ReactNative.Platform.OS ? ReactNative.StatusBar.currentHeight : 0,
+      paddingTop:
+        ReactNative.Platform.OS === "android"
+          ? ReactNative.StatusBar.currentHeight
+          : 0,
     },
     headerTitle: {
       color: colors.secondary,
@@ -60,31 +63,19 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
 
   // 每周连载更新页：按星期与类型筛选，列表带分页缓存、加载更多和下拉刷新。
   function WeeklySerializationScreen() {
-    var now = new Date();
-    var today = now.getDay();
-    var dayState = React.useState(today === 0 ? "7" : today.toString());
-    var selectedDay = dayState[0];
-    var setSelectedDay = dayState[1];
-    var typeState = React.useState("all");
-    var selectedType = typeState[0];
-    var setSelectedType = typeState[1];
-    var listState = React.useState([]);
-    var list = listState[0];
-    var setList = listState[1];
-    var loadingState = React.useState(true);
-    var isLoading = loadingState[0];
-    var setLoading = loadingState[1];
-    var refreshingState = React.useState(false);
-    var isRefreshing = refreshingState[0];
-    var setRefreshing = refreshingState[1];
-    var hasMoreState = React.useState(true);
-    var hasMore = hasMoreState[0];
-    var setHasMore = hasMoreState[1];
-    var loadingMoreState = React.useState(false);
-    var isLoadingMore = loadingMoreState[0];
-    var setLoadingMore = loadingMoreState[1];
+    const now = new Date();
+    const today = now.getDay();
+    const [selectedDay, setSelectedDay] = React.useState(
+      today === 0 ? "7" : today.toString()
+    );
+    const [selectedType, setSelectedType] = React.useState("all");
+    const [list, setList] = React.useState([]);
+    const [isLoading, setLoading] = React.useState(true);
+    const [isRefreshing, setRefreshing] = React.useState(false);
+    const [hasMore, setHasMore] = React.useState(true);
+    const [isLoadingMore, setLoadingMore] = React.useState(false);
 
-    var daysRef = React.useRef([
+    const daysRef = React.useRef([
       { id: "1", title: lang("週一") },
       { id: "2", title: lang("週二") },
       { id: "3", title: lang("週三") },
@@ -94,18 +85,18 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
       { id: "7", title: lang("週日") },
       { id: "0", title: lang("已完結") },
     ]);
-    var typesRef = React.useRef([
+    const typesRef = React.useRef([
       { id: "all", title: lang("全部") },
       { id: "manga", title: lang("日漫") },
       { id: "hanman", title: lang("韓漫") },
     ]);
-    var pageRef = React.useRef(1);
-    var cacheRef = React.useRef({});
-    var lastPageCacheRef = React.useRef({});
+    const pageRef = React.useRef(1);
+    const cacheRef = React.useRef({});
+    const lastPageCacheRef = React.useRef({});
 
-    var fetchList = React.useCallback(
-      function (loadMore = false) {
-        var cacheKey = selectedDay + "_" + selectedType;
+    const fetchList = React.useCallback(
+      (loadMore = false) => {
+        const cacheKey = selectedDay + "_" + selectedType;
         if (!loadMore && cacheRef.current[cacheKey]) {
           setList(cacheRef.current[cacheKey]);
           setLoading(false);
@@ -121,17 +112,19 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
           pageRef.current = 1;
           setHasMore(true);
         }
-        var params = {
+        const params = {
           date: selectedDay,
           type: selectedType,
           page: loadMore ? pageRef.current + 1 : 1,
         };
-        apiClient.fetchGet(endpoints.API_SERIALIZATION, params, function (response) {
-          var newItems =
-            (response == null || response.data == null ? undefined : response.data.list) || [];
+        apiClient.fetchGet(endpoints.API_SERIALIZATION, params, (response) => {
+          const newItems =
+            (response == null || response.data == null
+              ? undefined
+              : response.data.list) || [];
           if (loadMore) {
-            setList(function (previousList) {
-              var merged = [...previousList, ...newItems];
+            setList((previousList) => {
+              const merged = [...previousList, ...newItems];
               cacheRef.current[cacheKey] = merged;
               if (newItems.length > 0) {
                 pageRef.current += 1;
@@ -154,20 +147,17 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
       [selectedDay, selectedType]
     );
 
-    var handleLoadMore = function () {
+    const handleLoadMore = () => {
       if (!isLoading && !isLoadingMore && hasMore) {
         fetchList(true);
       }
     };
 
-    React.useEffect(
-      function () {
-        fetchList();
-      },
-      [fetchList]
-    );
+    React.useEffect(() => {
+      fetchList();
+    }, [fetchList]);
 
-    var isDarkMode = theme.isDarkMode();
+    const isDarkMode = theme.isDarkMode();
     return React.createElement(
       ReactNative.SafeAreaView,
       {
@@ -218,14 +208,12 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                 },
               ],
             },
-            daysRef.current.map(function (day) {
-              return React.createElement(
+            daysRef.current.map((day) =>
+              React.createElement(
                 ReactNative.TouchableOpacity,
                 {
                   key: day.id,
-                  onPress: function () {
-                    return setSelectedDay(day.id);
-                  },
+                  onPress: () => setSelectedDay(day.id),
                 },
                 React.createElement(
                   ReactNative.Text,
@@ -243,22 +231,20 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                   },
                   day.title
                 )
-              );
-            })
+              )
+            )
           ),
           React.createElement(
             ReactNative.View,
             {
               style: styles.typeBox,
             },
-            typesRef.current.map(function (type) {
-              return React.createElement(
+            typesRef.current.map((type) =>
+              React.createElement(
                 ReactNative.TouchableOpacity,
                 {
                   key: type.id,
-                  onPress: function () {
-                    return setSelectedType(type.id);
-                  },
+                  onPress: () => setSelectedType(type.id),
                 },
                 React.createElement(
                   ReactNative.Text,
@@ -276,8 +262,8 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                   },
                   type.title
                 )
-              );
-            })
+              )
+            )
           ),
           isLoading && !isRefreshing
             ? React.createElement(LoadingSpinner, null)
@@ -285,18 +271,18 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                 data: list,
                 style: [
                   {
-                    paddingLeft: (0.040000000000000036 * windowDimensions.window.width) / 2,
+                    paddingLeft:
+                      (0.040000000000000036 * windowDimensions.window.width) /
+                      2,
                   },
                   isDarkMode && {
                     backgroundColor: colors.backgroundDark,
                   },
                 ],
-                keyExtractor: function (item) {
-                  return item.id.toString();
-                },
+                keyExtractor: (item) => item.id.toString(),
                 numColumns: 3,
-                renderItem: function (renderProps) {
-                  var item = renderProps.item;
+                renderItem: (renderProps) => {
+                  const item = renderProps.item;
                   return React.createElement(ComicListItem, {
                     showUpdate: true,
                     item,
@@ -304,8 +290,8 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                     containerStyle: verticalListStyle.listCardContainer,
                   });
                 },
-                ListEmptyComponent: function () {
-                  return React.createElement(
+                ListEmptyComponent: () =>
+                  React.createElement(
                     ReactNative.View,
                     {
                       style: {
@@ -322,10 +308,9 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                       },
                       lang("暫無內容")
                     )
-                  );
-                },
-                ListFooterComponent: function () {
-                  return hasMore
+                  ),
+                ListFooterComponent: () =>
+                  hasMore
                     ? React.createElement(
                         ReactNative.TouchableOpacity,
                         {
@@ -369,12 +354,11 @@ export default function __module_2049__(g, r, i, a, m, e, d) {
                           },
                           lang("已經到底啦")
                         )
-                      );
-                },
+                      ),
                 refreshControl: React.createElement(ReactNative.RefreshControl, {
                   refreshing: isRefreshing,
-                  onRefresh: function () {
-                    var cacheKey = selectedDay + "_" + selectedType;
+                  onRefresh: () => {
+                    const cacheKey = selectedDay + "_" + selectedType;
                     setRefreshing(true);
                     delete cacheRef.current[cacheKey];
                     delete lastPageCacheRef.current[cacheKey];

@@ -6,39 +6,39 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Icon = interopDefault(r(d[8])).default,
-    colors = r(d[9]).colors,
-    SearchBar = r(d[10]).SearchBar,
-    Divider = r(d[10]).Divider,
-    ComicCard = interopDefault(r(d[11])).default,
-    navigation = r(d[12]),
-    reactRedux = r(d[13]),
-    combicActions = r(d[14]),
-    endpoints = r(d[15]),
-    FastImage = interopDefault(r(d[16])).default,
-    Loading = interopDefault(r(d[17])).default,
-    styleList = r(d[18]),
-    listComponents = r(d[19]),
-    dataUtils = interopDefault(r(d[20])).default,
-    LargeList = r(d[21]).LargeList,
-    randomUtils = interopDefault(r(d[22])).default,
-    AdBanner = interopDefault(r(d[23])).default,
-    langModule = r(d[24]),
-    lang = langModule.lang,
-    SortModal = interopDefault(r(d[25])).default,
-    BottomSheet = interopDefault(r(d[26])).default,
-    Dimensions = interopDefault(r(d[27])).default,
-    apiUtils = interopDefault(r(d[28])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Icon = interopDefault(r(d[8])).default;
+  const colors = r(d[9]).colors;
+  const SearchBar = r(d[10]).SearchBar;
+  const Divider = r(d[10]).Divider;
+  const ComicCard = interopDefault(r(d[11])).default;
+  const navigation = r(d[12]);
+  const reactRedux = r(d[13]);
+  const combicActions = r(d[14]);
+  const endpoints = r(d[15]);
+  const FastImage = interopDefault(r(d[16])).default;
+  const Loading = interopDefault(r(d[17])).default;
+  const styleList = r(d[18]);
+  const listComponents = r(d[19]);
+  const dataUtils = interopDefault(r(d[20])).default;
+  const LargeList = r(d[21]).LargeList;
+  const randomUtils = interopDefault(r(d[22])).default;
+  const AdBanner = interopDefault(r(d[23])).default;
+  const langModule = r(d[24]);
+  const lang = langModule.lang;
+  const SortModal = interopDefault(r(d[25])).default;
+  const BottomSheet = interopDefault(r(d[26])).default;
+  const Dimensions = interopDefault(r(d[27])).default;
+  const apiUtils = interopDefault(r(d[28])).default;
 
-  var pagination = {
+  const pagination = {
     page: 1,
   };
 
-  var sortOptions = [
+  const sortOptions = [
     {
       title: lang("最新"),
       key: "",
@@ -57,7 +57,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     },
   ];
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.primary,
@@ -174,7 +174,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         });
       };
       this._renderHeader = (subtitle) => {
-        var currentSortTitle = Object.values(sortOptions).filter(
+        const currentSortTitle = Object.values(sortOptions).filter(
           (option) => option.key === this.state.sort
         )[0].title;
         return React.createElement(
@@ -252,7 +252,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         );
       };
       this._renderFloatButtons = () => {
-        var opacity = this.scroll.interpolate({
+        const opacity = this.scroll.interpolate({
           inputRange: [200, 300],
           outputRange: [0, 1],
         });
@@ -296,12 +296,9 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         );
       };
       this.initData = (showLoading = false) => {
-        var props = this.props;
-        var search = props.search;
-        var randomRecommend = props.randomRecommend;
-        var route = props.route;
+        const { search, randomRecommend, route } = this.props;
         randomRecommend(endpoints.API_COMBIC_RANDOM_RECOMMEND, {}, true);
-        var searchText = route.params && route.params.searchText;
+        const searchText = route.params && route.params.searchText;
         this.setState({
           text: searchText != null ? searchText : "",
           sort: "",
@@ -317,7 +314,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
           showLoading
         );
         ReactNative.AsyncStorage.getItem("searchHistory").then((raw) => {
-          var searchHistory = raw ? JSON.parse(raw) : [];
+          const searchHistory = raw ? JSON.parse(raw) : [];
           this.setState(
             {
               searchHistory,
@@ -343,10 +340,8 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         );
       };
       this._onRefresh = () => {
-        var props = this.props;
-        var search = props.search;
-        var route = props.route;
-        var searchText = route.params && route.params.searchText;
+        const { search, route } = this.props;
+        const searchText = route.params && route.params.searchText;
         this.setState({
           text: searchText != null ? searchText : "",
           sort: "",
@@ -364,9 +359,9 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         );
       };
       this._renderIndexPath = ({ row }) => {
-        var content = this.props.Search.searchList.content;
+        let content = this.props.Search.searchList.content;
         content = content && dataUtils.modifyData(content);
-        var rowItems =
+        const rowItems =
           content &&
           content[row] &&
           content[row].map((item, index) =>
@@ -401,9 +396,9 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         });
       };
       this.searchSubmit = () => {
-        var state = this.state;
-        var searchSelection = state.searchSelection;
-        var text = state.text;
+        const state = this.state;
+        const searchSelection = state.searchSelection;
+        const text = state.text;
         if (searchSelection === "comic") {
           navigation.setParams({
             searchText: this.state.text,
@@ -439,7 +434,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       };
       this.setHistory = (keyword) => {
         if (keyword !== "") {
-          var history = this.state.searchHistory;
+          const history = this.state.searchHistory;
           if (
             history.filter((item) => item.title === keyword).length === 0
           ) {
@@ -461,7 +456,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       };
       this.delHistory = (keyword) => {
         if (keyword !== "") {
-          var history = this.state.searchHistory;
+          let history = this.state.searchHistory;
           history = history.filter((item) => item.title !== keyword);
           this.setState({
             searchHistory: history,
@@ -487,7 +482,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         this.setState({
           sort: sortKey,
         });
-        var searchText =
+        const searchText =
           this.props.route.params && this.props.route.params.searchText;
         this.props.search(
           endpoints.API_COMBIC_SEARCH,
@@ -501,8 +496,8 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         );
       };
       this._onEndReach = () => {
-        var search = this.props.search;
-        var Search = this.props.Search;
+        const search = this.props.search;
+        const Search = this.props.Search;
         setTimeout(() => {
           this.FlatListRef.endLoading();
           if (
@@ -532,15 +527,15 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var prevSearchText =
+      const prevSearchText =
         (prevProps.route.params && prevProps.route.params.searchText) || "";
-      var currentSearchText =
+      const currentSearchText =
         (this.props.route.params && this.props.route.params.searchText) || "";
       if (prevSearchText !== currentSearchText) {
         pagination.page = 1;
-        var search = this.props.search;
-        var route = this.props.route;
-        var searchText = route.params && route.params.searchText;
+        const search = this.props.search;
+        const route = this.props.route;
+        const searchText = route.params && route.params.searchText;
         if (searchText) {
           this.setHistory(searchText);
         }
@@ -580,17 +575,16 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var Search = this.props.Search;
-      var state = this.state;
-      var searchHistory = state.searchHistory;
-      var isVisible = state.isVisible;
-      var searchSelection = state.searchSelection;
-      var hotTags = state.hotTags;
-      var searchList = Search.searchList && Search.searchList;
-      var randomRecommendList =
+      const Search = this.props.Search;
+      const state = this.state;
+      const searchHistory = state.searchHistory;
+      const isVisible = state.isVisible;
+      const searchSelection = state.searchSelection;
+      const hotTags = state.hotTags;
+      const searchList = Search.searchList && Search.searchList;
+      const randomRecommendList =
         Search.randomRecommendList && Search.randomRecommendList;
-      var headerTitle =
+      const headerTitle =
         lang("搜尋") +
         ' "' +
         searchList.search_query +
@@ -600,15 +594,15 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         searchList.total +
         " " +
         lang("結果");
-      var listData = {
+      const listData = {
         content: searchList.content != null ? searchList.content : [],
       };
-      var largeListData = [
+      const largeListData = [
         {
           items: dataUtils.modifyData(listData.content),
         },
       ];
-      var searchSelections = [
+      const searchSelections = [
         {
           key: lang("成人A漫"),
           value: "comic",
@@ -684,7 +678,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                 },
               },
               React.createElement(SearchBar, {
-                ref: (node) => (self.searchBarRef = node),
+                ref: (node) => (this.searchBarRef = node),
                 onChangeText: this.onChangeText,
                 value: this.state.text,
                 containerStyle: styles.searchBarContainer,
@@ -696,10 +690,10 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                     ReactNative.TouchableHighlight,
                     {
                       onPress: () =>
-                        self.props.search(
+                        this.props.search(
                           endpoints.API_COMBIC_SEARCH,
                           {
-                            search_query: self.state.text,
+                            search_query: this.state.text,
                           },
                           true
                         ),
@@ -727,7 +721,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                     {
                       key: index,
                       onPress: () =>
-                        self.setState({
+                        this.setState({
                           searchSelection: selection.value,
                         }),
                       style: {
@@ -778,7 +772,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.TouchableWithoutFeedback,
                 {
-                  onPress: () => self.setModal(true),
+                  onPress: () => this.setModal(true),
                 },
                 React.createElement(
                   ReactNative.View,
@@ -1020,7 +1014,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                 },
                 React.createElement(ReactNative.Button, {
                   title: lang("我都學會了！"),
-                  onPress: () => self.setModal(false),
+                  onPress: () => this.setModal(false),
                   color: "" + colors.secondary,
                 })
               )
@@ -1047,18 +1041,16 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                 x: 0,
                 y: 0,
               },
-              ref: (node) => (self.FlatListRef = node),
-              renderHeader: () => self._renderHeader(headerTitle),
+              ref: (node) => (this.FlatListRef = node),
+              renderHeader: () => this._renderHeader(headerTitle),
               heightForIndexPath: () => 220,
               renderIndexPath: this._renderIndexPath,
-              loadingFooter:
-                listComponents.ChineseWithLastDateFooter,
+              loadingFooter: listComponents.ChineseWithLastDateFooter,
               allLoaded: this.state.isAllLoaded,
               onLoading: this._onEndReach,
-              refreshHeader:
-                listComponents.ChineseWithLastDateHeader,
+              refreshHeader: listComponents.ChineseWithLastDateHeader,
               onRefresh: () => {
-                setTimeout(() => self._onRefresh(), 500);
+                setTimeout(() => this._onRefresh(), 500);
               },
               onScroll: ReactNative.Animated.event(
                 [
@@ -1156,7 +1148,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                             {
                               key: tag + "_" + index,
                               onPress: () =>
-                                self.onPressTag(tag != null ? tag : ""),
+                                this.onPressTag(tag != null ? tag : ""),
                             },
                             React.createElement(
                               ReactNative.Text,
@@ -1217,8 +1209,8 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                             ReactNative.TouchableHighlight,
                             {
                               onPress: () => {
-                                var title = historyItem.title;
-                                self.onPressTag(title != null ? title : "");
+                                const title = historyItem.title;
+                                this.onPressTag(title != null ? title : "");
                               },
                               style: {
                                 padding: 5,
@@ -1244,7 +1236,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                           React.createElement(
                             ReactNative.TouchableHighlight,
                             {
-                              onPress: () => self.delHistory(historyItem.title),
+                              onPress: () => this.delHistory(historyItem.title),
                               style: {
                                 padding: 5,
                                 paddingHorizontal: 10,
@@ -1263,7 +1255,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                         ReactNative.TouchableOpacity,
                         {
                           style: styles.historyRowClear,
-                          onPress: () => self.cleanHistory(),
+                          onPress: () => this.cleanHistory(),
                         },
                         React.createElement(
                           ReactNative.Text,
@@ -1351,11 +1343,11 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
                             ReactNative.TouchableOpacity,
                             {
                               onPress: () => {
-                                var targetId =
+                                const targetId =
                                   randomRecommendList &&
                                   randomRecommendList.length > 0
                                     ? (() => {
-                                        var picked =
+                                        const picked =
                                           randomRecommendList[
                                             randomUtils.getRandom(
                                               0,
@@ -1408,12 +1400,10 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedSearchPage = reactRedux.connect(
-    function (state) {
-      return {
-        Search: state.Search,
-      };
-    },
+  const ConnectedSearchPage = reactRedux.connect(
+    (state) => ({
+      Search: state.Search,
+    }),
     {
       search: combicActions.search,
       randomRecommend: combicActions.randomRecommend,

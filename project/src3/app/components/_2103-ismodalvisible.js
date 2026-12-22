@@ -4,34 +4,34 @@
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
-  var SKIP_COIN_PURCHASE_CHECK = true;
+  const SKIP_COIN_PURCHASE_CHECK = true;
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    likeAction = r(d[8]).like,
-    RelatedList = interopDefault(r(d[9])).default,
-    Icon = interopDefault(r(d[10])).default,
-    navigationActions = r(d[11]),
-    reactRedux = r(d[12]),
-    endpoints = r(d[13]),
-    ActionButton = interopDefault(r(d[14])).default,
-    lang = r(d[15]).lang,
-    BottomSheetModal = interopDefault(r(d[16])).default,
-    globalStyles = r(d[17]),
-    Dimensions = interopDefault(r(d[18])).default,
-    ChapterSelectList = interopDefault(r(d[19])).default,
-    colors = r(d[20]).colors,
-    HtmlView = interopDefault(r(d[21])).default,
-    apiClient = interopDefault(r(d[22])).default,
-    uiElements = r(d[23]),
-    AppInfo = r(d[24]),
-    LoginModal = interopDefault(r(d[25])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const likeAction = r(d[8]).like;
+  const RelatedList = interopDefault(r(d[9])).default;
+  const Icon = interopDefault(r(d[10])).default;
+  const navigationActions = r(d[11]);
+  const reactRedux = r(d[12]);
+  const endpoints = r(d[13]);
+  const ActionButton = interopDefault(r(d[14])).default;
+  const lang = r(d[15]).lang;
+  const BottomSheetModal = interopDefault(r(d[16])).default;
+  const globalStyles = r(d[17]);
+  const Dimensions = interopDefault(r(d[18])).default;
+  const ChapterSelectList = interopDefault(r(d[19])).default;
+  const colors = r(d[20]).colors;
+  const HtmlView = interopDefault(r(d[21])).default;
+  const apiClient = interopDefault(r(d[22])).default;
+  const uiElements = r(d[23]);
+  const AppInfo = r(d[24]);
+  const LoginModal = interopDefault(r(d[25])).default;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     introContainer: {
       flex: 1,
     },
@@ -103,31 +103,28 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         showAll: false,
       };
       this.handleShowAll = () => {
-        this.setState(function (state) {
-          return {
-            showAll: !state.showAll,
-          };
-        });
+        this.setState((state) => ({
+          showAll: !state.showAll,
+        }));
       };
     }
 
     render() {
-      var tags = this.props.tag;
-      var showAll = this.state.showAll;
-      var visibleTags = showAll ? tags : tags.slice(0, 7);
+      const tags = this.props.tag;
+      const showAll = this.state.showAll;
+      const visibleTags = showAll ? tags : tags.slice(0, 7);
       return React.createElement(
         React.Fragment,
         null,
-        visibleTags.map(function (tag, index) {
-          return React.createElement(
+        visibleTags.map((tag, index) =>
+          React.createElement(
             ReactNative.TouchableOpacity,
             {
               key: index,
-              onPress: function () {
-                return navigationActions.navigate("Search", {
+              onPress: () =>
+                navigationActions.navigate("Search", {
                   searchText: tag,
-                });
-              },
+                }),
             },
             React.createElement(
               ReactNative.Text,
@@ -144,8 +141,8 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
               },
               "#" + tag
             )
-          );
-        }),
+          )
+        ),
         tags.length > 7 &&
           React.createElement(
             ReactNative.TouchableOpacity,
@@ -180,7 +177,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   class AlbumIntro extends React.Component {
     constructor(props) {
       super(props);
-      var data = props.data;
+      const data = props.data;
       this.state = {
         isModalVisible: false,
         currentModal: 0,
@@ -190,13 +187,15 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         isTrackLoading: false,
         isSeries:
           "0" !== (data == null ? undefined : data.series_id) ||
-          ((data == null ? undefined : data.series == null
+          ((data == null
+            ? undefined
+            : data.series == null
             ? undefined
             : data.series.length) > 0),
         loginModalVisible: false,
       };
       this.getTrackingState = () => {
-        var data = this.props.data;
+        const data = this.props.data;
         apiClient.fetchGet(
           endpoints.API_ALBUM_SET_TRACKING,
           {
@@ -216,8 +215,8 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
           this.setState({
             isTrackLoading: true,
           });
-          var data = this.props.data;
-          var nextTrackingState = !this.state.tracking_state;
+          const data = this.props.data;
+          const nextTrackingState = !this.state.tracking_state;
           apiClient.fetchPost(
             endpoints.API_ALBUM_SET_TRACKING,
             {
@@ -229,7 +228,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   tracking_state: nextTrackingState,
                   isTrackLoading: false,
                 });
-                var message =
+                const message =
                   response == null ? undefined : response.data;
                 g.toastTop.show(message, {
                   duration: 3000,
@@ -258,7 +257,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         ReactNative.AsyncStorage.getItem(
           "app_detail_between_author_and_related"
         ).then((cachedValue) => {
-          var cached = cachedValue ? JSON.parse(cachedValue) : [];
+          const cached = cachedValue ? JSON.parse(cachedValue) : [];
           if (
             cached.ad_version &&
             cached.ad_version === g.ad_cache_version
@@ -281,7 +280,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   this.setState({
                     bannerData: response.data.adv,
                   });
-                  var cacheData = {
+                  const cacheData = {
                     ad_version: g.ad_cache_version,
                     ad_data: response.data.adv,
                   };
@@ -301,7 +300,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         }
       };
       this.fomatFloat = (value, digits) => {
-        var suffix = "";
+        let suffix = "";
         if (value < 1000) {
           return value;
         }
@@ -326,7 +325,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         this.props.handleModal();
       };
       this.handleDownload = () => {
-        var data = this.props.data;
+        const data = this.props.data;
         if (!SKIP_COIN_PURCHASE_CHECK && data.is_aids && !data.purchased) {
           this.handleModal();
         } else if (data.series.length === 0) {
@@ -341,18 +340,18 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         }
       };
       this.renderAdvBanner = () => {
-        var bannerData = this.state.bannerData;
-        var banner =
+        const bannerData = this.state.bannerData;
+        const banner =
           bannerData[Math.floor(Math.random() * bannerData.length)] || {};
-        var title = banner.title;
-        var text = banner.text;
-        var recommend = banner.recommend;
-        var image = banner.image;
-        var link = banner.link;
-        var screenWidth = Dimensions.window.width;
-        var bannerHeight = (5 * screenWidth) / 9 / 3;
-        var badgeSize = Dimensions.window.width / 8;
-        var recommendText = recommend
+        const title = banner.title;
+        const text = banner.text;
+        const recommend = banner.recommend;
+        const image = banner.image;
+        const link = banner.link;
+        const screenWidth = Dimensions.window.width;
+        const bannerHeight = (5 * screenWidth) / 9 / 3;
+        const badgeSize = Dimensions.window.width / 8;
+        const recommendText = recommend
           ? recommend.length > 2
             ? recommend.substring(0, 2) + "\n" + recommend.substring(2)
             : recommend
@@ -360,9 +359,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
         return React.createElement(
           ReactNative.TouchableOpacity,
           {
-            onPress: function () {
-              return ReactNative.Linking.openURL(link);
-            },
+            onPress: () => ReactNative.Linking.openURL(link),
             style: {
               flexDirection: "row",
               flex: 1,
@@ -471,24 +468,21 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
 
     componentDidMount() {
       this.getAdData();
-      var isSeries = this.state.isSeries;
-      var Member = this.props.Member;
+      const isSeries = this.state.isSeries;
+      const Member = this.props.Member;
       if (isSeries && Member.isLogin) {
         this.getTrackingState();
       }
     }
 
     componentDidUpdate(prevProps) {
-      var Favorite = this.props.Favorite;
-      if (
-        prevProps.Favorite.isLikeLoading &&
-        !Favorite.isLikeLoading
-      ) {
-        var message =
+      const Favorite = this.props.Favorite;
+      if (prevProps.Favorite.isLikeLoading && !Favorite.isLikeLoading) {
+        const message =
           Favorite.likeResult.code === 200
             ? Favorite.likeResult.data.msg
             : Favorite.likeResult.errorMsg;
-        var type = Favorite.likeResult.code !== 200 ? "danger" : "success";
+        const type = Favorite.likeResult.code !== 200 ? "danger" : "success";
         g.toastTop.show(message, {
           duration: 3000,
           style: {
@@ -506,7 +500,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
           });
         }
       }
-      var Member = this.props.Member;
+      const Member = this.props.Member;
       if (
         prevProps.Member.isLogin !== Member.isLogin &&
         Member.isLogin
@@ -516,17 +510,16 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var data = props.data;
-      var like = props.like;
-      var state = this.state;
-      var isModalVisible = state.isModalVisible;
-      var currentModal = state.currentModal;
-      var bannerData = state.bannerData;
-      var trackingState = state.tracking_state;
-      var isTrackLoading = state.isTrackLoading;
-      var isSeries = state.isSeries;
+      const props = this.props;
+      const data = props.data;
+      const like = props.like;
+      const state = this.state;
+      const isModalVisible = state.isModalVisible;
+      const currentModal = state.currentModal;
+      const bannerData = state.bannerData;
+      const trackingState = state.tracking_state;
+      const isTrackLoading = state.isTrackLoading;
+      const isSeries = state.isSeries;
       return React.createElement(
         ReactNative.View,
         {
@@ -550,7 +543,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
               style: {
                 flex: 1,
               },
-              onPress: function () {
+              onPress: () => {
                 like(
                   endpoints.API_LIKE_DATA,
                   {
@@ -593,9 +586,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
               style: {
                 flex: 1,
               },
-              onPress: function () {
-                return self.props.goToPage();
-              },
+              onPress: () => this.props.goToPage(),
             },
             React.createElement(
               ReactNative.View,
@@ -786,9 +777,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                     lang("請選擇下載話數")
                   ),
                   React.createElement(Icon, {
-                    onPress: function () {
-                      return self.setModalState(false);
-                    },
+                    onPress: () => this.setModalState(false),
                     style: [globalStyles.mainStyle.headerGift],
                     name: "times",
                     size: 20,
@@ -924,9 +913,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                   },
                   React.createElement(ReactNative.Button, {
                     title: lang("我都學會了！"),
-                    onPress: function () {
-                      return self.setModalState(false);
-                    },
+                    onPress: () => this.setModalState(false),
                     color: "" + colors.secondary,
                   })
                 )
@@ -1014,8 +1001,8 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                         style: {
                           marginLeft: 10,
                         },
-                        onPress: function () {
-                          return self.setState({
+                        onPress: () => {
+                          this.setState({
                             isModalVisible: true,
                             currentModal: 1,
                           });
@@ -1140,13 +1127,11 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedAlbumIntro = reactRedux.connect(
-    function (state) {
-      return {
-        Favorite: state.Favorite,
-        Member: state.Member,
-      };
-    },
+  const ConnectedAlbumIntro = reactRedux.connect(
+    (state) => ({
+      Favorite: state.Favorite,
+      Member: state.Member,
+    }),
     {
       like: likeAction,
     }

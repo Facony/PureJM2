@@ -6,24 +6,24 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[5]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[6]),
-    AppHeader = interopDefault(r(d[7])).default,
-    colors = r(d[8]).colors,
-    lang = r(d[9]).lang,
-    apiClient = interopDefault(r(d[10])).default,
-    SearchBar = r(d[11]).SearchBar,
-    endpoints = r(d[12]),
-    windowDimensions = interopDefault(r(d[13])).default,
-    reactRedux = r(d[14]),
-    FastImage = interopDefault(r(d[15])).default,
-    LoadingSpinner = interopDefault(r(d[16])).default,
-    formLib = r(d[17]),
-    theme = r(d[18]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[5]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[6]);
+  const AppHeader = interopDefault(r(d[7])).default;
+  const colors = r(d[8]).colors;
+  const lang = r(d[9]).lang;
+  const apiClient = interopDefault(r(d[10])).default;
+  const SearchBar = r(d[11]).SearchBar;
+  const endpoints = r(d[12]);
+  const windowDimensions = interopDefault(r(d[13])).default;
+  const reactRedux = r(d[14]);
+  const FastImage = interopDefault(r(d[15])).default;
+  const LoadingSpinner = interopDefault(r(d[16])).default;
+  const formLib = r(d[17]);
+  const theme = r(d[18]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
@@ -202,83 +202,59 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
 
   // 禁漫书库页：创作者/作品 Tab、关键字搜索、语系与来源筛选、分页加载及详情页跳转。
   function CreatorLibraryScreen(props) {
-    var Setting = props.Setting;
-    var navigation = props.navigation;
-    var tabState = React.useState(0);
-    var tab = tabState[0];
-    var setTab = tabState[1];
-    var initialLoadingState = React.useState(true);
-    var initialLoading = initialLoadingState[0];
-    var setInitialLoading = initialLoadingState[1];
-    var loadingState = React.useState(false);
-    var isLoading = loadingState[0];
-    var setIsLoading = loadingState[1];
-    var loadingMoreState = React.useState(false);
-    var isLoadingMore = loadingMoreState[0];
-    var setIsLoadingMore = loadingMoreState[1];
-    var authorPageState = React.useState(1);
-    var authorPage = authorPageState[0];
-    var setAuthorPage = authorPageState[1];
-    var authorDataState = React.useState([]);
-    var authorData = authorDataState[0];
-    var setAuthorData = authorDataState[1];
-    var authorSearchState = React.useState("");
-    var authorSearchText = authorSearchState[0];
-    var setAuthorSearchText = authorSearchState[1];
-    var authorSearchedState = React.useState(false);
-    var isAuthorSearched = authorSearchedState[0];
-    var setIsAuthorSearched = authorSearchedState[1];
-    var workPageState = React.useState(1);
-    var workPage = workPageState[0];
-    var setWorkPage = workPageState[1];
-    var workDataState = React.useState([]);
-    var workData = workDataState[0];
-    var setWorkData = workDataState[1];
-    var selectedLangState = React.useState("all");
-    var selectedLang = selectedLangState[0];
-    var setSelectedLang = selectedLangState[1];
-    var selectedSourceState = React.useState("all");
-    var selectedSource = selectedSourceState[0];
-    var setSelectedSource = selectedSourceState[1];
-    var workSearchInputState = React.useState("");
-    var workSearchInput = workSearchInputState[0];
-    var setWorkSearchInput = workSearchInputState[1];
-    var workSearchValueState = React.useState("");
-    var workSearchValue = workSearchValueState[0];
-    var setWorkSearchValue = workSearchValueState[1];
-    var filters = workData == null ? undefined : workData.filters;
-    var languageOptions = [];
-    var sourceOptions = [];
+    const Setting = props.Setting;
+    const navigation = props.navigation;
+    const [tab, setTab] = React.useState(0);
+    const [initialLoading, setInitialLoading] = React.useState(true);
+    const [isLoading, setIsLoading] = React.useState(false);
+    const [isLoadingMore, setIsLoadingMore] = React.useState(false);
+    const [authorPage, setAuthorPage] = React.useState(1);
+    const [authorData, setAuthorData] = React.useState([]);
+    const [authorSearchText, setAuthorSearchText] = React.useState("");
+    const [isAuthorSearched, setIsAuthorSearched] = React.useState(false);
+    const [workPage, setWorkPage] = React.useState(1);
+    const [workData, setWorkData] = React.useState([]);
+    const [selectedLang, setSelectedLang] = React.useState("all");
+    const [selectedSource, setSelectedSource] = React.useState("all");
+    const [workSearchInput, setWorkSearchInput] = React.useState("");
+    const [workSearchValue, setWorkSearchValue] = React.useState("");
+    const filters = workData == null ? undefined : workData.filters;
+    let languageOptions = [];
+    let sourceOptions = [];
     if (filters != null && filters.language) {
       languageOptions = filters.language;
     }
     if (filters != null && filters.source) {
       sourceOptions = filters.source;
     }
-    var fetchAuthors = function (page, searchText) {
+    const fetchAuthors = (page, searchText) => {
       setIsLoading(true);
-      var params = {
+      const params = {
         page: page != null ? page : 1,
       };
       if (searchText) {
         params.search_query = searchText;
       }
-      return new Promise(function (resolve, reject) {
-        apiClient.fetchGet(endpoints.API_CREATOR_AUTHOR, params, function (response) {
-          if (response.code === 200) {
-            resolve(response.data.data);
-            setIsLoading(false);
-          } else {
-            reject("Failed to fetch authors data");
-            setIsLoading(false);
+      return new Promise((resolve, reject) => {
+        apiClient.fetchGet(
+          endpoints.API_CREATOR_AUTHOR,
+          params,
+          (response) => {
+            if (response.code === 200) {
+              resolve(response.data.data);
+              setIsLoading(false);
+            } else {
+              reject("Failed to fetch authors data");
+              setIsLoading(false);
+            }
           }
-        });
+        );
       });
     };
-    var fetchWorks = React.useCallback(
-      function (page, searchText) {
+    const fetchWorks = React.useCallback(
+      (page, searchText) => {
         setIsLoading(true);
-        var params = {
+        let params = {
           page: page != null ? page : 1,
         };
         if (workSearchValue) {
@@ -298,44 +274,48 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
         if (selectedSource !== "all") {
           params.source = selectedSource;
         }
-        return new Promise(function (resolve, reject) {
-          apiClient.fetchGet(endpoints.API_CREATOR_WORK, params, function (response) {
-            if (response.code === 200) {
-              resolve(response.data.data);
-              setIsLoading(false);
-              if (response.data.status === 401) {
-                ReactNative.Alert.alert(lang("提示"), lang("沒有找到相關作品"));
+        return new Promise((resolve, reject) => {
+          apiClient.fetchGet(
+            endpoints.API_CREATOR_WORK,
+            params,
+            (response) => {
+              if (response.code === 200) {
+                resolve(response.data.data);
+                setIsLoading(false);
+                if (response.data.status === 401) {
+                  ReactNative.Alert.alert(
+                    lang("提示"),
+                    lang("沒有找到相關作品")
+                  );
+                }
+              } else {
+                reject("Failed to fetch works data");
+                setIsLoading(false);
               }
-            } else {
-              reject("Failed to fetch works data");
-              setIsLoading(false);
             }
-          });
+          );
         });
       },
       [selectedLang, selectedSource]
     );
 
-    React.useEffect(
-      function () {
-        var loadWorks = async function () {
-          try {
-            var data = await fetchWorks(workPage);
-            setWorkData(data);
-          } catch (error) {
-            console.error("Failed to fetch initial data:", error);
-          } finally {
-            setInitialLoading(false);
-          }
-        };
-        loadWorks();
-      },
-      [selectedSource, fetchWorks]
-    );
-    React.useEffect(function () {
-      var loadAuthors = async function () {
+    React.useEffect(() => {
+      const loadWorks = async () => {
         try {
-          var data = await fetchAuthors(authorPage, "");
+          const data = await fetchWorks(workPage);
+          setWorkData(data);
+        } catch (error) {
+          console.error("Failed to fetch initial data:", error);
+        } finally {
+          setInitialLoading(false);
+        }
+      };
+      loadWorks();
+    }, [selectedSource, fetchWorks]);
+    React.useEffect(() => {
+      const loadAuthors = async () => {
+        try {
+          const data = await fetchAuthors(authorPage, "");
           setAuthorData(data);
         } catch (error) {
           console.error("Failed to fetch initial data:", error);
@@ -346,28 +326,28 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
       loadAuthors();
     }, []);
 
-    var loadMore = async function () {
+    const loadMore = async () => {
       setIsLoadingMore(true);
       try {
-        var nextPage = tab === 0 ? authorPage + 1 : workPage + 1;
-        var data =
+        const nextPage = tab === 0 ? authorPage + 1 : workPage + 1;
+        const data =
           tab === 0
             ? await fetchAuthors(nextPage, authorSearchText)
             : await fetchWorks(nextPage, workSearchValue);
         if (data) {
           if (tab === 0) {
-            setAuthorData(function (previous) {
-              return Object.assign({}, previous, {
+            setAuthorData((previous) =>
+              Object.assign({}, previous, {
                 content: [].concat(previous.content, data.content),
-              });
-            });
+              })
+            );
             setAuthorPage(nextPage);
           } else {
-            setWorkData(function (previous) {
-              return Object.assign({}, previous, {
+            setWorkData((previous) =>
+              Object.assign({}, previous, {
                 content: [].concat(previous.content, data.content),
-              });
-            });
+              })
+            );
             setWorkPage(nextPage);
           }
         }
@@ -377,8 +357,8 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
         setIsLoadingMore(false);
       }
     };
-    var renderFooter = function (allLoaded) {
-      return React.createElement(
+    const renderFooter = (allLoaded) =>
+      React.createElement(
         ReactNative.View,
         {
           style: styles.footer,
@@ -410,8 +390,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               )
             )
       );
-    };
-    var tabs = [
+    const tabs = [
       {
         label: lang("創作者"),
         index: 0,
@@ -421,8 +400,8 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
         index: 1,
       },
     ];
-    var switchButtonStyle = function (active) {
-      return Object.assign({}, styles.switchButton, {
+    const switchButtonStyle = (active) =>
+      Object.assign({}, styles.switchButton, {
         backgroundColor: active
           ? theme.isDarkMode()
             ? colors.backgroundDark
@@ -436,13 +415,11 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
           ? colors.primaryDark
           : colors.primary,
       });
-    };
-    var switchTextStyle = function (active) {
-      return Object.assign({}, styles.switchText, {
+    const switchTextStyle = (active) =>
+      Object.assign({}, styles.switchText, {
         color: active ? colors.secondary : colors.tertiary,
       });
-    };
-    var platformColors = {
+    const platformColors = {
       patreon: "#c53e2c",
       fanbox: "#59bde8",
       fantia: "#3f751c",
@@ -451,7 +428,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
       gumroad: "#ff90e8",
       subscribestar: "#56b8ae",
     };
-    var navigateAuthor = function (authorId) {
+    const navigateAuthor = (authorId) => {
       navigation.navigate("CreatorWork", {
         authorId,
       });
@@ -459,7 +436,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
     if (initialLoading && isLoading) {
       return React.createElement(LoadingSpinner, null);
     }
-    var isAllLoaded = false;
+    let isAllLoaded = false;
     if (tab === 1) {
       isAllLoaded =
         parseInt(workData == null ? undefined : workData.total, 10) <=
@@ -474,9 +451,9 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
           ? undefined
           : authorData.content.length);
     }
-    var isDarkMode = theme.isDarkMode();
-    var renderSearchBar = function (searchProps) {
-      return React.createElement(SearchBar, {
+    const isDarkMode = theme.isDarkMode();
+    const renderSearchBar = (searchProps) =>
+      React.createElement(SearchBar, {
         value: searchProps.value,
         onChangeText: searchProps.onChangeText,
         onSubmitEditing: searchProps.onSubmitEditing,
@@ -498,24 +475,21 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
           fontSize: 14,
         },
       });
-    };
-    var renderTabs = function () {
-      return React.createElement(
+    const renderTabs = () =>
+      React.createElement(
         ReactNative.View,
         {
           style: styles.switchButtonsRow,
         },
-        tabs.map(function (tabItem) {
-          var label = tabItem.label;
-          var index = tabItem.index;
+        tabs.map((tabItem) => {
+          const label = tabItem.label;
+          const index = tabItem.index;
           return React.createElement(
             ReactNative.Pressable,
             {
               key: index,
               style: switchButtonStyle(tab === index),
-              onPress: function () {
-                return setTab(index);
-              },
+              onPress: () => setTab(index),
             },
             React.createElement(
               ReactNative.Text,
@@ -527,14 +501,13 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
           );
         })
       );
-    };
     return React.createElement(
       ReactNative.SafeAreaView,
       {
         style: styles.AndroidSafeArea,
       },
       React.createElement(AppHeader, {
-        handleBackButtonClick: function () {},
+        handleBackButtonClick: () => {},
         title: React.createElement(
           ReactNative.Text,
           {
@@ -550,14 +523,10 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               workData == null || workData.content == null
                 ? []
                 : workData.content,
-            keyExtractor: function (item, index) {
-              return item.id.toString() + index;
-            },
+            keyExtractor: (item, index) => item.id.toString() + index,
             ListFooterComponent:
               workData != null && workData.content
-                ? function () {
-                    return renderFooter(isAllLoaded);
-                  }
+                ? () => renderFooter(isAllLoaded)
                 : React.createElement(
                     ReactNative.Text,
                     {
@@ -572,22 +541,20 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               null,
               renderSearchBar({
                 value: workSearchInput,
-                onChangeText: function (text) {
-                  return setWorkSearchInput(text);
-                },
-                onSubmitEditing: function () {
+                onChangeText: (text) => setWorkSearchInput(text),
+                onSubmitEditing: () => {
                   if (workSearchInput.trim()) {
                     setWorkSearchValue(workSearchInput);
-                    fetchWorks(1, workSearchInput).then(function (data) {
+                    fetchWorks(1, workSearchInput).then((data) => {
                       setWorkData(data);
                     });
                   }
                 },
-                onClear: function () {
+                onClear: () => {
                   setWorkPage(1);
                   setWorkSearchInput("");
                   setWorkSearchValue("");
-                  fetchWorks(1, "").then(function (data) {
+                  fetchWorks(1, "").then((data) => {
                     setWorkData(data);
                   });
                 },
@@ -622,12 +589,15 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
                       note: true,
                       mode: "dropdown",
                       selectedValue: selectedLang,
-                      onValueChange: function (value) {
+                      onValueChange: (value) => {
                         if (value) {
                           setSelectedLang(value);
                           setWorkPage(1);
                         }
-                        if (workSearchInput !== "" && workSearchValue === "") {
+                        if (
+                          workSearchInput !== "" &&
+                          workSearchValue === ""
+                        ) {
                           setWorkSearchInput("");
                         }
                         if (
@@ -643,13 +613,13 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
                       label: "All",
                       value: "all",
                     }),
-                    languageOptions.map(function (option) {
-                      return React.createElement(formLib.Picker.Item, {
+                    languageOptions.map((option) =>
+                      React.createElement(formLib.Picker.Item, {
                         key: option.code,
                         label: option.name,
                         value: option.code,
-                      });
-                    })
+                      })
+                    )
                   )
                 ),
                 React.createElement(
@@ -675,10 +645,13 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
                       note: true,
                       mode: "dropdown",
                       selectedValue: selectedSource,
-                      onValueChange: function (value) {
+                      onValueChange: (value) => {
                         setSelectedSource(value);
                         setWorkPage(1);
-                        if (workSearchInput !== "" && workSearchValue === "") {
+                        if (
+                          workSearchInput !== "" &&
+                          workSearchValue === ""
+                        ) {
                           setWorkSearchInput("");
                         }
                         if (
@@ -694,30 +667,29 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
                       label: "All",
                       value: "all",
                     }),
-                    sourceOptions.map(function (option) {
-                      return React.createElement(formLib.Picker.Item, {
+                    sourceOptions.map((option) =>
+                      React.createElement(formLib.Picker.Item, {
                         key: option.service,
                         label: option.name,
                         value: option.service,
-                      });
-                    })
+                      })
+                    )
                   )
                 )
               )
             ),
             numColumns: 2,
-            renderItem: function (renderProps) {
-              var item = renderProps.item;
-              var platformColor =
+            renderItem: (renderProps) => {
+              const item = renderProps.item;
+              const platformColor =
                 platformColors[item.platform_name] || "transparent";
               return React.createElement(
                 ReactNative.Pressable,
                 {
-                  onPress: function () {
-                    return navigation.navigate("CreatorView", {
+                  onPress: () =>
+                    navigation.navigate("CreatorView", {
                       workId: item.id,
-                    });
-                  },
+                    }),
                   key: item.id,
                   style: [
                     styles.workCard,
@@ -766,9 +738,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.Pressable,
                   {
-                    onPress: function () {
-                      return navigateAuthor(item.author_id);
-                    },
+                    onPress: () => navigateAuthor(item.author_id),
                   },
                   React.createElement(
                     ReactNative.Text,
@@ -793,13 +763,9 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               authorData == null || authorData.content == null
                 ? []
                 : authorData.content,
-            keyExtractor: function (item, index) {
-              return item.id.toString() + index;
-            },
+            keyExtractor: (item, index) => item.id.toString() + index,
             ListFooterComponent: authorData
-              ? function () {
-                  return renderFooter(isAllLoaded);
-                }
+              ? () => renderFooter(isAllLoaded)
               : React.createElement(
                   ReactNative.Text,
                   {
@@ -814,18 +780,16 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               null,
               renderSearchBar({
                 value: authorSearchText,
-                onChangeText: function (text) {
-                  return setAuthorSearchText(text);
-                },
-                onSubmitEditing: function () {
-                  fetchAuthors(1, authorSearchText).then(function (data) {
+                onChangeText: (text) => setAuthorSearchText(text),
+                onSubmitEditing: () => {
+                  fetchAuthors(1, authorSearchText).then((data) => {
                     setAuthorData(data);
                   });
                   setIsAuthorSearched(true);
                 },
-                onClear: function () {
+                onClear: () => {
                   if (isAuthorSearched) {
-                    fetchAuthors(1).then(function (data) {
+                    fetchAuthors(1).then((data) => {
                       setAuthorData(data);
                     });
                     setIsAuthorSearched(false);
@@ -835,15 +799,13 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
               }),
               renderTabs()
             ),
-            renderItem: function (renderProps) {
-              var item = renderProps.item;
+            renderItem: (renderProps) => {
+              const item = renderProps.item;
               return React.createElement(
                 ReactNative.Pressable,
                 {
                   style: styles.authorCard,
-                  onPress: function () {
-                    return navigateAuthor(item.id);
-                  },
+                  onPress: () => navigateAuthor(item.id),
                 },
                 React.createElement(FastImage, {
                   source: {
@@ -916,10 +878,8 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
     );
   }
 
-  var ConnectedCreatorLibraryScreen = reactRedux.connect(function (state) {
-    return {
-      Setting: state.Setting,
-    };
-  })(CreatorLibraryScreen);
+  const ConnectedCreatorLibraryScreen = reactRedux.connect((state) => ({
+    Setting: state.Setting,
+  }))(CreatorLibraryScreen);
   e.default = ConnectedCreatorLibraryScreen;
 }

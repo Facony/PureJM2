@@ -6,32 +6,32 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    colors = r(d[8]).colors,
-    Header = interopDefault(r(d[9])).default,
-    AdBanner = interopDefault(r(d[10])).default,
-    Dimensions = interopDefault(r(d[11])).default,
-    WebView = r(d[12]).WebView,
-    reactRedux = r(d[13]),
-    blogActions = r(d[14]),
-    endpoints = r(d[15]),
-    Loading = interopDefault(r(d[16])).default,
-    Formatter = interopDefault(r(d[17])).default,
-    lang = r(d[18]).lang,
-    ComicCard = interopDefault(r(d[19])).default,
-    Animatable = r(d[20]),
-    Icon = interopDefault(r(d[21])).default,
-    CommentList = interopDefault(r(d[22])).default,
-    navigationActions = r(d[23]),
-    likeAction = r(d[24]).like,
-    Share = interopDefault(r(d[25])).default,
-    RelatedBlogCard = interopDefault(r(d[26])).default,
-    utils = r(d[27]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const colors = r(d[8]).colors;
+  const Header = interopDefault(r(d[9])).default;
+  const AdBanner = interopDefault(r(d[10])).default;
+  const Dimensions = interopDefault(r(d[11])).default;
+  const WebView = r(d[12]).WebView;
+  const reactRedux = r(d[13]);
+  const blogActions = r(d[14]);
+  const endpoints = r(d[15]);
+  const Loading = interopDefault(r(d[16])).default;
+  const Formatter = interopDefault(r(d[17])).default;
+  const lang = r(d[18]).lang;
+  const ComicCard = interopDefault(r(d[19])).default;
+  const Animatable = r(d[20]);
+  const Icon = interopDefault(r(d[21])).default;
+  const CommentList = interopDefault(r(d[22])).default;
+  const navigationActions = r(d[23]);
+  const likeAction = r(d[24]).like;
+  const Share = interopDefault(r(d[25])).default;
+  const RelatedBlogCard = interopDefault(r(d[26])).default;
+  const utils = r(d[27]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
@@ -98,9 +98,9 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
         });
       };
       this.initData = () => {
-        var props = this.props;
-        var loadBlog = props.blog;
-        var blogId = props.route.params.id;
+        const props = this.props;
+        const loadBlog = props.blog;
+        const blogId = props.route.params.id;
         loadBlog(
           endpoints.API_BLOG_INFO,
           {
@@ -110,7 +110,7 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
         );
       };
       this.handleWebViewMessage = (event) => {
-        var height = Number(event.nativeEvent.data);
+        const height = Number(event.nativeEvent.data);
         if (!isNaN(height) && height > 0) {
           this.setState({
             webViewHeight: height,
@@ -125,31 +125,29 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
           loadEnd: true,
         });
       };
-      this.injectJS = () => {
-        return "\n            setTimeout(function () {\n                window.ReactNativeWebView.postMessage(document.getElementById('blog_content').offsetHeight);\n            }, 500);\n            ";
-      };
+      this.injectJS = () =>
+        "\n            setTimeout(function () {\n                window.ReactNativeWebView.postMessage(document.getElementById('blog_content').offsetHeight);\n            }, 500);\n            ";
     }
 
     componentDidUpdate(prevProps) {
-      var props = this.props;
-      var Favorite = props.Favorite;
-      var Blogs = props.Blogs;
+      const props = this.props;
+      const Favorite = props.Favorite;
+      const Blogs = props.Blogs;
       if (prevProps.Blogs.isBlogLoading && !this.props.Blogs.isBlogLoading) {
         this.setState({
-          isLiked:
-            Blogs.blog == null ? undefined : Blogs.blog.info.is_liked,
+          isLiked: Blogs.blog == null ? undefined : Blogs.blog.info.is_liked,
         });
       }
       if (
         prevProps.Favorite.isLikeLoading === true &&
         Favorite.isLikeLoading === false
       ) {
-        var message =
+        const message =
           Favorite.likeResult.code === 200
             ? Favorite.likeResult.data.msg
             : Favorite.likeResult.errorMsg;
-        var type = Favorite.likeResult.code !== 200 ? "danger" : "success";
-        var toastOptions = {
+        const type = Favorite.likeResult.code !== 200 ? "danger" : "success";
+        const toastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -170,17 +168,16 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var self = this;
-      var navigation = this.props.navigation;
+      const navigation = this.props.navigation;
       this.initData();
-      this._unsubscribe = navigation.addListener("focus", function () {
-        self.setState(
+      this._unsubscribe = navigation.addListener("focus", () => {
+        this.setState(
           {
             reload: true,
           },
-          function () {
-            setTimeout(function () {
-              self.setState({
+          () => {
+            setTimeout(() => {
+              this.setState({
                 reload: false,
                 showAd: true,
               });
@@ -188,8 +185,8 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
           }
         );
       });
-      navigation.addListener("blur", function () {
-        self.setState({
+      navigation.addListener("blur", () => {
+        this.setState({
           showAd: false,
         });
       });
@@ -208,20 +205,23 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var Blogs = props.Blogs;
-      var Setting = props.Setting;
-      var route = props.route;
-      var like = props.like;
-      var Forum = props.Forum;
-      var state = this.state;
-      var reload = state.reload;
-      var webViewHeight = state.webViewHeight;
-      var blogInfo = Blogs.blog == null ? undefined : Blogs.blog.info;
-      var blogType = route.params.blog_type;
-      var textColor = utils.isDarkMode() ? colors.textPrimaryDark : "black";
-      var backgroundColor = utils.isDarkMode() ? colors.backgroundDark : "white";
+      const props = this.props;
+      const Blogs = props.Blogs;
+      const Setting = props.Setting;
+      const route = props.route;
+      const like = props.like;
+      const Forum = props.Forum;
+      const state = this.state;
+      const reload = state.reload;
+      const webViewHeight = state.webViewHeight;
+      const blogInfo = Blogs.blog == null ? undefined : Blogs.blog.info;
+      const blogType = route.params.blog_type;
+      const textColor = utils.isDarkMode()
+        ? colors.textPrimaryDark
+        : "black";
+      const backgroundColor = utils.isDarkMode()
+        ? colors.backgroundDark
+        : "white";
       return React.createElement(
         ReactNative.SafeAreaView,
         {
@@ -255,16 +255,15 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                   rightButtonIconStyle: {
                     color: "white",
                   },
-                  rightButtonFunction: function () {
-                    return Share.open({
+                  rightButtonFunction: () =>
+                    Share.open({
                       title: blogInfo.title,
                       url:
                         "https://" +
                         Setting.info.main_web_host +
                         "/blog/" +
                         blogInfo.id,
-                    });
-                  },
+                    }),
                 }),
                 React.createElement(
                   ReactNative.View,
@@ -314,11 +313,10 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                         ReactNative.TouchableOpacity,
                         {
                           disabled: Forum.isLoading,
-                          onPress: function () {
-                            return navigationActions.navigate("BlogList", {
+                          onPress: () =>
+                            navigationActions.navigate("BlogList", {
                               blog_type: blogType,
-                            });
-                          },
+                            }),
                         },
                         React.createElement(
                           ReactNative.View,
@@ -338,17 +336,16 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                       ),
                       webViewHeight !== undefined &&
                         blogInfo.tags.length > 0 &&
-                        blogInfo.tags[0].split(",").map(function (tag, index) {
-                          return React.createElement(
+                        blogInfo.tags[0].split(",").map((tag, index) =>
+                          React.createElement(
                             ReactNative.TouchableOpacity,
                             {
                               disabled: Forum.isLoading,
                               key: index,
-                              onPress: function () {
-                                return navigationActions.navigate("Search", {
+                              onPress: () =>
+                                navigationActions.navigate("Search", {
                                   searchText: tag,
-                                });
-                              },
+                                }),
                             },
                             React.createElement(
                               ReactNative.View,
@@ -368,8 +365,8 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                                 tag
                               )
                             )
-                          );
-                        })
+                          )
+                        )
                     )
                   ),
                   React.createElement(
@@ -395,9 +392,9 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                     React.createElement(
                       ReactNative.TouchableOpacity,
                       {
-                        onPress: function () {
-                          return self.scrollViewRef.scrollTo({
-                            y: self.state.height - 1500,
+                        onPress: () => {
+                          this.scrollViewRef.scrollTo({
+                            y: this.state.height - 1500,
                           });
                         },
                         style: {
@@ -423,8 +420,8 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                     React.createElement(
                       ReactNative.TouchableOpacity,
                       {
-                        onPress: function () {
-                          return like(
+                        onPress: () => {
+                          like(
                             endpoints.API_LIKE_DATA,
                             {
                               id: blogInfo.id,
@@ -461,14 +458,11 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                 React.createElement(
                   ReactNative.ScrollView,
                   {
-                    ref: function (node) {
-                      return (self.scrollViewRef = node);
-                    },
-                    onContentSizeChange: function (width, height) {
-                      return self.setState({
+                    ref: (node) => (this.scrollViewRef = node),
+                    onContentSizeChange: (width, height) =>
+                      this.setState({
                         height,
-                      });
-                    },
+                      }),
                   },
                   React.createElement(
                     ReactNative.View,
@@ -494,9 +488,7 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                           },
                         },
                         React.createElement(WebView, {
-                          ref: function (node) {
-                            return (self.webViewRef = node);
-                          },
+                          ref: (node) => (this.webViewRef = node),
                           style: {
                             flex: 1,
                             overflow: "hidden",
@@ -579,8 +571,8 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                             paddingRight: 10,
                           },
                         },
-                        Blogs.blog.related_blogs.map(function (item, index) {
-                          return React.createElement(RelatedBlogCard, {
+                        Blogs.blog.related_blogs.map((item, index) =>
+                          React.createElement(RelatedBlogCard, {
                             key: index,
                             isPushStack: true,
                             Setting,
@@ -599,8 +591,8 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                             titleStyle: utils.isDarkMode() && {
                               color: colors.textPrimaryDark,
                             },
-                          });
-                        })
+                          })
+                        )
                       ),
                       React.createElement(
                         Animatable.View,
@@ -661,13 +653,13 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                           },
                         },
                         Blogs.blog.related_comics &&
-                          Blogs.blog.related_comics.map(function (item, index) {
-                            return React.createElement(ComicCard, {
+                          Blogs.blog.related_comics.map((item, index) =>
+                            React.createElement(ComicCard, {
                               key: index,
                               item,
                               hideCategory: true,
-                            });
-                          })
+                            })
+                          )
                       ),
                       React.createElement(
                         Animatable.View,
@@ -730,13 +722,13 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
                             color: "white",
                           },
                         ],
-                        onPress: function () {
-                          self.setState(
+                        onPress: () => {
+                          this.setState(
                             {
                               loadMore: true,
                             },
-                            function () {
-                              self.setState({
+                            () => {
+                              this.setState({
                                 loadMore: false,
                               });
                             }
@@ -855,9 +847,9 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedBlogDetailPage = reactRedux.connect(
-    function (state) {
-      var Forum = state.Forum;
+  const ConnectedBlogDetailPage = reactRedux.connect(
+    (state) => {
+      const Forum = state.Forum;
       return {
         Setting: state.Setting,
         Blogs: state.Blogs,

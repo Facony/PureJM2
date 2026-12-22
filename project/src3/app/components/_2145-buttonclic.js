@@ -6,28 +6,28 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    colors = r(d[8]).colors,
-    AppHeader = interopDefault(r(d[9])).default,
-    AdBanner = interopDefault(r(d[10])).default,
-    WebView = r(d[11]).WebView,
-    reactRedux = r(d[12]),
-    gameActions = r(d[13]),
-    endpoints = r(d[14]),
-    LoadingSpinner = interopDefault(r(d[15])).default,
-    lang = r(d[16]).lang,
-    animatedViewModule = r(d[17]),
-    Icon = interopDefault(r(d[18])).default,
-    navigation = r(d[19]),
-    likeActions = r(d[20]),
-    BrowserHelper = interopDefault(r(d[21])).default,
-    windowDimensions = interopDefault(r(d[22])).default,
-    FastImage = interopDefault(r(d[23])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const colors = r(d[8]).colors;
+  const AppHeader = interopDefault(r(d[9])).default;
+  const AdBanner = interopDefault(r(d[10])).default;
+  const WebView = r(d[11]).WebView;
+  const reactRedux = r(d[12]);
+  const gameActions = r(d[13]);
+  const endpoints = r(d[14]);
+  const LoadingSpinner = interopDefault(r(d[15])).default;
+  const lang = r(d[16]).lang;
+  const animatedViewModule = r(d[17]);
+  const Icon = interopDefault(r(d[18])).default;
+  const navigation = r(d[19]);
+  const likeActions = r(d[20]);
+  const BrowserHelper = interopDefault(r(d[21])).default;
+  const windowDimensions = interopDefault(r(d[22])).default;
+  const FastImage = interopDefault(r(d[23])).default;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     header: {
       borderWidth: 0.5,
       borderColor: "gray",
@@ -67,7 +67,7 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
     },
   });
 
-  var safeAreaStyles = ReactNative.StyleSheet.create({
+  const safeAreaStyles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
@@ -90,8 +90,8 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
         });
       };
       this.initData = () => {
-        var game = this.props.game;
-        var gid = this.props.route.params.gid;
+        const game = this.props.game;
+        const gid = this.props.route.params.gid;
         game(endpoints.API_GAME_INFO + "/" + gid, true);
       };
       this.onWebViewMessage = (event) => {
@@ -99,26 +99,24 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
           webViewHeight: Number(event.nativeEvent.data),
         });
       };
-      this.injectJS = () => {
-        return "\n\n            setTimeout(function () {\n                window.ReactNativeWebView.postMessage(document.getElementById('blog_content').offsetHeight);\n            }, 500);\n            ";
-      };
+      this.injectJS = () =>
+        "\n\n            setTimeout(function () {\n                window.ReactNativeWebView.postMessage(document.getElementById('blog_content').offsetHeight);\n            }, 500);\n            ";
       this.state = {
         showAd: true,
       };
     }
 
     componentDidMount() {
-      var self = this;
-      var nav = this.props.navigation;
+      const nav = this.props.navigation;
       this.initData();
-      this._unsubscribe = nav.addListener("focus", function () {
-        self.setState(
+      this._unsubscribe = nav.addListener("focus", () => {
+        this.setState(
           {
             reload: true,
           },
-          function () {
-            setTimeout(function () {
-              self.setState({
+          () => {
+            setTimeout(() => {
+              this.setState({
                 reload: false,
                 showAd: true,
               });
@@ -126,8 +124,8 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
           }
         );
       });
-      nav.addListener("blur", function () {
-        self.setState({
+      nav.addListener("blur", () => {
+        this.setState({
           showAd: false,
         });
       });
@@ -146,20 +144,19 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var windowSize = ReactNative.Dimensions.get("window");
-      var windowWidth = windowSize.width;
-      var props = this.props;
-      var Blogs = props.Blogs;
-      var Setting = props.Setting;
-      var route = props.route;
-      var game = Blogs.game;
-      var gid = route.params.gid;
-      var gameInfo = game == null ? undefined : game.info;
-      var relatedGames = game == null ? undefined : game.related_games;
-      var isDarkMode = g.darkMode === "1";
-      var textColor = isDarkMode ? colors.textPrimaryDark : "black";
-      var backgroundColor = isDarkMode ? colors.backgroundDark : "white";
+      const windowSize = ReactNative.Dimensions.get("window");
+      const windowWidth = windowSize.width;
+      const props = this.props;
+      const Blogs = props.Blogs;
+      const Setting = props.Setting;
+      const route = props.route;
+      const game = Blogs.game;
+      const gid = route.params.gid;
+      const gameInfo = game == null ? undefined : game.info;
+      const relatedGames = game == null ? undefined : game.related_games;
+      const isDarkMode = g.darkMode === "1";
+      const textColor = isDarkMode ? colors.textPrimaryDark : "black";
+      const backgroundColor = isDarkMode ? colors.backgroundDark : "white";
       return React.createElement(
         ReactNative.SafeAreaView,
         {
@@ -195,12 +192,15 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                   rightButtonIconStyle: {
                     color: "white",
                   },
-                  rightButtonFunction: function () {
-                    return BrowserHelper.open({
+                  rightButtonFunction: () =>
+                    BrowserHelper.open({
                       title: gameInfo.title,
-                      url: "https://" + Setting.info.main_web_host + "/game/" + gid,
-                    });
-                  },
+                      url:
+                        "https://" +
+                        Setting.info.main_web_host +
+                        "/game/" +
+                        gid,
+                    }),
                 }),
                 React.createElement(
                   ReactNative.View,
@@ -273,8 +273,8 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                       (gameInfo == null ? undefined : gameInfo.tags) !== "" &&
                         (gameInfo == null ? undefined : gameInfo.tags)
                           .split(",")
-                          .map(function (tag, index) {
-                            return React.createElement(
+                          .map((tag, index) =>
+                            React.createElement(
                               ReactNative.TouchableOpacity,
                               {
                                 disabled: true,
@@ -298,28 +298,25 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                                   tag
                                 )
                               )
-                            );
-                          })
+                            )
+                          )
                     )
                   )
                 ),
                 React.createElement(
                   ReactNative.ScrollView,
                   {
-                    ref: function (scrollView) {
-                      return (self.scrollViewRef = scrollView);
-                    },
-                    onContentSizeChange: function (contentWidth, contentHeight) {
-                      return self.setState({
+                    ref: (scrollView) => (this.scrollViewRef = scrollView),
+                    onContentSizeChange: (contentWidth, contentHeight) =>
+                      this.setState({
                         height: contentHeight,
-                      });
-                    },
+                      }),
                     onScroll: ReactNative.Animated.event(
                       [
                         {
                           nativeEvent: {
                             contentOffset: {
-                              y: self.scroll,
+                              y: this.scroll,
                             },
                           },
                         },
@@ -338,10 +335,14 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                           padding: 15,
                           marginTop:
                             ReactNative.Platform.OS === "android"
-                              ? (gameInfo == null ? undefined : gameInfo.tags) !== ""
+                              ? (gameInfo == null
+                                  ? undefined
+                                  : gameInfo.tags) !== ""
                                 ? 85
                                 : 50
-                              : (gameInfo == null ? undefined : gameInfo.tags) !== ""
+                              : (gameInfo == null
+                                  ? undefined
+                                  : gameInfo.tags) !== ""
                               ? 75
                               : 40,
                         },
@@ -407,30 +408,33 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                     this.state.webViewHeight !== undefined &&
                       (gameInfo == null
                         ? undefined
-                        : gameInfo.download_link.split(",").map(function (link, index) {
-                            return React.createElement(
-                              ReactNative.View,
-                              {
-                                style: {
-                                  marginTop: 20,
+                        : gameInfo.download_link
+                            .split(",")
+                            .map((link, index) =>
+                              React.createElement(
+                                ReactNative.View,
+                                {
+                                  style: {
+                                    marginTop: 20,
+                                  },
                                 },
-                              },
-                              React.createElement(ReactNative.Button, {
-                                color: colors.secondary,
-                                style: {
-                                  width: 100,
-                                },
-                                onPress: function () {
-                                  return ReactNative.Linking.openURL(link);
-                                },
-                                title: lang(
-                                  gameInfo == null
-                                    ? undefined
-                                    : gameInfo.download_title.split(",")[index]
-                                ),
-                              })
-                            );
-                          })),
+                                React.createElement(ReactNative.Button, {
+                                  color: colors.secondary,
+                                  style: {
+                                    width: 100,
+                                  },
+                                  onPress: () =>
+                                    ReactNative.Linking.openURL(link),
+                                  title: lang(
+                                    gameInfo == null
+                                      ? undefined
+                                      : gameInfo.download_title.split(",")[
+                                          index
+                                        ]
+                                  ),
+                                })
+                              )
+                            )),
                     this.state.webViewHeight === undefined &&
                       React.createElement(ReactNative.ActivityIndicator, {
                         size: "small",
@@ -483,11 +487,11 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                           horizontal: true,
                           showsHorizontalScrollIndicator: false,
                         },
-                        relatedGames.map(function (relatedGame) {
-                          return React.createElement(
+                        relatedGames.map((relatedGame) =>
+                          React.createElement(
                             ReactNative.TouchableOpacity,
                             {
-                              onPress: function () {
+                              onPress: () => {
                                 navigation.push("GameView", {
                                   gid: relatedGame.GID,
                                 });
@@ -552,8 +556,8 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
                                 )
                               )
                             )
-                          );
-                        })
+                          )
+                        )
                       ),
                       React.createElement(
                         animatedViewModule.View,
@@ -651,9 +655,9 @@ export default function __module_2145__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedGameDetailScreen = reactRedux.connect(
-    function (state) {
-      var Forum = state.Forum;
+  const ConnectedGameDetailScreen = reactRedux.connect(
+    (state) => {
+      const Forum = state.Forum;
       return {
         Setting: state.Setting,
         Blogs: state.Blogs,

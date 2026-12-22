@@ -6,31 +6,31 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    reactRedux = r(d[9]),
-    endpoints = r(d[10]),
-    chapterActions = r(d[11]),
-    LoadingSpinner = interopDefault(r(d[12])).default,
-    chapterStyle = r(d[13]).chapterStyle,
-    ReaderToolbar = interopDefault(r(d[14])).default,
-    ReaderTopBar = interopDefault(r(d[15])).default,
-    windowDimensions = interopDefault(r(d[16])).default,
-    listDataModule = r(d[17]),
-    WebView = r(d[18]).WebView,
-    appMeta = r(d[19]),
-    volumeKeyModule = interopDefault(r(d[20])).default,
-    lang = r(d[21]).lang,
-    md5Fn = r(d[22]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const reactRedux = r(d[9]);
+  const endpoints = r(d[10]);
+  const chapterActions = r(d[11]);
+  const LoadingSpinner = interopDefault(r(d[12])).default;
+  const chapterStyle = r(d[13]).chapterStyle;
+  const ReaderToolbar = interopDefault(r(d[14])).default;
+  const ReaderTopBar = interopDefault(r(d[15])).default;
+  const windowDimensions = interopDefault(r(d[16])).default;
+  const listDataModule = r(d[17]);
+  const WebView = r(d[18]).WebView;
+  const appMeta = r(d[19]);
+  const volumeKeyModule = interopDefault(r(d[20])).default;
+  const lang = r(d[21]).lang;
+  const md5Fn = r(d[22]);
 
-  var chapterParams = {
+  const chapterParams = {
     skip: "",
   };
-  var StatusBarManager = ReactNative.NativeModules.StatusBarManager;
+  const StatusBarManager = ReactNative.NativeModules.StatusBarManager;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: "#323232",
@@ -58,14 +58,12 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         express: "off",
         adLoaded: false,
         statusBarHeight: ReactNative.StatusBar.currentHeight,
-        dataProvider: new listDataModule.DataProvider(function (left, right) {
-          return left !== right;
-        }),
+        dataProvider: new listDataModule.DataProvider(
+          (left, right) => left !== right
+        ),
         layoutProvider: new listDataModule.LayoutProvider(
-          function () {
-            return 0;
-          },
-          function (index, dimension) {
+          () => 0,
+          (index, dimension) => {
             dimension.width = windowDimensions.window.width;
             dimension.height = 300;
           }
@@ -76,7 +74,9 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         if (this.state.readMode === "horizontal") {
           if (this.web) {
             this.web.injectJavaScript(
-              "window.horizontalGotoPage(" + (this.state.currentPage - 1) + ")"
+              "window.horizontalGotoPage(" +
+                (this.state.currentPage - 1) +
+                ")"
             );
           }
           if (this.state.currentPage > 0) {
@@ -91,13 +91,15 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         }
       };
       this.onVolDown = () => {
-        var Chapter = this.props.Chapter;
-        var totalPage =
+        const Chapter = this.props.Chapter;
+        const totalPage =
           Chapter == null ? undefined : Chapter.chapter.images.length;
         if (this.state.readMode === "horizontal") {
           if (this.web) {
             this.web.injectJavaScript(
-              "window.horizontalGotoPage(" + (this.state.currentPage + 1) + ")"
+              "window.horizontalGotoPage(" +
+                (this.state.currentPage + 1) +
+                ")"
             );
           }
           if (totalPage > this.state.currentPage + 1) {
@@ -111,9 +113,8 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
           );
         }
       };
-      this.injectedJavaScript = function () {
-        return 'window.gotopage =function(page) {\n                    divid = "#page_" + page;\n                    settop = $(divid).offset().top;\n                    $("html,body").scrollTop(settop);\n                }\n                window.horizontalGotoPage = function(page){\n                    owl.trigger(\'to.owl.carousel\', page);\n                }';
-      };
+      this.injectedJavaScript = () =>
+        'window.gotopage =function(page) {\n                    divid = "#page_" + page;\n                    settop = $(divid).offset().top;\n                    $("html,body").scrollTop(settop);\n                }\n                window.horizontalGotoPage = function(page){\n                    owl.trigger(\'to.owl.carousel\', page);\n                }';
       this.onMessage = (message) => {
         switch (message.type) {
           case "toolBar":
@@ -146,9 +147,10 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         }
       };
       this.initData = () => {
-        var chapter = this.props.chapter;
-        var chapterId = this.props.route.params.id;
-        var webUrl = "https://" + g.api_host + "/chapter_view_template?id=" + chapterId;
+        const chapter = this.props.chapter;
+        const chapterId = this.props.route.params.id;
+        const webUrl =
+          "https://" + g.api_host + "/chapter_view_template?id=" + chapterId;
         if (this._isMounted) {
           this.setState({
             webUrl,
@@ -164,15 +166,23 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         }
       };
       this.setViewHistory = async () => {
-        var Chapter = this.props.Chapter;
+        const Chapter = this.props.Chapter;
         try {
           if (Chapter.chapter.series_id && Chapter.chapter.series_id > 0) {
-            var historyKey = "series_history_" + Chapter.chapter.series_id;
-            var latestKey = "series_latest_view_" + Chapter.chapter.series_id;
-            var lastViewedKey = "last_viewed_chapter_" + Chapter.chapter.series_id;
-            var historyRaw = await ReactNative.AsyncStorage.getItem(historyKey);
-            var history = JSON.parse(historyRaw);
-            await ReactNative.AsyncStorage.setItem(latestKey, String(Chapter.chapter.id));
+            const historyKey =
+              "series_history_" + Chapter.chapter.series_id;
+            const latestKey =
+              "series_latest_view_" + Chapter.chapter.series_id;
+            const lastViewedKey =
+              "last_viewed_chapter_" + Chapter.chapter.series_id;
+            const historyRaw = await ReactNative.AsyncStorage.getItem(
+              historyKey
+            );
+            const history = JSON.parse(historyRaw);
+            await ReactNative.AsyncStorage.setItem(
+              latestKey,
+              String(Chapter.chapter.id)
+            );
             await ReactNative.AsyncStorage.setItem(
               lastViewedKey,
               String(this.props.route.params.episode)
@@ -180,7 +190,10 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
             if (history) {
               if (history[0].indexOf(Chapter.chapter.id) < 0) {
                 history[0].push(Chapter.chapter.id);
-                await ReactNative.AsyncStorage.setItem(historyKey, JSON.stringify(history));
+                await ReactNative.AsyncStorage.setItem(
+                  historyKey,
+                  JSON.stringify(history)
+                );
               }
             } else {
               await ReactNative.AsyncStorage.setItem(
@@ -194,8 +207,8 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         } catch (error) {}
       };
       this.renderFooter = () => {
-        var Chapter = this.props.Chapter;
-        var offset =
+        const Chapter = this.props.Chapter;
+        const offset =
           Chapter.chapter == null || Chapter.chapter.tags == null
             ? undefined
             : Chapter.chapter.tags.indexOf("韩漫");
@@ -234,7 +247,9 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
       this.onPageChange = (page) => {
         if (this.state.readMode === "horizontal") {
           if (this.web) {
-            this.web.injectJavaScript("window.horizontalGotoPage(" + page + ")");
+            this.web.injectJavaScript(
+              "window.horizontalGotoPage(" + page + ")"
+            );
           }
         } else if (this.web) {
           this.web.injectJavaScript("window.gotopage(" + page + ")");
@@ -248,7 +263,10 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
       this.onReadModeChange = () => {
         if (this._isMounted) {
           this.setState({
-            readMode: this.state.readMode === "horizontal" ? "vertical" : "horizontal",
+            readMode:
+              this.state.readMode === "horizontal"
+                ? "vertical"
+                : "horizontal",
           });
         }
       };
@@ -275,11 +293,14 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
       if (prevProps.route.params.id !== this.props.route.params.id) {
         this.initData();
       }
-      var previousChapter =
+      const previousChapter =
         prevProps.Chapter == null ? undefined : prevProps.Chapter.chapter;
-      var currentChapter =
+      const currentChapter =
         this.props.Chapter == null ? undefined : this.props.Chapter.chapter;
-      if (!this.props.Chapter.isLoading && previousChapter !== currentChapter) {
+      if (
+        !this.props.Chapter.isLoading &&
+        previousChapter !== currentChapter
+      ) {
         this.setViewHistory();
         this.setState({
           express: "off",
@@ -293,18 +314,17 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var self = this;
       this._isMounted = true;
-      var nav = this.props.navigation;
-      this._unsubscribe = nav.addListener("focus", function () {
-        if (self._isMounted) {
-          self.setState(
+      const nav = this.props.navigation;
+      this._unsubscribe = nav.addListener("focus", () => {
+        if (this._isMounted) {
+          this.setState(
             {
               reload: true,
             },
-            function () {
-              setTimeout(function () {
-                self.setState({
+            () => {
+              setTimeout(() => {
+                this.setState({
                   reload: false,
                 });
               }, 100);
@@ -312,28 +332,28 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
           );
         }
       });
-      ReactNative.AsyncStorage.getItem("shunt").then(function (storedShunt) {
-        if (self._isMounted) {
-          self.setState({
+      ReactNative.AsyncStorage.getItem("shunt").then((storedShunt) => {
+        if (this._isMounted) {
+          this.setState({
             currentShunt: parseInt(storedShunt != null ? storedShunt : 1),
           });
         }
       });
       this.initData();
       if (ReactNative.Platform.OS === "ios") {
-        StatusBarManager.getHeight(function (statusBar) {
-          self.setState({
+        StatusBarManager.getHeight((statusBar) => {
+          this.setState({
             statusBarHeight: statusBar.height,
           });
         });
       }
       if (ReactNative.Platform.OS === "android") {
-        volumeKeyModule.onKeyUpListener(function (event) {
+        volumeKeyModule.onKeyUpListener((event) => {
           if (event.keyCode === 24) {
-            self.onVolUp();
+            this.onVolUp();
           }
           if (event.keyCode === 25) {
-            self.onVolDown();
+            this.onVolDown();
           }
         });
       }
@@ -360,18 +380,19 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var readMode = state.readMode;
-      var initialPage = state.initialPage;
-      var currentShunt = state.currentShunt;
-      var express = state.express;
-      var props = this.props;
-      var Chapter = props.Chapter;
-      var Setting = props.Setting;
-      var deviceParam =
-        ReactNative.Platform.OS === "ios" ? "&device=" + ReactNative.Platform.OS : "";
-      var webUri =
+      const state = this.state;
+      const readMode = state.readMode;
+      const initialPage = state.initialPage;
+      const currentShunt = state.currentShunt;
+      const express = state.express;
+      const props = this.props;
+      const Chapter = props.Chapter;
+      const Setting = props.Setting;
+      const deviceParam =
+        ReactNative.Platform.OS === "ios"
+          ? "&device=" + ReactNative.Platform.OS
+          : "";
+      const webUri =
         state.webUrl +
         "&mode=" +
         readMode +
@@ -384,9 +405,9 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
         "&v=" +
         g.ad_cache_version +
         deviceParam;
-      var now = new Date();
-      var utcNow = new Date(now.toUTCString());
-      var timestamp = Math.floor(utcNow.getTime() / 1000);
+      const now = new Date();
+      const utcNow = new Date(now.toUTCString());
+      const timestamp = Math.floor(utcNow.getTime() / 1000);
       return React.createElement(
         ReactNative.View,
         {
@@ -394,7 +415,9 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
             styles.AndroidSafeArea,
             {
               paddingTop:
-                ReactNative.Platform.OS === "android" ? 0 : this.state.statusBarHeight,
+                ReactNative.Platform.OS === "android"
+                  ? 0
+                  : this.state.statusBarHeight,
             },
           ],
         },
@@ -428,9 +451,7 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
                   minHeight: 500,
                   minWidth: 1,
                 },
-                ref: function (webView) {
-                  return (self.web = webView);
-                },
+                ref: (webView) => (this.web = webView),
                 source: {
                   uri: webUri,
                   headers: {
@@ -439,23 +460,23 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
                     "User-Agent": g.ua,
                   },
                 },
-                onMessage: function (event) {
-                  return self.onMessage(JSON.parse(event.nativeEvent.data));
-                },
+                onMessage: (event) =>
+                  this.onMessage(JSON.parse(event.nativeEvent.data)),
                 injectedJavaScript: this.injectedJavaScript(),
                 scalesPageToFit: true,
                 scrollEnabled: true,
-                onShouldStartLoadWithRequest: function (request) {
-                  var shouldOpenExternally =
-                    ReactNative.Platform.OS !== "ios" || request.navigationType === "click";
+                onShouldStartLoadWithRequest: (request) => {
+                  const shouldOpenExternally =
+                    ReactNative.Platform.OS !== "ios" ||
+                    request.navigationType === "click";
                   if (
                     request.url.indexOf(endpoints.BASE_API) < 0 &&
                     shouldOpenExternally
                   ) {
-                    var url = request.url;
+                    const url = request.url;
                     ReactNative.Linking.openURL(url);
-                    if (self.web) {
-                      self.web.stopLoading();
+                    if (this.web) {
+                      this.web.stopLoading();
                     }
                     return false;
                   }
@@ -470,13 +491,11 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedChapterReaderScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Chapter: state.Chapter,
-        Setting: state.Setting,
-      };
-    },
+  const ConnectedChapterReaderScreen = reactRedux.connect(
+    (state) => ({
+      Chapter: state.Chapter,
+      Setting: state.Setting,
+    }),
     {
       chapter: chapterActions.chapter,
     }

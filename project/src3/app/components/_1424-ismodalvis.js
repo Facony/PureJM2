@@ -6,25 +6,25 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    navigation = r(d[9]),
-    reactRedux = r(d[10]),
-    BottomSheetModal = interopDefault(r(d[11])).default,
-    favoriteActions = r(d[12]),
-    historyActions = r(d[13]),
-    endpoints = r(d[14]),
-    lang = r(d[15]).lang,
-    colors = r(d[16]).colors,
-    CheckBox = interopDefault(r(d[17])).default,
-    windowDimensions = interopDefault(r(d[18])).default,
-    Icon = interopDefault(r(d[19])).default,
-    apiClient = interopDefault(r(d[20])).default,
-    formLib = r(d[21]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const navigation = r(d[9]);
+  const reactRedux = r(d[10]);
+  const BottomSheetModal = interopDefault(r(d[11])).default;
+  const favoriteActions = r(d[12]);
+  const historyActions = r(d[13]);
+  const endpoints = r(d[14]);
+  const lang = r(d[15]).lang;
+  const colors = r(d[16]).colors;
+  const CheckBox = interopDefault(r(d[17])).default;
+  const windowDimensions = interopDefault(r(d[18])).default;
+  const Icon = interopDefault(r(d[19])).default;
+  const apiClient = interopDefault(r(d[20])).default;
+  const formLib = r(d[21]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     mainContainer: {
       backgroundColor: colors.main,
       width: 150,
@@ -125,7 +125,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
         });
       };
       this.sendMoveFolder = () => {
-        var item = this.props.item;
+        const item = this.props.item;
         apiClient.fetchPost(
           endpoints.API_FAVORITE_FOLDER,
           {
@@ -134,9 +134,10 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
             aid: Number(item.id),
           },
           (response) => {
-            var message = response.data.msg;
-            var type = response.data.status === "fail" ? "danger" : "success";
-            var toastOptions = {
+            const message = response.data.msg;
+            const type =
+              response.data.status === "fail" ? "danger" : "success";
+            const toastOptions = {
               duration: 3000,
               style: {
                 padding: 0,
@@ -155,8 +156,8 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
         );
       };
       this.getLastViewData = async () => {
-        var storageKey = "last_viewed_chapter_" + this.props.item.id;
-        var lastViewed = await ReactNative.AsyncStorage.getItem(storageKey);
+        const storageKey = "last_viewed_chapter_" + this.props.item.id;
+        const lastViewed = await ReactNative.AsyncStorage.getItem(storageKey);
         if (lastViewed) {
           this.setState({
             last_viewed_chapter: lastViewed,
@@ -164,8 +165,8 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
         }
       };
       this.handleFav = () => {
-        var item = this.props.item;
-        var folderList = this.state.folder_list;
+        const item = this.props.item;
+        const folderList = this.state.folder_list;
         apiClient.fetchPost(
           endpoints.API_FAVORITE_LIST,
           {
@@ -173,8 +174,8 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           },
           (response) => {
             if (response.code === 401) {
-              var errorMessage = response.errorMsg;
-              var errorToastOptions = {
+              const errorMessage = response.errorMsg;
+              const errorToastOptions = {
                 duration: 3000,
                 style: {
                   padding: 0,
@@ -188,8 +189,8 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
               g.toastTop.show(errorMessage, errorToastOptions);
             }
             if (response.code === 200) {
-              var message = response.data.msg;
-              var toastOptions = {
+              const message = response.data.msg;
+              const toastOptions = {
                 duration: 3000,
                 style: {
                   padding: 0,
@@ -211,7 +212,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
                     endpoints.API_FAVORITE_LIST,
                     {},
                     (folderResponse) => {
-                      var folderListData = folderResponse.data.folder_list;
+                      const folderListData = folderResponse.data.folder_list;
                       this.setState({
                         folder_list: folderListData,
                       });
@@ -229,7 +230,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
         );
       };
       this.handleLike = () => {
-        var item = this.props.item;
+        const item = this.props.item;
         apiClient.fetchPost(
           endpoints.API_LIKE_DATA,
           {
@@ -237,8 +238,8 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           },
           (response) => {
             if (response.data.status === "success") {
-              var message = response.data.msg;
-              var toastOptions = {
+              const message = response.data.msg;
+              const toastOptions = {
                 duration: 3000,
                 style: {
                   padding: 0,
@@ -297,17 +298,17 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Favorite = this.props.Favorite;
-      var History = this.props.History;
+      const Favorite = this.props.Favorite;
+      const History = this.props.History;
       if (
         prevProps.Favorite.isAddOrRemoveLoading === true &&
         Favorite.isAddOrRemoveLoading === false &&
         this.state.actionId === this.props.item.id
       ) {
-        var result = Favorite.addOrRemoveResult;
-        var message =
+        const result = Favorite.addOrRemoveResult;
+        const message =
           result.code === 200 ? result.data.msg : result.errorMsg;
-        var toastOptions = {
+        const toastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -333,12 +334,12 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
         History.isRemoveHistoryLoading === false &&
         this.state.actionId === this.props.item.id
       ) {
-        var removeResult = History.removeHistoryResult;
-        var removeMessage =
+        const removeResult = History.removeHistoryResult;
+        const removeMessage =
           removeResult.code === 200
             ? removeResult.data.msg
             : removeResult.errorMsg;
-        var removeToastOptions = {
+        const removeToastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -373,30 +374,29 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var item = props.item;
-      var containerStyle = props.containerStyle;
-      var imageStyle = props.imageStyle;
-      var categoryStyle = props.categoryStyle;
-      var Setting = props.Setting;
-      var addOrRemoveFavorite = props.addOrRemoveFavorite;
-      var cardActionType = props.cardActionType;
-      var removeHistory = props.removeHistory;
-      var hideCategory = props.hideCategory;
-      var isPushStack = props.isPushStack;
-      var isEdit = props.isEdit;
-      var isFavorite = props.is_favorite;
-      var showUpdate = props.showUpdate;
-      var state = this.state;
-      var isModalVisible = state.isModalVisible;
-      var lastViewedChapter = state.last_viewed_chapter;
-      var pressedLike = state.pressed_Like;
-      var pressedFavorite = state.pressed_Favorite;
-      var folderList = state.folder_list;
-      var isFolderVisible = state.isFolderVisible;
-      var cancelText = "";
-      var confirmText = "";
+      const props = this.props;
+      const item = props.item;
+      const containerStyle = props.containerStyle;
+      const imageStyle = props.imageStyle;
+      const categoryStyle = props.categoryStyle;
+      const Setting = props.Setting;
+      const addOrRemoveFavorite = props.addOrRemoveFavorite;
+      const cardActionType = props.cardActionType;
+      const removeHistory = props.removeHistory;
+      const hideCategory = props.hideCategory;
+      const isPushStack = props.isPushStack;
+      const isEdit = props.isEdit;
+      const isFavorite = props.is_favorite;
+      const showUpdate = props.showUpdate;
+      const state = this.state;
+      const isModalVisible = state.isModalVisible;
+      const lastViewedChapter = state.last_viewed_chapter;
+      const pressedLike = state.pressed_Like;
+      const pressedFavorite = state.pressed_Favorite;
+      const folderList = state.folder_list;
+      const isFolderVisible = state.isFolderVisible;
+      let cancelText = "";
+      let confirmText = "";
       switch (cardActionType) {
         case "removeFavorite":
           cancelText = lang("沒事");
@@ -406,7 +406,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           cancelText = lang("沒事");
           confirmText = lang("刪除紀錄");
       }
-      var imageUrl = (function (comic) {
+      const imageUrl = ((comic) => {
         return comic.image && comic.image !== ""
           ? comic.image.startsWith("http://") ||
             comic.image.startsWith("https://")
@@ -418,35 +418,28 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
               "_3x4.jpg?v=" +
               comic.update_at;
       })(item);
-      var updatedAt = new Date(1000 * item.update_at);
-      var now = new Date();
-      var isRecentlyUpdated = updatedAt > new Date(now.getTime() - 259200000);
-      var isDarkMode = g.darkMode === "1";
+      const updatedAt = new Date(1000 * item.update_at);
+      const now = new Date();
+      const isRecentlyUpdated =
+        updatedAt > new Date(now.getTime() - 259200000);
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         React.Fragment,
         null,
         React.createElement(
           ReactNative.TouchableOpacity,
           {
-            onLongPress: function () {
-              return cardActionType && self.setModalState(true);
-            },
+            onLongPress: () => cardActionType && this.setModalState(true),
             underlayColor: "#E6E6E6",
             onPress: this.props.isEdit
-              ? function () {
-                  return self.onChangeCheck();
-                }
-              : function () {
-                  return self.onPressRow(item.id, isPushStack);
-                },
+              ? () => this.onChangeCheck()
+              : () => this.onPressRow(item.id, isPushStack),
           },
           React.createElement(
             BottomSheetModal,
             {
               isVisible: isFolderVisible,
-              onSwipeComplete: function () {
-                return self.setModalFileState(false);
-              },
+              onSwipeComplete: () => this.setModalFileState(false),
             },
             React.createElement(
               ReactNative.View,
@@ -461,9 +454,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
                 ReactNative.TouchableOpacity,
                 {
                   title: "Hide modal",
-                  onPress: function () {
-                    return self.setModalFileState(false);
-                  },
+                  onPress: () => this.setModalFileState(false),
                 },
                 React.createElement(
                   ReactNative.Text,
@@ -511,13 +502,13 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
                     value: lang("選擇資料夾"),
                   }),
                   folderList &&
-                    folderList.map(function (folder, index) {
-                      return React.createElement(formLib.Picker.Item, {
+                    folderList.map((folder, index) =>
+                      React.createElement(formLib.Picker.Item, {
                         key: index,
                         label: folder.name,
                         value: folder.FID,
-                      });
-                    })
+                      })
+                    )
                 ),
                 ReactNative.Platform.OS === "android" &&
                   React.createElement(
@@ -539,9 +530,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
                 style: {
                   width: 100,
                 },
-                onPress: function () {
-                  return self.sendMoveFolder();
-                },
+                onPress: () => this.sendMoveFolder(),
                 title: lang("確認"),
               })
             )
@@ -549,7 +538,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           React.createElement(
             ReactNative.View,
             {
-                            style: [
+              style: [
                 containerStyle || styles.listitem,
                 {
                   opacity: this.state.checked && isEdit ? 0.6 : 1,
@@ -756,9 +745,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
           BottomSheetModal,
           {
             isVisible: isModalVisible,
-            onSwipeComplete: function () {
-              return self.setModalState(false);
-            },
+            onSwipeComplete: () => this.setModalState(false),
             swipeDirection: ["up", "left", "right", "down"],
             useNativeDriver: true,
           },
@@ -774,12 +761,12 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
                   margin: 5,
                   width: 100,
                 },
-                onPress: function () {
-                  self.setState(
+                onPress: () => {
+                  this.setState(
                     {
                       actionId: item.id,
                     },
-                    function () {
+                    () => {
                       switch (cardActionType) {
                         case "removeFavorite":
                           addOrRemoveFavorite(
@@ -823,9 +810,7 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
                   margin: 5,
                   width: 100,
                 },
-                onPress: function () {
-                  return self.setModalState(false);
-                },
+                onPress: () => this.setModalState(false),
               },
               React.createElement(
                 ReactNative.Text,
@@ -846,14 +831,12 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedComicListItem = reactRedux.connect(
-    function (state) {
-      return {
-        Setting: state.Setting,
-        Favorite: state.Favorite,
-        History: state.History,
-      };
-    },
+  const ConnectedComicListItem = reactRedux.connect(
+    (state) => ({
+      Setting: state.Setting,
+      Favorite: state.Favorite,
+      History: state.History,
+    }),
     {
       favorite: favoriteActions.favorite,
       addOrRemoveFavorite: favoriteActions.addOrRemoveFavorite,

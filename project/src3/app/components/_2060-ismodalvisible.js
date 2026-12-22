@@ -6,23 +6,23 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    favoriteActions = r(d[9]),
-    Icon = interopDefault(r(d[10])).default,
-    reactRedux = r(d[11]),
-    endpoints = r(d[12]),
-    LoginModal = interopDefault(r(d[13])).default,
-    lang = r(d[14]).lang,
-    BottomSheetModal = interopDefault(r(d[15])).default,
-    mainStyle = r(d[16]).mainStyle,
-    formLib = r(d[17]),
-    colors = r(d[18]).colors,
-    apiClient = interopDefault(r(d[19])).default,
-    dividerModule = r(d[20]),
-    Toast = interopDefault(r(d[21])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const favoriteActions = r(d[9]);
+  const Icon = interopDefault(r(d[10])).default;
+  const reactRedux = r(d[11]);
+  const endpoints = r(d[12]);
+  const LoginModal = interopDefault(r(d[13])).default;
+  const lang = r(d[14]).lang;
+  const BottomSheetModal = interopDefault(r(d[15])).default;
+  const mainStyle = r(d[16]).mainStyle;
+  const formLib = r(d[17]);
+  const colors = r(d[18]).colors;
+  const apiClient = interopDefault(r(d[19])).default;
+  const dividerModule = r(d[20]);
+  const Toast = interopDefault(r(d[21])).default;
 
   // 收藏按钮及“选择收藏文件夹/标签”底部弹层：点击切换收藏，首次收藏时弹出文件夹与标签选择。
   class FavoriteToggleButton extends React.Component {
@@ -50,9 +50,9 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
         });
       };
       this.sendMoveFolder = () => {
-        var selected = this.state.selected;
-        var selectedTags = this.state.selectedTags;
-        var joinedTags = selectedTags.join(",");
+        const selected = this.state.selected;
+        const selectedTags = this.state.selectedTags;
+        const joinedTags = selectedTags.join(",");
         if (selected !== lang("選擇資料夾")) {
           apiClient.fetchPost(
             endpoints.API_FAVORITE_FOLDER,
@@ -62,9 +62,10 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
               aid: this.props.data.id,
             },
             (response) => {
-              var message = response.data.msg;
-              var type = response.data.status === "fail" ? "danger" : "success";
-              var toastOptions = {
+              const message = response.data.msg;
+              const type =
+                response.data.status === "fail" ? "danger" : "success";
+              const toastOptions = {
                 duration: 3000,
                 style: {
                   padding: 0,
@@ -93,9 +94,10 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
               tags: joinedTags,
             },
             (response) => {
-              var message = response.data.msg;
-              var type = response.data.status === "fail" ? "danger" : "success";
-              var toastOptions = {
+              const message = response.data.msg;
+              const type =
+                response.data.status === "fail" ? "danger" : "success";
+              const toastOptions = {
                 duration: 3000,
                 style: {
                   padding: 0,
@@ -118,9 +120,9 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
         }
       };
       this.selectAll = () => {
-        var selectAll = this.state.select_all;
-        var data = this.props.data;
-        var tags = selectAll
+        const selectAll = this.state.select_all;
+        const data = this.props.data;
+        const tags = selectAll
           ? []
           : [].concat(data.tags || [], data.author || []);
         this.setState({
@@ -129,10 +131,10 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
         });
       };
       this.selectTags = (tag) => {
-        var selectedTags = this.state.selectedTags;
-        var hotTags = this.state.hot_tags;
-        var nextTags = [].concat(selectedTags);
-        var index = nextTags.indexOf(tag);
+        const selectedTags = this.state.selectedTags;
+        const hotTags = this.state.hot_tags;
+        const nextTags = [].concat(selectedTags);
+        const index = nextTags.indexOf(tag);
         if (index === -1) {
           nextTags.push(tag);
         } else {
@@ -141,7 +143,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
         this.setState({
           selectedTags: nextTags,
         });
-        var allSelected = nextTags.length === hotTags.length;
+        const allSelected = nextTags.length === hotTags.length;
         this.setState({
           select_all: allSelected,
         });
@@ -154,10 +156,10 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var currentModalVisible = this.state.isModalFileVisible;
-      var props = this.props;
-      var Favorite = props.Favorite;
-      var Member = props.Member;
+      const currentModalVisible = this.state.isModalFileVisible;
+      const props = this.props;
+      const Favorite = props.Favorite;
+      const Member = props.Member;
       if (
         prevProps.Favorite.isAddOrRemoveLoading === true &&
         !Favorite.isAddOrRemoveLoading &&
@@ -168,11 +170,11 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
             loading: false,
           },
           () => {
-            var message =
+            const message =
               Favorite.addOrRemoveResult.code === 200
                 ? Favorite.addOrRemoveResult.data.msg
                 : Favorite.addOrRemoveResult.errorMsg;
-            var toastOptions = {
+            const toastOptions = {
               duration: 3000,
               style: {
                 padding: 0,
@@ -209,12 +211,12 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
         prevProps.Member.isMoveFolderLoading &&
         !Member.isMoveFolderLoading
       ) {
-        var message =
+        const message =
           Member.moveFolderInfo.code === 200
             ? Member.moveFolderInfo.data.msg
             : Member.moveFolderInfo.errorMsg;
-        var type = Member.moveFolderInfo.code !== 200 ? "danger" : "success";
-        var toastOptions = {
+        const type = Member.moveFolderInfo.code !== 200 ? "danger" : "success";
+        const toastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -230,7 +232,10 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
         }
         g.toastTop.show(message, toastOptions);
       }
-      if (prevState.isModalFileVisible === true && currentModalVisible === false) {
+      if (
+        prevState.isModalFileVisible === true &&
+        currentModalVisible === false
+      ) {
         this.setState({
           selected: lang("選擇資料夾"),
           selectedTags: [],
@@ -239,23 +244,22 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var addOrRemoveFavorite = props.addOrRemoveFavorite;
-      var Favorite = props.Favorite;
-      var size = props.size;
-      var containerStyle = props.containerStyle;
-      var textStyle = props.textStyle;
-      var iconStyle = props.iconStyle;
-      var data = props.data;
-      var color = props.color;
-      var Member = props.Member;
-      var style = props.style;
-      var state = this.state;
-      var isModalFileVisible = state.isModalFileVisible;
-      var folderList = state.folder_list;
-      var selectAll = state.select_all;
-      var hotTags = state.hot_tags;
+      const props = this.props;
+      const addOrRemoveFavorite = props.addOrRemoveFavorite;
+      const Favorite = props.Favorite;
+      const size = props.size;
+      const containerStyle = props.containerStyle;
+      const textStyle = props.textStyle;
+      const iconStyle = props.iconStyle;
+      const data = props.data;
+      const color = props.color;
+      const Member = props.Member;
+      const style = props.style;
+      const state = this.state;
+      const isModalFileVisible = state.isModalFileVisible;
+      const folderList = state.folder_list;
+      const selectAll = state.select_all;
+      const hotTags = state.hot_tags;
       return React.createElement(
         React.Fragment,
         null,
@@ -272,7 +276,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
                   endpoints.API_FAVORITE_LIST,
                   {},
                   (response) => {
-                    var folderList = response.data.folder_list;
+                    const folderList = response.data.folder_list;
                     this.setState({
                       folder_list: folderList,
                     });
@@ -349,14 +353,10 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
           BottomSheetModal,
           {
             isVisible: isModalFileVisible,
-            onSwipeComplete: function () {
-              return self.setModalFileState(false);
-            },
+            onSwipeComplete: () => this.setModalFileState(false),
           },
           React.createElement(Toast, {
-            ref: function (toast) {
-              return (self.toast = toast);
-            },
+            ref: (toast) => (this.toast = toast),
             placement: "top",
           }),
           React.createElement(
@@ -372,9 +372,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
               ReactNative.TouchableOpacity,
               {
                 title: "Hide modal",
-                onPress: function () {
-                  return self.setModalFileState(false);
-                },
+                onPress: () => this.setModalFileState(false),
               },
               React.createElement(
                 ReactNative.Text,
@@ -419,13 +417,13 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
                   value: lang("選擇資料夾"),
                 }),
                 folderList &&
-                  folderList.map(function (folder, index) {
-                    return React.createElement(formLib.Picker.Item, {
+                  folderList.map((folder, index) =>
+                    React.createElement(formLib.Picker.Item, {
                       key: index,
                       label: folder.name,
                       value: folder.FID,
-                    });
-                  })
+                    })
+                  )
               ),
               ReactNative.Platform.OS === "android" &&
                 React.createElement(
@@ -488,8 +486,8 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
                     flexWrap: "wrap",
                   },
                 },
-                hotTags.map(function (tag, index) {
-                  var isSelected = self.state.selectedTags.includes(tag);
+                hotTags.map((tag, index) => {
+                  const isSelected = this.state.selectedTags.includes(tag);
                   return React.createElement(
                     ReactNative.TouchableOpacity,
                     {
@@ -513,9 +511,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
                               backgroundColor: "white",
                             },
                       ],
-                      onPress: function () {
-                        return self.selectTags(tag);
-                      },
+                      onPress: () => this.selectTags(tag),
                     },
                     React.createElement(
                       ReactNative.Text,
@@ -537,9 +533,7 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
             React.createElement(
               ReactNative.TouchableOpacity,
               {
-                onPress: function () {
-                  return self.sendMoveFolder();
-                },
+                onPress: () => this.sendMoveFolder(),
                 style: {
                   width: "100%",
                   backgroundColor: colors.secondary,
@@ -564,13 +558,11 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedFavoriteToggleButton = reactRedux.connect(
-    function (state) {
-      return {
-        Favorite: state.Favorite,
-        Member: state.Member,
-      };
-    },
+  const ConnectedFavoriteToggleButton = reactRedux.connect(
+    (state) => ({
+      Favorite: state.Favorite,
+      Member: state.Member,
+    }),
     {
       addOrRemoveFavorite: favoriteActions.addOrRemoveFavorite,
     }

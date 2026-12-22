@@ -6,22 +6,22 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    progressModule = r(d[8]),
-    windowDimensions = interopDefault(r(d[9])).default,
-    appMeta = r(d[10]),
-    reactRedux = r(d[11]),
-    colors = r(d[12]).colors,
-    reactNativeFs = interopDefault(r(d[13])).default,
-    zipTools = r(d[14]),
-    Restart = interopDefault(r(d[15])).default,
-    apkInstaller = interopDefault(r(d[16])).default,
-    lang = r(d[17]).lang;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const progressModule = r(d[8]);
+  const windowDimensions = interopDefault(r(d[9])).default;
+  const appMeta = r(d[10]);
+  const reactRedux = r(d[11]);
+  const colors = r(d[12]).colors;
+  const reactNativeFs = interopDefault(r(d[13])).default;
+  const zipTools = r(d[14]);
+  const Restart = interopDefault(r(d[15])).default;
+  const apkInstaller = interopDefault(r(d[16])).default;
+  const lang = r(d[17]).lang;
 
-  var UPDATE_ZIP_PATH = reactNativeFs.CachesDirectoryPath + "/update.zip";
+  const UPDATE_ZIP_PATH = reactNativeFs.CachesDirectoryPath + "/update.zip";
 
   // 应用更新页：展示版本与更新说明，支持热更新包下载解压重启或下载 APK 安装。
   class AppUpdateScreen extends React.Component {
@@ -34,7 +34,7 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
         updating: false,
       };
       this.downloadHotUpdate = () => {
-        var Setting = this.props.Setting;
+        const Setting = this.props.Setting;
         this.setState({
           updating: true,
         });
@@ -43,7 +43,9 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
             fromUrl: Setting.info.bundle_url,
             toFile: UPDATE_ZIP_PATH,
             progress: (progress) => {
-              var ratio = (progress.bytesWritten / progress.contentLength).toFixed(2);
+              const ratio = (
+                progress.bytesWritten / progress.contentLength
+              ).toFixed(2);
               this.setState({
                 updatingProgress: ratio,
               });
@@ -54,11 +56,11 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
             if (result.statusCode == 200) {
               zipTools
                 .unzip(UPDATE_ZIP_PATH, reactNativeFs.DocumentDirectoryPath)
-                .then(function () {
+                .then(() => {
                   reactNativeFs.unlink(UPDATE_ZIP_PATH);
                   Restart.Restart();
                 })
-                .catch(function (error) {
+                .catch((error) => {
                   alert(error);
                   console.error(error);
                 });
@@ -72,13 +74,15 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
           this.setState({
             downloading: true,
           });
-          var apkPath = reactNativeFs.CachesDirectoryPath + "/comic18.apk";
+          const apkPath = reactNativeFs.CachesDirectoryPath + "/comic18.apk";
           reactNativeFs
             .downloadFile({
               fromUrl: this.props.Setting.info.download_url,
               toFile: apkPath,
               progress: (progress) => {
-                var ratio = (progress.bytesWritten / progress.contentLength).toFixed(2);
+                const ratio = (
+                  progress.bytesWritten / progress.contentLength
+                ).toFixed(2);
                 this.setState({
                   downloadProgress: ratio,
                 });
@@ -101,13 +105,16 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
       this.deletePrePackage = () => {
         reactNativeFs
           .unlink(reactNativeFs.DocumentDirectoryPath)
-          .then(function () {})
-          .catch(function () {});
+          .then(() => {})
+          .catch(() => {});
       };
     }
 
     componentDidMount() {
-      ReactNative.BackHandler.addEventListener("hardwareBackPress", this.handleBackButton);
+      ReactNative.BackHandler.addEventListener(
+        "hardwareBackPress",
+        this.handleBackButton
+      );
       this.deletePrePackage();
     }
 
@@ -127,10 +134,9 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var Setting = this.props.Setting;
-      var currentDate = new Date();
-      var ProgressBar = progressModule.ProgressBar;
+      const Setting = this.props.Setting;
+      const currentDate = new Date();
+      const ProgressBar = progressModule.ProgressBar;
       return React.createElement(
         ReactNative.View,
         {
@@ -205,9 +211,7 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
                   },
                 },
                 React.createElement(ReactNative.Button, {
-                  onPress: function () {
-                    return self.downloadHotUpdate();
-                  },
+                  onPress: () => this.downloadHotUpdate(),
                   style: {
                     color: "black",
                   },
@@ -262,9 +266,7 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
               },
               React.createElement(ReactNative.Button, {
                 title: lang("下載點1"),
-                onPress: function () {
-                  self.downloadApk();
-                },
+                onPress: () => this.downloadApk(),
                 color: "" + colors.secondary,
               })
             ),
@@ -304,9 +306,9 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
                 },
                 React.createElement(ReactNative.Button, {
                   title: lang("下載點2"),
-                  onPress: function () {
+                  onPress: () => {
                     ReactNative.Linking.openURL(Setting.info.app_landing_page);
-                    self.deletePrePackage();
+                    this.deletePrePackage();
                   },
                   color: "" + colors.secondary,
                 })
@@ -375,10 +377,11 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedAppUpdateScreen = reactRedux.connect(function (state) {
-    return {
+  const ConnectedAppUpdateScreen = reactRedux.connect(
+    (state) => ({
       Setting: state.Setting,
-    };
-  }, {})(AppUpdateScreen);
+    }),
+    {}
+  )(AppUpdateScreen);
   e.default = ConnectedAppUpdateScreen;
 }

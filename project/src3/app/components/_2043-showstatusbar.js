@@ -6,33 +6,33 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[8]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[9]),
-    largeList = r(d[10]),
-    FastImage = interopDefault(r(d[11])).default,
-    listFooterComponents = r(d[12]),
-    windowDimensions = interopDefault(r(d[13])).default,
-    colors = r(d[14]).colors,
-    BannerCarousel = interopDefault(r(d[15])).default,
-    reactRedux = r(d[16]),
-    videoActions = r(d[17]),
-    endpoints = r(d[18]),
-    utils = interopDefault(r(d[19])).default,
-    VideoListItem = interopDefault(r(d[20])).default,
-    LoadingSpinner = interopDefault(r(d[21])).default,
-    AdBanner = interopDefault(r(d[22])).default,
-    lang = r(d[23]).lang,
-    AppHeader = interopDefault(r(d[24])).default,
-    theme = r(d[25]),
-    apiClient = interopDefault(r(d[26])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[8]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[9]);
+  const largeList = r(d[10]);
+  const FastImage = interopDefault(r(d[11])).default;
+  const listFooterComponents = r(d[12]);
+  const windowDimensions = interopDefault(r(d[13])).default;
+  const colors = r(d[14]).colors;
+  const BannerCarousel = interopDefault(r(d[15])).default;
+  const reactRedux = r(d[16]);
+  const videoActions = r(d[17]);
+  const endpoints = r(d[18]);
+  const utils = interopDefault(r(d[19])).default;
+  const VideoListItem = interopDefault(r(d[20])).default;
+  const LoadingSpinner = interopDefault(r(d[21])).default;
+  const AdBanner = interopDefault(r(d[22])).default;
+  const lang = r(d[23]).lang;
+  const AppHeader = interopDefault(r(d[24])).default;
+  const theme = r(d[25]);
+  const apiClient = interopDefault(r(d[26])).default;
 
-  var listParams = {
+  const listParams = {
     page: 1,
   };
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     headerLeft: {
       paddingTop: 10,
       paddingRight: 15,
@@ -88,19 +88,23 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
   class VideoListScreen extends React.Component {
     constructor(props) {
       super(props);
-      var params = props.route == null ? undefined : props.route.params;
+      const params = props.route == null ? undefined : props.route.params;
       this.state = {
         showStatusBar: true,
         isAllLoaded: false,
         showBanner: true,
         video_type:
-          params == null || params.video_type == null ? "movie" : params.video_type,
+          params == null || params.video_type == null
+            ? "movie"
+            : params.video_type,
         search_query:
-          params == null || params.search_query == null ? "" : params.search_query,
+          params == null || params.search_query == null
+            ? ""
+            : params.search_query,
         latestHanime: [],
       };
       this.pressTag = (tag) => {
-        var update = {};
+        const update = {};
         if (tag.video_type) {
           update.video_type = tag.video_type;
         }
@@ -113,17 +117,17 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
         await this.FlatListRef.endLoading();
       };
       this.onEndReach = () => {
-        var props = this.props;
-        var Videos = props.Videos;
-        var videos = props.videos;
-        var videoType = this.state.video_type;
-        var searchQuery = this.state.search_query;
+        const props = this.props;
+        const Videos = props.Videos;
+        const videos = props.videos;
+        const videoType = this.state.video_type;
+        const searchQuery = this.state.search_query;
         if (this.state.isAllLoaded || Videos.isLoading) {
           return;
         }
-        var loadedCount =
+        const loadedCount =
           Videos.videos == null ? undefined : Videos.videos.list.length;
-        var total = Videos.videos == null ? undefined : Videos.videos.total;
+        const total = Videos.videos == null ? undefined : Videos.videos.total;
         if (loadedCount >= parseInt(total, 10)) {
           this.setState({
             isAllLoaded: true,
@@ -136,12 +140,12 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
         }
       };
       this.renderHeader = () => {
-        var searchQuery = this.state.search_query;
-        var videoType = this.state.video_type;
-        var latestHanime = this.state.latestHanime;
-        var nav = this.props.navigation;
-        var isDarkMode = theme.isDarkMode();
-        var categoryTitle =
+        const searchQuery = this.state.search_query;
+        const videoType = this.state.video_type;
+        const latestHanime = this.state.latestHanime;
+        const nav = this.props.navigation;
+        const isDarkMode = theme.isDarkMode();
+        const categoryTitle =
           videoType === "movie"
             ? lang("成人小電影")
             : videoType === "mosaic"
@@ -203,12 +207,12 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
                     paddingHorizontal: 3,
                   },
                 },
-                latestHanime.map(function (item, index) {
-                  return React.createElement(
+                latestHanime.map((item, index) =>
+                  React.createElement(
                     ReactNative.TouchableOpacity,
                     {
                       key: index,
-                      onPress: function () {
+                      onPress: () => {
                         nav.navigate("VideoView", {
                           id: item.id,
                           video_type: "video",
@@ -240,8 +244,8 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
                       },
                       item == null ? undefined : item.title
                     )
-                  );
-                })
+                  )
+                )
               )
             ),
           React.createElement(
@@ -268,12 +272,12 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
         );
       };
       this.renderIndexPath = (indexPath) => {
-        var row = indexPath.row;
-        var props = this.props;
-        var Setting = props.Setting;
-        var Videos = props.Videos;
-        var videoType = this.state.video_type;
-        var isDarkMode = g.darkMode === "1";
+        const row = indexPath.row;
+        const props = this.props;
+        const Setting = props.Setting;
+        const Videos = props.Videos;
+        const videoType = this.state.video_type;
+        const isDarkMode = g.darkMode === "1";
         if (row > 0 && row % 5 == 0) {
           return React.createElement(
             ReactNative.View,
@@ -290,12 +294,12 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
             })
           );
         }
-        var groupedVideos = utils.modifyData(Videos.videos.list, 2);
-        var cards =
+        const groupedVideos = utils.modifyData(Videos.videos.list, 2);
+        const cards =
           groupedVideos &&
           groupedVideos[row] &&
-          groupedVideos[row].map(function (item, index) {
-            return React.createElement(VideoListItem, {
+          groupedVideos[row].map((item, index) =>
+            React.createElement(VideoListItem, {
               pressTag: this.pressTag,
               Setting,
               key: index,
@@ -313,8 +317,8 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
                     color: colors.textPrimaryDark,
                   }
                 : {},
-            });
-          }, this);
+            })
+          );
         return React.createElement(
           ReactNative.View,
           {
@@ -330,14 +334,14 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
         );
       };
       this.initData = () => {
-        var props = this.props;
-        var nav = props.navigation;
-        var videos = props.videos;
-        var state = this.state;
-        var videoType = state.video_type;
-        var searchQuery = state.search_query;
-        var showStatusBar = state.showStatusBar;
-        var latestHanime = state.latestHanime;
+        const props = this.props;
+        const nav = props.navigation;
+        const videos = props.videos;
+        const state = this.state;
+        const videoType = state.video_type;
+        const searchQuery = state.search_query;
+        const showStatusBar = state.showStatusBar;
+        const latestHanime = state.latestHanime;
         videos(
           endpoints.API_VIDEOS_LIST,
           {
@@ -374,21 +378,25 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps, prevState) {
-      var route = this.props.route;
-      var Videos = this.props.Videos;
+      const route = this.props.route;
+      const Videos = this.props.Videos;
       if (!Videos.isLoading) {
-        var state = this.state;
-        var videoType = state.video_type;
-        var searchQuery = state.search_query;
-        var prevVideoType = prevState.video_type;
-        var prevQuery = prevState.search_query;
+        const state = this.state;
+        const videoType = state.video_type;
+        const searchQuery = state.search_query;
+        const prevVideoType = prevState.video_type;
+        const prevQuery = prevState.search_query;
         if (videoType !== prevVideoType || searchQuery !== prevQuery) {
           this.initData();
         }
-        var params = route.params != null ? route.params : {};
+        const params = route.params != null ? route.params : {};
         if (
-          (params.video_type !== undefined || params.search_query !== undefined) &&
-          !(params.video_type === videoType && params.search_query === searchQuery)
+          (params.video_type !== undefined ||
+            params.search_query !== undefined) &&
+          !(
+            params.video_type === videoType &&
+            params.search_query === searchQuery
+          )
         ) {
           this.setState(
             {
@@ -414,22 +422,24 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var isAllLoaded = state.isAllLoaded;
-      var videoType = state.video_type;
-      var searchQuery = state.search_query;
-      var props = this.props;
-      var Videos = props.Videos;
-      var route = props.route;
-      var list = Videos == null || Videos.videos == null ? undefined : Videos.videos.list;
-      var data = [
+      const state = this.state;
+      const isAllLoaded = state.isAllLoaded;
+      const videoType = state.video_type;
+      const searchQuery = state.search_query;
+      const props = this.props;
+      const Videos = props.Videos;
+      const route = props.route;
+      const list =
+        Videos == null || Videos.videos == null
+          ? undefined
+          : Videos.videos.list;
+      const data = [
         {
           items: utils.modifyData(list, 2),
         },
       ];
-      var isDarkMode = g.darkMode === "1";
-      var tabs = [
+      const isDarkMode = g.darkMode === "1";
+      const tabs = [
         {
           label: lang("成人小電影"),
           videoType: "movie",
@@ -489,19 +499,19 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
             {
               style: styles.headerTab,
             },
-            tabs.map(function (tab) {
-              var label = tab.label;
-              var tabVideoType = tab.videoType;
-              var tabQuery = tab.query;
-              var isActive =
+            tabs.map((tab) => {
+              const label = tab.label;
+              const tabVideoType = tab.videoType;
+              const tabQuery = tab.query;
+              const isActive =
                 videoType === tabVideoType &&
                 (tabQuery ? searchQuery === tabQuery : searchQuery === "");
               return React.createElement(
                 ReactNative.TouchableOpacity,
                 {
                   key: label,
-                  onPress: function () {
-                    return self.setState({
+                  onPress: () => {
+                    return this.setState({
                       video_type: tabVideoType,
                       search_query: tabQuery,
                     });
@@ -531,13 +541,11 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
               style: {
                 flex: 1,
               },
-              ref: function (listRef) {
-                return (self.FlatListRef = listRef);
-              },
+              ref: (listRef) => (this.FlatListRef = listRef),
               data,
               renderHeader: this.renderHeader,
-              renderFooter: function () {
-                return React.createElement(
+              renderFooter: () =>
+                React.createElement(
                   ReactNative.View,
                   null,
                   React.createElement(
@@ -565,11 +573,10 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
                     height: (windowDimensions.window.width / 300) * 250,
                     group: "app_movies_bottom",
                   })
-                );
-              },
-              heightForIndexPath: function (indexPath) {
-                var row = indexPath.row;
-                var rowHeight =
+                ),
+              heightForIndexPath: (indexPath) => {
+                const row = indexPath.row;
+                const rowHeight =
                   row > 0 && row % 5 == 0
                     ? ReactNative.Platform.OS === "android"
                       ? 16.7 * ReactNative.PixelRatio.get()
@@ -586,9 +593,9 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
               allLoaded: isAllLoaded,
               onLoading: this.onEndReach,
               refreshHeader: listFooterComponents.ChineseWithLastDateHeader,
-              onRefresh: function () {
-                setTimeout(function () {
-                  return self.initData();
+              onRefresh: () => {
+                setTimeout(() => {
+                  return this.initData();
                 }, 500);
               },
             }),
@@ -602,13 +609,11 @@ export default function __module_2043__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedVideoListScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Setting: state.Setting,
-        Videos: state.Videos,
-      };
-    },
+  const ConnectedVideoListScreen = reactRedux.connect(
+    (state) => ({
+      Setting: state.Setting,
+      Videos: state.Videos,
+    }),
     {
       videos: videoActions.videos,
     }

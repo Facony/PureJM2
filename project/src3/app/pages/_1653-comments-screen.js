@@ -6,26 +6,26 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Icon = interopDefault(r(d[8])).default,
-    navigation = r(d[9]),
-    ForumPostListItem = interopDefault(r(d[10])).default,
-    InlinePromo = interopDefault(r(d[11])).default,
-    CommentFooterInput = interopDefault(r(d[12])).default,
-    endpoints = r(d[13]),
-    reactRedux = r(d[14]),
-    forumActions = r(d[15]),
-    FastImage = interopDefault(r(d[16])).default,
-    LoginModal = interopDefault(r(d[17])).default,
-    ReplyInput = interopDefault(r(d[18])).default,
-    LoadingSpinner = interopDefault(r(d[19])).default,
-    colors = r(d[20]).colors,
-    lang = r(d[21]).lang;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Icon = interopDefault(r(d[8])).default;
+  const navigation = r(d[9]);
+  const ForumPostListItem = interopDefault(r(d[10])).default;
+  const InlinePromo = interopDefault(r(d[11])).default;
+  const CommentFooterInput = interopDefault(r(d[12])).default;
+  const endpoints = r(d[13]);
+  const reactRedux = r(d[14]);
+  const forumActions = r(d[15]);
+  const FastImage = interopDefault(r(d[16])).default;
+  const LoginModal = interopDefault(r(d[17])).default;
+  const ReplyInput = interopDefault(r(d[18])).default;
+  const LoadingSpinner = interopDefault(r(d[19])).default;
+  const colors = r(d[20]).colors;
+  const lang = r(d[21]).lang;
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     loadMoreButton: {
       padding: 10,
       backgroundColor: colors.secondary,
@@ -61,17 +61,16 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         });
       };
       this.renderItem = (renderProps) => {
-        var self = this;
-        var item = renderProps.item;
-        var index = renderProps.index;
-        var props = this.props;
-        var hideReplyInput = props.hideReplyInput;
-        var commentOpenModal = props.commentOpenModal;
-        var Setting = props.Setting;
-        var Member = props.Member;
-        var Forum = props.Forum;
-        var isDarkMode = g.darkMode === "1";
-        var avatarBasePath = Setting.info.img_host + "/media/users/";
+        const item = renderProps.item;
+        const index = renderProps.index;
+        const props = this.props;
+        const hideReplyInput = props.hideReplyInput;
+        const commentOpenModal = props.commentOpenModal;
+        const Setting = props.Setting;
+        const Member = props.Member;
+        const Forum = props.Forum;
+        const isDarkMode = g.darkMode === "1";
+        const avatarBasePath = Setting.info.img_host + "/media/users/";
         return React.createElement(
           ReactNative.View,
           {
@@ -101,14 +100,14 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
           }),
           item.replys &&
             item.replys.length > 0 &&
-            item.replys.map(function (reply, replyIndex) {
-              return React.createElement(ForumPostListItem, {
+            item.replys.map((reply, replyIndex) =>
+              React.createElement(ForumPostListItem, {
                 avatarBasePath,
                 key: replyIndex,
                 item: reply,
                 isReply: true,
-              });
-            }),
+              })
+            ),
           !hideReplyInput && commentOpenModal
             ? React.createElement(
                 ReactNative.TouchableOpacity,
@@ -127,13 +126,12 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
                         }
                       : {},
                   ],
-                  onPress: function () {
-                    return Member.isLogin === true
+                  onPress: () =>
+                    Member.isLogin === true
                       ? navigation.navigate("CommentModal", {
                           aid: item.AID,
                         })
-                      : self.toggleLoginModal();
-                  },
+                      : this.toggleLoginModal(),
                 },
                 React.createElement(ReactNative.TextInput, {
                   editable: false,
@@ -200,11 +198,10 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
                   React.createElement(
                     ReactNative.TouchableOpacity,
                     {
-                      onPress: function () {
-                        return Member.isLogin
-                          ? self.sendComment(item)
-                          : self.toggleLoginModal();
-                      },
+                      onPress: () =>
+                        Member.isLogin
+                          ? this.sendComment(item)
+                          : this.toggleLoginModal(),
                       disabled: Forum.isCommentResultLoading,
                     },
                     React.createElement(
@@ -237,7 +234,7 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         });
       };
       this.renderFooter = () => {
-        var footerStyle = this.props.footerInputContainerStyle;
+        const footerStyle = this.props.footerInputContainerStyle;
         return React.createElement(CommentFooterInput, {
           initData: () => this.initData(),
           aid: this.props.aid,
@@ -247,13 +244,13 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         });
       };
       this.initData = () => {
-        var props = this.props;
-        var forum = props.forum;
-        var mode = props.mode;
-        var aid = props.aid;
-        var uid = props.uid;
-        var bid = props.bid;
-        var params = {
+        const props = this.props;
+        const forum = props.forum;
+        const mode = props.mode;
+        const aid = props.aid;
+        const uid = props.uid;
+        const bid = props.bid;
+        const params = {
           page: 1,
           mode,
         };
@@ -272,18 +269,17 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
             page: 1,
             list: [],
           },
-          function () {
-            return forum(endpoints.API_FORUM_LIST, params, true);
-          }
+          () => forum(endpoints.API_FORUM_LIST, params, true)
         );
       };
       this.sendComment = (item, explicitText) => {
-        var props = this.props;
-        var comment = props.comment;
-        var aid = props.aid;
-        var bid = props.bid;
-        var payload = {
-          comment: explicitText != null ? explicitText : this.state.commentText,
+        const props = this.props;
+        const comment = props.comment;
+        const aid = props.aid;
+        const bid = props.bid;
+        const payload = {
+          comment:
+            explicitText != null ? explicitText : this.state.commentText,
         };
         if (aid) {
           payload.aid = aid;
@@ -317,12 +313,12 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         );
       };
       this.renderLoadMore = () => {
-        var props = this.props;
-        var isBlogView = props.isBlogView;
-        var isMemberSite = props.isMemberSite;
-        var Forum = props.Forum;
-        var isLoadFinishedAll = this.state.isLoadFinishedAll;
-        var isDarkMode = g.darkMode === "1";
+        const props = this.props;
+        const isBlogView = props.isBlogView;
+        const isMemberSite = props.isMemberSite;
+        const Forum = props.Forum;
+        const isLoadFinishedAll = this.state.isLoadFinishedAll;
+        const isDarkMode = g.darkMode === "1";
         if (!isMemberSite || isLoadFinishedAll || Forum.isLoading) {
           if (
             isMemberSite &&
@@ -432,13 +428,13 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         );
       };
       this.handleLoadMore = () => {
-        var props = this.props;
-        var forum = props.forum;
-        var mode = props.mode;
-        var aid = props.aid;
-        var uid = props.uid;
-        var bid = props.bid;
-        var params = {
+        const props = this.props;
+        const forum = props.forum;
+        const mode = props.mode;
+        const aid = props.aid;
+        const uid = props.uid;
+        const bid = props.bid;
+        const params = {
           page: this.state.page + 1,
           mode,
         };
@@ -461,13 +457,13 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         }
       };
       this.onEndReached = () => {
-        var props = this.props;
-        var forum = props.forum;
-        var mode = props.mode;
-        var aid = props.aid;
-        var uid = props.uid;
-        var bid = props.bid;
-        var params = {
+        const props = this.props;
+        const forum = props.forum;
+        const mode = props.mode;
+        const aid = props.aid;
+        const uid = props.uid;
+        const bid = props.bid;
+        const params = {
           page: this.state.page + 1,
           mode,
         };
@@ -527,14 +523,13 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var self = this;
-      var Forum = this.props.Forum;
+      const Forum = this.props.Forum;
       if (
         prevProps.Forum.isLoading &&
         !Forum.isLoading &&
         this.state.isLoading === true
       ) {
-        var nextList =
+        const nextList =
           this.state.list.length !== parseInt(Forum.forumList.total, 10)
             ? this.state.list.concat(Forum.forumList.list)
             : this.state.list;
@@ -559,11 +554,11 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
         !Forum.isCommentResultLoading &&
         this.state.isCommentResultLoading === true
       ) {
-        var message =
+        const message =
           Forum.commentResult.code === 200
             ? Forum.commentResult.data.msg
             : Forum.commentResult.errorMsg;
-        var toastOptions = {
+        const toastOptions = {
           duration: 3000,
           style: {
             padding: 0,
@@ -583,27 +578,27 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
             isCommentResultLoading: false,
             list: [],
           },
-          function () {
-            self.initData();
+          () => {
+            this.initData();
           }
         );
       }
-      var favOnEnd = this.props.favOnEnd;
+      const favOnEnd = this.props.favOnEnd;
       if (favOnEnd && !prevProps.favOnEnd === favOnEnd) {
         this.setState({
           onEnd: true,
         });
-        setTimeout(function () {
-          self.onEndReached();
+        setTimeout(() => {
+          this.onEndReached();
         }, 1000);
       }
-      var commentOnEnd = this.props.commentOnEnd;
+      const commentOnEnd = this.props.commentOnEnd;
       if (commentOnEnd && !prevProps.commentOnEnd === commentOnEnd) {
         this.setState({
           commentOnEnd: true,
         });
-        setTimeout(function () {
-          self.onEndReached();
+        setTimeout(() => {
+          this.onEndReached();
         }, 1000);
       }
       if (this.props.bid && this.props.bid !== prevProps.bid) {
@@ -616,15 +611,14 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var hideFooter = props.hideFooter;
-      var listHeaderComponent = props.listHeaderComponent;
-      var scrollEnabled = props.scrollEnabled;
-      var Forum = props.Forum;
-      var scroll = props.scroll;
-      var isDarkMode = g.darkMode === "1";
-      var hasList = this.state.list.length > 0 && this.state.list[0];
+      const props = this.props;
+      const hideFooter = props.hideFooter;
+      const listHeaderComponent = props.listHeaderComponent;
+      const scrollEnabled = props.scrollEnabled;
+      const Forum = props.Forum;
+      const scroll = props.scroll;
+      const isDarkMode = g.darkMode === "1";
+      const hasList = this.state.list.length > 0 && this.state.list[0];
       return React.createElement(
         ReactNative.View,
         {
@@ -664,17 +658,13 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
                   ? listHeaderComponent
                   : React.createElement(React.Fragment, null),
               renderItem: this.renderItem,
-              keyExtractor: function (item, index) {
-                return item.CID + "_" + item.UID + index;
-              },
+              keyExtractor: (item, index) => item.CID + "_" + item.UID + index,
               onEndReached: this.onEndReached,
               onEndReachedThreshold: 0.3,
-              onMomentumScrollBegin: function () {
-                self.onEndReachedCalledDuringMomentum = false;
+              onMomentumScrollBegin: () => {
+                this.onEndReachedCalledDuringMomentum = false;
               },
-              ListFooterComponent: function () {
-                return self.renderLoadMore();
-              },
+              ListFooterComponent: () => this.renderLoadMore(),
               contentContainerStyle: {
                 paddingBottom: 20,
               },
@@ -705,7 +695,7 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
                       useNativeDriver: true,
                     }
                   )
-                : function () {},
+                : () => {},
             })
           ),
         !(this.state.list.length > 0) &&
@@ -742,14 +732,12 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedCommentsScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Forum: state.Forum,
-        Setting: state.Setting,
-        Member: state.Member,
-      };
-    },
+  const ConnectedCommentsScreen = reactRedux.connect(
+    (state) => ({
+      Forum: state.Forum,
+      Setting: state.Setting,
+      Member: state.Member,
+    }),
     {
       forum: forumActions.forum,
       comment: forumActions.comment,

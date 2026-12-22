@@ -6,20 +6,20 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[7]),
-    Divider = r(d[8]).Divider,
-    apiClient = interopDefault(r(d[9])).default,
-    endpoints = r(d[10]),
-    reactRedux = r(d[11]),
-    colors = r(d[12]).colors,
-    lang = r(d[13]).lang,
-    Header = interopDefault(r(d[14])).default,
-    PickerComponents = r(d[15]);
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[7]);
+  const Divider = r(d[8]).Divider;
+  const apiClient = interopDefault(r(d[9])).default;
+  const endpoints = r(d[10]);
+  const reactRedux = r(d[11]);
+  const colors = r(d[12]).colors;
+  const lang = r(d[13]).lang;
+  const Header = interopDefault(r(d[14])).default;
+  const PickerComponents = r(d[15]);
 
-  var styles = ReactNative.StyleSheet.create({
+  const styles = ReactNative.StyleSheet.create({
     mainContainer: {
       padding: 10,
       marginTop: 10,
@@ -52,7 +52,7 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
     },
   });
 
-  var safeAreaStyles = ReactNative.StyleSheet.create({
+  const safeAreaStyles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
       flex: 1,
       backgroundColor: colors.main,
@@ -95,8 +95,8 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
         hate: null,
       };
       this.send = () => {
-        var state = this.state;
-        var data = {
+        const state = this.state;
+        const data = {
           nickName: state.nickName,
           firstName: state.firstName,
           lastName: state.lastName,
@@ -129,13 +129,13 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
         ) {
           data.password_confirm = state.password_confirm;
         }
-        var Member = this.props.Member;
+        const Member = this.props.Member;
         apiClient.fetchPost(
           endpoints.API_USEREDIT + "/" + Member.memberInfo.uid,
           data,
-          function (response) {
-            var errorMsg = response.errorMsg;
-            var toastOptions = {
+          (response) => {
+            const errorMsg = response.errorMsg;
+            const toastOptions = {
               duration: 3000,
               style: {
                 padding: 0,
@@ -151,14 +151,14 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
         );
       };
       this.initData = () => {
-        var Member = this.props.Member;
+        const Member = this.props.Member;
         apiClient.fetchGet(
           endpoints.API_USEREDIT + "/" + Member.memberInfo.uid,
           {},
           (response) => {
-            var data = response.data;
-            var birthday = data.birthday;
-            var birthdayParts =
+            const data = response.data;
+            const birthday = data.birthday;
+            const birthdayParts =
               birthday == null ? undefined : birthday.split("-");
             this.setState({
               nickName: data.nickName,
@@ -200,55 +200,49 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var state = this.state;
-      var memberInfo = this.props.Member.memberInfo;
-      var isDark = g.darkMode === "1";
-      var textDarkStyle = isDark
+      const state = this.state;
+      const memberInfo = this.props.Member.memberInfo;
+      const isDark = g.darkMode === "1";
+      const textDarkStyle = isDark
         ? {
             color: colors.textPrimaryDark,
           }
         : {};
-      var inputDarkStyle = isDark
+      const inputDarkStyle = isDark
         ? {
             backgroundColor: colors.primaryDark,
             color: "white",
           }
         : {};
-      var updateField = function (field) {
-        return function (value) {
-          var patch = {};
-          patch[field] = value;
-          self.setState(patch);
-        };
+      const updateField = (field) => (value) => {
+        const patch = {};
+        patch[field] = value;
+        this.setState(patch);
       };
-      var renderLabel = function (text) {
-        return React.createElement(
+      const renderLabel = (text) =>
+        React.createElement(
           ReactNative.Text,
           {
             style: [styles.options, textDarkStyle],
           },
           lang(text)
         );
-      };
-      var renderInput = function (value, onChangeText) {
-        return React.createElement(ReactNative.TextInput, {
+      const renderInput = (value, onChangeText) =>
+        React.createElement(ReactNative.TextInput, {
           style: [styles.input, inputDarkStyle],
           value,
           onChangeText,
         });
-      };
-      var renderBlockInput = function (value, onChangeText) {
-        return React.createElement(ReactNative.TextInput, {
+      const renderBlockInput = (value, onChangeText) =>
+        React.createElement(ReactNative.TextInput, {
           numberOfLines: 5,
           multiline: true,
           style: [styles.inputBlock, inputDarkStyle],
           value,
           onChangeText,
         });
-      };
-      var renderDivider = function () {
-        return React.createElement(Divider, {
+      const renderDivider = () =>
+        React.createElement(Divider, {
           style: {
             width: "100%",
             marginLeft: "auto",
@@ -256,9 +250,8 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
             marginVertical: 10,
           },
         });
-      };
-      var renderSectionTitle = function (text) {
-        return React.createElement(
+      const renderSectionTitle = (text) =>
+        React.createElement(
           ReactNative.Text,
           {
             style: [
@@ -270,13 +263,11 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
           },
           lang(text)
         );
-      };
-      var renderPickerItem = function (label, value) {
-        return React.createElement(PickerComponents.Picker.Item, {
+      const renderPickerItem = (label, value) =>
+        React.createElement(PickerComponents.Picker.Item, {
           label,
           value,
         });
-      };
       return React.createElement(
         ReactNative.SafeAreaView,
         {
@@ -393,8 +384,8 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
                 PickerComponents.Picker,
                 {
                   selectedValue: state.relations,
-                  onValueChange: function (value) {
-                    self.setState({
+                  onValueChange: (value) => {
+                    this.setState({
                       relations: value,
                     });
                   },
@@ -409,8 +400,8 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
                 PickerComponents.Picker,
                 {
                   selectedValue: state.sexuality,
-                  onValueChange: function (value) {
-                    self.setState({
+                  onValueChange: (value) => {
+                    this.setState({
                       sexuality: value,
                     });
                   },
@@ -482,10 +473,8 @@ export default function __module_2126__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedEditProfilePage = reactRedux.connect(function (state) {
-    return {
-      Member: state.Member,
-    };
-  })(EditProfilePage);
+  const ConnectedEditProfilePage = reactRedux.connect((state) => ({
+    Member: state.Member,
+  }))(EditProfilePage);
   e.default = ConnectedEditProfilePage;
 }

@@ -5,36 +5,50 @@
 export default function __module_2021__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
-  }),
-    (e.default = void 0);
-  var interopDefault = r(d[0]),
-    React = (function (module) {
-      if (module && module.__esModule) return module;
-      if (null === module || ("object" != typeof module && "function" != typeof module))
-        return { default: module };
-      var namespace = {},
-        getOwnPropertyDescriptor = Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (var key in module)
-        if ("default" !== key && Object.prototype.hasOwnProperty.call(module, key)) {
-          var descriptor = getOwnPropertyDescriptor
-            ? Object.getOwnPropertyDescriptor(module, key)
-            : null;
-          descriptor && (descriptor.get || descriptor.set)
-            ? Object.defineProperty(namespace, key, descriptor)
-            : (namespace[key] = module[key]);
+  });
+  e.default = void 0;
+  const interopDefault = r(d[0]);
+  const React = (() => {
+    const module = r(d[7]);
+    if (module && module.__esModule) return module;
+    if (
+      module === null ||
+      (typeof module !== "object" && typeof module !== "function")
+    ) {
+      return {
+        default: module,
+      };
+    }
+    const namespace = {};
+    const getOwnPropertyDescriptor =
+      Object.defineProperty && Object.getOwnPropertyDescriptor;
+    for (const key in module) {
+      if (
+        key !== "default" &&
+        Object.prototype.hasOwnProperty.call(module, key)
+      ) {
+        const descriptor = getOwnPropertyDescriptor
+          ? Object.getOwnPropertyDescriptor(module, key)
+          : null;
+        if (descriptor && (descriptor.get || descriptor.set)) {
+          Object.defineProperty(namespace, key, descriptor);
+        } else {
+          namespace[key] = module[key];
         }
-      namespace.default = module;
-      return namespace;
-    })(r(d[7])),
-    reactRedux = r(d[8]),
-    ReactNative = r(d[9]),
-    apiEndpoints = r(d[10]),
-    lang = r(d[11]),
-    colors = r(d[12]).colors,
-    Icon = interopDefault(r(d[13])),
-    navigation = r(d[14]),
-    apiClient = interopDefault(r(d[15])),
-    windowDimensions = interopDefault(r(d[16]));
+      }
+    }
+    namespace.default = module;
+    return namespace;
+  })();
+  const reactRedux = r(d[8]);
+  const ReactNative = r(d[9]);
+  const apiEndpoints = r(d[10]);
+  const lang = r(d[11]);
+  const colors = r(d[12]).colors;
+  const Icon = interopDefault(r(d[13]));
+  const navigation = r(d[14]);
+  const apiClient = interopDefault(r(d[15]));
+  const windowDimensions = interopDefault(r(d[16]));
 
   // 我的标签页：展示收藏标签，支持进入编辑模式批量删除、点击标签跳转搜索。
   class FavoriteTagsScreen extends React.Component {
@@ -52,17 +66,21 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
       this.setState({
         isLoading: true,
       });
-      apiClient.default.fetchGet(apiEndpoints.API_TAGS_FAVORITE, "", (response) => {
-        var tagsList = response.data.list;
-        this.setState({
-          tagsList: tagsList,
-          isLoading: false,
-        });
-      });
+      apiClient.default.fetchGet(
+        apiEndpoints.API_TAGS_FAVORITE,
+        "",
+        (response) => {
+          const tagsList = response.data.list;
+          this.setState({
+            tagsList: tagsList,
+            isLoading: false,
+          });
+        }
+      );
     }
 
     deleteTags() {
-      var selectedTagText = this.state.selectedItems.join(",");
+      const selectedTagText = this.state.selectedItems.join(",");
       apiClient.default.fetchPost(
         apiEndpoints.API_TAGS_FAVORITE_UPDATE,
         {
@@ -71,18 +89,18 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
         },
         (response) => {
           if (response) {
-            var message = response.data.msg,
-              toastOptions = {
-                duration: 3000,
-                style: {
-                  padding: 0,
-                  zIndex: 9999,
-                },
-                textStyle: {
-                  fontSize: 16,
-                },
-                type: "ok" !== response.data.status ? "danger" : "success",
-              };
+            const message = response.data.msg;
+            const toastOptions = {
+              duration: 3000,
+              style: {
+                padding: 0,
+                zIndex: 9999,
+              },
+              textStyle: {
+                fontSize: 16,
+              },
+              type: response.data.status !== "ok" ? "danger" : "success",
+            };
             g.toastTop.show(message, toastOptions);
           }
           this.initData();
@@ -95,12 +113,10 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
     }
 
     toggleSelection(tag) {
-      var selectedItems = this.state.selectedItems;
+      const selectedItems = this.state.selectedItems;
       if (selectedItems.includes(tag)) {
         this.setState({
-          selectedItems: selectedItems.filter(function (item) {
-            return item !== tag;
-          }),
+          selectedItems: selectedItems.filter((item) => item !== tag),
         });
       } else {
         this.setState({
@@ -124,7 +140,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
     }
 
     componentDidUpdate(prevProps) {
-      var Member = this.props.Member;
+      const Member = this.props.Member;
       if (!prevProps.Member.isLogin && Member.isLogin) this.initData();
     }
 
@@ -133,12 +149,11 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this,
-        Member = this.props.Member,
-        isEditing = this.state.isEditing,
-        isLoading = this.state.isLoading,
-        selectedItems = this.state.selectedItems,
-        tagsList = this.state.tagsList;
+      const Member = this.props.Member;
+      const isEditing = this.state.isEditing;
+      const isLoading = this.state.isLoading;
+      const selectedItems = this.state.selectedItems;
+      const tagsList = this.state.tagsList;
       if (!Member.isLogin) {
         return React.default.createElement(
           ReactNative.View,
@@ -151,7 +166,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                 height: 0.4 * windowDimensions.default.window.height,
                 backgroundColor: "white",
               },
-              "1" === g.darkMode
+              g.darkMode === "1"
                 ? {
                     backgroundColor: colors.backgroundDark,
                   }
@@ -165,7 +180,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                 {
                   fontSize: 16,
                 },
-                "1" === g.darkMode
+                g.darkMode === "1"
                   ? {
                       color: colors.textPrimaryDark,
                     }
@@ -184,7 +199,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
               padding: 20,
               backgroundColor: "white",
             },
-            "1" === g.darkMode
+            g.darkMode === "1"
               ? {
                   backgroundColor: colors.backgroundDark,
                 }
@@ -208,7 +223,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                       fontSize: 16,
                       marginRight: "auto",
                     },
-                    "1" === g.darkMode && {
+                    g.darkMode === "1" && {
                       color: "white",
                     },
                   ],
@@ -238,7 +253,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                       {
                         fontSize: 16,
                       },
-                      "1" === g.darkMode && {
+                      g.darkMode === "1" && {
                         color: "white",
                       },
                     ],
@@ -254,7 +269,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                         fontWeight: "bold",
                         letterSpacing: 5,
                       },
-                      "1" === g.darkMode && {
+                      g.darkMode === "1" && {
                         color: "white",
                       },
                     ],
@@ -270,7 +285,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                         fontSize: 16,
                         marginRight: "auto",
                       },
-                      "1" === g.darkMode && {
+                      g.darkMode === "1" && {
                         color: "white",
                       },
                     ],
@@ -282,17 +297,17 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
             ? React.default.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: () => self.deleteTags(),
+                  onPress: () => this.deleteTags(),
                   style: {
                     marginRight: 24,
                   },
-                  disabled: 0 === selectedItems.length,
+                  disabled: selectedItems.length === 0,
                 },
                 React.default.createElement(
                   ReactNative.Text,
                   {
                     style:
-                      "1" === g.darkMode && {
+                      g.darkMode === "1" && {
                         color: "white",
                       },
                   },
@@ -302,7 +317,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
             : React.default.createElement(
                 ReactNative.TouchableOpacity,
                 {
-                  onPress: () => self.initData(),
+                  onPress: () => this.initData(),
                   style: {
                     marginRight: 24,
                   },
@@ -320,7 +335,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
           React.default.createElement(
             ReactNative.TouchableOpacity,
             {
-              onPress: () => self.clearSelection(),
+              onPress: () => this.clearSelection(),
             },
             isEditing
               ? React.default.createElement(
@@ -350,8 +365,8 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
           },
           tagsList == null
             ? void 0
-            : tagsList.map(function (tagItem, index) {
-                var isSelected = selectedItems.includes(tagItem.tag);
+            : tagsList.map((tagItem, index) => {
+                const isSelected = selectedItems.includes(tagItem.tag);
                 return React.default.createElement(
                   ReactNative.TouchableOpacity,
                   {
@@ -364,8 +379,8 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                       overflow: "hidden",
                     },
                     key: index,
-                    onPress: function () {
-                      self.toggleSelection(tagItem.tag);
+                    onPress: () => {
+                      this.toggleSelection(tagItem.tag);
                     },
                   },
                   isEditing &&
@@ -390,7 +405,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                         borderColor:
                           isEditing && isSelected
                             ? colors.secondary
-                            : "1" === g.darkMode
+                            : g.darkMode === "1"
                             ? colors.textPrimaryDark
                             : "black",
                         borderWidth: 1,
@@ -398,7 +413,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                         backgroundColor:
                           isEditing && isSelected
                             ? colors.secondary
-                            : "1" === g.darkMode
+                            : g.darkMode === "1"
                             ? colors.backgroundDark
                             : "white",
                       },
@@ -413,7 +428,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                             color:
                               isEditing && isSelected
                                 ? "white"
-                                : "1" === g.darkMode
+                                : g.darkMode === "1"
                                 ? colors.textPrimaryDark
                                 : "black",
                           },
@@ -432,7 +447,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
                           fontSize: 10,
                           flex: 1,
                         },
-                        "1" === g.darkMode && {
+                        g.darkMode === "1" && {
                           color: "#7F7F7F",
                         },
                       ],
@@ -446,14 +461,12 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedFavoriteTagsScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Member: state.Member,
-        Favorite: state.Favorite,
-        Achievement: state.Achievement,
-      };
-    },
+  const ConnectedFavoriteTagsScreen = reactRedux.connect(
+    (state) => ({
+      Member: state.Member,
+      Favorite: state.Favorite,
+      Achievement: state.Achievement,
+    }),
     {}
   )(FavoriteTagsScreen);
   e.default = ConnectedFavoriteTagsScreen;

@@ -6,12 +6,12 @@ export default function __module_409__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[6]),
-    React = ReactModule.default || ReactModule,
-    Provider = r(d[7]),
-    App = interopDefault(r(d[8])),
-    store = interopDefault(r(d[9]));
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[6]);
+  const React = ReactModule.default || ReactModule;
+  const Provider = r(d[7]);
+  const App = interopDefault(r(d[8]));
+  const store = interopDefault(r(d[9]));
 
   // 副作用导入：保持与上游一致的模块初始化顺序。
   r(d[10]);

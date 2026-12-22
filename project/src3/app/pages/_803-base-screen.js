@@ -6,46 +6,46 @@ export default function __module_803__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  var interopDefault = r(d[0]),
-    ReactModule = r(d[7]),
-    React = ReactModule.default || ReactModule,
-    ReactNative = r(d[8]),
-    reactRedux = r(d[9]),
-    endpoints = r(d[10]),
-    mainActions = r(d[11]),
-    LoadingSpinner = interopDefault(r(d[12])).default,
-    AppHeader = interopDefault(r(d[13])).default,
-    mainStyle = r(d[14]).mainStyle,
-    HeaderTopComponent = interopDefault(r(d[16])).default,
-    NormalEntry = interopDefault(r(d[17])).default,
-    LibraryEntry = interopDefault(r(d[18])).default,
-    ComicListItem = interopDefault(r(d[19])).default,
-    windowDimensions = interopDefault(r(d[20])).default,
-    Icon = interopDefault(r(d[21])).default,
-    colors = r(d[22]).colors,
-    touchables = r(d[23]),
-    navigation = r(d[24]),
-    randomUtils = interopDefault(r(d[25])).default,
-    largeList = r(d[26]),
-    comicVerticalListStyle = r(d[27]).comicVerticalListStyle,
-    listFooterComponents = r(d[28]),
-    listUtils = interopDefault(r(d[29])).default,
-    AdBanner = interopDefault(r(d[30])).default,
-    lang = r(d[31]).lang,
-    BannerImage = interopDefault(r(d[32])).default,
-    SignListModal = interopDefault(r(d[33])).default;
+  const interopDefault = r(d[0]);
+  const ReactModule = r(d[7]);
+  const React = ReactModule.default || ReactModule;
+  const ReactNative = r(d[8]);
+  const reactRedux = r(d[9]);
+  const endpoints = r(d[10]);
+  const mainActions = r(d[11]);
+  const LoadingSpinner = interopDefault(r(d[12])).default;
+  const AppHeader = interopDefault(r(d[13])).default;
+  const mainStyle = r(d[14]).mainStyle;
+  const HeaderTopComponent = interopDefault(r(d[16])).default;
+  const NormalEntry = interopDefault(r(d[17])).default;
+  const LibraryEntry = interopDefault(r(d[18])).default;
+  const ComicListItem = interopDefault(r(d[19])).default;
+  const windowDimensions = interopDefault(r(d[20])).default;
+  const Icon = interopDefault(r(d[21])).default;
+  const colors = r(d[22]).colors;
+  const touchables = r(d[23]);
+  const navigation = r(d[24]);
+  const randomUtils = interopDefault(r(d[25])).default;
+  const largeList = r(d[26]);
+  const comicVerticalListStyle = r(d[27]).comicVerticalListStyle;
+  const listFooterComponents = r(d[28]);
+  const listUtils = interopDefault(r(d[29])).default;
+  const AdBanner = interopDefault(r(d[30])).default;
+  const lang = r(d[31]).lang;
+  const BannerImage = interopDefault(r(d[32])).default;
+  const SignListModal = interopDefault(r(d[33])).default;
 
-  var AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
+  const AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
     ReactNative.StatusBar
   );
 
   // 首页列表分页状态：接口分别使用 promote/latest 的 loading、loadMore、refresh 标志。
-  var isPromoteLoading = true;
-  var isLatestLoading = true;
-  var isLoadMore = false;
-  var isRefreshing = false;
-  var isRefreshRequested = false;
-  var listParams = {
+  let isPromoteLoading = true;
+  let isLatestLoading = true;
+  let isLoadMore = false;
+  let isRefreshing = false;
+  let isRefreshRequested = false;
+  const listParams = {
     page: 0,
   };
 
@@ -71,18 +71,23 @@ export default function __module_803__(g, r, i, a, m, e, d) {
       };
       this.checkIfComponentShown = async () => {
         try {
-          var now = new Date();
+          const now = new Date();
           now.setHours(now.getHours() + 8);
-          var cutoff = new Date(2024, 3, 1);
+          const cutoff = new Date(2024, 3, 1);
           if (now < cutoff) {
-            var lastOpenedDate = await ReactNative.AsyncStorage.getItem("lastOpenedDate");
-            var today = now.toLocaleDateString();
+            const lastOpenedDate = await ReactNative.AsyncStorage.getItem(
+              "lastOpenedDate"
+            );
+            const today = now.toLocaleDateString();
             if (!lastOpenedDate || lastOpenedDate !== today) {
               setTimeout(async () => {
                 this.setState({
                   signListVisible: true,
                 });
-                await ReactNative.AsyncStorage.setItem("lastOpenedDate", today);
+                await ReactNative.AsyncStorage.setItem(
+                  "lastOpenedDate",
+                  today
+                );
               }, 5000);
             }
           }
@@ -91,9 +96,9 @@ export default function __module_803__(g, r, i, a, m, e, d) {
         }
       };
       this.initData = (options) => {
-        var props = this.props;
-        var main = props.main;
-        var latest = props.latest;
+        const props = this.props;
+        const main = props.main;
+        const latest = props.latest;
         if (options) {
           isRefreshRequested = true;
         }
@@ -113,21 +118,21 @@ export default function __module_803__(g, r, i, a, m, e, d) {
         );
       };
       this.renderIndexPath = (indexPath) => {
-        var row = indexPath.row;
-        var Main = this.props.Main;
-        var groupedList = listUtils.modifyData(Main.latestList);
-        var cards =
+        const row = indexPath.row;
+        const Main = this.props.Main;
+        const groupedList = listUtils.modifyData(Main.latestList);
+        const cards =
           groupedList &&
           groupedList[row] &&
-          groupedList[row].map(function (item, index) {
-            return React.createElement(ComicListItem, {
+          groupedList[row].map((item, index) =>
+            React.createElement(ComicListItem, {
               key: index,
               item,
               categoryStyle: comicVerticalListStyle.listCategory,
               containerStyle: comicVerticalListStyle.listCardContainer,
-            });
-          });
-        var isDarkMode = g.darkMode === "1";
+            })
+          );
+        const isDarkMode = g.darkMode === "1";
         return React.createElement(
           React.Fragment,
           null,
@@ -140,7 +145,9 @@ export default function __module_803__(g, r, i, a, m, e, d) {
               React.createElement(
                 ReactNative.Text,
                 {
-                  style: isDarkMode ? mainStyle.newestTitleDark : mainStyle.newestTitle,
+                  style: isDarkMode
+                    ? mainStyle.newestTitleDark
+                    : mainStyle.newestTitle,
                 },
                 lang("最新上傳")
               )
@@ -148,15 +155,17 @@ export default function __module_803__(g, r, i, a, m, e, d) {
           React.createElement(
             ReactNative.View,
             {
-              style: isDarkMode ? mainStyle.newestColumnDark : mainStyle.newestColumn,
+              style: isDarkMode
+                ? mainStyle.newestColumnDark
+                : mainStyle.newestColumn,
             },
             cards
           )
         );
       };
       this.renderHeader = () => {
-        var Main = this.props.Main;
-        var mainList = Main && Main.mainList;
+        const Main = this.props.Main;
+        const mainList = Main && Main.mainList;
         return React.createElement(
           ReactNative.View,
           null,
@@ -173,7 +182,7 @@ export default function __module_803__(g, r, i, a, m, e, d) {
               style: {
                 marginBottom: 10,
               },
-              onPress: function () {
+              onPress: () => {
                 navigation.navigate("Week");
               },
             },
@@ -186,8 +195,8 @@ export default function __module_803__(g, r, i, a, m, e, d) {
             })
           ),
           mainList &&
-            mainList.map(function (entry, index) {
-              return entry.type === "library"
+            mainList.map((entry, index) =>
+              entry.type === "library"
                 ? React.createElement(LibraryEntry, {
                     key: index,
                     item: entry,
@@ -195,35 +204,35 @@ export default function __module_803__(g, r, i, a, m, e, d) {
                 : React.createElement(NormalEntry, {
                     key: index,
                     item: entry,
-                  });
-            })
+                  })
+            )
         );
       };
       this.renderFloatButtons = () => {
-        var opacityTop = this.scroll.interpolate({
+        const opacityTop = this.scroll.interpolate({
           inputRange: [0, 400],
           outputRange: [1, 0],
         });
-        var opacityBottom = this.scroll.interpolate({
+        const opacityBottom = this.scroll.interpolate({
           inputRange: [400, 500],
           outputRange: [0, 1],
         });
-        var props = this.props;
-        var Setting = props.Setting;
-        var Main = props.Main;
-        var visible = this.state.visible;
-        var hasLatestList = Main.latestList && Main.latestList.length > 0;
-        var randomComic = hasLatestList
+        const props = this.props;
+        const Setting = props.Setting;
+        const Main = props.Main;
+        const visible = this.state.visible;
+        const hasLatestList = Main.latestList && Main.latestList.length > 0;
+        const randomComic = hasLatestList
           ? Main.latestList[
               randomUtils.getRandom(0, Main.latestList.length)
             ]
           : undefined;
-        var randomComicId = hasLatestList
+        const randomComicId = hasLatestList
           ? randomComic == null
             ? undefined
             : randomComic.id
           : 10000;
-        var hasFloatAd = Setting.info.float_ad;
+        const hasFloatAd = Setting.info.float_ad;
         return React.createElement(
           ReactNative.View,
           {
@@ -277,8 +286,8 @@ export default function __module_803__(g, r, i, a, m, e, d) {
                   alignItems: "center",
                   justifyContent: "center",
                 },
-                onPress: function () {
-                  var donateUrl =
+                onPress: () => {
+                  const donateUrl =
                     Setting.info == null ? undefined : Setting.info.donate_url;
                   return ReactNative.Linking.openURL(
                     donateUrl ||
@@ -357,7 +366,7 @@ export default function __module_803__(g, r, i, a, m, e, d) {
               touchables.TouchableWithoutFeedback,
               {
                 disabled: !visible,
-                onPress: function () {
+                onPress: () => {
                   return navigation.navigate("Detail", {
                     id: randomComicId,
                   });
@@ -403,21 +412,20 @@ export default function __module_803__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      var self = this;
-      var nav = this.props.navigation;
+      const nav = this.props.navigation;
       this._isMounted = true;
-      this._unsubscribe = nav.addListener("focus", function () {
-        if (self._isMounted) {
-          self.setState(
+      this._unsubscribe = nav.addListener("focus", () => {
+        if (this._isMounted) {
+          this.setState(
             {
-              showStatusBar: !self.state.showStatusBar,
+              showStatusBar: !this.state.showStatusBar,
               showBanner: false,
             },
-            function () {
-              setTimeout(function () {
-                if (self._isMounted) {
-                  self.setState({
-                    showStatusBar: !self.state.showStatusBar,
+            () => {
+              setTimeout(() => {
+                if (this._isMounted) {
+                  this.setState({
+                    showStatusBar: !this.state.showStatusBar,
                     showBanner: true,
                   });
                 }
@@ -436,23 +444,22 @@ export default function __module_803__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      var self = this;
-      var props = this.props;
-      var Main = props.Main;
-      var Setting = props.Setting;
-      var signListVisible = this.state.signListVisible;
-      var headerOpacity = this.scroll.interpolate({
+      const props = this.props;
+      const Main = props.Main;
+      const Setting = props.Setting;
+      const signListVisible = this.state.signListVisible;
+      const headerOpacity = this.scroll.interpolate({
         inputRange: [0, 200],
         outputRange: ["rgba(35,35,35,1)", "rgba(35,35,35,1)"],
         extrapolate: "clamp",
       });
-      var latestList = Main ? Main.latestList : [];
-      var data = [
+      const latestList = Main ? Main.latestList : [];
+      const data = [
         {
           items: listUtils.modifyData(latestList),
         },
       ];
-      var isDarkMode = g.darkMode === "1";
+      const isDarkMode = g.darkMode === "1";
       return React.createElement(
         ReactNative.View,
         {
@@ -506,28 +513,25 @@ export default function __module_803__(g, r, i, a, m, e, d) {
                 },
               })),
           React.createElement(largeList.LargeList, {
-            ref: function (listRef) {
-              self.FlatListRef = listRef;
+            ref: (listRef) => {
+              this.FlatListRef = listRef;
             },
             data,
-            heightForSection: function () {
-              return ReactNative.Platform.OS === "ios" ? 60 : 20;
-            },
+            heightForSection: () =>
+              ReactNative.Platform.OS === "ios" ? 60 : 20,
             renderHeader: this.renderHeader,
-            heightForIndexPath: function () {
-              return 255;
-            },
+            heightForIndexPath: () => 255,
             renderIndexPath: this.renderIndexPath,
             loadingFooter: listFooterComponents.ChineseWithLastDateFooter,
             allLoaded: false,
             onLoading: this.onEndReach,
             refreshHeader: listFooterComponents.ChineseWithLastDateHeader,
-            onRefresh: function () {
-              setTimeout(function () {
-                self.initData({
+            onRefresh: () => {
+              setTimeout(() => {
+                this.initData({
                   onRefresh: true,
                 });
-                self.FlatListRef.endRefresh();
+                this.FlatListRef.endRefresh();
               }, 200);
             },
             onScroll: ReactNative.Animated.event(
@@ -544,13 +548,13 @@ export default function __module_803__(g, r, i, a, m, e, d) {
                 useNativeDriver: false,
               }
             ),
-            onMomentumScrollBegin: function () {
-              return self.setState({
+            onMomentumScrollBegin: () => {
+              return this.setState({
                 visible: false,
               });
             },
-            onMomentumScrollEnd: function () {
-              return self.setState({
+            onMomentumScrollEnd: () => {
+              return this.setState({
                 visible: true,
               });
             },
@@ -573,14 +577,12 @@ export default function __module_803__(g, r, i, a, m, e, d) {
     }
   }
 
-  var ConnectedHomeScreen = reactRedux.connect(
-    function (state) {
-      return {
-        Main: state.Main,
-        Setting: state.Setting,
-        Member: state.Member,
-      };
-    },
+  const ConnectedHomeScreen = reactRedux.connect(
+    (state) => ({
+      Main: state.Main,
+      Setting: state.Setting,
+      Member: state.Member,
+    }),
     {
       main: mainActions.main,
       latest: mainActions.latest,
