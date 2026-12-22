@@ -8,38 +8,10 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
   });
   e.default = void 0;
   const interopDefault = r(d[0]);
-  const React = (() => {
-    const module = r(d[7]);
-    if (module && module.__esModule) return module;
-    if (
-      module === null ||
-      (typeof module !== "object" && typeof module !== "function")
-    ) {
-      return {
-        default: module,
-      };
-    }
-    const namespace = {};
-    const getOwnPropertyDescriptor =
-      Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (const key in module) {
-      if (
-        key !== "default" &&
-        Object.prototype.hasOwnProperty.call(module, key)
-      ) {
-        const descriptor = getOwnPropertyDescriptor
-          ? Object.getOwnPropertyDescriptor(module, key)
-          : null;
-        if (descriptor && (descriptor.get || descriptor.set)) {
-          Object.defineProperty(namespace, key, descriptor);
-        } else {
-          namespace[key] = module[key];
-        }
-      }
-    }
-    namespace.default = module;
-    return namespace;
-  })();
+  const ReactModule = r(d[7]);
+  const React = Object.assign({}, ReactModule, {
+    default: ReactModule,
+  });
   const reactRedux = r(d[8]);
   const ReactNative = r(d[9]);
   const apiEndpoints = r(d[10]);

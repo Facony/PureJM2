@@ -7,7 +7,10 @@
     "build": "node build.js",
     "qa:format": "prettier --config tools/qa/prettier.json --ignore-path tools/qa/prettierignore --check \"project/src3/app/**/*.js\"",
     "qa:format:write": "prettier --config tools/qa/prettier.json --ignore-path tools/qa/prettierignore --write \"project/src3/app/**/*.js\"",
-    "qa:lint": "eslint --config tools/qa/eslintrc.cjs --resolve-plugins-relative-to . \"project/src3/app/**/*.js\""
+    "qa:lint": "eslint --config tools/qa/eslintrc.cjs --resolve-plugins-relative-to . \"project/src3/app/**/*.js\"",
+    "qa:legacy": "node tools/qa/check-legacy-syntax.cjs",
+    "qa:deps": "node tools/qa/analyze-deps.cjs",
+    "qa:all": "npm run qa:format && npm run qa:lint && npm run qa:legacy && npm run qa:deps"
   },
   "dependencies": {
     "@babel/core": "7.14.0",

@@ -9,40 +9,10 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
   e.default = void 0;
   const interopDefault = r(d[0]);
   // React 以命名空间方式引入（React.default.createElement / React.Component）
-  const React = (() => {
-    const module = r(d[7]);
-    if (!module || !module.__esModule) {
-      if (
-        module === null ||
-        (typeof module !== "object" && typeof module !== "function")
-      ) {
-        return {
-          default: module,
-        };
-      }
-      const namespace = {};
-      const getOwnPropertyDescriptor =
-        Object.defineProperty && Object.getOwnPropertyDescriptor;
-      for (const key in module) {
-        if (
-          key !== "default" &&
-          Object.prototype.hasOwnProperty.call(module, key)
-        ) {
-          const descriptor = getOwnPropertyDescriptor
-            ? Object.getOwnPropertyDescriptor(module, key)
-            : null;
-          if (descriptor && (descriptor.get || descriptor.set)) {
-            Object.defineProperty(namespace, key, descriptor);
-          } else {
-            namespace[key] = module[key];
-          }
-        }
-      }
-      namespace.default = module;
-      return namespace;
-    }
-    return module;
-  })();
+  const ReactModule = r(d[7]);
+  const React = Object.assign({}, ReactModule, {
+    default: ReactModule,
+  });
   const ReactNative = r(d[8]);
   const windowDimensions = interopDefault(r(d[9]));
   const colors = r(d[10]).colors;

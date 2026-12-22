@@ -1,0 +1,7 @@
+[
+  {
+    "file": "project/src3/app/components/_2018-ismodalvisible.js",
+    "rule": "function-expression",
+    "reason": "保留上游删除文件夹确认回调的普通函数写法，避免改变 this 绑定语义"
+  }
+]

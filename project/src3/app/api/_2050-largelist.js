@@ -1,6 +1,6 @@
 /*!
  * module 2050
- * deps: []
+ * deps: [1,155,156,157,159,162,55,2,2048,650,805,809,1424,810,729,1600,1620,1621,1628,651,1429,648,718]
  */
 export default function __module_2050__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -8,38 +8,10 @@ export default function __module_2050__(g, r, i, a, m, e, d) {
   });
   e.default = void 0;
   const interopDefault = r(d[0]);
-  const React = (() => {
-    const module = r(d[6]);
-    if (module && module.__esModule) return module;
-    if (
-      module === null ||
-      (typeof module !== "object" && typeof module !== "function")
-    ) {
-      return {
-        default: module,
-      };
-    }
-    const namespace = {};
-    const getOwnPropertyDescriptor =
-      Object.defineProperty && Object.getOwnPropertyDescriptor;
-    for (const key in module) {
-      if (
-        key !== "default" &&
-        Object.prototype.hasOwnProperty.call(module, key)
-      ) {
-        const descriptor = getOwnPropertyDescriptor
-          ? Object.getOwnPropertyDescriptor(module, key)
-          : null;
-        if (descriptor && (descriptor.get || descriptor.set)) {
-          Object.defineProperty(namespace, key, descriptor);
-        } else {
-          namespace[key] = module[key];
-        }
-      }
-    }
-    namespace.default = module;
-    return namespace;
-  })();
+  const ReactModule = r(d[6]);
+  const React = Object.assign({}, ReactModule, {
+    default: ReactModule,
+  });
   const ReactNative = r(d[7]);
   const HeaderBar = interopDefault(r(d[8]));
   const apiEndpoints = r(d[9]);
