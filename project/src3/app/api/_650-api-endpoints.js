@@ -66,9 +66,8 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   e.API_WEEK = "https://www.cdnxxx-proxy.xyz/week";
   e.API_WEEK__FILTER_LIST = "https://www.cdnxxx-proxy.xyz/week/filter";
 
-  // 创作者、连载、公告、通知等其它入口
+  // 创作者、连载、通知等其它入口
   e.API_ALBUM_DOWNLOAD = "https://www.cdnxxx-proxy.xyz/album_download_2";
-  e.API_ADVERTISE = "https://www.cdnxxx-proxy.xyz/advertise";
   e.API_CREATOR_WORK_INFO = "https://www.cdnxxx-proxy.xyz/creator_work_info";
   e.API_NOTIFICATIONS = "https://www.cdnxxx-proxy.xyz/notifications";
   e.API_API_NOTIFICATIONS_UNREAD =

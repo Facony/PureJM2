@@ -1,6 +1,6 @@
 /*!
  * module 2267
- * deps: [1,55,2,730,805,810,2159]
+ * deps: [1,55,2,730,805,2159]
  */
 export default function __module_2267__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -12,17 +12,10 @@ export default function __module_2267__(g, r, i, a, m, e, d) {
   const ReactNative = r(d[2]);
   const FastImage = interopDefault(r(d[3])).default;
   const Loading = interopDefault(r(d[4])).default;
-  const Icon = interopDefault(r(d[5])).default;
-  const { styles } = r(d[6]);
+  const { styles } = r(d[5]);
 
-  // 会员 J罐/充能面板头部：加载占位、头像与二维码入口、用户名/等级、勋章与会员状态。
-  const renderChargeJarHeader = ({
-    ctx,
-    Setting,
-    Member,
-    isLogin,
-    memberInfo,
-  }) =>
+  // 会员 J罐/充能面板头部：加载占位、头像、用户名/等级与勋章。
+  const renderChargeJarHeader = ({ Setting, Member, isLogin, memberInfo }) =>
     React.createElement(
       ReactNative.View,
       {
@@ -35,36 +28,13 @@ export default function __module_2267__(g, r, i, a, m, e, d) {
           {
             style: styles.headerPersonRow,
           },
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              onPress: () => {
-                ctx.toggleModal(2);
-              },
+          React.createElement(ReactNative.Image, {
+            source: {
+              uri: Setting.info.img_host + "/media/users/" + memberInfo.photo,
             },
-            React.createElement(ReactNative.Image, {
-              source: {
-                uri: Setting.info.img_host + "/media/users/" + memberInfo.photo,
-              },
-              style: styles.headerPersonRowAvatar,
-              resizeMode: "cover",
-            }),
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  position: "absolute",
-                  right: 0,
-                  bottom: 20,
-                },
-              },
-              React.createElement(Icon, {
-                name: "qrcode",
-                size: 20,
-                color: "white",
-              })
-            )
-          ),
+            style: styles.headerPersonRowAvatar,
+            resizeMode: "cover",
+          }),
           React.createElement(
             ReactNative.View,
             null,

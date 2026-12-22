@@ -21,7 +21,7 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
   const { renderChargeJarModals } = r(d[11]);
   const { renderChargeJarHeader } = r(d[12]);
 
-  // 会员 J罐/充能面板渲染：会员信息、充能与 J 罐进度、兑换充能、邀请二维码、FAQ 与兑换确认弹窗。
+  // 会员 J罐/充能面板渲染：会员信息、充能与 J 罐进度、兑换充能、FAQ 与兑换确认弹窗。
   const renderChargeJarPanel = (ctx) => {
     const faqList = createFaqList();
 
@@ -36,17 +36,10 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
     const memberInfo = Member.memberInfo;
     const jar = memberInfo == null ? undefined : memberInfo.jar;
     const charge = memberInfo == null ? undefined : memberInfo.charge;
-    const invitationQrcode =
-      memberInfo == null ? undefined : memberInfo.invitation_qrcode;
-    const invitationUrl =
-      memberInfo == null ? undefined : memberInfo.invitation_url;
-    const invitedCount =
-      memberInfo == null ? undefined : memberInfo.invited_cnt;
     return React.createElement(
       ReactNative.View,
       null,
       renderChargeJarHeader({
-        ctx,
         Setting,
         Member,
         isLogin,
@@ -343,10 +336,6 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
         ctx,
         modalVisible,
         currentModal,
-        memberInfo,
-        invitationQrcode,
-        invitationUrl,
-        invitedCount,
         faqList,
       })
     );

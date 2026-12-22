@@ -23,15 +23,11 @@ export default function __module_2253__(g, r, i, a, m, e, d) {
   const qrcodeOrGiftImage = r(d[13]);
   const giftImage = r(d[14]);
 
-  // 会员 J罐/充能弹窗渲染：邀请二维码与邀请链接弹层、常见問題弹层、兑换确认弹层。
+  // 会员 J罐/充能弹窗渲染：常见問題弹层与兑换确认弹层。
   const renderChargeJarModals = ({
     ctx,
     modalVisible,
     currentModal,
-    memberInfo,
-    invitationQrcode,
-    invitationUrl,
-    invitedCount,
     faqList,
   }) =>
     React.createElement(
@@ -44,161 +40,6 @@ export default function __module_2253__(g, r, i, a, m, e, d) {
         ref: (node) => (ctx.toast = node),
         placement: "top",
       }),
-      currentModal === 2 &&
-        React.createElement(
-          ReactNative.View,
-          {
-            style: {
-              padding: 40,
-              paddingBottom: 5,
-              backgroundColor: "white",
-              margin: 20,
-            },
-          },
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              onPress: () => ctx.toggleModal(),
-              style: styles.modalCloseButton,
-            },
-            React.createElement(Icon, {
-              name: "times",
-              size: 16,
-              color: colors.tertiary,
-            })
-          ),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: {
-                fontSize: 20,
-                fontWeight: "bold",
-                alignSelf: "center",
-              },
-            },
-            memberInfo.username
-          ),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: {
-                fontSize: 18,
-                fontWeight: "bold",
-                alignSelf: "center",
-              },
-            },
-            lang("邀請碼")
-          ),
-          React.createElement(FastImage, {
-            source: {
-              uri: invitationQrcode,
-            },
-            style: {
-              width: 120,
-              height: 120,
-              marginBottom: 10,
-              alignSelf: "center",
-            },
-          }),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: {
-                fontSize: 14,
-              },
-            },
-            lang("邀請連結：")
-          ),
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                flexDirection: "row",
-              },
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  backgroundColor: colors.main,
-                  paddingVertical: 5,
-                  paddingHorizontal: 10,
-                  flex: 1,
-                  borderTopLeftRadius: 3,
-                  borderBottomLeftRadius: 3,
-                },
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: {
-                    fontSize: 12,
-                    color: "white",
-                  },
-                },
-                invitationUrl
-              )
-            ),
-            React.createElement(
-              ReactNative.TouchableOpacity,
-              {
-                onPress: ctx.onPressCopy,
-                style: {
-                  backgroundColor: colors.secondary,
-                  padding: 5,
-                  borderTopRightRadius: 3,
-                  borderBottomRightRadius: 3,
-                  justifyContent: "center",
-                },
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: {
-                    fontSize: 12,
-                    color: "white",
-                  },
-                },
-                lang("複製")
-              )
-            )
-          ),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: {
-                fontSize: 12,
-                color: colors.secondary,
-                alignSelf: "center",
-                marginTop: 3,
-              },
-            },
-            "已邀請人數：" + invitedCount + "/10"
-          ),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: {
-                fontSize: 12,
-                color: colors.secondary,
-                alignSelf: "center",
-                marginTop: 3,
-              },
-            },
-            ctx.getNextQuarter()
-          ),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: {
-                fontSize: 14,
-                alignSelf: "center",
-                marginTop: 10,
-              },
-            },
-            lang("＊每季重置邀請人數，邀請1人+3充能")
-          )
-        ),
       currentModal === 1 &&
         React.createElement(
           ReactNative.View,

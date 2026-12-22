@@ -11,7 +11,7 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
   const Icon = interopDefault(r(d[3])).default;
-  const { toggleModal, onPressCopy, getNextQuarter, coinBuyCharge } = r(d[5]);
+  const { toggleModal, coinBuyCharge } = r(d[5]);
 
   const styles = r(d[4]).styles;
   const { renderChargeJarPanel } = r(d[6]);
@@ -25,8 +25,6 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
         currentModal: 0,
       };
       this.toggleModal = (modalIndex) => toggleModal(this, modalIndex);
-      this.onPressCopy = () => onPressCopy(this);
-      this.getNextQuarter = () => getNextQuarter();
       this.renderHeader = (item, expanded, isOpen) =>
         React.createElement(
           ReactNative.View,

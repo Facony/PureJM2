@@ -21,8 +21,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
 
   const styles = r(d[11]).styles;
   const {
-    getAdData,
-    setAdData,
     toggleModal,
     confirmLangs,
     getShunt,
@@ -34,7 +32,7 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
   } = r(d[12]);
   const { didMount, willUnmount, didUpdate } = r(d[13]);
 
-  // 会员设置页：语言、图源、夜间模式、公告及退出登录等弹窗与设置项。
+  // 会员设置页：语言、图源、夜间模式及退出登录等弹窗与设置项。
   class SettingsScreen extends React.Component {
     constructor(props) {
       super(props);
@@ -43,14 +41,10 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
         isLangsModalVisible: false,
         isShuntVisible: false,
         isLogoutVisible: false,
-        isBulletinVisible: false,
         isDarkModeVisible: false,
         currentShunt: 1,
         currentDarkMode: "0",
-        bulletin: lang("加載中..."),
       };
-      this.getAdData = (adConfig) => getAdData(this, adConfig);
-      this.setAdData = (adData) => setAdData(adData);
       this.toggleModal = (modalKey) => toggleModal(this, modalKey);
       this.confirmLangs = (langCode) => confirmLangs(this, langCode);
       this.getShunt = () => getShunt(this);
@@ -78,9 +72,7 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       const isLangsModalVisible = state.isLangsModalVisible;
       const isShuntVisible = state.isShuntVisible;
       const isLogoutVisible = state.isLogoutVisible;
-      const isBulletinVisible = state.isBulletinVisible;
       const isDarkModeVisible = state.isDarkModeVisible;
-      const bulletin = state.bulletin;
       const props = this.props;
       const Member = props.Member;
       const Setting = props.Setting;
@@ -96,24 +88,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       ];
       const shunts = Setting.info.app_shunts;
       const isLogin = Member.isLogin;
-      const bulletinRows = [
-        {
-          title: lang("查看進版文章"),
-          onPress: () => {
-            this.toggleModal("isBulletinVisible");
-          },
-        },
-        {
-          title: lang("查看JM公告"),
-          onPress: () =>
-            ReactNative.Linking.openURL("https://trello.com/b/McDZAm8C/"),
-        },
-        {
-          title: lang("查看網址發布頁"),
-          onPress: () =>
-            ReactNative.Linking.openURL("https://jm365.work/AwNzE2"),
-        },
-      ];
       const createSettingRow = (row) => {
         const title = row.title;
         const onPress = row.onPress;
@@ -244,38 +218,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           },
           confirmCallback: this.confirmLogout,
         }),
-        React.createElement(OptionsDialog, {
-          titleStyle: {
-            color: "black",
-          },
-          rightCloseColor: "black",
-          containerStyle: {
-            backgroundColor: "white",
-          },
-          isModalVisible: isBulletinVisible,
-          title: lang("公告"),
-          type: "html",
-          content: {
-            html: bulletin,
-          },
-          toggleModal: () => {
-            this.toggleModal("isBulletinVisible");
-          },
-        }),
-        React.createElement(
-          ReactNative.View,
-          {
-            style: styles.settingRow,
-          },
-          bulletinRows.map((row, index) =>
-            createSettingRow({
-              key: index,
-              title: index === 0 && lang("最新消息"),
-              onPress: row.onPress,
-              content: lang("" + row.title),
-            })
-          )
-        ),
         React.createElement(
           ReactNative.View,
           {
@@ -305,18 +247,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
             },
             content: g.darkMode === "0" ? lang("關閉") : lang("開啟"),
             icon: true,
-          })
-        ),
-        React.createElement(
-          ReactNative.View,
-          {
-            style: styles.settingRow,
-          },
-          createSettingRow({
-            title: lang("贊助禁漫"),
-            onPress: () =>
-              ReactNative.Linking.openURL("https://jm365.work/dFTN82"),
-            content: lang("打賞禁漫"),
           })
         ),
         isLogin &&
