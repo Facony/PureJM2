@@ -1,19 +1,19 @@
 /*!
  * module 2037
- * deps: [1,155,156,157,159,162,55,2,410,1653,651,718]
+ * deps: [1,55,2,410,1653,651,718]
  */
 export default function __module_2037__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const reactRedux = r(d[8]);
-  const MemberComments = interopDefault(r(d[9]));
-  const lang = r(d[10]).lang;
-  const windowDimensions = interopDefault(r(d[11]));
+  const ReactNative = r(d[2]);
+  const reactRedux = r(d[3]);
+  const MemberComments = interopDefault(r(d[4]));
+  const lang = r(d[5]).lang;
+  const windowDimensions = interopDefault(r(d[6]));
 
   // 个人主页内嵌的会员评论区：已登录时展示评论组件，否则提示先登录。
   class MemberCommentsPanel extends React.Component {

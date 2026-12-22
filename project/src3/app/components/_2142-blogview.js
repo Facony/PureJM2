@@ -1,21 +1,21 @@
 /*!
  * module 2142
- * deps: [1,155,156,157,159,162,55,2,730,651,1628,825,810,729]
+ * deps: [1,55,2,730,651,1628,825,810,729]
  */
 export default function __module_2142__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const FastImage = interopDefault(r(d[8])).default;
-  const lang = r(d[9]).lang;
-  const utils = interopDefault(r(d[10])).default;
-  const navigation = r(d[11]);
-  const Icon = interopDefault(r(d[12])).default;
-  const colors = r(d[13]).colors;
+  const ReactNative = r(d[2]);
+  const FastImage = interopDefault(r(d[3])).default;
+  const lang = r(d[4]).lang;
+  const utils = interopDefault(r(d[5])).default;
+  const navigation = r(d[6]);
+  const Icon = interopDefault(r(d[7])).default;
+  const colors = r(d[8]).colors;
 
   // 博客卡片：作者头像、标题、是否直接游玩入口、封面图以及点赞/评论/日期信息。
   const BlogCard = (props) => {

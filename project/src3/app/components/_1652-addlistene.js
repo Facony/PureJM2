@@ -1,21 +1,21 @@
 /*!
  * module 1652
- * deps: [1,58,155,156,157,159,162,55,2,1653,1429,808,1659,651,729]
+ * deps: [1,55,2,1653,1429,808,1659,651,729]
  */
 export default function __module_1652__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const CommentsList = interopDefault(r(d[9])).default;
-  const TabViewModule = r(d[10]);
-  const HeaderBar = interopDefault(r(d[11])).default;
-  const CustomTabBar = interopDefault(r(d[12])).default;
-  const lang = r(d[13]).lang;
-  const colors = r(d[14]).colors;
+  const ReactNative = r(d[2]);
+  const CommentsList = interopDefault(r(d[3])).default;
+  const TabViewModule = r(d[4]);
+  const HeaderBar = interopDefault(r(d[5])).default;
+  const CustomTabBar = interopDefault(r(d[6])).default;
+  const lang = r(d[7]).lang;
+  const colors = r(d[8]).colors;
   const Tabs = TabViewModule.Tabs;
   const Tab = TabViewModule.Tab;
 

@@ -1,12 +1,12 @@
 /*!
  * module 675
- * deps: [1,58,662]
+ * deps: [662]
  */
 export default function __module_675__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const actionTypes = r(d[2]);
+  const actionTypes = r(d[0]);
   const initialState = {
     videos: [],
     isLoading: false,

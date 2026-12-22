@@ -1,26 +1,26 @@
 /*!
  * module 2049
- * deps: [1,448,459,55,2,2048,650,805,809,1424,729,1620,651,648,718,655]
+ * deps: [1,55,2,2048,650,805,809,1424,729,1620,651,648,718,655]
  */
 export default function __module_2049__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[3]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[4]);
-  const PageHeaderBar = interopDefault(r(d[5])).default;
-  const endpoints = r(d[6]);
-  const LoadingSpinner = interopDefault(r(d[7])).default;
-  const mainStyle = r(d[8]).mainStyle;
-  const ComicListItem = interopDefault(r(d[9])).default;
-  const colors = r(d[10]).colors;
-  const verticalListStyle = r(d[11]).comicVerticalListStyle;
-  const lang = r(d[12]).lang;
-  const apiClient = interopDefault(r(d[13])).default;
-  const windowDimensions = interopDefault(r(d[14])).default;
-  const theme = r(d[15]);
+  const ReactNative = r(d[2]);
+  const PageHeaderBar = interopDefault(r(d[3])).default;
+  const endpoints = r(d[4]);
+  const LoadingSpinner = interopDefault(r(d[5])).default;
+  const mainStyle = r(d[6]).mainStyle;
+  const ComicListItem = interopDefault(r(d[7])).default;
+  const colors = r(d[8]).colors;
+  const verticalListStyle = r(d[9]).comicVerticalListStyle;
+  const lang = r(d[10]).lang;
+  const apiClient = interopDefault(r(d[11])).default;
+  const windowDimensions = interopDefault(r(d[12])).default;
+  const theme = r(d[13]);
 
   const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {

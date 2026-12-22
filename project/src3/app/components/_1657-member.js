@@ -1,24 +1,24 @@
 /*!
  * module 1657
- * deps: [1,155,156,157,159,162,55,2,810,825,650,410,1655,1639,651,729,2158]
+ * deps: [1,55,2,810,825,650,410,1655,1639,651,729,2158]
  */
 export default function __module_1657__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[16]);
-  const ReactModule = r(d[6]);
+  const uiHelper = r(d[11]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const Icon = interopDefault(r(d[8])).default;
-  const navigation = r(d[9]);
-  const endpoints = r(d[10]);
-  const reactRedux = r(d[11]);
-  const forumActions = r(d[12]);
-  const LoginModal = interopDefault(r(d[13])).default;
-  const lang = r(d[14]).lang;
-  const colors = r(d[15]).colors;
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const navigation = r(d[4]);
+  const endpoints = r(d[5]);
+  const reactRedux = r(d[6]);
+  const forumActions = r(d[7]);
+  const LoginModal = interopDefault(r(d[8])).default;
+  const lang = r(d[9]).lang;
+  const colors = r(d[10]).colors;
 
   // 讨论区底部评论输入栏：支持普通输入发送或显示“开启新话题”入口，未登录时弹出登录框。
   class CommentFooterInput extends React.Component {

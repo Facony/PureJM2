@@ -1,27 +1,27 @@
 /*!
  * module 2039
- * deps: [1,440,481,155,156,157,159,162,55,2,810,827,729,826,2040,647,731,410,650,1629,651,825,648,655,2205,2206,2207]
+ * deps: [1,55,2,810,827,729,826,2040,647,731,410,1629,651,2205,2206,2207]
  */
 export default function __module_2039__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[8]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[9]);
-  const Icon = interopDefault(r(d[10])).default;
-  const BottomSheetModal = interopDefault(r(d[11])).default;
-  const colors = r(d[12]).colors;
-  const OptionsDialog = interopDefault(r(d[13])).default;
-  const logoutActions = r(d[14]);
-  const apiSettingActions = r(d[15]);
-  const memberActions = r(d[16]);
-  const reactRedux = r(d[17]);
-  const AdBanner = interopDefault(r(d[19])).default;
-  const lang = r(d[20]).lang;
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const BottomSheetModal = interopDefault(r(d[4])).default;
+  const colors = r(d[5]).colors;
+  const OptionsDialog = interopDefault(r(d[6])).default;
+  const logoutActions = r(d[7]);
+  const apiSettingActions = r(d[8]);
+  const memberActions = r(d[9]);
+  const reactRedux = r(d[10]);
+  const AdBanner = interopDefault(r(d[11])).default;
+  const lang = r(d[12]).lang;
 
-  const styles = r(d[24]).styles;
+  const styles = r(d[13]).styles;
   const {
     getAdData,
     setAdData,
@@ -34,8 +34,8 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
     confirmLogout,
     removeAccount,
     closePopBanner,
-  } = r(d[25]);
-  const { didMount, willUnmount, didUpdate } = r(d[26]);
+  } = r(d[14]);
+  const { didMount, willUnmount, didUpdate } = r(d[15]);
 
   // 会员设置页：语言、图源、夜间模式、公告、友情链接、广告入口及退出登录等弹窗与设置项。
   class SettingsScreen extends React.Component {

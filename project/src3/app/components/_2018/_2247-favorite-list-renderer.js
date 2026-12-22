@@ -1,6 +1,6 @@
 /*!
  * module 2247
- * deps: [1,55,2,2019,729,651,810,827,809,1429,718,730,807,2158,2260]
+ * deps: [1,55,2,2019,729,651,810,1429,718,730,807,2158,2260]
  */
 export default function __module_2247__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -14,12 +14,12 @@ export default function __module_2247__(g, r, i, a, m, e, d) {
   const colors = r(d[4]).colors;
   const lang = r(d[5]).lang;
   const Icon = interopDefault(r(d[6])).default;
-  const FormComponents = r(d[9]);
-  const Dimensions = interopDefault(r(d[10])).default;
-  const FastImage = interopDefault(r(d[11])).default;
-  const loadingGif = r(d[12]);
-  const uiHelper = r(d[13]);
-  const { renderFavoriteMoveSheet, renderFavoriteNameSheets } = r(d[14]);
+  const FormComponents = r(d[7]);
+  const Dimensions = interopDefault(r(d[8])).default;
+  const FastImage = interopDefault(r(d[9])).default;
+  const loadingGif = r(d[10]);
+  const uiHelper = r(d[11]);
+  const { renderFavoriteMoveSheet, renderFavoriteNameSheets } = r(d[12]);
 
   // 收藏列表渲染：文件夹筛选、排序菜单、编辑多选/移动/加入资料夹、重命名与新增/删除资料夹弹层、分页列表和空/载入状态。
   const renderFavoriteList = (ctx) => {

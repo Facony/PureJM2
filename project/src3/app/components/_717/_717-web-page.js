@@ -1,28 +1,28 @@
 /*!
  * module 717
- * deps: [1,440,481,155,156,157,159,162,55,2,718,719,729,730,410,649,650,731,732,651,648,655,733,2212,2213,2214]
+ * deps: [1,55,2,718,719,729,410,649,731,732,651,733,2212,2213,2214]
  */
 export default function __module_717__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[8]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[9]);
-  const windowDimensions = interopDefault(r(d[10])).default;
-  const carouselModule = r(d[11]);
+  const ReactNative = r(d[2]);
+  const windowDimensions = interopDefault(r(d[3])).default;
+  const carouselModule = r(d[4]);
   const Carousel = carouselModule.default || carouselModule;
   const Pagination =
     carouselModule.Pagination || (Carousel && Carousel.Pagination);
-  const colors = r(d[12]).colors;
-  const reactRedux = r(d[14]);
-  const appMeta = r(d[15]);
-  const memberActions = r(d[17]);
-  const notificationActions = r(d[18]);
-  const lang = r(d[19]).lang;
+  const colors = r(d[5]).colors;
+  const reactRedux = r(d[6]);
+  const appMeta = r(d[7]);
+  const memberActions = r(d[8]);
+  const notificationActions = r(d[9]);
+  const lang = r(d[10]).lang;
 
-  const { styles } = r(d[22]);
+  const { styles } = r(d[12]);
   const {
     fetchLocalAdData,
     getAdData,
@@ -30,8 +30,8 @@ export default function __module_717__(g, r, i, a, m, e, d) {
     checkLogin,
     openURL,
     renderBannerItem,
-  } = r(d[23]);
-  const { didUpdate, didMount } = r(d[24]);
+  } = r(d[13]);
+  const { didUpdate, didMount } = r(d[14]);
 
   // 启动/年龄确认页：展示顶部广告与轮播、自动登录并拉取未读通知、友情链接及进入首页按钮。
   class LaunchSplashScreen extends React.Component {
@@ -203,7 +203,7 @@ export default function __module_717__(g, r, i, a, m, e, d) {
                 ? {
                     uri: splashTopData[0].image,
                   }
-                : r(d[22]),
+                : r(d[11]),
           })
         ),
         React.createElement(

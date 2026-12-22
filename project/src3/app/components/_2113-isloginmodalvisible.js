@@ -1,25 +1,25 @@
 /*!
  * module 2113
- * deps: [1,155,156,157,159,162,55,2,2048,718,650,410,1655,1639,1629,651,729,2158]
+ * deps: [1,55,2,2048,718,650,410,1655,1639,1629,651,729,2158]
  */
 export default function __module_2113__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[17]);
-  const ReactModule = r(d[6]);
+  const uiHelper = r(d[12]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const PageHeaderBar = interopDefault(r(d[8])).default;
-  const windowDimensions = interopDefault(r(d[9])).default;
-  const apiEndpoints = r(d[10]);
-  const reactRedux = r(d[11]);
-  const forumActions = r(d[12]);
-  const LoginModal = interopDefault(r(d[13])).default;
-  const AdBanner = interopDefault(r(d[14])).default;
-  const lang = r(d[15]).lang;
-  const colors = r(d[16]).colors;
+  const ReactNative = r(d[2]);
+  const PageHeaderBar = interopDefault(r(d[3])).default;
+  const windowDimensions = interopDefault(r(d[4])).default;
+  const apiEndpoints = r(d[5]);
+  const reactRedux = r(d[6]);
+  const forumActions = r(d[7]);
+  const LoginModal = interopDefault(r(d[8])).default;
+  const AdBanner = interopDefault(r(d[9])).default;
+  const lang = r(d[10]).lang;
+  const colors = r(d[11]).colors;
 
   // 开启新话题页：顶部标题栏提交回复、可选“有劇透”、底部广告位。
   class NewTopicComposer extends React.Component {

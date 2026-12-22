@@ -1,6 +1,6 @@
 /*!
  * module 2125
- * deps: [1,440,155,156,157,159,162,55,2,718,729,651,410,1629,650,647,648,655]
+ * deps: [1,55,2,718,729,651,410,650,647,648,655]
  */
 export default function __module_2125__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -9,19 +9,19 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
   e.default = void 0;
   const interopDefault = r(d[0]);
   // React 以命名空间方式引入（React.default.createElement / React.Component）
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = Object.assign({}, ReactModule, {
     default: ReactModule,
   });
-  const ReactNative = r(d[8]);
-  const windowDimensions = interopDefault(r(d[9]));
-  const colors = r(d[10]).colors;
-  const lang = r(d[11]);
-  const reactRedux = r(d[12]);
-  const apiEndpoints = r(d[14]);
-  const apiSettingActions = r(d[15]);
-  const apiClient = interopDefault(r(d[16]));
-  const theme = r(d[17]);
+  const ReactNative = r(d[2]);
+  const windowDimensions = interopDefault(r(d[3]));
+  const colors = r(d[4]).colors;
+  const lang = r(d[5]);
+  const reactRedux = r(d[6]);
+  const apiEndpoints = r(d[7]);
+  const apiSettingActions = r(d[8]);
+  const apiClient = interopDefault(r(d[9]));
+  const theme = r(d[10]);
 
   const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {

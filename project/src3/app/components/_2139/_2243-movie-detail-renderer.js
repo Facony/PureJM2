@@ -1,6 +1,6 @@
 /*!
  * module 2243
- * deps: [1,55,2,729,730,2048,805,2044,1424,1629,718,650,651,655,679,1630,649,2190,2256,2257]
+ * deps: [1,55,2,729,2048,805,1629,718,650,651,655,679,1630,649,2190,2256,2257]
  */
 export default function __module_2243__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -11,19 +11,19 @@ export default function __module_2243__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
   const colors = r(d[3]).colors;
-  const Header = interopDefault(r(d[5])).default;
-  const Loading = interopDefault(r(d[6])).default;
-  const AdBanner = interopDefault(r(d[9])).default;
-  const Dimensions = interopDefault(r(d[10])).default;
-  const apiConfig = r(d[11]);
-  const lang = r(d[12]).lang;
-  const utils = r(d[13]);
-  const sign = r(d[14]);
-  const WebView = r(d[15]).WebView;
-  const appVersion = r(d[16]);
-  const { styles } = r(d[17]);
-  const { renderMovieRelatedSections } = r(d[18]);
-  const { renderMovieAds } = r(d[19]);
+  const Header = interopDefault(r(d[4])).default;
+  const Loading = interopDefault(r(d[5])).default;
+  const AdBanner = interopDefault(r(d[6])).default;
+  const Dimensions = interopDefault(r(d[7])).default;
+  const apiConfig = r(d[8]);
+  const lang = r(d[9]).lang;
+  const utils = r(d[10]);
+  const sign = r(d[11]);
+  const WebView = r(d[12]).WebView;
+  const appVersion = r(d[13]);
+  const { styles } = r(d[14]);
+  const { renderMovieRelatedSections } = r(d[15]);
+  const { renderMovieAds } = r(d[16]);
 
   // 视频详情页渲染：头部、模板 WebView、高清播放入口、元信息/标签、系列影片、原作漫画、相关视频与广告位。
   const renderMovieDetail = (ctx) => {

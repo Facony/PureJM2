@@ -1,20 +1,20 @@
 /*!
  * module 1420
- * deps: [1,155,156,157,159,162,55,2,810,825,651,729,1421]
+ * deps: [1,55,2,810,825,651,729,1421]
  */
 export default function __module_1420__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const Icon = interopDefault(r(d[8])).default;
-  const navigation = r(d[9]);
-  const lang = r(d[10]).lang;
-  const colors = r(d[11]).colors;
-  const topBarStyle = r(d[12]).topBarStyle;
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const navigation = r(d[4]);
+  const lang = r(d[5]).lang;
+  const colors = r(d[6]).colors;
+  const topBarStyle = r(d[7]).topBarStyle;
 
   // 首页快捷入口栏：最新、热门榜、韩漫、单本、游戏、小电影、书库。
   const HomeQuickBar = () => {

@@ -1,29 +1,29 @@
 /*!
  * module 2060
- * deps: [1,448,155,156,157,159,162,55,2,1425,810,410,650,1639,651,827,809,1429,729,648,1920,1640,2158,2215,2216]
+ * deps: [1,55,2,1425,810,410,650,1639,651,827,809,1429,729,648,1920,1640,2158,2215,2216]
  */
 export default function __module_2060__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[22]);
-  const ReactModule = r(d[7]);
+  const uiHelper = r(d[16]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const favoriteActions = r(d[9]);
-  const Icon = interopDefault(r(d[10])).default;
-  const reactRedux = r(d[11]);
-  const endpoints = r(d[12]);
-  const LoginModal = interopDefault(r(d[13])).default;
-  const lang = r(d[14]).lang;
-  const BottomSheetModal = interopDefault(r(d[15])).default;
-  const mainStyle = r(d[16]).mainStyle;
-  const formLib = r(d[17]);
-  const colors = r(d[18]).colors;
-  const apiClient = interopDefault(r(d[19])).default;
-  const dividerModule = r(d[20]);
-  const Toast = interopDefault(r(d[21])).default;
+  const ReactNative = r(d[2]);
+  const favoriteActions = r(d[3]);
+  const Icon = interopDefault(r(d[4])).default;
+  const reactRedux = r(d[5]);
+  const endpoints = r(d[6]);
+  const LoginModal = interopDefault(r(d[7])).default;
+  const lang = r(d[8]).lang;
+  const BottomSheetModal = interopDefault(r(d[9])).default;
+  const mainStyle = r(d[10]).mainStyle;
+  const formLib = r(d[11]);
+  const colors = r(d[12]).colors;
+  const apiClient = interopDefault(r(d[13])).default;
+  const dividerModule = r(d[14]);
+  const Toast = interopDefault(r(d[15])).default;
   const {
     toggleModal,
     setModalFileState,
@@ -31,8 +31,8 @@ export default function __module_2060__(g, r, i, a, m, e, d) {
     selectAll,
     selectTags,
     onValueChange,
-  } = r(d[23]);
-  const { didUpdate } = r(d[24]);
+  } = r(d[17]);
+  const { didUpdate } = r(d[18]);
 
   // 收藏按钮及“选择收藏文件夹/标签”底部弹层：点击切换收藏，首次收藏时弹出文件夹与标签选择。
   class FavoriteToggleButton extends React.Component {

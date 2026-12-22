@@ -1,19 +1,19 @@
 /*!
  * module 2139
- * deps: [1,440,155,156,157,159,162,55,1630,2,730,2048,650,410,2044,805,2045,1424,729,1629,718,649,651,648,655,679,2184,2190,2194,2243]
+ * deps: [55,410,2044,2184,2194,2243]
  */
 export default function __module_2139__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const reactRedux = r(d[13]);
-  const videoActions = r(d[14]);
-  const { handleBackButtonClick, onPressHDBtn } = r(d[26]);
+  const reactRedux = r(d[1]);
+  const videoActions = r(d[2]);
+  const { handleBackButtonClick, onPressHDBtn } = r(d[3]);
 
-  const { didMount, willUnmount, didUpdate } = r(d[28]);
-  const { renderMovieDetail } = r(d[29]);
+  const { didMount, willUnmount, didUpdate } = r(d[4]);
+  const { renderMovieDetail } = r(d[5]);
 
   // 视频详情页：模板 WebView、高清播放入口、视频元信息与标签、系列影片、原作漫画、相关视频及广告位。
   class MovieDetailPage extends React.Component {

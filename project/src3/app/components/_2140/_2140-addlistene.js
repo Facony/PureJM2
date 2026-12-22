@@ -1,35 +1,35 @@
 /*!
  * module 2140
- * deps: [1,440,155,156,157,159,162,55,2,810,1600,1621,718,729,825,1418,410,2141,650,2142,2143,805,1629,651,2158,2209,2210,2211]
+ * deps: [1,55,2,810,1600,1621,718,729,825,410,2141,650,805,1629,651,2209,2210,2211]
  */
 export default function __module_2140__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const Icon = interopDefault(r(d[9])).default;
-  const largeList = r(d[10]);
-  const listFooterComponents = r(d[11]);
-  const windowDimensions = interopDefault(r(d[12])).default;
-  const colors = r(d[13]).colors;
-  const navigation = r(d[14]);
-  const reactRedux = r(d[16]);
-  const blogActions = r(d[17]);
-  const endpoints = r(d[18]);
-  const LoadingSpinner = interopDefault(r(d[21])).default;
-  const FixedBottomAd = interopDefault(r(d[22])).default;
-  const lang = r(d[23]).lang;
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const largeList = r(d[4]);
+  const listFooterComponents = r(d[5]);
+  const windowDimensions = interopDefault(r(d[6])).default;
+  const colors = r(d[7]).colors;
+  const navigation = r(d[8]);
+  const reactRedux = r(d[9]);
+  const blogActions = r(d[10]);
+  const endpoints = r(d[11]);
+  const LoadingSpinner = interopDefault(r(d[12])).default;
+  const FixedBottomAd = interopDefault(r(d[13])).default;
+  const lang = r(d[14]).lang;
 
   const listParams = {
     page: 1,
   };
 
-  const { styles, headerStyles } = r(d[25]);
-  const { renderHeader, renderIndexPath } = r(d[26]);
-  const { initData, didMount, didUpdate } = r(d[27]);
+  const { styles, headerStyles } = r(d[15]);
+  const { renderHeader, renderIndexPath } = r(d[16]);
+  const { initData, didMount, didUpdate } = r(d[17]);
 
   // 博客/游戏文库列表页：顶部横幅与 Tab 切换、每 5 条插入广告位、分页加载及下拉刷新。
   class BlogListScreen extends React.Component {

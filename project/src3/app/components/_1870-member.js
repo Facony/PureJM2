@@ -1,19 +1,19 @@
 /*!
  * module 1870
- * deps: [1,155,156,157,159,162,55,2,729,1639,651,410]
+ * deps: [1,55,2,729,1639,651,410]
  */
 export default function __module_1870__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const colors = r(d[8]).colors;
-  const LoginModal = interopDefault(r(d[9]));
-  const lang = r(d[10]).lang;
-  const reactRedux = r(d[11]);
+  const ReactNative = r(d[2]);
+  const colors = r(d[3]).colors;
+  const LoginModal = interopDefault(r(d[4]));
+  const lang = r(d[5]).lang;
+  const reactRedux = r(d[6]);
 
   const styles = ReactNative.StyleSheet.create({
     container: {

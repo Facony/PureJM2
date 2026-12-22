@@ -1,30 +1,30 @@
 /*!
  * module 2054
- * deps: [1,440,155,156,157,159,162,55,2,410,650,2055,805,2056,2057,2061,718,2066,1630,649,2100,651,679,2158]
+ * deps: [1,55,2,410,650,2055,805,2056,2057,2061,718,2066,1630,649,2100,651,679,2158]
  */
 export default function __module_2054__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[23]);
-  const ReactModule = r(d[7]);
+  const uiHelper = r(d[17]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const reactRedux = r(d[9]);
-  const endpoints = r(d[10]);
-  const chapterActions = r(d[11]);
-  const LoadingSpinner = interopDefault(r(d[12])).default;
-  const chapterStyle = r(d[13]).chapterStyle;
-  const ReaderToolbar = interopDefault(r(d[14])).default;
-  const ReaderTopBar = interopDefault(r(d[15])).default;
-  const windowDimensions = interopDefault(r(d[16])).default;
-  const listDataModule = r(d[17]);
-  const WebView = r(d[18]).WebView;
-  const appMeta = r(d[19]);
-  const volumeKeyModule = interopDefault(r(d[20])).default;
-  const lang = r(d[21]).lang;
-  const md5Fn = r(d[22]);
+  const ReactNative = r(d[2]);
+  const reactRedux = r(d[3]);
+  const endpoints = r(d[4]);
+  const chapterActions = r(d[5]);
+  const LoadingSpinner = interopDefault(r(d[6])).default;
+  const chapterStyle = r(d[7]).chapterStyle;
+  const ReaderToolbar = interopDefault(r(d[8])).default;
+  const ReaderTopBar = interopDefault(r(d[9])).default;
+  const windowDimensions = interopDefault(r(d[10])).default;
+  const listDataModule = r(d[11]);
+  const WebView = r(d[12]).WebView;
+  const appMeta = r(d[13]);
+  const volumeKeyModule = interopDefault(r(d[14])).default;
+  const lang = r(d[15]).lang;
+  const md5Fn = r(d[16]);
 
   const chapterParams = {
     skip: "",

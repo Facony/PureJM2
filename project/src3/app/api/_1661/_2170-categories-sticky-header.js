@@ -1,6 +1,6 @@
 /*!
  * module 2170
- * deps: [55,2,729,1662,810,825,809,651,1870,2251]
+ * deps: [55,2,729,1662,810,825,651,1870,2251]
  */
 export default function __module_2170__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -15,9 +15,9 @@ export default function __module_2170__(g, r, i, a, m, e, d) {
     module && module.default ? module : { default: module };
   const Icon = interopDefault(r(d[4]));
   const navigation = r(d[5]);
-  const lang = r(d[7]);
-  const MemberWidget = interopDefault(r(d[8]));
-  const { renderOrderBar, renderSubCategoryBar } = r(d[9]);
+  const lang = r(d[6]);
+  const MemberWidget = interopDefault(r(d[7]));
+  const { renderOrderBar, renderSubCategoryBar } = r(d[8]);
 
   const indicatorConfig = {
     width: 35,

@@ -1,31 +1,31 @@
 /*!
  * module 2101
- * deps: [1,440,155,156,157,159,162,55,2,1872,410,650,2102,805,2103,2059,1653,2106,718,536,1629,651,729,825,2107]
+ * deps: [1,55,2,1872,410,650,2102,805,2103,2059,1653,2106,718,536,1629,651,729,825,2107]
  */
 export default function __module_2101__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const ParallaxView = interopDefault(r(d[9])).default;
-  const reactRedux = r(d[10]);
-  const endpoints = r(d[11]);
-  const detailActions = r(d[12]);
-  const LoadingSpinner = interopDefault(r(d[13])).default;
-  const DetailInfoTabs = interopDefault(r(d[14])).default;
-  const EpisodeList = interopDefault(r(d[15])).default;
-  const CommentList = interopDefault(r(d[16])).default;
-  const ComicDetailBanner = interopDefault(r(d[17])).default;
-  const windowDimensions = interopDefault(r(d[18])).default;
-  const analytics = interopDefault(r(d[19])).default;
-  const AdBanner = interopDefault(r(d[20])).default;
-  const lang = r(d[21]).lang;
-  const colors = r(d[22]).colors;
-  const navigation = r(d[23]);
-  const CoinBuyModal = interopDefault(r(d[24])).default;
+  const ReactNative = r(d[2]);
+  const ParallaxView = interopDefault(r(d[3])).default;
+  const reactRedux = r(d[4]);
+  const endpoints = r(d[5]);
+  const detailActions = r(d[6]);
+  const LoadingSpinner = interopDefault(r(d[7])).default;
+  const DetailInfoTabs = interopDefault(r(d[8])).default;
+  const EpisodeList = interopDefault(r(d[9])).default;
+  const CommentList = interopDefault(r(d[10])).default;
+  const ComicDetailBanner = interopDefault(r(d[11])).default;
+  const windowDimensions = interopDefault(r(d[12])).default;
+  const analytics = interopDefault(r(d[13])).default;
+  const AdBanner = interopDefault(r(d[14])).default;
+  const lang = r(d[15]).lang;
+  const colors = r(d[16]).colors;
+  const navigation = r(d[17]);
+  const CoinBuyModal = interopDefault(r(d[18])).default;
 
   const detailParams = {
     id: 0,

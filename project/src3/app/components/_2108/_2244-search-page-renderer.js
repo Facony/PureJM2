@@ -1,6 +1,6 @@
 /*!
  * module 2244
- * deps: [1,55,2,729,730,810,1920,1424,805,1621,1628,1600,1599,1629,651,826,827,718,2158,2160,825,650,2110,807,2254,2255,2266]
+ * deps: [1,55,2,729,810,1920,1621,1628,1600,651,826,2158,2160,825,650,2254,2266]
  */
 export default function __module_2244__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -11,19 +11,19 @@ export default function __module_2244__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
   const colors = r(d[3]).colors;
-  const Icon = interopDefault(r(d[5])).default;
-  const SearchBar = r(d[6]).SearchBar;
-  const listComponents = r(d[9]);
-  const dataUtils = interopDefault(r(d[10])).default;
-  const LargeList = r(d[11]).LargeList;
-  const lang = r(d[14]).lang;
-  const SortModal = interopDefault(r(d[15])).default;
-  const uiHelper = r(d[18]);
-  const { styles } = r(d[19]);
-  const navigation = r(d[20]);
-  const endpoints = r(d[21]);
-  const { renderSearchHelpSheet } = r(d[24]);
-  const { renderSearchResults } = r(d[26]);
+  const Icon = interopDefault(r(d[4])).default;
+  const SearchBar = r(d[5]).SearchBar;
+  const listComponents = r(d[6]);
+  const dataUtils = interopDefault(r(d[7])).default;
+  const LargeList = r(d[8]).LargeList;
+  const lang = r(d[9]).lang;
+  const SortModal = interopDefault(r(d[10])).default;
+  const uiHelper = r(d[11]);
+  const { styles } = r(d[12]);
+  const navigation = r(d[13]);
+  const endpoints = r(d[14]);
+  const { renderSearchHelpSheet } = r(d[15]);
+  const { renderSearchResults } = r(d[16]);
 
   const sortOptions = [
     {

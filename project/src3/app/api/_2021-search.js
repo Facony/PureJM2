@@ -1,6 +1,6 @@
 /*!
  * module 2021
- * deps: [1,448,155,156,157,159,162,55,410,2,650,651,729,810,825,648,718,2158]
+ * deps: [1,55,410,2,650,651,729,810,825,648,718,2158]
  */
 export default function __module_2021__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -8,20 +8,20 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
   });
   e.default = void 0;
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[17]);
-  const ReactModule = r(d[7]);
+  const uiHelper = r(d[11]);
+  const ReactModule = r(d[1]);
   const React = Object.assign({}, ReactModule, {
     default: ReactModule,
   });
-  const reactRedux = r(d[8]);
-  const ReactNative = r(d[9]);
-  const apiEndpoints = r(d[10]);
-  const lang = r(d[11]);
-  const colors = r(d[12]).colors;
-  const Icon = interopDefault(r(d[13]));
-  const navigation = r(d[14]);
-  const apiClient = interopDefault(r(d[15]));
-  const windowDimensions = interopDefault(r(d[16]));
+  const reactRedux = r(d[2]);
+  const ReactNative = r(d[3]);
+  const apiEndpoints = r(d[4]);
+  const lang = r(d[5]);
+  const colors = r(d[6]).colors;
+  const Icon = interopDefault(r(d[7]));
+  const navigation = r(d[8]);
+  const apiClient = interopDefault(r(d[9]));
+  const windowDimensions = interopDefault(r(d[10]));
 
   // 我的标签页：展示收藏标签，支持进入编辑模式批量删除、点击标签跳转搜索。
   class FavoriteTagsScreen extends React.Component {

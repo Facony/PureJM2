@@ -1,18 +1,18 @@
 /*!
  * module 2046
- * deps: [1,155,156,157,159,162,55,2,1660,740,810]
+ * deps: [1,55,2,1660,740,810]
  */
 export default function __module_2046__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const tabBarStyle = r(d[8]).tabBarStyle;
-  const PaperComponents = interopDefault(r(d[9])).default;
-  const Icon = interopDefault(r(d[10])).default;
+  const ReactNative = r(d[2]);
+  const tabBarStyle = r(d[3]).tabBarStyle;
+  const PaperComponents = interopDefault(r(d[4])).default;
+  const Icon = interopDefault(r(d[5])).default;
 
   const styles = ReactNative.StyleSheet.create({
     unreadBadge: {

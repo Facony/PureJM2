@@ -1,23 +1,23 @@
 /*!
  * module 2017
- * deps: [1,155,156,157,159,162,55,410,1425,2,2018,650,651,2020,718,729]
+ * deps: [1,55,410,1425,2,2018,650,651,2020,718,729]
  */
 export default function __module_2017__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const reactRedux = r(d[7]);
-  const favoriteActions = r(d[8]);
-  const ReactNative = r(d[9]);
-  const FavoriteList = interopDefault(r(d[10])).default;
-  const apiEndpoints = r(d[11]);
-  const lang = r(d[12]).lang;
-  const achievementActions = r(d[13]);
-  const windowDimensions = interopDefault(r(d[14])).default;
-  const colors = r(d[15]).colors;
+  const reactRedux = r(d[2]);
+  const favoriteActions = r(d[3]);
+  const ReactNative = r(d[4]);
+  const FavoriteList = interopDefault(r(d[5])).default;
+  const apiEndpoints = r(d[6]);
+  const lang = r(d[7]).lang;
+  const achievementActions = r(d[8]);
+  const windowDimensions = interopDefault(r(d[9])).default;
+  const colors = r(d[10]).colors;
 
   // 会员收藏标签页：登录后按收藏夹与排序方式加载收藏列表，未登录提示先登录。
   class FavoriteTabItem extends React.Component {

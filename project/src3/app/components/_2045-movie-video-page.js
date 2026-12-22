@@ -1,18 +1,18 @@
 /*!
  * module 2045
- * deps: [1,155,156,157,159,162,55,2,729,825,730]
+ * deps: [1,55,2,729,825,730]
  */
 export default function __module_2045__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const colors = r(d[8]).colors;
-  const navigation = r(d[9]);
-  const FastImage = interopDefault(r(d[10])).default;
+  const ReactNative = r(d[2]);
+  const colors = r(d[3]).colors;
+  const navigation = r(d[4]);
+  const FastImage = interopDefault(r(d[5])).default;
 
   // 视频列表卡片：外链视频点击跳转浏览器，否则进入视频详情页；标题下方展示可点击标签。
   const VideoListItem = (props) => {

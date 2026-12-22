@@ -1,28 +1,28 @@
 /*!
  * module 803
- * deps: [1,440,155,156,157,159,162,55,2,410,650,804,805,808,809,1418,1420,1422,1598,1424,718,810,729,582,825,1599,1600,1620,1621,1628,1629,651,730,1635,1651,2236,2237]
+ * deps: [1,55,2,410,804,805,808,809,718,729,1600,1621,1628,1629,1635,2236,2237]
  */
 export default function __module_803__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const reactRedux = r(d[9]);
-  const mainActions = r(d[11]);
-  const LoadingSpinner = interopDefault(r(d[12])).default;
-  const AppHeader = interopDefault(r(d[13])).default;
-  const mainStyle = r(d[14]).mainStyle;
-  const windowDimensions = interopDefault(r(d[20])).default;
-  const colors = r(d[22]).colors;
-  const largeList = r(d[26]);
-  const listFooterComponents = r(d[28]);
-  const listUtils = interopDefault(r(d[29])).default;
-  const AdBanner = interopDefault(r(d[30])).default;
-  const SignListModal = interopDefault(r(d[33])).default;
-  const { renderIndexPath, renderHeader, renderFloatButtons } = r(d[35]);
+  const ReactNative = r(d[2]);
+  const reactRedux = r(d[3]);
+  const mainActions = r(d[4]);
+  const LoadingSpinner = interopDefault(r(d[5])).default;
+  const AppHeader = interopDefault(r(d[6])).default;
+  const mainStyle = r(d[7]).mainStyle;
+  const windowDimensions = interopDefault(r(d[8])).default;
+  const colors = r(d[9]).colors;
+  const largeList = r(d[10]);
+  const listFooterComponents = r(d[11]);
+  const listUtils = interopDefault(r(d[12])).default;
+  const AdBanner = interopDefault(r(d[13])).default;
+  const SignListModal = interopDefault(r(d[14])).default;
+  const { renderIndexPath, renderHeader, renderFloatButtons } = r(d[15]);
   const {
     toggleModal,
     checkIfComponentShown,
@@ -30,7 +30,7 @@ export default function __module_803__(g, r, i, a, m, e, d) {
     onEndReach,
     didMount,
     willUnmount,
-  } = r(d[36]);
+  } = r(d[16]);
 
   const AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
     ReactNative.StatusBar

@@ -1,18 +1,18 @@
 /*!
  * module 2108
- * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160,2171,2177,2189,2244]
+ * deps: [55,2,825,410,2109,650,2171,2177,2189,2244]
  */
 export default function __module_2108__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const navigation = r(d[12]);
-  const reactRedux = r(d[13]);
-  const combicActions = r(d[14]);
-  const endpoints = r(d[15]);
+  const ReactNative = r(d[1]);
+  const navigation = r(d[2]);
+  const reactRedux = r(d[3]);
+  const combicActions = r(d[4]);
+  const endpoints = r(d[5]);
 
   const pagination = {
     page: 1,
@@ -22,7 +22,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     renderSearchHeader,
     renderSearchFloatButtons,
     renderSearchIndexPath,
-  } = r(d[33]);
+  } = r(d[6]);
   const {
     initData,
     onRefresh,
@@ -34,9 +34,9 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     delHistory,
     cleanHistory,
     onEndReach,
-  } = r(d[34]);
-  const { toggleSortModal, confirmSort } = r(d[35]);
-  const { renderSearchPage, sortOptions } = r(d[36]);
+  } = r(d[7]);
+  const { toggleSortModal, confirmSort } = r(d[8]);
+  const { renderSearchPage, sortOptions } = r(d[9]);
 
   // 搜索页：漫画搜索（含排序/分页）、视频与小电影跳转、搜索历史与热门标签、随机推荐和搜索技巧弹窗。
   class SearchPage extends React.Component {

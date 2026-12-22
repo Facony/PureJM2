@@ -1,6 +1,6 @@
 /*!
  * module 2245
- * deps: [1,55,2,810,718,729,2058,2059,1653,829,1640,2060,651,1629,2158,2165,825,650,2258,2259]
+ * deps: [1,55,2,810,729,2058,829,1640,2060,651,2165,825,650,2258,2259]
  */
 export default function __module_2245__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -11,17 +11,17 @@ export default function __module_2245__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
   const Icon = interopDefault(r(d[3])).default;
-  const colors = r(d[5]).colors;
-  const Slider = interopDefault(r(d[6])).default;
-  const Animatable = r(d[9]);
-  const Toast = interopDefault(r(d[10])).default;
-  const FavoriteButton = interopDefault(r(d[11])).default;
-  const lang = r(d[12]).lang;
-  const { styles } = r(d[15]);
-  const navigationActions = r(d[16]);
-  const endpoints = r(d[17]);
-  const { renderReaderPanels } = r(d[18]);
-  const { renderReaderSourceModal } = r(d[19]);
+  const colors = r(d[4]).colors;
+  const Slider = interopDefault(r(d[5])).default;
+  const Animatable = r(d[6]);
+  const Toast = interopDefault(r(d[7])).default;
+  const FavoriteButton = interopDefault(r(d[8])).default;
+  const lang = r(d[9]).lang;
+  const { styles } = r(d[10]);
+  const navigationActions = r(d[11]);
+  const endpoints = r(d[12]);
+  const { renderReaderPanels } = r(d[13]);
+  const { renderReaderSourceModal } = r(d[14]);
 
   // 漫画阅读器底部控制层渲染：进度/翻页滑块、章节列表、评论面板、图源切换、阅读方向、喜欢按钮与广告。
   const renderShowChapterList = (ctx) => {

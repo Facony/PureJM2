@@ -1,24 +1,24 @@
 /*!
  * module 808
- * deps: [1,155,156,157,159,162,55,2,809,810,825,651,410,647,826,650,729]
+ * deps: [1,55,2,809,810,825,651,410,647,826,650,729]
  */
 export default function __module_808__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const mainStyle = r(d[8]).mainStyle;
-  const Icon = interopDefault(r(d[9])).default;
-  const navigation = r(d[10]);
-  const lang = r(d[11]).lang;
-  const reactRedux = r(d[12]);
-  const settingActions = r(d[13]);
-  const ShuntModal = interopDefault(r(d[14])).default;
-  const apiEndpoints = r(d[15]);
-  const colors = r(d[16]).colors;
+  const ReactNative = r(d[2]);
+  const mainStyle = r(d[3]).mainStyle;
+  const Icon = interopDefault(r(d[4])).default;
+  const navigation = r(d[5]);
+  const lang = r(d[6]).lang;
+  const reactRedux = r(d[7]);
+  const settingActions = r(d[8]);
+  const ShuntModal = interopDefault(r(d[9])).default;
+  const apiEndpoints = r(d[10]);
+  const colors = r(d[11]).colors;
 
   // 页面头部组件：Logo、图源切换弹窗及博客/每周必看/搜索入口。
   class AppHeader extends React.Component {

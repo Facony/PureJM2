@@ -1,26 +1,26 @@
 /*!
  * module 1654
- * deps: [1,155,156,157,159,162,55,2,810,730,729,825,650,410,1655,718,651,852,2158]
+ * deps: [1,55,2,810,730,729,825,650,410,1655,718,651,852,2158]
  */
 export default function __module_1654__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[18]);
-  const ReactModule = r(d[6]);
+  const uiHelper = r(d[13]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const Icon = interopDefault(r(d[8])).default;
-  const FastImage = interopDefault(r(d[9])).default;
-  const colors = r(d[10]).colors;
-  const navigation = r(d[11]);
-  const endpoints = r(d[12]);
-  const reactRedux = r(d[13]);
-  const forumActions = r(d[14]);
-  const windowDimensions = interopDefault(r(d[15])).default;
-  const lang = r(d[16]).lang;
-  const HtmlContent = interopDefault(r(d[17])).default;
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const FastImage = interopDefault(r(d[4])).default;
+  const colors = r(d[5]).colors;
+  const navigation = r(d[6]);
+  const endpoints = r(d[7]);
+  const reactRedux = r(d[8]);
+  const forumActions = r(d[9]);
+  const windowDimensions = interopDefault(r(d[10])).default;
+  const lang = r(d[11]).lang;
+  const HtmlContent = interopDefault(r(d[12])).default;
 
   const styles = ReactNative.StyleSheet.create({
     container: {

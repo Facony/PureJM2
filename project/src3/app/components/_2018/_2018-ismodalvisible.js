@@ -1,20 +1,20 @@
 /*!
  * module 2018
- * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158,2173,2178,2182,2188,2247]
+ * deps: [55,2,729,410,731,1425,2173,2178,2182,2188,2247]
  */
 export default function __module_2018__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const updateFavoriteList = r(d[24]).updateFavoriteList;
+  const updateFavoriteList = r(d[6]).updateFavoriteList;
   const {
     sendAddFolder,
     sendEditFolder,
     sendDeleteFolder,
     sendMoveFolder,
     sendMoveOutFolder,
-  } = r(d[25]);
-  const { renderLoadMore, renderItem } = r(d[26]);
+  } = r(d[7]);
+  const { renderLoadMore, renderItem } = r(d[8]);
   const {
     setIsEditState,
     setModalState,
@@ -23,15 +23,15 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
     onPressButton,
     setItemSelectedList,
     onEndReached,
-  } = r(d[27]);
-  const { renderFavoriteList } = r(d[28]);
-  const ReactModule = r(d[6]);
+  } = r(d[9]);
+  const { renderFavoriteList } = r(d[10]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const colors = r(d[11]).colors;
-  const reactRedux = r(d[17]);
-  const favoriteFolderActions = r(d[18]);
-  const favoriteAction = r(d[21]).favorite;
+  const ReactNative = r(d[1]);
+  const colors = r(d[2]).colors;
+  const reactRedux = r(d[3]);
+  const favoriteFolderActions = r(d[4]);
+  const favoriteAction = r(d[5]).favorite;
 
   const styles = ReactNative.StyleSheet.create({
     loadMoreButton: {

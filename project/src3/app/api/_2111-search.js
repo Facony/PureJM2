@@ -1,6 +1,6 @@
 /*!
  * module 2111
- * deps: [1,155,156,157,159,162,55,2,729,718,825,2048,650,805,1868,410,651,648]
+ * deps: [1,55,2,729,718,825,2048,650,805,1868,410,651,648]
  */
 export default function __module_2111__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -8,21 +8,21 @@ export default function __module_2111__(g, r, i, a, m, e, d) {
   });
   e.default = void 0;
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = Object.assign({}, ReactModule, {
     default: ReactModule,
   });
-  const ReactNative = r(d[7]);
-  const colors = r(d[8]).colors;
-  const windowDimensions = interopDefault(r(d[9]));
-  const navigation = r(d[10]);
-  const HeaderBar = interopDefault(r(d[11]));
-  const apiEndpoints = r(d[12]);
-  const LoadingSpinner = interopDefault(r(d[13]));
-  const categoryActions = r(d[14]);
-  const reactRedux = r(d[15]);
-  const lang = r(d[16]);
-  const apiClient = interopDefault(r(d[17]));
+  const ReactNative = r(d[2]);
+  const colors = r(d[3]).colors;
+  const windowDimensions = interopDefault(r(d[4]));
+  const navigation = r(d[5]);
+  const HeaderBar = interopDefault(r(d[6]));
+  const apiEndpoints = r(d[7]);
+  const LoadingSpinner = interopDefault(r(d[8]));
+  const categoryActions = r(d[9]);
+  const reactRedux = r(d[10]);
+  const lang = r(d[11]);
+  const apiClient = interopDefault(r(d[12]));
 
   const styles = ReactNative.StyleSheet.create({
     container: {

@@ -1,6 +1,6 @@
 /*!
  * module 2103
- * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158,2166,2174,2175,2176,2186,2187,2192]
+ * deps: [1,55,2,1425,1422,810,410,651,827,809,718,2104,729,1920,1639,2105,2158,2166,2174,2175,2176,2186,2187,2192]
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
@@ -9,30 +9,30 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[27]);
-  const TagList = interopDefault(r(d[28])).default;
-  const renderAdvBanner = r(d[29]).renderAdvBanner;
-  const { getAdData, setAdData } = r(d[30]);
-  const { getTrackingState, handleTracking, toggleModal } = r(d[31]);
-  const { fomatFloat, setModalState, handleModal, handleDownload } = r(d[32]);
-  const renderIntroIcons = r(d[33]).renderIntroIcons;
-  const ReactModule = r(d[6]);
+  const uiHelper = r(d[16]);
+  const TagList = interopDefault(r(d[17])).default;
+  const renderAdvBanner = r(d[18]).renderAdvBanner;
+  const { getAdData, setAdData } = r(d[19]);
+  const { getTrackingState, handleTracking, toggleModal } = r(d[20]);
+  const { fomatFloat, setModalState, handleModal, handleDownload } = r(d[21]);
+  const renderIntroIcons = r(d[22]).renderIntroIcons;
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const likeAction = r(d[8]).like;
-  const RelatedList = interopDefault(r(d[9])).default;
-  const Icon = interopDefault(r(d[10])).default;
-  const reactRedux = r(d[12]);
-  const lang = r(d[15]).lang;
-  const BottomSheetModal = interopDefault(r(d[16])).default;
-  const globalStyles = r(d[17]);
-  const Dimensions = interopDefault(r(d[18])).default;
-  const ChapterSelectList = interopDefault(r(d[19])).default;
-  const colors = r(d[20]).colors;
-  const uiElements = r(d[23]);
-  const LoginModal = interopDefault(r(d[25])).default;
+  const ReactNative = r(d[2]);
+  const likeAction = r(d[3]).like;
+  const RelatedList = interopDefault(r(d[4])).default;
+  const Icon = interopDefault(r(d[5])).default;
+  const reactRedux = r(d[6]);
+  const lang = r(d[7]).lang;
+  const BottomSheetModal = interopDefault(r(d[8])).default;
+  const globalStyles = r(d[9]);
+  const Dimensions = interopDefault(r(d[10])).default;
+  const ChapterSelectList = interopDefault(r(d[11])).default;
+  const colors = r(d[12]).colors;
+  const uiElements = r(d[13]);
+  const LoginModal = interopDefault(r(d[14])).default;
 
-  const styles = r(d[34]).styles;
+  const styles = r(d[23]).styles;
 
   // 漫画详情简介区：点赞/评论/浏览/收藏/下载/追更提醒、下载话数选择、收藏引导弹窗、标签简介与相关推荐。
   class AlbumIntro extends React.Component {
@@ -238,7 +238,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                         marginRight: "auto",
                       },
                       resizeMode: "contain",
-                      source: r(d[26]),
+                      source: r(d[15]),
                     })
                   ),
                   React.createElement(

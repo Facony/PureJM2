@@ -1,24 +1,24 @@
 /*!
  * module 2112
- * deps: [1,155,156,157,159,162,55,2,2048,729,1653,1657,825,410,2102,650,651]
+ * deps: [1,55,2,2048,729,1653,1657,825,410,2102,650,651]
  */
 export default function __module_2112__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const HeaderBar = interopDefault(r(d[8])).default;
-  const colors = r(d[9]).colors;
-  const CommentsList = interopDefault(r(d[10])).default;
-  const ReplyInput = interopDefault(r(d[11])).default;
-  const navigation = r(d[12]);
-  const reactRedux = r(d[13]);
-  const detailActions = r(d[14]);
-  const apiEndpoints = r(d[15]);
-  const lang = r(d[16]).lang;
+  const ReactNative = r(d[2]);
+  const HeaderBar = interopDefault(r(d[3])).default;
+  const colors = r(d[4]).colors;
+  const CommentsList = interopDefault(r(d[5])).default;
+  const ReplyInput = interopDefault(r(d[6])).default;
+  const navigation = r(d[7]);
+  const reactRedux = r(d[8]);
+  const detailActions = r(d[9]);
+  const apiEndpoints = r(d[10]);
+  const lang = r(d[11]).lang;
 
   const styles = ReactNative.StyleSheet.create({
     container: {

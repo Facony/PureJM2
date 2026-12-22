@@ -1,18 +1,18 @@
 /*!
  * module 1424
- * deps: [1,440,155,156,157,159,162,55,2,825,410,827,1425,1426,650,651,729,1427,718,810,648,1429,2158,2196,2197,2198,2241]
+ * deps: [55,2,410,1425,1426,651,2197,2198,2241]
  */
 export default function __module_1424__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const reactRedux = r(d[10]);
-  const favoriteActions = r(d[12]);
-  const historyActions = r(d[13]);
-  const lang = r(d[15]).lang;
+  const ReactNative = r(d[1]);
+  const reactRedux = r(d[2]);
+  const favoriteActions = r(d[3]);
+  const historyActions = r(d[4]);
+  const lang = r(d[5]).lang;
   const {
     setModalState,
     setSelection,
@@ -25,9 +25,9 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
     onPressRow,
     onChangeCheck,
     onValueChange,
-  } = r(d[24]);
-  const { didMount, didUpdate } = r(d[25]);
-  const { renderComicListItem } = r(d[26]);
+  } = r(d[6]);
+  const { didMount, didUpdate } = r(d[7]);
+  const { renderComicListItem } = r(d[8]);
 
   // 漫画列表条目：封面、分类与“更新”角标、点赞/收藏快捷按钮、编辑多选及长按删除/移除收藏操作。
   class ComicListItem extends React.PureComponent {

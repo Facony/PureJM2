@@ -1,20 +1,20 @@
 /*!
  * module 1919
- * deps: [1,459,155,156,157,159,162,55,2,729,1870,651,730,810,827,1920,825,2008,1640,648,650,2014,2015,1650,2016,2158,2159,2168,2181,2246]
+ * deps: [1,55,2,810,2159,2181,2246]
  */
 export default function __module_1919__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const Icon = interopDefault(r(d[13])).default;
-  const { toggleModal, onPressCopy, getNextQuarter, coinBuyCharge } = r(d[28]);
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const { toggleModal, onPressCopy, getNextQuarter, coinBuyCharge } = r(d[5]);
 
-  const styles = r(d[26]).styles;
-  const { renderChargeJarPanel } = r(d[29]);
+  const styles = r(d[4]).styles;
+  const { renderChargeJarPanel } = r(d[6]);
 
   // 会员 J罐/充能面板：会员信息、充能与 J 罐进度、兑换充能、邀请二维码、FAQ 与兑换确认弹窗。
   class ChargeJarPanel extends React.Component {

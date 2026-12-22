@@ -1,6 +1,6 @@
 /*!
  * module 2242
- * deps: [1,55,2,729,2048,1629,718,1630,805,1628,651,1424,829,810,1653,2062,2142,655,2158,2191,825,650,2261]
+ * deps: [1,55,2,729,2048,1629,718,1630,805,1628,651,2062,655,2191,825,650,2261]
  */
 export default function __module_2242__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -18,12 +18,12 @@ export default function __module_2242__(g, r, i, a, m, e, d) {
   const Loading = interopDefault(r(d[8])).default;
   const Formatter = interopDefault(r(d[9])).default;
   const lang = r(d[10]).lang;
-  const Share = interopDefault(r(d[15])).default;
-  const utils = r(d[17]);
-  const { styles } = r(d[19]);
-  const navigationActions = r(d[20]);
-  const endpoints = r(d[21]);
-  const { renderBlogRelatedSections, renderBlogComments } = r(d[22]);
+  const Share = interopDefault(r(d[11])).default;
+  const utils = r(d[12]);
+  const { styles } = r(d[13]);
+  const navigationActions = r(d[14]);
+  const endpoints = r(d[15]);
+  const { renderBlogRelatedSections, renderBlogComments } = r(d[16]);
 
   // 博客文章详情页渲染：头部、WebView 正文、喜欢/评论数、相关文章与漫画、评论区、广告位和暗色模式。
   const renderBlogDetail = (ctx) => {

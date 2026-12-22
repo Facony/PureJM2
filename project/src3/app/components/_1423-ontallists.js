@@ -1,6 +1,6 @@
 /*!
  * module 1423
- * deps: [2,729]
+ * deps: [2]
  */
 export default function __module_1423__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {

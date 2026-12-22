@@ -1,6 +1,6 @@
 /*!
  * module 2249
- * deps: [1,55,2,729,651,730,1636,1638,1639,2201,1646,1647,1648,1649,1650,2262]
+ * deps: [1,55,2,729,651,730,1639,2201,1646,1647,2262]
  */
 export default function __module_2249__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -13,11 +13,11 @@ export default function __module_2249__(g, r, i, a, m, e, d) {
   const colors = r(d[3]).colors;
   const lang = r(d[4]).lang;
   const FastImage = interopDefault(r(d[5])).default;
-  const LoginModal = interopDefault(r(d[8])).default;
-  const { styles } = r(d[9]);
-  const signTopImage = r(d[10]);
-  const signBannerImage = r(d[11]);
-  const { renderSignInCalendar } = r(d[15]);
+  const LoginModal = interopDefault(r(d[6])).default;
+  const { styles } = r(d[7]);
+  const signTopImage = r(d[8]);
+  const signBannerImage = r(d[9]);
+  const { renderSignInCalendar } = r(d[10]);
 
   // 每日签到日历渲染：月度签到格状态、连续签到进度、奖励展示、立即签到/登录与补签链接。
   const renderSignInModal = (ctx) => {

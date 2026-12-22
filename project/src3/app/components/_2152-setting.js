@@ -1,19 +1,19 @@
 /*!
  * module 2152
- * deps: [1,440,155,156,157,159,162,55,1630,2,825,410,536]
+ * deps: [1,55,1630,2,825,410,536]
  */
 export default function __module_2152__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const WebView = r(d[8]).WebView;
-  const ReactNative = r(d[9]);
-  const navigation = r(d[10]);
-  const reactRedux = r(d[11]);
-  const analytics = interopDefault(r(d[12])).default;
+  const WebView = r(d[2]).WebView;
+  const ReactNative = r(d[3]);
+  const navigation = r(d[4]);
+  const reactRedux = r(d[5]);
+  const analytics = interopDefault(r(d[6])).default;
 
   // 游戏横幅广告 WebView 页：接收网页消息、拦截外链、记录点击并按返回键关闭广告。
   class GameAdWebViewScreen extends React.Component {

@@ -1,20 +1,20 @@
 /*!
  * module 2057
- * deps: [1,440,155,156,157,159,162,55,2,810,718,729,2058,2059,1653,829,1640,410,2060,650,1425,651,825,1629,647,536,2158,2165,2172,2245]
+ * deps: [1,55,2,718,829,410,1425,647,2172,2245]
  */
 export default function __module_2057__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const Dimensions = interopDefault(r(d[10])).default;
-  const Animatable = r(d[15]);
-  const reactRedux = r(d[17]);
-  const likeAction = r(d[20]).like;
-  const settingAction = r(d[24]).setting;
+  const ReactNative = r(d[2]);
+  const Dimensions = interopDefault(r(d[3])).default;
+  const Animatable = r(d[4]);
+  const reactRedux = r(d[5]);
+  const likeAction = r(d[6]).like;
+  const settingAction = r(d[7]).setting;
 
   Animatable.initializeRegistryWithDefinitions({
     slideInBottomTab: {
@@ -53,8 +53,8 @@ export default function __module_2057__(g, r, i, a, m, e, d) {
     addEvent,
     handleBackButton,
     setShowCurrentPageTimeOut,
-  } = r(d[28]);
-  const { renderShowChapterList } = r(d[29]);
+  } = r(d[8]);
+  const { renderShowChapterList } = r(d[9]);
 
   // 漫画阅读器底部控制层：阅读进度/翻页滑块、章节列表、评论面板、图源切换、阅读方向与喜欢按钮。
   class ShowChapterList extends React.Component {

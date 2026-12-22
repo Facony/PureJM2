@@ -1,27 +1,27 @@
 /*!
  * module 2053
- * deps: [1,440,459,55,2,1630,729,679,649,650,730,410,651,810,648,2048,825,807]
+ * deps: [1,55,2,1630,729,679,649,650,730,410,651,810,648,2048,825,807]
  */
 export default function __module_2053__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[3]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[4]);
-  const WebView = r(d[5]).WebView;
-  const colors = r(d[6]).colors;
-  const md5 = interopDefault(r(d[7])).default;
-  const appMeta = r(d[8]);
-  const endpoints = r(d[9]);
-  const FastImage = interopDefault(r(d[10])).default;
-  const reactRedux = r(d[11]);
-  const lang = r(d[12]).lang;
-  const Icon = interopDefault(r(d[13])).default;
-  const apiClient = interopDefault(r(d[14])).default;
-  const HeaderBar = interopDefault(r(d[15])).default;
-  const navigation = r(d[16]);
+  const ReactNative = r(d[2]);
+  const WebView = r(d[3]).WebView;
+  const colors = r(d[4]).colors;
+  const md5 = interopDefault(r(d[5])).default;
+  const appMeta = r(d[6]);
+  const endpoints = r(d[7]);
+  const FastImage = interopDefault(r(d[8])).default;
+  const reactRedux = r(d[9]);
+  const lang = r(d[10]).lang;
+  const Icon = interopDefault(r(d[11])).default;
+  const apiClient = interopDefault(r(d[12])).default;
+  const HeaderBar = interopDefault(r(d[13])).default;
+  const navigation = r(d[14]);
 
   const PLATFORM_COLORS = {
     patreon: "#c53e2c",
@@ -297,7 +297,7 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
       }),
       isLoading
         ? React.createElement(FastImage, {
-            source: r(d[17]),
+            source: r(d[15]),
             style: styles.loading,
           })
         : React.createElement(RelatedWorksSection, {

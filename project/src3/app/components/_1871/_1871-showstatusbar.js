@@ -1,38 +1,38 @@
 /*!
  * module 1871
- * deps: [1,155,156,157,159,162,55,2,1872,410,731,1425,1918,729,718,1919,2017,2021,2022,2024,2025,2033,2035,2037,2038,2039,1629,730,650,805,651,1635,2223,2224,2225,2226]
+ * deps: [1,55,2,1872,410,731,1425,729,718,1919,2017,2021,2022,2024,2025,2033,2035,2037,2038,2039,1629,805,651,1635,2223,2224,2225,2226]
  */
 export default function __module_1871__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const ParallaxView = interopDefault(r(d[8])).default;
-  const reactRedux = r(d[9]);
-  const memberActions = r(d[10]);
-  const favoriteActions = r(d[11]);
-  const colors = r(d[13]).colors;
-  const windowDimensions = interopDefault(r(d[14])).default;
-  const MemberHeader = interopDefault(r(d[15])).default;
-  const FavoriteList = interopDefault(r(d[16])).default;
-  const FavoriteTags = interopDefault(r(d[17])).default;
-  const NotificationsScreen = interopDefault(r(d[18])).default;
-  const FollowingSerial = interopDefault(r(d[19])).default;
-  const AchievementsScreen = interopDefault(r(d[20])).default;
-  const SignActivity = interopDefault(r(d[21])).default;
-  const History = interopDefault(r(d[22])).default;
-  const CommentHistory = interopDefault(r(d[23])).default;
-  const UserProfile = interopDefault(r(d[24])).default;
-  const SettingsScreen = interopDefault(r(d[25])).default;
-  const AdBanner = interopDefault(r(d[26])).default;
-  const LoadingSpinner = interopDefault(r(d[29])).default;
-  const lang = r(d[30]).lang;
-  const SignListModal = interopDefault(r(d[31])).default;
+  const ReactNative = r(d[2]);
+  const ParallaxView = interopDefault(r(d[3])).default;
+  const reactRedux = r(d[4]);
+  const memberActions = r(d[5]);
+  const favoriteActions = r(d[6]);
+  const colors = r(d[7]).colors;
+  const windowDimensions = interopDefault(r(d[8])).default;
+  const MemberHeader = interopDefault(r(d[9])).default;
+  const FavoriteList = interopDefault(r(d[10])).default;
+  const FavoriteTags = interopDefault(r(d[11])).default;
+  const NotificationsScreen = interopDefault(r(d[12])).default;
+  const FollowingSerial = interopDefault(r(d[13])).default;
+  const AchievementsScreen = interopDefault(r(d[14])).default;
+  const SignActivity = interopDefault(r(d[15])).default;
+  const History = interopDefault(r(d[16])).default;
+  const CommentHistory = interopDefault(r(d[17])).default;
+  const UserProfile = interopDefault(r(d[18])).default;
+  const SettingsScreen = interopDefault(r(d[19])).default;
+  const AdBanner = interopDefault(r(d[20])).default;
+  const LoadingSpinner = interopDefault(r(d[21])).default;
+  const lang = r(d[22]).lang;
+  const SignListModal = interopDefault(r(d[23])).default;
 
-  const { styles } = r(d[32]);
+  const { styles } = r(d[24]);
   const {
     toggleStatusBar,
     setIsDragging,
@@ -41,9 +41,9 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
     initData,
     onRefresh,
     logoutRefresh,
-  } = r(d[33]);
-  const { renderContent, renderHeader } = r(d[34]);
-  const { didMount, willUnmount, didUpdate } = r(d[35]);
+  } = r(d[25]);
+  const { renderContent, renderHeader } = r(d[26]);
+  const { didMount, willUnmount, didUpdate } = r(d[27]);
 
   // 会员中心页：顶部会员信息视差区 + 收藏/标签/信箱/连载/成就/签到/纪录/资料/设置多个 Tab。
   class MemberCenterScreen extends React.Component {

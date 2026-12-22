@@ -1,26 +1,26 @@
 /*!
  * module 2024
- * deps: [1,448,459,55,2,729,655,651,730,810,410,648,650,825,718,2158]
+ * deps: [1,55,2,729,655,651,730,810,410,648,650,825,718,2158]
  */
 export default function __module_2024__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[15]);
-  const ReactModule = r(d[3]);
+  const uiHelper = r(d[13]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[4]);
-  const colors = r(d[5]).colors;
-  const theme = r(d[6]);
-  const lang = r(d[7]).lang;
-  const FastImage = interopDefault(r(d[8])).default;
-  const Icon = interopDefault(r(d[9])).default;
-  const reactRedux = r(d[10]);
-  const apiClient = interopDefault(r(d[11])).default;
-  const endpoints = r(d[12]);
-  const navigation = r(d[13]);
-  const windowDimensions = interopDefault(r(d[14])).default;
+  const ReactNative = r(d[2]);
+  const colors = r(d[3]).colors;
+  const theme = r(d[4]);
+  const lang = r(d[5]).lang;
+  const FastImage = interopDefault(r(d[6])).default;
+  const Icon = interopDefault(r(d[7])).default;
+  const reactRedux = r(d[8]);
+  const apiClient = interopDefault(r(d[9])).default;
+  const endpoints = r(d[10]);
+  const navigation = r(d[11]);
+  const windowDimensions = interopDefault(r(d[12])).default;
 
   const styles = ReactNative.StyleSheet.create({
     container: {

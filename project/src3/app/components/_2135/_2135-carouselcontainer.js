@@ -1,37 +1,37 @@
 /*!
  * module 2135
- * deps: [1,459,55,2,410,729,651,2048,810,730,827,1920,718,719,2008,1640,648,650,731,2136,2137,2014,2015,2138,2164,2167,2230,2231]
+ * deps: [1,55,2,410,729,651,2048,810,730,827,1920,718,719,2008,1640,731,2014,2015,2138,2164,2167,2230,2231]
  */
 export default function __module_2135__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[2]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[3]);
-  const reactRedux = r(d[4]);
-  const colors = r(d[5]).colors;
-  const lang = r(d[6]).lang;
-  const AppHeader = interopDefault(r(d[7])).default;
-  const Icon = interopDefault(r(d[8])).default;
-  const FastImage = interopDefault(r(d[9])).default;
-  const Modal = interopDefault(r(d[10])).default;
-  const dividerModule = r(d[11]);
-  const windowDimensions = interopDefault(r(d[12])).default;
-  const Carousel = interopDefault(r(d[13])).default;
-  const accordionModule = r(d[14]);
-  const Toast = interopDefault(r(d[15])).default;
-  const memberActions = r(d[18]);
+  const ReactNative = r(d[2]);
+  const reactRedux = r(d[3]);
+  const colors = r(d[4]).colors;
+  const lang = r(d[5]).lang;
+  const AppHeader = interopDefault(r(d[6])).default;
+  const Icon = interopDefault(r(d[7])).default;
+  const FastImage = interopDefault(r(d[8])).default;
+  const Modal = interopDefault(r(d[9])).default;
+  const dividerModule = r(d[10]);
+  const windowDimensions = interopDefault(r(d[11])).default;
+  const Carousel = interopDefault(r(d[12])).default;
+  const accordionModule = r(d[13]);
+  const Toast = interopDefault(r(d[14])).default;
+  const memberActions = r(d[15]);
 
-  const styles = r(d[24]).styles;
+  const styles = r(d[19]).styles;
 
-  const { renderAccordionHeader, renderAccordionBody, renderSlide } = r(d[25]);
-  const { createBoostPackages, createFaqList } = r(d[26]);
+  const { renderAccordionHeader, renderAccordionBody, renderSlide } = r(d[20]);
+  const { createBoostPackages, createFaqList } = r(d[21]);
   const {
     refreshLogin: refreshLoginAction,
     confirmExchange: confirmExchangeAction,
-  } = r(d[27]);
+  } = r(d[22]);
 
   // 免广告权益兑换页：轮播展示月度/日度无广告套餐，提供规则说明、FAQ 及确认兑换弹窗。
   function BoostExchangeScreen(props) {
@@ -71,7 +71,7 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
           ReactNative.ImageBackground,
           {
             resizeMode: "cover",
-            source: r(d[23]),
+            source: r(d[18]),
             style: styles.mainImageBackground,
           },
           React.createElement(
@@ -285,7 +285,7 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
                           },
                         },
                         React.createElement(FastImage, {
-                          source: r(d[21]),
+                          source: r(d[16]),
                           style: styles.headJarIcon,
                         }),
                         React.createElement(
@@ -309,7 +309,7 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
                           },
                         },
                         React.createElement(FastImage, {
-                          source: r(d[22]),
+                          source: r(d[17]),
                           style: styles.headChargeIcon,
                         }),
                         React.createElement(
@@ -391,7 +391,7 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
                   },
                 },
                 React.createElement(FastImage, {
-                  source: r(d[22]),
+                  source: r(d[17]),
                   style: styles.headJarIcon,
                 }),
                 React.createElement(ReactNative.Text, null, charge)
@@ -405,7 +405,7 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
                   },
                 },
                 React.createElement(FastImage, {
-                  source: r(d[21]),
+                  source: r(d[16]),
                   style: styles.headChargeIcon,
                 }),
                 React.createElement(ReactNative.Text, null, jar)

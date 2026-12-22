@@ -1,21 +1,21 @@
 /*!
  * module 2036
- * deps: [1,155,156,157,159,162,55,2,1620,730,1424,1628,729,651,718,807]
+ * deps: [1,55,2,1620,730,1424,729,651,718,807]
  */
 export default function __module_2036__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const verticalListStyle = r(d[8]).comicVerticalListStyle;
-  const FastImage = interopDefault(r(d[9])).default;
-  const ComicListItem = interopDefault(r(d[10])).default;
-  const colors = r(d[12]).colors;
-  const lang = r(d[13]).lang;
-  const windowDimensions = interopDefault(r(d[14])).default;
+  const ReactNative = r(d[2]);
+  const verticalListStyle = r(d[3]).comicVerticalListStyle;
+  const FastImage = interopDefault(r(d[4])).default;
+  const ComicListItem = interopDefault(r(d[5])).default;
+  const colors = r(d[6]).colors;
+  const lang = r(d[7]).lang;
+  const windowDimensions = interopDefault(r(d[8])).default;
 
   // 三列纵向漫画列表区块：支持标题、右侧按钮、空/到底提示及触底回调。
   class ComicVerticalList extends React.Component {
@@ -54,7 +54,7 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
                 lang("已經到底啦")
               )
             : React.createElement(FastImage, {
-                source: r(d[15]),
+                source: r(d[9]),
                 style: {
                   width: 50,
                   height: 50,

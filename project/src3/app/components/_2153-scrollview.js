@@ -1,25 +1,25 @@
 /*!
  * module 2153
- * deps: [1,155,156,157,159,162,55,2,2048,651,729,410,718,810,650,648,1629,825]
+ * deps: [1,55,2,2048,651,729,410,718,810,650,648,1629,825]
  */
 export default function __module_2153__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const PageHeaderBar = interopDefault(r(d[8])).default;
-  const lang = r(d[9]).lang;
-  const colors = r(d[10]).colors;
-  const reactRedux = r(d[11]);
-  const windowDimensions = interopDefault(r(d[12])).default;
-  const Icon = interopDefault(r(d[13])).default;
-  const endpoints = r(d[14]);
-  const apiClient = interopDefault(r(d[15])).default;
-  const AdBanner = interopDefault(r(d[16])).default;
-  const navigation = r(d[17]);
+  const ReactNative = r(d[2]);
+  const PageHeaderBar = interopDefault(r(d[3])).default;
+  const lang = r(d[4]).lang;
+  const colors = r(d[5]).colors;
+  const reactRedux = r(d[6]);
+  const windowDimensions = interopDefault(r(d[7])).default;
+  const Icon = interopDefault(r(d[8])).default;
+  const endpoints = r(d[9]);
+  const apiClient = interopDefault(r(d[10])).default;
+  const AdBanner = interopDefault(r(d[11])).default;
+  const navigation = r(d[12]);
 
   const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {

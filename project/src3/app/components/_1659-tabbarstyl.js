@@ -1,18 +1,18 @@
 /*!
  * module 1659
- * deps: [1,155,156,157,159,162,55,2,810,1660,69]
+ * deps: [1,55,2,810,1660,69]
  */
 export default function __module_1659__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const Icon = interopDefault(r(d[8])).default;
-  const tabBarStyle = r(d[9]).tabBarStyle;
-  const PropTypes = interopDefault(r(d[10])).default;
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const tabBarStyle = r(d[4]).tabBarStyle;
+  const PropTypes = interopDefault(r(d[5])).default;
 
   // 自定义 Tab 栏：支持图标、文字、下划线指示器和动画容器样式。
   class CustomTabBar extends React.PureComponent {

@@ -1,25 +1,25 @@
 /*!
  * module 2106
- * deps: [1,440,155,156,157,159,162,55,2,810,718,825,2062,651,729,1636,648,650,2158]
+ * deps: [1,55,2,810,718,825,2062,651,729,1636,648,650,2158]
  */
 export default function __module_2106__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[18]);
-  const ReactModule = r(d[7]);
+  const uiHelper = r(d[12]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const Icon = interopDefault(r(d[9])).default;
-  const windowDimensions = interopDefault(r(d[10])).default;
-  const navigation = r(d[11]);
-  const shareHelper = interopDefault(r(d[12])).default;
-  const lang = r(d[13]).lang;
-  const colors = r(d[14]).colors;
-  const LinearGradient = interopDefault(r(d[15])).default;
-  const apiClient = interopDefault(r(d[16])).default;
-  const endpoints = r(d[17]);
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const windowDimensions = interopDefault(r(d[4])).default;
+  const navigation = r(d[5]);
+  const shareHelper = interopDefault(r(d[6])).default;
+  const lang = r(d[7]).lang;
+  const colors = r(d[8]).colors;
+  const LinearGradient = interopDefault(r(d[9])).default;
+  const apiClient = interopDefault(r(d[10])).default;
+  const endpoints = r(d[11]);
   // 本地破解：跳过客户端金币购买校验，所有“禁漫去碼”漫画均按已购买处理。
   const SKIP_COIN_PURCHASE_CHECK = true;
 

@@ -1,18 +1,18 @@
 /*!
  * module 2146
- * deps: [1,155,156,157,159,162,55,410,2,825,649,651]
+ * deps: [55,410,2,825,649,651]
  */
 export default function __module_2146__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const reactRedux = r(d[7]);
-  const ReactNative = r(d[8]);
-  const navigation = r(d[9]);
-  const appMeta = r(d[10]);
-  const lang = r(d[11]).lang;
+  const reactRedux = r(d[1]);
+  const ReactNative = r(d[2]);
+  const navigation = r(d[3]);
+  const appMeta = r(d[4]);
+  const lang = r(d[5]).lang;
 
   // 版本更新守卫：监听设置信息，Android 自动跳转更新页，iOS 弹窗提示更新。
   class VersionUpdateGuard extends React.Component {

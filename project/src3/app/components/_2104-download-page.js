@@ -1,21 +1,21 @@
 /*!
  * module 2104
- * deps: [1,440,155,156,157,159,162,55,2,729,2056,582,829,825,740,651]
+ * deps: [55,2,729,829,825,651]
  */
 export default function __module_2104__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const colors = r(d[9]).colors;
-  const AnimatedModule = r(d[12]);
+  const ReactNative = r(d[1]);
+  const colors = r(d[2]).colors;
+  const AnimatedModule = r(d[3]);
   const AnimatedView =
     AnimatedModule.View ||
     (AnimatedModule.default && AnimatedModule.default.View);
-  const navigation = r(d[13]);
-  const lang = r(d[15]).lang;
+  const navigation = r(d[4]);
+  const lang = r(d[5]).lang;
 
   const styles = ReactNative.StyleSheet.create({
     viewedStyle: {

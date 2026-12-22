@@ -1,25 +1,25 @@
 /*!
  * module 2114
- * deps: [1,155,156,157,159,162,55,2,2115,718,649,410,729,2118,2121,2122,2123,651,2124]
+ * deps: [1,55,2,2115,718,649,410,729,2118,2121,2122,2123,651,2124]
  */
 export default function __module_2114__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const progressModule = r(d[8]);
-  const windowDimensions = interopDefault(r(d[9])).default;
-  const appMeta = r(d[10]);
-  const reactRedux = r(d[11]);
-  const colors = r(d[12]).colors;
-  const reactNativeFs = interopDefault(r(d[13])).default;
-  const zipTools = r(d[14]);
-  const Restart = interopDefault(r(d[15])).default;
-  const apkInstaller = interopDefault(r(d[16])).default;
-  const lang = r(d[17]).lang;
+  const ReactNative = r(d[2]);
+  const progressModule = r(d[3]);
+  const windowDimensions = interopDefault(r(d[4])).default;
+  const appMeta = r(d[5]);
+  const reactRedux = r(d[6]);
+  const colors = r(d[7]).colors;
+  const reactNativeFs = interopDefault(r(d[8])).default;
+  const zipTools = r(d[9]);
+  const Restart = interopDefault(r(d[10])).default;
+  const apkInstaller = interopDefault(r(d[11])).default;
+  const lang = r(d[12]).lang;
 
   const UPDATE_ZIP_PATH = reactNativeFs.CachesDirectoryPath + "/update.zip";
 
@@ -323,7 +323,7 @@ export default function __module_2114__(g, r, i, a, m, e, d) {
               marginBottom: 20,
             },
             resizeMode: "contain",
-            source: r(d[18]),
+            source: r(d[13]),
           })
         ),
         React.createElement(

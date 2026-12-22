@@ -1,22 +1,22 @@
 /*!
  * module 2155
- * deps: [1,155,156,157,159,162,55,2,1630,810,718,649,651,410,655]
+ * deps: [1,55,2,1630,810,718,649,651,410,655]
  */
 export default function __module_2155__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const WebView = r(d[8]);
-  const Icon = interopDefault(r(d[9]));
-  const windowDimensions = interopDefault(r(d[10]));
-  const appMeta = r(d[11]);
-  const lang = r(d[12]);
-  const reactRedux = r(d[13]);
-  const theme = r(d[14]);
+  const ReactNative = r(d[2]);
+  const WebView = r(d[3]);
+  const Icon = interopDefault(r(d[4]));
+  const windowDimensions = interopDefault(r(d[5]));
+  const appMeta = r(d[6]);
+  const lang = r(d[7]);
+  const reactRedux = r(d[8]);
+  const theme = r(d[9]);
 
   // 全屏广告 WebView 页面：进入 3 秒后显示关闭按钮；关闭时先做 iOS 版本强更检查。
   class GameAdScreen extends React.Component {

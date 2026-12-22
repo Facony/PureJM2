@@ -1,26 +1,26 @@
 /*!
  * module 2052
- * deps: [1,440,58,459,55,2,2048,729,651,648,650,718,410,730,805,1429,655,2163]
+ * deps: [1,55,2,2048,729,651,648,650,718,410,730,805,1429,655,2163]
  */
 export default function __module_2052__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[4]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[5]);
-  const PageHeaderBar = interopDefault(r(d[6])).default;
-  const colors = r(d[7]).colors;
-  const lang = r(d[8]).lang;
-  const apiClient = interopDefault(r(d[9])).default;
-  const endpoints = r(d[10]);
-  const windowDimensions = interopDefault(r(d[11])).default;
-  const reactRedux = r(d[12]);
-  const FastImage = interopDefault(r(d[13])).default;
-  const LoadingSpinner = interopDefault(r(d[14])).default;
-  const formLib = r(d[15]);
-  const theme = r(d[16]);
+  const ReactNative = r(d[2]);
+  const PageHeaderBar = interopDefault(r(d[3])).default;
+  const colors = r(d[4]).colors;
+  const lang = r(d[5]).lang;
+  const apiClient = interopDefault(r(d[6])).default;
+  const endpoints = r(d[7]);
+  const windowDimensions = interopDefault(r(d[8])).default;
+  const reactRedux = r(d[9]);
+  const FastImage = interopDefault(r(d[10])).default;
+  const LoadingSpinner = interopDefault(r(d[11])).default;
+  const formLib = r(d[12]);
+  const theme = r(d[13]);
 
   const PLATFORM_COLORS = {
     patreon: "#c53e2c",
@@ -32,7 +32,7 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
     subscribestar: "#56b8ae",
   };
 
-  const styles = r(d[17]).styles;
+  const styles = r(d[14]).styles;
 
   // 创作者主页：展示作者信息与赞助平台，按语系/来源筛选作者作品列表。
   function CreatorWorksByAuthorScreen(props) {

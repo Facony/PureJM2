@@ -1,26 +1,26 @@
 /*!
  * module 2022
- * deps: [1,440,448,481,58,459,55,2,729,655,651,730,810,410,648,650,852,718,825,732,1629,2023,2158,2204,2208]
+ * deps: [1,55,2,729,655,651,410,648,650,718,825,732,1629,2023,2158,2204,2208]
  */
 export default function __module_2022__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[22]);
-  const ReactModule = r(d[6]);
+  const uiHelper = r(d[14]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const colors = r(d[8]).colors;
-  const theme = r(d[9]);
-  const lang = r(d[10]).lang;
-  const reactRedux = r(d[13]);
-  const apiClient = interopDefault(r(d[14])).default;
-  const endpoints = r(d[15]);
-  const windowDimensions = interopDefault(r(d[17])).default;
-  const navigation = r(d[18]);
-  const notificationActions = r(d[19]);
-  const AdBanner = interopDefault(r(d[20])).default;
+  const ReactNative = r(d[2]);
+  const colors = r(d[3]).colors;
+  const theme = r(d[4]);
+  const lang = r(d[5]).lang;
+  const reactRedux = r(d[6]);
+  const apiClient = interopDefault(r(d[7])).default;
+  const endpoints = r(d[8]);
+  const windowDimensions = interopDefault(r(d[9])).default;
+  const navigation = r(d[10]);
+  const notificationActions = r(d[11]);
+  const AdBanner = interopDefault(r(d[12])).default;
 
   const filterTypes = [
     {
@@ -37,8 +37,8 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
     },
   ];
 
-  const styles = r(d[23]).styles;
-  const { renderNotification: renderNotificationItem } = r(d[24]);
+  const styles = r(d[15]).styles;
+  const { renderNotification: renderNotificationItem } = r(d[16]);
 
   // 站内通知页：分类筛选与未读角标、通知展开/已读切换、追踪漫画更新列表、HTML 站内公告与分页加载。
   function NotificationsScreen(props) {
@@ -192,7 +192,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         markImageBroken,
         navigation,
         styles,
-        imageSource: r(d[21]),
+        imageSource: r(d[13]),
       });
 
     const isDarkMode = theme.isDarkMode();

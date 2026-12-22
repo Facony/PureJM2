@@ -1,35 +1,35 @@
 /*!
  * module 2051
- * deps: [1,440,448,58,459,55,2,2048,729,651,648,1920,650,718,410,730,805,1429,655,807,2162,2232,2238,2239,2252]
+ * deps: [1,55,2,2048,729,651,410,730,805,1429,655,807,2162,2232,2238,2239,2252]
  */
 export default function __module_2051__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[5]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[6]);
-  const AppHeader = interopDefault(r(d[7])).default;
-  const colors = r(d[8]).colors;
-  const lang = r(d[9]).lang;
-  const reactRedux = r(d[14]);
-  const FastImage = interopDefault(r(d[15])).default;
-  const LoadingSpinner = interopDefault(r(d[16])).default;
-  const formLib = r(d[17]);
-  const theme = r(d[18]);
+  const ReactNative = r(d[2]);
+  const AppHeader = interopDefault(r(d[3])).default;
+  const colors = r(d[4]).colors;
+  const lang = r(d[5]).lang;
+  const reactRedux = r(d[6]);
+  const FastImage = interopDefault(r(d[7])).default;
+  const LoadingSpinner = interopDefault(r(d[8])).default;
+  const formLib = r(d[9]);
+  const theme = r(d[10]);
 
-  const styles = r(d[20]).styles;
+  const styles = r(d[12]).styles;
   const {
     renderFooter: renderFooterHelper,
     renderSearchBar: renderSearchBarHelper,
     renderTabs: renderTabsHelper,
-  } = r(d[21]);
+  } = r(d[13]);
   const { fetchAuthors: fetchAuthorsAction, fetchWorks: fetchWorksAction } = r(
-    d[22]
+    d[14]
   );
-  const { loadMore: loadMoreAction } = r(d[23]);
-  const { renderWorkItem, renderAuthorItem } = r(d[24]);
+  const { loadMore: loadMoreAction } = r(d[15]);
+  const { renderWorkItem, renderAuthorItem } = r(d[16]);
 
   // 禁漫书库页：创作者/作品 Tab、关键字搜索、语系与来源筛选、分页加载及详情页跳转。
   function CreatorLibraryScreen(props) {
@@ -431,7 +431,7 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
             },
           },
           React.createElement(FastImage, {
-            source: r(d[19]),
+            source: r(d[11]),
             style: {
               width: 100,
               height: 100,

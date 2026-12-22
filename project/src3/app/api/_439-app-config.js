@@ -1,62 +1,62 @@
 /*!
  * module 439
- * deps: [1,440,58,155,156,157,159,162,55,2,441,536,565,647,717,734,2047,2049,2050,2051,2052,2053,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,2135,2041,2043,2139,2140,2144,2145,825,2146,1640,650,607,2147,1628,2152,2153,2154,2155,648,2156,410,649,651,679,683]
+ * deps: [1,58,55,2,441,536,565,647,717,734,2047,2049,2050,2051,2052,2053,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,2135,2041,2043,2139,2140,2144,2145,825,2146,1640,650,607,2147,1628,2152,2153,2154,2155,648,2156,410,649,651,679,683]
  */
 export default function __module_439__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const objectExtend = interopDefault(r(d[2]));
-  const ReactModule = r(d[8]);
+  const objectExtend = interopDefault(r(d[1]));
+  const ReactModule = r(d[2]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[9]);
-  const navigationNative = r(d[10]);
-  const analyticsService = interopDefault(r(d[11]));
-  const stackInterpolators = r(d[12]);
-  const apiSettingActions = r(d[13]);
-  const SplashScreen = interopDefault(r(d[14]));
-  const MainScreen = interopDefault(r(d[15]));
-  const MoreListScreen = interopDefault(r(d[16]));
-  const SerializationListScreen = interopDefault(r(d[17]));
-  const WeekScreen = interopDefault(r(d[18]));
-  const CreatorScreen = interopDefault(r(d[19]));
-  const CreatorWorkScreen = interopDefault(r(d[20]));
-  const CreatorViewScreen = interopDefault(r(d[21]));
-  const ChapterScreen = interopDefault(r(d[22]));
-  const DetailScreen = interopDefault(r(d[23]));
-  const MemberScreen = interopDefault(r(d[24]));
-  const SearchScreen = interopDefault(r(d[25]));
-  const CategoriesScreen = interopDefault(r(d[26]));
-  const MoreCategoriesScreen = interopDefault(r(d[27]));
-  const CommentModal = interopDefault(r(d[28]));
-  const NewThemeModal = interopDefault(r(d[29]));
-  const UpdateVersionScreen = interopDefault(r(d[30]));
-  const ApiSwitcherScreen = interopDefault(r(d[31]));
-  const UserEditScreen = interopDefault(r(d[32]));
-  const RedeemJChargeScreen = interopDefault(r(d[33]));
-  const GamesScreen = interopDefault(r(d[34]));
-  const VideoListScreen = interopDefault(r(d[35]));
-  const VideoViewScreen = interopDefault(r(d[36]));
-  const BlogListScreen = interopDefault(r(d[37]));
-  const BlogViewScreen = interopDefault(r(d[38]));
-  const GameViewScreen = interopDefault(r(d[39]));
-  const navigation = r(d[40]);
-  const AppContent = interopDefault(r(d[41]));
-  const Toast = interopDefault(r(d[42]));
-  const apiEndpoints = r(d[43]);
-  const reactNativeScreens = r(d[44]);
-  const nativeStack = r(d[45]);
-  const utils = interopDefault(r(d[46]));
-  const GameAdScreen = interopDefault(r(d[47]));
-  const DownloadPageScreen = interopDefault(r(d[48]));
-  const exceptionHandler = r(d[49]);
-  const FullScreenAdScreen = interopDefault(r(d[50]));
-  const apiClient = interopDefault(r(d[51]));
-  const webViewHelper = interopDefault(r(d[52]));
-  const reactRedux = r(d[53]);
-  const appMeta = r(d[54]);
-  const lang_1 = r(d[55]);
+  const ReactNative = r(d[3]);
+  const navigationNative = r(d[4]);
+  const analyticsService = interopDefault(r(d[5]));
+  const stackInterpolators = r(d[6]);
+  const apiSettingActions = r(d[7]);
+  const SplashScreen = interopDefault(r(d[8]));
+  const MainScreen = interopDefault(r(d[9]));
+  const MoreListScreen = interopDefault(r(d[10]));
+  const SerializationListScreen = interopDefault(r(d[11]));
+  const WeekScreen = interopDefault(r(d[12]));
+  const CreatorScreen = interopDefault(r(d[13]));
+  const CreatorWorkScreen = interopDefault(r(d[14]));
+  const CreatorViewScreen = interopDefault(r(d[15]));
+  const ChapterScreen = interopDefault(r(d[16]));
+  const DetailScreen = interopDefault(r(d[17]));
+  const MemberScreen = interopDefault(r(d[18]));
+  const SearchScreen = interopDefault(r(d[19]));
+  const CategoriesScreen = interopDefault(r(d[20]));
+  const MoreCategoriesScreen = interopDefault(r(d[21]));
+  const CommentModal = interopDefault(r(d[22]));
+  const NewThemeModal = interopDefault(r(d[23]));
+  const UpdateVersionScreen = interopDefault(r(d[24]));
+  const ApiSwitcherScreen = interopDefault(r(d[25]));
+  const UserEditScreen = interopDefault(r(d[26]));
+  const RedeemJChargeScreen = interopDefault(r(d[27]));
+  const GamesScreen = interopDefault(r(d[28]));
+  const VideoListScreen = interopDefault(r(d[29]));
+  const VideoViewScreen = interopDefault(r(d[30]));
+  const BlogListScreen = interopDefault(r(d[31]));
+  const BlogViewScreen = interopDefault(r(d[32]));
+  const GameViewScreen = interopDefault(r(d[33]));
+  const navigation = r(d[34]);
+  const AppContent = interopDefault(r(d[35]));
+  const Toast = interopDefault(r(d[36]));
+  const apiEndpoints = r(d[37]);
+  const reactNativeScreens = r(d[38]);
+  const nativeStack = r(d[39]);
+  const utils = interopDefault(r(d[40]));
+  const GameAdScreen = interopDefault(r(d[41]));
+  const DownloadPageScreen = interopDefault(r(d[42]));
+  const exceptionHandler = r(d[43]);
+  const FullScreenAdScreen = interopDefault(r(d[44]));
+  const apiClient = interopDefault(r(d[45]));
+  const webViewHelper = interopDefault(r(d[46]));
+  const reactRedux = r(d[47]);
+  const appMeta = r(d[48]);
+  const lang_1 = r(d[49]);
 
   g.localStorage = ReactNative.AsyncStorage;
   // 全局导航栈：应用所有页面都注册在这里。
@@ -75,8 +75,8 @@ export default function __module_439__(g, r, i, a, m, e, d) {
 
       // 启动配置加载：优先读取远程线路列表（多个 CDN 源依次回退），再拉取 setting 接口。
       this.getJson = async () => {
-        const CryptoJS = r(d[56]);
-        const aesHelper = r(d[57]);
+        const CryptoJS = r(d[50]);
+        const aesHelper = r(d[51]);
         const setting = this.props.setting;
         const timeout = 15000;
         const fallbackConfig =

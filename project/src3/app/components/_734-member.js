@@ -1,24 +1,24 @@
 /*!
  * module 734
- * deps: [1,155,156,157,159,162,55,735,2,803,1652,1661,1871,2041,2043,651,2046,729,410]
+ * deps: [1,55,735,2,803,1652,1661,1871,651,2046,729,410]
  */
 export default function __module_734__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const materialTopTabs = r(d[7]);
-  const ReactNative = r(d[8]);
-  const HomeScreen = interopDefault(r(d[9])).default;
-  const ForumScreen = interopDefault(r(d[10])).default;
-  const CategoriesScreen = interopDefault(r(d[11])).default;
-  const MemberScreen = interopDefault(r(d[12])).default;
-  const lang = r(d[15]).lang;
-  const BottomTabBar = interopDefault(r(d[16])).default;
-  const colors = r(d[17]).colors;
-  const reactRedux = r(d[18]);
+  const materialTopTabs = r(d[2]);
+  const ReactNative = r(d[3]);
+  const HomeScreen = interopDefault(r(d[4])).default;
+  const ForumScreen = interopDefault(r(d[5])).default;
+  const CategoriesScreen = interopDefault(r(d[6])).default;
+  const MemberScreen = interopDefault(r(d[7])).default;
+  const lang = r(d[8]).lang;
+  const BottomTabBar = interopDefault(r(d[9])).default;
+  const colors = r(d[10]).colors;
+  const reactRedux = r(d[11]);
 
   const TopTabNavigator = materialTopTabs.createMaterialTopTabNavigator();
   const styles = ReactNative.StyleSheet.create({

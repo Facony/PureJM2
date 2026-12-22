@@ -137,8 +137,26 @@ function main() {
     const { code, ast } = parseFile(file);
     const relPath = rel(file);
     const reportedHelperIds = new Set();
+    let hasClass = false;
+    walkAst(ast, (node) => {
+      if (
+        node.type === "ClassDeclaration" ||
+        node.type === "ClassExpression"
+      ) {
+        hasClass = true;
+      }
+    });
 
     walkAst(ast, (node) => {
+      if (!hasClass && node.type === "ThisExpression") {
+        findings.push({
+          file: relPath,
+          line: node.loc ? node.loc.start.line : 0,
+          rule: "this-outside-class",
+          message:
+            "非 class 模块中使用了 this，拆分 helper 时应改为 ctx 或显式参数",
+        });
+      }
       if (node.type === "VariableDeclaration" && node.kind === "var") {
         findings.push({
           file: relPath,

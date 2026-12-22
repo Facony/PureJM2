@@ -1,21 +1,21 @@
 /*!
  * module 2061
- * deps: [1,155,156,157,159,162,55,2,829,810,718,825,2062]
+ * deps: [1,55,2,829,810,718,825,2062]
  */
 export default function __module_2061__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const AnimatedViewModule = r(d[8]);
+  const ReactNative = r(d[2]);
+  const AnimatedViewModule = r(d[3]);
   const AnimatedView = AnimatedViewModule.View;
-  const Icon = interopDefault(r(d[9])).default;
-  const windowDimensions = interopDefault(r(d[10])).default;
-  const navigation = r(d[11]);
-  const Share = interopDefault(r(d[12])).default;
+  const Icon = interopDefault(r(d[4])).default;
+  const windowDimensions = interopDefault(r(d[5])).default;
+  const navigation = r(d[6]);
+  const Share = interopDefault(r(d[7])).default;
 
   // 相册页顶部悬浮操作栏：返回 + 相册标题 + 分享链接。
   class AlbumLinkOpener extends React.Component {

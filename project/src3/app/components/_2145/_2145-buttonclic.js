@@ -1,20 +1,20 @@
 /*!
  * module 2145
- * deps: [1,155,156,157,159,162,55,2,729,2048,1629,1630,410,2141,650,805,651,829,810,825,1425,2062,718,730,2217,2218,2240]
+ * deps: [55,2,410,2141,1425,2218,2240]
  */
 export default function __module_2145__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const reactRedux = r(d[12]);
-  const gameActions = r(d[13]);
-  const likeActions = r(d[20]);
+  const ReactNative = r(d[1]);
+  const reactRedux = r(d[2]);
+  const gameActions = r(d[3]);
+  const likeActions = r(d[4]);
 
-  const { handleBackButtonClick, initData, didMount, willUnmount } = r(d[25]);
-  const { renderGameDetail } = r(d[26]);
+  const { handleBackButtonClick, initData, didMount, willUnmount } = r(d[5]);
+  const { renderGameDetail } = r(d[6]);
 
   // 游戏详情页：封面/标签/WebView 描述、下载链接、相关游戏横滑、四宫格与底部广告。
   class GameDetailScreen extends React.Component {

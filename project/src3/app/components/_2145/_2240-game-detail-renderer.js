@@ -1,6 +1,6 @@
 /*!
  * module 2240
- * deps: [1,55,2,729,2048,1629,1630,805,651,829,810,825,1425,2062,718,730,2217,2265]
+ * deps: [1,55,2,729,2048,1629,1630,805,651,2062,718,730,2217,2265]
  */
 export default function __module_2240__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -16,11 +16,11 @@ export default function __module_2240__(g, r, i, a, m, e, d) {
   const WebView = r(d[6]).WebView;
   const LoadingSpinner = interopDefault(r(d[7])).default;
   const lang = r(d[8]).lang;
-  const BrowserHelper = interopDefault(r(d[13])).default;
-  const windowDimensions = interopDefault(r(d[14])).default;
-  const FastImage = interopDefault(r(d[15])).default;
-  const { styles, safeAreaStyles } = r(d[16]);
-  const { renderGameRelatedGames, renderGameAds } = r(d[17]);
+  const BrowserHelper = interopDefault(r(d[9])).default;
+  const windowDimensions = interopDefault(r(d[10])).default;
+  const FastImage = interopDefault(r(d[11])).default;
+  const { styles, safeAreaStyles } = r(d[12]);
+  const { renderGameRelatedGames, renderGameAds } = r(d[13]);
 
   // 游戏详情页渲染：头部、封面/标签/WebView 描述、下载链接、相关游戏横滑、底部广告与加载态。
   const renderGameDetail = (ctx) => {

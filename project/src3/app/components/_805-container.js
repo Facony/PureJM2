@@ -1,18 +1,18 @@
 /*!
  * module 805
- * deps: [1,155,156,157,159,162,55,2,730,806,651,807]
+ * deps: [1,55,2,730,806,651,807]
  */
 export default function __module_805__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const FastImage = interopDefault(r(d[8]));
-  const loadingStyle = r(d[9]).loadingStyle;
-  const lang = r(d[10]).lang;
+  const ReactNative = r(d[2]);
+  const FastImage = interopDefault(r(d[3]));
+  const loadingStyle = r(d[4]).loadingStyle;
+  const lang = r(d[5]).lang;
 
   // 全屏加载提示：旋转/静态加载图 + “加载中...”文字。
   class LoadingSpinner extends React.Component {
@@ -24,7 +24,7 @@ export default function __module_805__(g, r, i, a, m, e, d) {
           style: [loadingStyle.container, customStyle],
         },
         React.createElement(FastImage.default, {
-          source: r(d[11]),
+          source: r(d[6]),
           style: loadingStyle.img,
         }),
         React.createElement(

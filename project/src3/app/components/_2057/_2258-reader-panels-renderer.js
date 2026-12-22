@@ -1,6 +1,6 @@
 /*!
  * module 2258
- * deps: [1,55,2,729,810,829,2059,1653,651,2158,2165,718]
+ * deps: [1,55,2,729,810,829,2059,1653,651,2158,718]
  */
 export default function __module_2258__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -17,7 +17,7 @@ export default function __module_2258__(g, r, i, a, m, e, d) {
   const CommentList = interopDefault(r(d[7])).default;
   const lang = r(d[8]).lang;
   const uiHelper = r(d[9]);
-  const Dimensions = interopDefault(r(d[11])).default;
+  const Dimensions = interopDefault(r(d[10])).default;
 
   // 漫画阅读器底部面板渲染：章节列表弹层与评论面板。
   const renderReaderPanels = ({ ctx, data, g }) =>

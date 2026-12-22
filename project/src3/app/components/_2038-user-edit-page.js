@@ -1,18 +1,18 @@
 /*!
  * module 2038
- * deps: [1,155,156,157,159,162,55,2,729,1918,651,825]
+ * deps: [55,2,729,1918,651,825]
  */
 export default function __module_2038__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[0]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const colors = r(d[8]).colors;
-  const memberStyle = r(d[9]).memberStyle;
-  const lang = r(d[10]).lang;
-  const navigation = r(d[11]);
+  const ReactNative = r(d[1]);
+  const colors = r(d[2]).colors;
+  const memberStyle = r(d[3]).memberStyle;
+  const lang = r(d[4]).lang;
+  const navigation = r(d[5]);
 
   // 个人中心账号信息面板：展示账号、邮箱，登录后可跳转修改密码。
   const AccountInfoPanel = (props) => {

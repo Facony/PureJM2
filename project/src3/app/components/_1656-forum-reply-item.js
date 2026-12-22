@@ -1,19 +1,19 @@
 /*!
  * module 1656
- * deps: [1,155,156,157,159,162,55,2,730,729,1629,651]
+ * deps: [1,55,2,730,729,1629,651]
  */
 export default function __module_1656__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const FastImage = interopDefault(r(d[8])).default;
-  const colors = r(d[9]).colors;
-  const AdBanner = interopDefault(r(d[10])).default;
-  const lang = r(d[11]).lang;
+  const ReactNative = r(d[2]);
+  const FastImage = interopDefault(r(d[3])).default;
+  const colors = r(d[4]).colors;
+  const AdBanner = interopDefault(r(d[5])).default;
+  const lang = r(d[6]).lang;
 
   const styles = ReactNative.StyleSheet.create({
     container: {

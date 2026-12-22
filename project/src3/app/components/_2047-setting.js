@@ -1,29 +1,29 @@
 /*!
  * module 2047
- * deps: [1,155,156,157,159,162,55,2,2048,410,650,804,805,809,1424,810,729,582,1600,1620,1621,1628,2158]
+ * deps: [1,55,2,2048,410,650,804,805,809,1424,810,729,1600,1620,1621,1628,2158]
  */
 export default function __module_2047__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[22]);
-  const ReactModule = r(d[6]);
+  const uiHelper = r(d[16]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const PageHeaderBar = interopDefault(r(d[8])).default;
-  const reactRedux = r(d[9]);
-  const endpoints = r(d[10]);
-  const mainListActions = r(d[11]);
-  const LoadingSpinner = interopDefault(r(d[12])).default;
-  const mainStyle = r(d[13]).mainStyle;
-  const ComicListItem = interopDefault(r(d[14])).default;
-  const Icon = interopDefault(r(d[15])).default;
-  const colors = r(d[16]).colors;
-  const largeList = r(d[18]);
-  const verticalListStyle = r(d[19]).comicVerticalListStyle;
-  const listFooterComponents = r(d[20]);
-  const utils = interopDefault(r(d[21])).default;
+  const ReactNative = r(d[2]);
+  const PageHeaderBar = interopDefault(r(d[3])).default;
+  const reactRedux = r(d[4]);
+  const endpoints = r(d[5]);
+  const mainListActions = r(d[6]);
+  const LoadingSpinner = interopDefault(r(d[7])).default;
+  const mainStyle = r(d[8]).mainStyle;
+  const ComicListItem = interopDefault(r(d[9])).default;
+  const Icon = interopDefault(r(d[10])).default;
+  const colors = r(d[11]).colors;
+  const largeList = r(d[12]);
+  const verticalListStyle = r(d[13]).comicVerticalListStyle;
+  const listFooterComponents = r(d[14]);
+  const utils = interopDefault(r(d[15])).default;
 
   const AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
     ReactNative.StatusBar

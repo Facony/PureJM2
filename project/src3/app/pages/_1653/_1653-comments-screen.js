@@ -1,21 +1,21 @@
 /*!
  * module 1653
- * deps: [1,155,156,157,159,162,55,2,810,825,1654,1656,1657,650,410,1655,730,1639,1658,805,729,651,807,2158,2233,2234,2235]
+ * deps: [1,55,2,410,1655,1639,805,729,651,2234,2235]
  */
 export default function __module_1653__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const reactRedux = r(d[14]);
-  const forumActions = r(d[15]);
-  const LoginModal = interopDefault(r(d[17])).default;
-  const LoadingSpinner = interopDefault(r(d[19])).default;
-  const colors = r(d[20]).colors;
-  const lang = r(d[21]).lang;
+  const ReactNative = r(d[2]);
+  const reactRedux = r(d[3]);
+  const forumActions = r(d[4]);
+  const LoginModal = interopDefault(r(d[5])).default;
+  const LoadingSpinner = interopDefault(r(d[6])).default;
+  const colors = r(d[7]).colors;
+  const lang = r(d[8]).lang;
 
   const {
     toggleLoginModal,
@@ -27,8 +27,8 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
     onEndReached,
     didUpdate,
     didMount,
-  } = r(d[25]);
-  const { renderItem, renderFooter, renderLoadMore } = r(d[26]);
+  } = r(d[9]);
+  const { renderItem, renderFooter, renderLoadMore } = r(d[10]);
 
   // 通用评论列表组件：支持帖子/回复渲染、内嵌回复输入、分页加载、下拉刷新及评论成功后回到首页。
   class CommentsScreen extends React.Component {

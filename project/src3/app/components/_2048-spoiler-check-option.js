@@ -1,21 +1,21 @@
 /*!
  * module 2048
- * deps: [1,155,156,157,159,162,55,2,810,718,825,729,1427,651]
+ * deps: [1,55,2,810,718,825,729,1427,651]
  */
 export default function __module_2048__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const Icon = interopDefault(r(d[8])).default;
-  const windowDimensions = interopDefault(r(d[9])).default;
-  const navigation = r(d[10]);
-  const colors = r(d[11]).colors;
-  const CheckBox = interopDefault(r(d[12])).default;
-  const lang = r(d[13]).lang;
+  const ReactNative = r(d[2]);
+  const Icon = interopDefault(r(d[3])).default;
+  const windowDimensions = interopDefault(r(d[4])).default;
+  const navigation = r(d[5]);
+  const colors = r(d[6]).colors;
+  const CheckBox = interopDefault(r(d[7])).default;
+  const lang = r(d[8]).lang;
 
   const styles = ReactNative.StyleSheet.create({
     header: {

@@ -1,27 +1,27 @@
 /*!
  * module 2041
- * deps: [1,58,155,156,157,159,162,55,2,805,1418,1600,1621,808,1629,410,650,730,810,2042,718,729,651,655,648,2227,2228,2229]
+ * deps: [1,55,2,805,1600,1621,808,1629,410,2042,718,729,655,2227,2228,2229]
  */
 export default function __module_2041__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[8]);
-  const LoadingSpinner = interopDefault(r(d[9])).default;
-  const largeList = r(d[11]);
-  const listFooterComponents = r(d[12]);
-  const AppHeader = interopDefault(r(d[13])).default;
-  const AdBanner = interopDefault(r(d[14])).default;
-  const reactRedux = r(d[15]);
-  const gamesModule = r(d[19]);
-  const windowDimensions = interopDefault(r(d[20])).default;
-  const colors = r(d[21]).colors;
-  const theme = r(d[23]);
+  const ReactNative = r(d[2]);
+  const LoadingSpinner = interopDefault(r(d[3])).default;
+  const largeList = r(d[4]);
+  const listFooterComponents = r(d[5]);
+  const AppHeader = interopDefault(r(d[6])).default;
+  const AdBanner = interopDefault(r(d[7])).default;
+  const reactRedux = r(d[8]);
+  const gamesModule = r(d[9]);
+  const windowDimensions = interopDefault(r(d[10])).default;
+  const colors = r(d[11]).colors;
+  const theme = r(d[12]);
 
-  const { styles } = r(d[25]);
+  const { styles } = r(d[13]);
   const {
     refreshData,
     initData,
@@ -29,9 +29,9 @@ export default function __module_2041__(g, r, i, a, m, e, d) {
     didUpdate,
     willUnmount,
     didMount,
-  } = r(d[26]);
+  } = r(d[14]);
   const { renderIndexPath, renderRankHeader, renderItem, renderStickyHeader } =
-    r(d[27]);
+    r(d[15]);
 
   // 游戏列表/搜索页：排行横滑、分类与子类型筛选、搜索框、分页加载及 Banner/底部广告。
   class GameSearchScreen extends React.Component {

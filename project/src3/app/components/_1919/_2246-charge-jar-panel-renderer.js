@@ -1,6 +1,6 @@
 /*!
  * module 2246
- * deps: [1,55,2,729,1870,651,730,810,827,1920,2008,1640,825,2159,2168,2014,2015,1650,2016,2253,2267]
+ * deps: [1,55,2,729,651,730,810,825,2159,2168,2014,2015,2253,2267]
  */
 export default function __module_2246__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -11,16 +11,16 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
   const colors = r(d[3]).colors;
-  const lang = r(d[5]).lang;
-  const FastImage = interopDefault(r(d[6])).default;
-  const Icon = interopDefault(r(d[7])).default;
-  const navigationActions = r(d[12]);
-  const { styles } = r(d[13]);
-  const { createFaqList } = r(d[14]);
-  const chargeImage = r(d[15]);
-  const jarImage = r(d[16]);
-  const { renderChargeJarModals } = r(d[19]);
-  const { renderChargeJarHeader } = r(d[20]);
+  const lang = r(d[4]).lang;
+  const FastImage = interopDefault(r(d[5])).default;
+  const Icon = interopDefault(r(d[6])).default;
+  const navigationActions = r(d[7]);
+  const { styles } = r(d[8]);
+  const { createFaqList } = r(d[9]);
+  const chargeImage = r(d[10]);
+  const jarImage = r(d[11]);
+  const { renderChargeJarModals } = r(d[12]);
+  const { renderChargeJarHeader } = r(d[13]);
 
   // 会员 J罐/充能面板渲染：会员信息、充能与 J 罐进度、兑换充能、邀请二维码、FAQ 与兑换确认弹窗。
   const renderChargeJarPanel = (ctx) => {

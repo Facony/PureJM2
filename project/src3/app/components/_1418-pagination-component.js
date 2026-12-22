@@ -1,27 +1,27 @@
 /*!
  * module 1418
- * deps: [1,440,155,156,157,159,162,55,718,719,2,1419,729,506,825,536,730,650,648,655]
+ * deps: [1,55,718,719,2,1419,729,506,825,536,730,650,648,655]
  */
 export default function __module_1418__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[7]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const windowDimensions = interopDefault(r(d[8])).default;
-  const CarouselModule = r(d[9]);
+  const windowDimensions = interopDefault(r(d[2])).default;
+  const CarouselModule = r(d[3]);
   const Carousel = CarouselModule.default || CarouselModule;
-  const ReactNative = r(d[10]);
-  const bannerStyle = r(d[11]).bannerStyle;
-  const colors = r(d[12]).colors;
-  const urlHelpers = r(d[13]);
-  const navigation = r(d[14]);
-  const analytics = interopDefault(r(d[15])).default;
-  const FastImage = interopDefault(r(d[16])).default;
-  const endpoints = r(d[17]);
-  const apiClient = interopDefault(r(d[18])).default;
-  const appHelpers = r(d[19]);
+  const ReactNative = r(d[4]);
+  const bannerStyle = r(d[5]).bannerStyle;
+  const colors = r(d[6]).colors;
+  const urlHelpers = r(d[7]);
+  const navigation = r(d[8]);
+  const analytics = interopDefault(r(d[9])).default;
+  const FastImage = interopDefault(r(d[10])).default;
+  const endpoints = r(d[11]);
+  const apiClient = interopDefault(r(d[12])).default;
+  const appHelpers = r(d[13]);
   const CarouselPagination =
     CarouselModule.Pagination ||
     (CarouselModule.default && CarouselModule.default.Pagination);

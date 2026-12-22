@@ -1,6 +1,6 @@
 /*!
  * module 2241
- * deps: [1,55,2,729,651,1427,810,1429,827,2158,2196,650]
+ * deps: [1,55,2,729,651,1427,810,1429,827,2196,650]
  */
 export default function __module_2241__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -16,8 +16,8 @@ export default function __module_2241__(g, r, i, a, m, e, d) {
   const Icon = interopDefault(r(d[6])).default;
   const formLib = r(d[7]);
   const BottomSheetModal = interopDefault(r(d[8])).default;
-  const { styles } = r(d[10]);
-  const endpoints = r(d[11]);
+  const { styles } = r(d[9]);
+  const endpoints = r(d[10]);
 
   // 漫画列表条目渲染：封面/分类/更新角标、快捷点赞收藏、编辑多选、长按操作与收藏文件夹弹层。
   const renderComicListItem = (ctx) => {

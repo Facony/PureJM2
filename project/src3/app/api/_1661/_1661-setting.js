@@ -1,31 +1,31 @@
 /*!
  * module 1661
- * deps: [1,155,156,157,159,162,55,2,808,1424,729,1662,810,825,1868,410,650,1620,1621,1628,1600,805,1629,718,809,651,1869,1630,1870,648,2170,2180,2193]
+ * deps: [1,55,2,808,729,1868,410,650,1621,1628,1600,805,1629,718,809,1869,2170,2180,2193]
  */
 export default function __module_1661__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const ReactModule = r(d[6]);
+  const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
-  const ReactNative = r(d[7]);
-  const HeaderBar = interopDefault(r(d[8]));
-  const colors = r(d[10]);
-  const categoryActions = r(d[14]);
-  const reactRedux = r(d[15]);
-  const apiEndpoints = r(d[16]);
-  const listIndicators = r(d[18]);
-  const utils = interopDefault(r(d[19]));
-  const largeList = r(d[20]);
-  const LoadingSpinner = interopDefault(r(d[21]));
-  const AdBanner = interopDefault(r(d[22]));
-  const windowDimensions = interopDefault(r(d[23]));
-  const commonStyles = r(d[24]);
-  const mainScrollHandler = r(d[26]);
-  const renderStickeyHeader = r(d[30]).renderStickeyHeader;
-  const { initMyTags, initData, onEndReach } = r(d[31]);
-  const { renderEngSite, renderIndexPath, renderHeader } = r(d[32]);
+  const ReactNative = r(d[2]);
+  const HeaderBar = interopDefault(r(d[3]));
+  const colors = r(d[4]);
+  const categoryActions = r(d[5]);
+  const reactRedux = r(d[6]);
+  const apiEndpoints = r(d[7]);
+  const listIndicators = r(d[8]);
+  const utils = interopDefault(r(d[9]));
+  const largeList = r(d[10]);
+  const LoadingSpinner = interopDefault(r(d[11]));
+  const AdBanner = interopDefault(r(d[12]));
+  const windowDimensions = interopDefault(r(d[13]));
+  const commonStyles = r(d[14]);
+  const mainScrollHandler = r(d[15]);
+  const renderStickeyHeader = r(d[16]).renderStickeyHeader;
+  const { initMyTags, initData, onEndReach } = r(d[17]);
+  const { renderEngSite, renderIndexPath, renderHeader } = r(d[18]);
 
   // 分类页：展示分类筛选列表，支持排序、收藏标签管理、分页加载与底部广告位。
   // 加载指示器配置与当前列表筛选状态（跨实例共享分页参数）。
