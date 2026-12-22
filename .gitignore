@@ -9,3 +9,5 @@ bundle.new.js
 app-unsigned.apk
 app-aligned.apk
 _tmp/
+!tools/patches/
+!tools/patches/**

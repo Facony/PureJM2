@@ -10,9 +10,10 @@
 
 ## 当前状态
 
-- 构建链：`metro bundle → 注入 APK → 签名` 可一键完成，仓库内保留已打补丁的 `node_modules`（包含 metro 0.59 constant-folding 修复），**不要直接执行 `npm install` 覆盖它**。
+- 构建链：`metro bundle → 注入 APK → 签名` 可一键完成；Metro 0.59 的 constant-folding 补丁保存在 `tools/patches/`，`build.js` 每次构建前会校验 metro 版本并自动应用补丁，重新 `npm install` / `npm ci` 后也无需手动替换 `node_modules`。
 - 业务源码：`project/src3/app` 已全部解混淆并完成现代 JS 语法统一、变量与模块命名整理、意图注释补充；大型页面与渲染器已拆分为 `_编号` 子目录中的小组件、样式、actions、lifecycle 与 renderer helper。
-- 质量检查：接入 Prettier、ESLint、旧语法/重复 helper 扫描和模块依赖分析，统一通过 `npm run qa:all` 执行。
+- 质量检查：接入 Prettier、ESLint、旧语法/重复 helper 扫描和模块依赖分析，统一通过 `npm run qa:all` 执行；QA 工具已在 `package.json` 的 `devDependencies` 与 `package-lock.json` 中固定版本。
+- 依赖精简：`node_modules` 已清理历史多余包，顶层包由 1,047 个减至 629 个，体积约 181.8 MB。
 - 安全与隐私：无广告展示、无更新检测、无邀请码弹窗、无年龄确认页；报错与异常引导统一指向项目仓库。
 
 ## 特性 / 与上游的差异
@@ -66,9 +67,10 @@ build-release/
 │       ├── react-native/     React Native 0.63.2 模块
 │       ├── vendor/           第三方依赖（redux、navigation 等）
 │       └── registry.js       全部 2,177 个模块的 import 与依赖注册表
-├── node_modules/             已含 metro 补丁的构建依赖（勿直接 npm install）
+├── node_modules/             构建与 QA 依赖（不提交，可由补丁脚本自动修复 metro）
 ├── tools/
 │   ├── qa/                   Prettier / ESLint / 旧语法扫描 / 依赖分析配置与报告
+│   ├── patches/              Metro 0.59 constant-folding 补丁源文件
 │   ├── deobfuscate.js        解混淆脚本
 │   ├── base.apk              apktool 回编译的基础包（上游资源 + dex + so）
 │   ├── decoded/              apktool 反编译产物（重建 base.apk 用）
@@ -99,6 +101,7 @@ NODE_OPTIONS=--openssl-legacy-provider node build.js
 
 四步：`[1/4] metro bundle → [2/4] apktool 回编译（base.apk 已存在时跳过）→ [3/4] bundle 注入 → [4/4] 签名完成`。  
 输出：`build-release/jiaohua_browser-rebuilt.apk`（约 38MB）。
+加载 Metro 前，`build.js` 会自动校验 `metro@0.59.0` 并应用 `tools/patches/metro-0.59.0-constant-folding-plugin.js` 补丁，无需手动修改 `node_modules`。
 
 ## 质量检查（QA）
 
@@ -137,7 +140,7 @@ adb shell am start -n com.jiaohua_browser/.MainActivity
 
 ### metro / 打包层
 
-1. **metro 0.59 constant-folding bug**：`export default function` 包装内的嵌套函数被误判为未引用而删除 → 运行时报 `p is not defined`。已 patch `node_modules/metro/src/JSTransformer/worker/constant-folding-plugin.js` 末尾为 `module.exports = function(){ return { visitor: {} }; }`（本包 `node_modules` 已含此补丁）。
+1. **metro 0.59 constant-folding bug**：`export default function` 包装内的嵌套函数被误判为未引用而删除 → 运行时报 `p is not defined`。补丁文件保存在 `tools/patches/metro-0.59.0-constant-folding-plugin.js`，内容为在 `constant-folding-plugin.js` 末尾导出空 visitor（禁用常量折叠）；`build.js` 在加载 Metro 前会校验版本并自动复制到 `node_modules/metro/src/JSTransformer/worker/constant-folding-plugin.js`，避免安装依赖后补丁丢失。
 2. **RN polyfills 必须显式配置**：`serializer.getPolyfills` → `react-native/rn-get-polyfills.js`，否则 bundle 缺 `ErrorUtils` polyfill → 启动即崩。
 3. **assetRegistryPath** 需指向 `react-native/Libraries/Image/AssetRegistry`。
 4. **自定义 resolveRequest**（metro 0.59 接口）把 bare specifier 解析到本包 `node_modules`。

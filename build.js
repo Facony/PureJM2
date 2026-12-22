@@ -19,7 +19,47 @@ const KS = path.join(__dirname, 'tools', 'debug.keystore');
 
 const NM = path.join(__dirname, 'node_modules');
 
+const METRO_VERSION = "0.59.0";
+const METRO_PATCH_FILE = path.join(__dirname, "tools", "patches", "metro-0.59.0-constant-folding-plugin.js");
+const METRO_PATCH_TARGET = path.join(
+  NM,
+  "metro",
+  "src",
+  "JSTransformer",
+  "worker",
+  "constant-folding-plugin.js"
+);
+const METRO_PATCH_MARKER = "patched: disabled (constant-folding breaks restored fn-wrapped modules)";
+
+// Metro 0.59 的 constant-folding 插件会误删还原模块的嵌套函数；构建前自动恢复补丁，
+// 避免 npm install / npm ci 覆盖 node_modules 后再次触发运行时错误。
+function ensureMetroPatch() {
+  const metroPkg = path.join(NM, "metro", "package.json");
+  if (!fs.existsSync(metroPkg)) {
+    throw new Error("metro 尚未安装，请先执行 npm install 或 npm ci");
+  }
+  const installedVersion = JSON.parse(fs.readFileSync(metroPkg, "utf8")).version;
+  if (installedVersion !== METRO_VERSION) {
+    throw new Error("当前 metro 版本为 " + installedVersion + "，需要固定版本 " + METRO_VERSION);
+  }
+  if (!fs.existsSync(METRO_PATCH_FILE)) {
+    throw new Error("缺少 Metro 补丁文件：" + METRO_PATCH_FILE);
+  }
+  if (fs.existsSync(METRO_PATCH_TARGET)) {
+    const current = fs.readFileSync(METRO_PATCH_TARGET, "utf8");
+    if (current.includes(METRO_PATCH_MARKER)) return;
+  }
+  fs.mkdirSync(path.dirname(METRO_PATCH_TARGET), { recursive: true });
+  fs.copyFileSync(METRO_PATCH_FILE, METRO_PATCH_TARGET);
+  const applied = fs.readFileSync(METRO_PATCH_TARGET, "utf8");
+  if (!applied.includes(METRO_PATCH_MARKER)) {
+    throw new Error("Metro 补丁应用失败：验证标记不存在");
+  }
+  console.log("[patch] metro constant-folding 补丁已自动应用");
+}
+
 async function bundle() {
+  ensureMetroPatch();
   const Metro = require(path.join(NM, 'metro'));
   const config = await Metro.loadConfig({ config: path.join(__dirname, 'project', 'metro.config.js') });
   await Metro.runBuild(config, {
