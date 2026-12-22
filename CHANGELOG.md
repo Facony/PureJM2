@@ -7,6 +7,24 @@
 
 ## [Unreleased]
 
+## [1.8.2-r11] - 2026-12-22
+
+### 变更
+
+- **公共 UI 逻辑抽取**：新增 `app/components/_2158-ui-helper.js`（模块 ID `2158`），
+  统一封装 Toast 参数生成、OK/确认弹窗、BottomSheet 容器样式以及深色模式文字/背景样式；
+  迁移 19 个模块中重复的 Toast 参数、2 个模块中的 Alert 弹窗、4 个模块中的
+  BottomSheet 样式和 13 个模块中的 71 处深色模式样式判断。
+- **大文件样式模块拆分**：将 7 个页面/组件的 `StyleSheet.create` 样式迁移为独立模块
+  （模块 ID `2159`~`2165`），并同步 `registry.js` 依赖、文件头 `deps` 注释与使用方引用：
+  - `_1919-album-detail-page.js`
+  - `_2108-statusbar.js`
+  - `_2026-coinlist.js`
+  - `_2051-creator-work-form.js`
+  - `_2052-creator-work-detail-page.js`
+  - `_2135-carouselcontainer.js`
+  - `_2057-showchapterlist.js`
+
 ## [1.8.2-r10] - 2026-12-22
 
 ### 变更

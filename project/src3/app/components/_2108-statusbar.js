@@ -1,6 +1,6 @@
 /*!
  * module 2108
- * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158]
+ * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160]
  */
 export default function __module_2108__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -58,97 +58,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     },
   ];
 
-  const styles = ReactNative.StyleSheet.create({
-    AndroidSafeArea: {
-      flex: 1,
-      backgroundColor: colors.primary,
-      paddingTop:
-        ReactNative.Platform.OS === "android"
-          ? ReactNative.StatusBar.currentHeight
-          : 0,
-    },
-    modalTitle: {
-      marginLeft: "auto",
-      marginRight: "auto",
-      marginTop: 15,
-      lineHeight: 20,
-    },
-    modalContent: {
-      marginLeft: "auto",
-      marginRight: "auto",
-      marginTop: 5,
-      fontSize: 12,
-    },
-    section: {
-      backgroundColor: "white",
-      marginTop: 10,
-      paddingBottom: 10,
-    },
-    sectionTitle: {
-      fontWeight: "bold",
-      margin: 10,
-    },
-    randomBlock: {
-      flexDirection: "row",
-      flexWrap: "wrap",
-      padding: 7,
-      backgroundColor: "white",
-    },
-    noData: {
-      alignSelf: "center",
-      justifyContent: "center",
-      alignItems: "center",
-      color: "#7F7F7F",
-    },
-    searchBarContainer: {
-      backgroundColor: colors.secondary,
-      borderBottomColor: colors.secondary,
-      borderTopColor: colors.secondary,
-      flex: 14,
-      height: 45,
-      paddingBottom: 35,
-      paddingTop: 7,
-    },
-    searchInputContainer: {
-      backgroundColor: "white",
-      color: "black",
-      height: 30,
-    },
-    searchInput: {
-      fontSize: 13,
-      marginLeft: 4,
-    },
-    hotTags: {
-      paddingHorizontal: 10,
-      flexDirection: "row",
-      flexWrap: "wrap",
-    },
-    rowTag: {
-      color: "black",
-      margin: 5,
-      padding: 5,
-      borderRadius: 5,
-      fontSize: 11,
-      marginLeft: 0,
-      borderWidth: 1,
-      borderColor: "#7F7F7F",
-    },
-    historyRow: {
-      borderBottomColor: colors.primary,
-      borderBottomWidth: 1,
-      color: colors.primary,
-      paddingVertical: 5,
-      paddingHorizontal: 10,
-      flexDirection: "row",
-      alignItems: "center",
-    },
-    historyRowClear: {
-      justifyContent: "flex-end",
-      flexDirection: "row",
-      padding: 10,
-      paddingRight: 10,
-    },
-  });
+  const styles = r(d[32]).styles;
 
   // 搜索页：漫画搜索（含排序/分页）、视频与小电影跳转、搜索历史与热门标签、随机推荐和搜索技巧弹窗。
   class SearchPage extends React.Component {

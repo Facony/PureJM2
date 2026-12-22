@@ -1,6 +1,6 @@
 /*!
  * module 2026
- * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807,2158]
+ * deps: [1,155,156,157,159,162,55,2,730,729,651,810,1429,410,718,2027,582,2030,650,2020,731,827,809,648,1650,2032,807,2158,2161]
  */
 export default function __module_2026__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -31,91 +31,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
   const LIST_WIDTH = Dimensions.window.width - 10;
   const ITEM_WIDTH = 0.25 * (Dimensions.window.width - 10);
 
-  const listStyles = ReactNative.StyleSheet.create({
-    listBlock: {
-      backgroundColor: "white",
-      flex: 1,
-    },
-    listTitle: {
-      paddingLeft: 5,
-    },
-  });
-
-  const styles = ReactNative.StyleSheet.create({
-    container: {
-      flex: 1,
-    },
-    sort: {
-      marginLeft: "auto",
-      marginRight: "auto",
-    },
-    item: {
-      width: ITEM_WIDTH,
-      height: 130,
-      backgroundColor: "white",
-      justifyContent: "center",
-      alignItems: "center",
-      borderWidth: 1,
-      borderStyle: "solid",
-      borderColor: "rgb(236, 236, 236)",
-    },
-    itemUndone: {
-      width: ITEM_WIDTH,
-      height: 130,
-      backgroundColor: "#ECECEC",
-      justifyContent: "center",
-      alignItems: "center",
-      borderWidth: 1,
-      borderStyle: "solid",
-      borderColor: "rgb(206, 204, 204)",
-    },
-    item_icon: {
-      width: 50,
-      height: 50,
-    },
-    item_text: {
-      marginTop: 7,
-      fontSize: 14,
-      textAlign: "center",
-      color: "#777",
-    },
-    undoneItem_text: {
-      marginTop: 7,
-      fontSize: 14,
-      textAlign: "center",
-      color: "#B3B3B3",
-    },
-    title: {
-      fontSize: 15,
-      textAlign: "center",
-      color: "black",
-    },
-    activeTitle: {
-      fontSize: 15,
-      textAlign: "center",
-      color: colors.secondary,
-    },
-    undoneTitle: {
-      fontSize: 15,
-      textAlign: "center",
-      color: "#B3B3B3",
-    },
-    coinText: {
-      fontSize: 14,
-      textAlign: "center",
-      color: "#777",
-    },
-    titleTitle: {
-      fontWeight: "900",
-      flex: 3,
-    },
-    progressText: {
-      fontSize: 14,
-      textAlign: "center",
-      color: "#777",
-      flex: 1,
-    },
-  });
+  const { listStyles, styles } = r(d[28]);
 
   // 成就称号/勋章列表：筛选、排序拖拽、购买未完成项、设置当前称号/勋章、金币与经验进度弹层。
   class AchievementPanel extends React.Component {
