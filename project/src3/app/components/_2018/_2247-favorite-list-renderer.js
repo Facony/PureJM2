@@ -1,6 +1,6 @@
 /*!
  * module 2247
- * deps: [1,55,2,2019,729,651,810,827,809,1429,718,730,807,2158]
+ * deps: [1,55,2,2019,729,651,810,827,809,1429,718,730,807,2158,2260]
  */
 export default function __module_2247__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -14,13 +14,12 @@ export default function __module_2247__(g, r, i, a, m, e, d) {
   const colors = r(d[4]).colors;
   const lang = r(d[5]).lang;
   const Icon = interopDefault(r(d[6])).default;
-  const BottomSheet = interopDefault(r(d[7])).default;
-  const globalStyles = r(d[8]);
   const FormComponents = r(d[9]);
   const Dimensions = interopDefault(r(d[10])).default;
   const FastImage = interopDefault(r(d[11])).default;
   const loadingGif = r(d[12]);
   const uiHelper = r(d[13]);
+  const { renderFavoriteMoveSheet, renderFavoriteNameSheets } = r(d[14]);
 
   // 收藏列表渲染：文件夹筛选、排序菜单、编辑多选/移动/加入资料夹、重命名与新增/删除资料夹弹层、分页列表和空/载入状态。
   const renderFavoriteList = (ctx) => {
@@ -74,7 +73,7 @@ export default function __module_2247__(g, r, i, a, m, e, d) {
                     width: 150,
                   },
                   selectedValue: ctx.state.selected,
-                  onValueChange: ctx.onValueChange.bind(this),
+                  onValueChange: ctx.onValueChange.bind(ctx),
                 },
                 React.createElement(FormComponents.Picker.Item, {
                   label: lang("全部"),
@@ -293,103 +292,12 @@ export default function __module_2247__(g, r, i, a, m, e, d) {
                       lang("重新命名")
                     )
                   ),
-                React.createElement(
-                  BottomSheet,
-                  {
-                    isVisible: isModalFileVisible,
-                    onSwipeComplete: () => ctx.setModalFileState(false),
-                  },
-                  React.createElement(
-                    ReactNative.View,
-                    {
-                      style: uiHelper.getBottomSheetContainerStyle(g, colors),
-                    },
-                    React.createElement(
-                      ReactNative.TouchableOpacity,
-                      {
-                        title: "Hide modal",
-                        onPress: () => ctx.setModalFileState(false),
-                      },
-                      React.createElement(
-                        ReactNative.Text,
-                        {
-                          style: {
-                            textAlign: "right",
-                          },
-                        },
-                        React.createElement(Icon, {
-                          style: [globalStyles.mainStyle.headerGift],
-                          name: "times",
-                          size: 20,
-                          color: "black",
-                        })
-                      )
-                    ),
-                    React.createElement(
-                      ReactNative.Text,
-                      {
-                        style: [
-                          {
-                            marginBottom: 20,
-                          },
-                          uiHelper.getDarkTextStyle(g, colors),
-                        ],
-                      },
-                      lang("選擇資料夾:")
-                    ),
-                    React.createElement(
-                      FormComponents.Form,
-                      null,
-                      React.createElement(
-                        FormComponents.Picker,
-                        {
-                          note: true,
-                          mode: "dropdown",
-                          style: {
-                            width: 200,
-                            marginBottom: 20,
-                          },
-                          selectedValue: ctx.state.selectedMove,
-                          onValueChange: ctx.onSelectedValueChange.bind(this),
-                        },
-                        React.createElement(FormComponents.Picker.Item, {
-                          label: lang("選擇資料夾"),
-                          value: lang("選擇資料夾"),
-                        }),
-                        Favorite.folderList &&
-                          Favorite.folderList.map((folder, index) =>
-                            React.createElement(FormComponents.Picker.Item, {
-                              key: index,
-                              label: folder.name,
-                              value: folder.FID,
-                            })
-                          )
-                      ),
-                      ReactNative.Platform.OS === "android" &&
-                        React.createElement(
-                          ReactNative.Text,
-                          {
-                            style: {
-                              width: "100%",
-                              height: 60,
-                              position: "absolute",
-                              bottom: 0,
-                              left: 0,
-                            },
-                          },
-                          " "
-                        )
-                    ),
-                    React.createElement(ReactNative.Button, {
-                      color: colors.secondary,
-                      style: {
-                        width: 100,
-                      },
-                      onPress: () => ctx.sendMoveFolder(),
-                      title: lang("確認"),
-                    })
-                  )
-                )
+                renderFavoriteMoveSheet({
+                  ctx,
+                  g,
+                  isModalFileVisible,
+                  Favorite,
+                })
               )
         ),
         React.createElement(
@@ -504,151 +412,12 @@ export default function __module_2247__(g, r, i, a, m, e, d) {
             windowSize: 10,
             ListFooterComponent: () => ctx._renderLoadMore(),
           }),
-      React.createElement(
-        BottomSheet,
-        {
-          isVisible: isEditModalFileState,
-          onSwipeComplete: () => ctx.setEditModalFileState(false),
-        },
-        React.createElement(
-          ReactNative.View,
-          {
-            style: uiHelper.getBottomSheetContainerStyle(g, colors),
-          },
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              title: "Hide modal",
-              onPress: () => ctx.setEditModalFileState(false),
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: {
-                  textAlign: "right",
-                },
-              },
-              React.createElement(Icon, {
-                style: [globalStyles.mainStyle.headerGift],
-                name: "times",
-                size: 20,
-                color: "black",
-              })
-            )
-          ),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: [
-                {
-                  marginBottom: 20,
-                },
-                uiHelper.getDarkTextStyle(g, colors),
-              ],
-            },
-            lang("重新命名資料夾:")
-          ),
-          React.createElement(ReactNative.TextInput, {
-            onChangeText: (value) => {
-              ctx.setState({
-                folderName: value,
-              });
-            },
-            style: [
-              {
-                height: 40,
-                borderColor: "gray",
-                borderWidth: 1,
-                marginBottom: 20,
-              },
-              uiHelper.getDarkTextStyle(g, colors),
-            ],
-            placeholder: lang("請輸入資料夾名稱"),
-            defaultValue: ctx.state.folderName,
-            placeholderTextColor: g.darkMode === "1" ? "white" : "black",
-          }),
-          React.createElement(ReactNative.Button, {
-            color: colors.secondary,
-            style: {
-              width: 100,
-            },
-            onPress: () => ctx.sendEditFolder(),
-            title: lang("確認"),
-          })
-        )
-      ),
-      React.createElement(
-        BottomSheet,
-        {
-          isVisible: isModalVisible,
-          onSwipeComplete: () => ctx.setModalState(false),
-        },
-        React.createElement(
-          ReactNative.View,
-          {
-            style: uiHelper.getBottomSheetContainerStyle(g, colors),
-          },
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              title: "Hide modal",
-              onPress: () => ctx.setModalState(false),
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: {
-                  textAlign: "right",
-                },
-              },
-              React.createElement(Icon, {
-                style: [globalStyles.mainStyle.headerGift],
-                name: "times",
-                size: 20,
-                color: "black",
-              })
-            )
-          ),
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: [
-                {
-                  marginBottom: 20,
-                },
-                uiHelper.getDarkTextStyle(g, colors),
-              ],
-            },
-            lang("新增資料夾:")
-          ),
-          React.createElement(ReactNative.TextInput, {
-            onChangeText: (value) => {
-              ctx.setState({
-                folderName: value,
-              });
-            },
-            style: [
-              {
-                height: 40,
-                borderColor: "gray",
-                borderWidth: 1,
-                marginBottom: 20,
-              },
-              uiHelper.getDarkTextStyle(g, colors),
-            ],
-            placeholder: lang("請輸入資料夾名稱"),
-            placeholderTextColor: g.darkMode === "1" ? "white" : "black",
-          }),
-          React.createElement(ReactNative.Button, {
-            color: colors.secondary,
-            style: {
-              width: 100,
-            },
-            onPress: () => ctx.sendAddFolder(),
-            title: lang("確認"),
-          })
-        )
-      ),
+      renderFavoriteNameSheets({
+        ctx,
+        g,
+        isEditModalFileState,
+        isModalVisible,
+      }),
       rightButton &&
         rightButtonFunction &&
         React.createElement(

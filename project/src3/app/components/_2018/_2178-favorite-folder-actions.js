@@ -56,7 +56,7 @@ export default function __module_2178__(g, r, i, a, m, e, d) {
             endpoints.API_FAVORITE_FOLDER,
             {
               type: "del",
-              folder_id: this.state.selected,
+              folder_id: ctx.state.selected,
             },
             true
           );

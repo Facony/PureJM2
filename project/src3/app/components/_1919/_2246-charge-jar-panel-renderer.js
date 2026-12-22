@@ -1,6 +1,6 @@
 /*!
  * module 2246
- * deps: [1,55,2,729,1870,651,730,810,827,1920,2008,1640,825,2159,2168,2014,2015,1650,2016,2253]
+ * deps: [1,55,2,729,1870,651,730,810,827,1920,2008,1640,825,2159,2168,2014,2015,1650,2016,2253,2267]
  */
 export default function __module_2246__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -11,7 +11,6 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
   const colors = r(d[3]).colors;
-  const Loading = interopDefault(r(d[4])).default;
   const lang = r(d[5]).lang;
   const FastImage = interopDefault(r(d[6])).default;
   const Icon = interopDefault(r(d[7])).default;
@@ -21,6 +20,7 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
   const chargeImage = r(d[15]);
   const jarImage = r(d[16]);
   const { renderChargeJarModals } = r(d[19]);
+  const { renderChargeJarHeader } = r(d[20]);
 
   // 会员 J罐/充能面板渲染：会员信息、充能与 J 罐进度、兑换充能、邀请二维码、FAQ 与兑换确认弹窗。
   const renderChargeJarPanel = (ctx) => {
@@ -49,140 +49,15 @@ export default function __module_2246__(g, r, i, a, m, e, d) {
     return React.createElement(
       ReactNative.View,
       null,
-      React.createElement(
-        ReactNative.View,
-        {
-          style: styles.headerPerson,
-        },
-        React.createElement(Loading, null),
-        isLogin &&
-          React.createElement(
-            ReactNative.View,
-            {
-              style: styles.headerPersonRow,
-            },
-            React.createElement(
-              ReactNative.TouchableOpacity,
-              {
-                onPress: () => {
-                  ctx.toggleModal(2);
-                },
-              },
-              React.createElement(ReactNative.Image, {
-                source: {
-                  uri:
-                    Setting.info.img_host + "/media/users/" + memberInfo.photo,
-                },
-                style: styles.headerPersonRowAvatar,
-                resizeMode: "cover",
-              }),
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: {
-                    position: "absolute",
-                    right: 0,
-                    bottom: 20,
-                  },
-                },
-                React.createElement(Icon, {
-                  name: "qrcode",
-                  size: 20,
-                  color: "white",
-                })
-              )
-            ),
-            React.createElement(
-              ReactNative.View,
-              null,
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: styles.memberInfoContainer,
-                },
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    style: styles.memberInfoText,
-                  },
-                  "Hi！"
-                ),
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    style: [styles.memberInfoText, styles.boldText],
-                  },
-                  memberInfo.username + " · "
-                ),
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    style: [styles.memberInfoText, styles.secondaryText],
-                  },
-                  memberInfo.level_name
-                )
-              ),
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: styles.badgesContainer,
-                },
-                Member.memberInfo.badges &&
-                  Member.memberInfo.badges.map((badge, index) =>
-                    React.createElement(FastImage, {
-                      key: index,
-                      source: {
-                        uri: Setting.info.img_host + badge.content,
-                      },
-                      style: styles.badge,
-                    })
-                  )
-              ),
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: styles.statusContainer,
-                },
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    style: [styles.memberInfoText, styles.boldText],
-                  },
-                  lang("狀態：")
-                ),
-                React.createElement(
-                  ReactNative.Text,
-                  {
-                    style: [
-                      styles.memberInfoText,
-                      styles.secondaryText,
-                      styles.boldText,
-                    ],
-                  },
-                  adFree ? lang("超級JM人") : lang("普通JM人")
-                ),
-                React.createElement(
-                  ReactNative.View,
-                  {
-                    style: [
-                      styles.statusTimeContainer,
-                      !adFree && {
-                        backgroundColor: "none",
-                      },
-                    ],
-                  },
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.statusTimeText,
-                    },
-                    adFree ? adFreeBefore : ""
-                  )
-                )
-              )
-            )
-          )
-      ),
+      renderChargeJarHeader({
+        ctx,
+        Setting,
+        Member,
+        isLogin,
+        memberInfo,
+        adFree,
+        adFreeBefore,
+      }),
       React.createElement(
         ReactNative.View,
         {

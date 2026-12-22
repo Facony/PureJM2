@@ -1,6 +1,6 @@
 /*!
  * module 2250
- * deps: [1,55,2,729,651,810,827,1640,2199]
+ * deps: [1,55,2,729,651,810,827,1640,2199,2263]
  */
 export default function __module_2250__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -16,6 +16,7 @@ export default function __module_2250__(g, r, i, a, m, e, d) {
   const BottomSheetModal = interopDefault(r(d[6])).default;
   const Toast = interopDefault(r(d[7])).default;
   const { styles } = r(d[8]);
+  const { renderRegisterOptions } = r(d[9]);
 
   // 登录/注册/找回密码底部弹层渲染：登录表单、注册表单、找回密码表单、协议勾选与 Toast。
   const renderLoginModal = (ctx) => {
@@ -206,184 +207,13 @@ export default function __module_2250__(g, r, i, a, m, e, d) {
                 })
               ),
             registerMode &&
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: {
-                    width: "100%",
-                    marginBottom: 5,
-                  },
-                },
-                React.createElement(
-                  ReactNative.View,
-                  {
-                    style: {
-                      paddingBottom: 0,
-                      flexDirection: "row",
-                      alignItems: "center",
-                    },
-                  },
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: [styles.itemText],
-                    },
-                    lang("性別")
-                  ),
-                  React.createElement(
-                    ReactNative.View,
-                    {
-                      style: {
-                        marginLeft: 10,
-                        flexDirection: "row",
-                      },
-                    },
-                    genderOptions.map((option, index) =>
-                      React.createElement(
-                        ReactNative.TouchableOpacity,
-                        {
-                          key: index,
-                          onPress: () => {
-                            ctx.setState({
-                              gender: option.value,
-                            });
-                          },
-                          style: {
-                            padding: 5,
-                            marginRight: 10,
-                            marginVertical: 3,
-                            borderRadius: 3,
-                            flexDirection: "row",
-                            alignItems: "center",
-                          },
-                        },
-                        React.createElement(
-                          ReactNative.View,
-                          {
-                            style: {
-                              height: 10,
-                              width: 10,
-                              borderRadius: 10,
-                              backgroundColor: "white",
-                              justifyContent: "center",
-                              alignItems: "center",
-                              marginRight: 8,
-                            },
-                          },
-                          gender === option.value &&
-                            React.createElement(ReactNative.View, {
-                              style: {
-                                height: 5,
-                                width: 5,
-                                borderRadius: 10,
-                                backgroundColor: "black",
-                              },
-                            })
-                        ),
-                        React.createElement(
-                          ReactNative.Text,
-                          {
-                            style: [styles.itemText],
-                          },
-                          option.key
-                        )
-                      )
-                    )
-                  )
-                ),
-                React.createElement(
-                  ReactNative.TouchableOpacity,
-                  {
-                    onPress: () => {
-                      ctx.setState({
-                        age: !age,
-                      });
-                    },
-                    style: {
-                      padding: 5,
-                      paddingLeft: 0,
-                      marginVertical: 3,
-                      borderRadius: 3,
-                      flexDirection: "row",
-                      alignItems: "center",
-                    },
-                  },
-                  React.createElement(
-                    ReactNative.View,
-                    {
-                      style: {
-                        height: 10,
-                        width: 10,
-                        backgroundColor: "white",
-                        justifyContent: "center",
-                        alignItems: "center",
-                        marginRight: 8,
-                      },
-                    },
-                    age &&
-                      React.createElement(ReactNative.View, {
-                        style: {
-                          height: 6,
-                          width: 6,
-                          backgroundColor: "black",
-                        },
-                      })
-                  ),
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.itemText,
-                    },
-                    lang("我保證我已滿１８歲")
-                  )
-                ),
-                React.createElement(
-                  ReactNative.TouchableOpacity,
-                  {
-                    onPress: () => {
-                      ctx.setState({
-                        terms: !terms,
-                      });
-                    },
-                    style: {
-                      padding: 5,
-                      paddingLeft: 0,
-                      marginVertical: 3,
-                      borderRadius: 3,
-                      flexDirection: "row",
-                      alignItems: "center",
-                    },
-                  },
-                  React.createElement(
-                    ReactNative.View,
-                    {
-                      style: {
-                        height: 10,
-                        width: 10,
-                        backgroundColor: "white",
-                        justifyContent: "center",
-                        alignItems: "center",
-                        marginRight: 8,
-                      },
-                    },
-                    terms &&
-                      React.createElement(ReactNative.View, {
-                        style: {
-                          height: 6,
-                          width: 6,
-                          backgroundColor: "black",
-                        },
-                      })
-                  ),
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: styles.itemText,
-                    },
-                    lang("我同意使用條款和隱私政策。")
-                  )
-                )
-              )
+              renderRegisterOptions({
+                ctx,
+                genderOptions,
+                gender,
+                age,
+                terms,
+              })
           ),
           !registerMode &&
             React.createElement(
