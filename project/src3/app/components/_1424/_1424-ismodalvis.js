@@ -1,17 +1,15 @@
 /*!
  * module 1424
- * deps: [1,440,155,156,157,159,162,55,2,825,410,827,1425,1426,650,651,729,1427,718,810,648,1429,2158]
+ * deps: [1,440,155,156,157,159,162,55,2,825,410,827,1425,1426,650,651,729,1427,718,810,648,1429,2158,2196,2197,2198]
  */
 export default function __module_1424__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[22]);
   const ReactModule = r(d[7]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[8]);
-  const navigation = r(d[9]);
   const reactRedux = r(d[10]);
   const BottomSheetModal = interopDefault(r(d[11])).default;
   const favoriteActions = r(d[12]);
@@ -20,78 +18,24 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
   const lang = r(d[15]).lang;
   const colors = r(d[16]).colors;
   const CheckBox = interopDefault(r(d[17])).default;
-  const windowDimensions = interopDefault(r(d[18])).default;
   const Icon = interopDefault(r(d[19])).default;
-  const apiClient = interopDefault(r(d[20])).default;
+  const {
+    setModalState,
+    setSelection,
+    setModalFileState,
+    sendMoveFolder,
+    getLastViewData,
+    handleFav,
+    handleLike,
+    onImageLoadEnd,
+    onPressRow,
+    onChangeCheck,
+    onValueChange,
+  } = r(d[24]);
+  const { didMount, didUpdate } = r(d[25]);
   const formLib = r(d[21]);
 
-  const styles = ReactNative.StyleSheet.create({
-    mainContainer: {
-      backgroundColor: colors.main,
-      width: 150,
-      padding: 10,
-      alignSelf: "center",
-      justifyContent: "center",
-      alignItems: "center",
-      borderRadius: 4,
-      borderColor: "rgba(0, 0, 0, 0.1)",
-    },
-    confirmButton: {
-      backgroundColor: colors.secondary,
-      color: colors.secondary,
-      paddingLeft: 20,
-      paddingRight: 20,
-      paddingTop: 5,
-      paddingBottom: 5,
-      borderRadius: 5,
-      borderWidth: 1,
-      borderColor: colors.secondary,
-      textAlign: "center",
-    },
-    listitem: {
-      width: 0.32 * windowDimensions.window.width,
-      height: "auto",
-      paddingTop: 5,
-      padding: 3,
-    },
-    item: {
-      width: "98%",
-      marginTop: 5,
-    },
-    itemCategory: {
-      position: "absolute",
-      top: 10,
-      right: 10,
-      padding: 3,
-      backgroundColor: colors.secondary,
-      borderRadius: 4,
-      zIndex: 99,
-    },
-    itemCategoryText: {
-      color: "white",
-      fontSize: 12,
-    },
-    itemImage: {
-      marginTop: 5,
-      width: "100%",
-      height: 160,
-      borderRadius: 5,
-    },
-    itemContent: {},
-    comicName: {
-      fontSize: 13,
-    },
-    author: {
-      marginTop: 7,
-      marginBottom: 7,
-      fontSize: 12,
-      color: "#7F7F7F",
-    },
-    comicNameDark: {
-      fontSize: 13,
-      color: colors.textPrimaryDark,
-    },
-  });
+  const styles = r(d[23]).styles;
 
   // 漫画列表条目：封面、分类与“更新”角标、点赞/收藏快捷按钮、编辑多选及长按删除/移除收藏操作。
   class ComicListItem extends React.PureComponent {
@@ -110,212 +54,27 @@ export default function __module_1424__(g, r, i, a, m, e, d) {
         folder_list: [],
         isFolderVisible: false,
       };
-      this.setModalState = (isModalVisible) => {
-        this.setState({
-          isModalVisible,
-        });
-      };
-      this.setSelection = (checked) => {
-        this.setState({
-          isSelected: !checked,
-        });
-      };
-      this.setModalFileState = (isFolderVisible) => {
-        this.setState({
-          isFolderVisible,
-        });
-      };
-      this.sendMoveFolder = () => {
-        const item = this.props.item;
-        apiClient.fetchPost(
-          endpoints.API_FAVORITE_FOLDER,
-          {
-            type: "move",
-            folder_id: this.state.selected,
-            aid: Number(item.id),
-          },
-          (response) => {
-            const message = response.data.msg;
-            const type = response.data.status === "fail" ? "danger" : "success";
-            const toastOptions = uiHelper.createToastOptions(type);
-            if (type === "success") {
-              this.setModalFileState(false);
-            }
-            g.toastTop.show(message, toastOptions);
-          }
-        );
-      };
-      this.getLastViewData = async () => {
-        const storageKey = "last_viewed_chapter_" + this.props.item.id;
-        const lastViewed = await ReactNative.AsyncStorage.getItem(storageKey);
-        if (lastViewed) {
-          this.setState({
-            last_viewed_chapter: lastViewed,
-          });
-        }
-      };
-      this.handleFav = () => {
-        const item = this.props.item;
-        const folderList = this.state.folder_list;
-        apiClient.fetchPost(
-          endpoints.API_FAVORITE_LIST,
-          {
-            aid: Number(item.id),
-          },
-          (response) => {
-            if (response.code === 401) {
-              const errorMessage = response.errorMsg;
-              const errorToastOptions = uiHelper.createToastOptions("danger");
-              g.toastTop.show(errorMessage, errorToastOptions);
-            }
-            if (response.code === 200) {
-              const message = response.data.msg;
-              const toastOptions = uiHelper.createToastOptions(
-                response.data.type === "remove" ? "danger" : "success"
-              );
-              g.toastTop.show(message, toastOptions);
-              if (response.data.type === "add") {
-                this.setState({
-                  pressed_Favorite: item.id,
-                  isFolderVisible: true,
-                });
-                if (folderList.length === 0) {
-                  apiClient.fetchGet(
-                    endpoints.API_FAVORITE_LIST,
-                    {},
-                    (folderResponse) => {
-                      const folderListData = folderResponse.data.folder_list;
-                      this.setState({
-                        folder_list: folderListData,
-                      });
-                    }
-                  );
-                }
-              }
-              if (response.data.type === "remove") {
-                this.setState({
-                  pressed_Favorite: null,
-                });
-              }
-            }
-          }
-        );
-      };
-      this.handleLike = () => {
-        const item = this.props.item;
-        apiClient.fetchPost(
-          endpoints.API_LIKE_DATA,
-          {
-            id: Number(item.id),
-          },
-          (response) => {
-            if (response.data.status === "success") {
-              const message = response.data.msg;
-              const toastOptions = uiHelper.createToastOptions("success");
-              g.toastTop.show(message, toastOptions);
-              this.setState({
-                pressed_Like: item.id,
-              });
-            }
-          }
-        );
-      };
-      this.onImageLoadEnd = () => {
-        ReactNative.Animated.timing(this.state.imageScaleValue, {
-          toValue: 1,
-          duration: 150,
-          delay: 5,
-          useNativeDriver: true,
-        }).start();
-      };
-      this.onPressRow = (id, isPushStack) => {
-        if (this.props.isEdit) {
-          return;
-        }
-        if (isPushStack) {
-          navigation.push("Detail", {
-            id,
-          });
-        } else {
-          navigation.navigate("Detail", {
-            id,
-          });
-        }
-      };
-      this.onChangeCheck = () => {
-        if (this.state.checked) {
-          this.props.setItemSelectedList("del", this.props.item.id);
-        } else {
-          this.props.setItemSelectedList("add", this.props.item.id);
-        }
-        this.setState({
-          checked: !this.state.checked,
-        });
-      };
-      this.onValueChange = (value) => {
-        this.setState({
-          selected: value,
-        });
-      };
+      this.setModalState = (isModalVisible) =>
+        setModalState(this, isModalVisible);
+      this.setSelection = (checked) => setSelection(this, checked);
+      this.setModalFileState = (isFolderVisible) =>
+        setModalFileState(this, isFolderVisible);
+      this.sendMoveFolder = () => sendMoveFolder(this);
+      this.getLastViewData = () => getLastViewData(this);
+      this.handleFav = () => handleFav(this);
+      this.handleLike = () => handleLike(this);
+      this.onImageLoadEnd = () => onImageLoadEnd(this);
+      this.onPressRow = (id, isPushStack) => onPressRow(this, id, isPushStack);
+      this.onChangeCheck = () => onChangeCheck(this);
+      this.onValueChange = (value) => onValueChange(this, value);
     }
 
     componentDidUpdate(prevProps) {
-      const Favorite = this.props.Favorite;
-      const History = this.props.History;
-      if (
-        prevProps.Favorite.isAddOrRemoveLoading === true &&
-        Favorite.isAddOrRemoveLoading === false &&
-        this.state.actionId === this.props.item.id
-      ) {
-        const result = Favorite.addOrRemoveResult;
-        const message = result.code === 200 ? result.data.msg : result.errorMsg;
-        const toastOptions = uiHelper.createToastOptions(
-          result.errorMsg ? "danger" : "success"
-        );
-        this.props.favorite(
-          endpoints.API_FAVORITE_LIST,
-          {
-            page: 1,
-          },
-          true,
-          false
-        );
-        g.toastTop.show(message, toastOptions);
-      }
-      if (
-        prevProps.History.isRemoveHistoryLoading === true &&
-        History.isRemoveHistoryLoading === false &&
-        this.state.actionId === this.props.item.id
-      ) {
-        const removeResult = History.removeHistoryResult;
-        const removeMessage =
-          removeResult.code === 200
-            ? removeResult.data.msg
-            : removeResult.errorMsg;
-        const removeToastOptions = uiHelper.createToastOptions(
-          removeResult.errorMsg ? "danger" : "success"
-        );
-        this.props.history(
-          endpoints.API_HISTORY_LIST,
-          {
-            page: 1,
-          },
-          true,
-          false
-        );
-        g.toastTop.show(removeMessage, removeToastOptions);
-      }
-      if (!prevProps.isEdit && this.props.isEdit) {
-        this.setState({
-          checked: false,
-        });
-      }
+      didUpdate(this, prevProps);
     }
 
     componentDidMount() {
-      if (this.props.is_favorite) {
-        this.getLastViewData();
-      }
+      didMount(this);
     }
 
     render() {

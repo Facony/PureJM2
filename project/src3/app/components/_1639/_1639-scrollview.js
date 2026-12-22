@@ -1,6 +1,6 @@
 /*!
  * module 1639
- * deps: [1,440,481,58,155,156,157,159,162,55,2,810,827,729,410,731,650,1640,651,648,732,2158]
+ * deps: [1,440,481,58,155,156,157,159,162,55,2,810,827,729,410,731,650,1640,651,648,732,2158,2199]
  */
 export default function __module_1639__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -22,61 +22,7 @@ export default function __module_1639__(g, r, i, a, m, e, d) {
   const apiClient = interopDefault(r(d[19])).default;
   const notificationActions = r(d[20]);
 
-  const styles = ReactNative.StyleSheet.create({
-    mainContainer: {
-      backgroundColor: "rgba(50, 50, 50, 1)",
-      padding: 10,
-      justifyContent: "center",
-      alignItems: "center",
-      borderRadius: 4,
-      borderColor: "rgba(0, 0, 0, 0.1)",
-    },
-    rightClose: {
-      position: "absolute",
-      right: 0,
-      top: 0,
-      padding: 20,
-      zIndex: 9,
-    },
-    mainContent: {
-      justifyContent: "center",
-      width: "100%",
-      padding: 20,
-    },
-    mainTitle: {
-      color: "white",
-      paddingTop: 10,
-      paddingBottom: 15,
-      fontSize: 14,
-      justifyContent: "center",
-      textAlign: "center",
-    },
-    btn: {
-      backgroundColor: colors.secondary,
-      borderColor: colors.secondary,
-      borderRadius: 5,
-      borderWidth: 1,
-      paddingHorizontal: 20,
-      paddingVertical: 5,
-    },
-    btnText: {
-      color: "white",
-      fontSize: 12,
-    },
-    textInput: {
-      paddingVertical: 0,
-      paddingLeft: 10,
-      borderRadius: 5,
-      fontSize: 11,
-      backgroundColor: "white",
-      height: 30,
-      width: "100%",
-    },
-    itemText: {
-      fontSize: 12,
-      color: "white",
-    },
-  });
+  const styles = r(d[22]).styles;
 
   let requestParams = {};
 

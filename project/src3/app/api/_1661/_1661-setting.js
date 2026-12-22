@@ -1,6 +1,6 @@
 /*!
  * module 1661
- * deps: [1,155,156,157,159,162,55,2,808,1424,729,1662,810,825,1868,410,650,1620,1621,1628,1600,805,1629,718,809,651,1869,1630,1870,648,2170,2180]
+ * deps: [1,155,156,157,159,162,55,2,808,1424,729,1662,810,825,1868,410,650,1620,1621,1628,1600,805,1629,718,809,651,1869,1630,1870,648,2170,2180,2193]
  */
 export default function __module_1661__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -11,12 +11,10 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
   const HeaderBar = interopDefault(r(d[8]));
-  const ComicListItem = interopDefault(r(d[9]));
   const colors = r(d[10]);
   const categoryActions = r(d[14]);
   const reactRedux = r(d[15]);
   const apiEndpoints = r(d[16]);
-  const comicListStyles = r(d[17]);
   const listIndicators = r(d[18]);
   const utils = interopDefault(r(d[19]));
   const largeList = r(d[20]);
@@ -25,9 +23,9 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
   const windowDimensions = interopDefault(r(d[23]));
   const commonStyles = r(d[24]);
   const mainScrollHandler = r(d[26]);
-  const webView = r(d[27]);
   const renderStickeyHeader = r(d[30]).renderStickeyHeader;
   const { initMyTags, initData, onEndReach } = r(d[31]);
+  const { renderEngSite, renderIndexPath, renderHeader } = r(d[32]);
 
   // 分类页：展示分类筛选列表，支持排序、收藏标签管理、分页加载与底部广告位。
   // 加载指示器配置与当前列表筛选状态（跨实例共享分页参数）。
@@ -51,73 +49,9 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
       };
       this.initMyTags = () => initMyTags(this);
       this.initData = () => initData(this, queryState);
-      this.renderEngSite = () =>
-        React.createElement(
-          ReactNative.View,
-          {
-            style:
-              "1" === g.darkMode
-                ? {
-                    backgroundColor: colors.colors.backgroundDark,
-                  }
-                : {
-                    backgroundColor: "white",
-                  },
-          },
-          React.createElement(webView.WebView, {
-            ref: (node) => (this.web = node),
-            style: {
-              width: windowDimensions.default.window.width,
-              height: windowDimensions.default.window.height,
-            },
-            scalesPageToFit: true,
-            onShouldStartLoadWithRequest: this.onShouldStartLoadWithRequest,
-            javaScriptEnabled: true,
-            source: {
-              uri: "https://6bq9.cc/2nkRDn",
-            },
-            allowsFullscreenVideo: false,
-            allowsInlineMediaPlayback: true,
-          })
-        );
-      this._renderIndexPath = (info) => {
-        const row = info.row;
-        const CategoriesState = this.props.CategoriesState;
-        let content =
-          CategoriesState && CategoriesState.categoriesFilterList.content
-            ? CategoriesState.categoriesFilterList.content
-            : [];
-        content = utils.default.modifyData(content);
-        const items =
-          content &&
-          content[row] &&
-          content[row].map((item, index) =>
-            React.createElement(ComicListItem.default, {
-              key: index,
-              item,
-              categoryStyle:
-                comicListStyles.comicVerticalListStyle.listCategory,
-              containerStyle:
-                comicListStyles.comicVerticalListStyle.listCardContainer,
-            })
-          );
-        return React.createElement(
-          ReactNative.View,
-          {
-            style:
-              "1" === g.darkMode
-                ? commonStyles.mainStyle.categoriesListContentDark
-                : commonStyles.mainStyle.categoriesListContent,
-          },
-          items
-        );
-      };
-      this._renderHeader = () =>
-        React.createElement(ReactNative.View, {
-          style: {
-            width: windowDimensions.default.window.width,
-          },
-        });
+      this.renderEngSite = () => renderEngSite(this, g);
+      this._renderIndexPath = (info) => renderIndexPath(this, info);
+      this._renderHeader = () => renderHeader();
       this.onLayout = (event) => {
         const { width, height } = event.nativeEvent.layout;
         this.setState({

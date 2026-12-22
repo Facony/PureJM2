@@ -1,6 +1,6 @@
 /*!
  * module 2139
- * deps: [1,440,155,156,157,159,162,55,1630,2,730,2048,650,410,2044,805,2045,1424,729,1629,718,649,651,648,655,679,2184]
+ * deps: [1,440,155,156,157,159,162,55,1630,2,730,2048,650,410,2044,805,2045,1424,729,1629,718,649,651,648,655,679,2184,2190,2194]
  */
 export default function __module_2139__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -28,72 +28,8 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
   const sign = r(d[25]);
   const { handleBackButtonClick, onPressHDBtn } = r(d[26]);
 
-  const styles = ReactNative.StyleSheet.create({
-    AndroidSafeArea: {
-      flex: 1,
-      backgroundColor: colors.main,
-      paddingTop:
-        ReactNative.Platform.OS === "android"
-          ? ReactNative.StatusBar.currentHeight
-          : 0,
-    },
-    container: {
-      flex: 1,
-      backgroundColor: "white",
-    },
-    title: {
-      padding: 10,
-      backgroundColor: "white",
-    },
-    introRowContainer: {
-      padding: 10,
-    },
-    introFlexRow: {
-      flexDirection: "row",
-      flexWrap: "wrap",
-      alignItems: "center",
-      paddingVertical: 5,
-    },
-    introRowTitle: {
-      fontWeight: "bold",
-      fontSize: 15,
-      marginRight: 5,
-    },
-    introRowTag: {
-      color: "#7F7F7F",
-      borderWidth: 1,
-      borderColor: "#7F7F7F",
-      marginRight: 10,
-      padding: 5,
-      borderRadius: 5,
-      backgroundColor: "#ececec",
-      fontSize: 12,
-      overflow: "hidden",
-    },
-    introRowTagNoBorder: {
-      color: "#7F7F7F",
-      fontSize: 14,
-      marginLeft: 5,
-    },
-    moreContainer: {
-      paddingHorizontal: 5,
-      paddingVertical: 10,
-      marginVertical: 20,
-      backgroundColor: "white",
-    },
-    moreText: {
-      paddingLeft: 5,
-      marginBottom: 10,
-    },
-    fullUrlView: {
-      width: "100%",
-      height: 50,
-      alignSelf: "center",
-      alignItems: "center",
-      justifyContent: "center",
-      backgroundColor: colors.secondary,
-    },
-  });
+  const styles = r(d[27]).styles;
+  const { didMount, willUnmount, didUpdate } = r(d[28]);
 
   // 视频详情页：模板 WebView、高清播放入口、视频元信息与标签、系列影片、原作漫画、相关视频及广告位。
   class MovieDetailPage extends React.Component {
@@ -109,62 +45,15 @@ export default function __module_2139__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      const props = this.props;
-      const video = props.video;
-      const route = props.route;
-      const navigation = props.navigation;
-      video(
-        apiConfig.API_VIDEO_INFO,
-        {
-          id: route.params.id,
-          video_type: route.params.video_type,
-        },
-        true
-      );
-      this._unsubscribe = navigation.addListener("focus", () => {
-        this.setState(
-          {
-            showStatusBar: !this.state.showStatusBar,
-            showBanner: false,
-          },
-          () => {
-            setTimeout(() => {
-              this.setState({
-                showStatusBar: !this.state.showStatusBar,
-                showBanner: true,
-              });
-            }, 100);
-          }
-        );
-      });
-      ReactNative.BackHandler.addEventListener(
-        "hardwareBackPress",
-        this.handleBackButtonClick
-      );
+      didMount(this);
     }
 
     componentWillUnmount() {
-      this._unsubscribe();
-      ReactNative.BackHandler.removeEventListener(
-        "hardwareBackPress",
-        this.handleBackButtonClick
-      );
+      willUnmount(this);
     }
 
     componentDidUpdate(prevProps) {
-      if (prevProps.route.params.id !== this.props.route.params.id) {
-        const props = this.props;
-        const video = props.video;
-        const route = props.route;
-        video(
-          apiConfig.API_VIDEO_INFO,
-          {
-            id: route.params.id,
-            video_type: route.params.video_type,
-          },
-          true
-        );
-      }
+      didUpdate(this, prevProps);
     }
 
     render() {

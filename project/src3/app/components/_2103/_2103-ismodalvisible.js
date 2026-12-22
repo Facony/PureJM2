@@ -1,6 +1,6 @@
 /*!
  * module 2103
- * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158,2166,2174,2175,2176,2186]
+ * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158,2166,2174,2175,2176,2186,2187,2192]
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
@@ -15,6 +15,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   const { getAdData, setAdData } = r(d[30]);
   const { getTrackingState, handleTracking, toggleModal } = r(d[31]);
   const { fomatFloat, setModalState, handleModal, handleDownload } = r(d[32]);
+  const renderIntroIcons = r(d[33]).renderIntroIcons;
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -22,8 +23,6 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   const RelatedList = interopDefault(r(d[9])).default;
   const Icon = interopDefault(r(d[10])).default;
   const reactRedux = r(d[12]);
-  const endpoints = r(d[13]);
-  const ActionButton = interopDefault(r(d[14])).default;
   const lang = r(d[15]).lang;
   const BottomSheetModal = interopDefault(r(d[16])).default;
   const globalStyles = r(d[17]);
@@ -33,57 +32,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   const uiElements = r(d[23]);
   const LoginModal = interopDefault(r(d[25])).default;
 
-  const styles = ReactNative.StyleSheet.create({
-    introContainer: {
-      flex: 1,
-    },
-    introIconContainer: {
-      flex: 1,
-      flexDirection: "row",
-      justifyContent: "space-between",
-      marginTop: 10,
-    },
-    introIconRow: {
-      flexDirection: "column",
-      justifyContent: "center",
-      alignItems: "center",
-      flexWrap: "nowrap",
-    },
-    introIconText: {
-      marginTop: 5,
-      fontSize: 12,
-    },
-    introRowContainer: {
-      padding: 10,
-      flexDirection: "column",
-    },
-    introRow: {
-      marginTop: 10,
-      marginBottom: 10,
-    },
-    introRowTitle: {
-      fontWeight: "normal",
-      fontSize: 16,
-    },
-    introRowContent: {
-      color: "#7F7F7F",
-      paddingVertical: 10,
-      fontSize: 14,
-      lineHeight: 20,
-    },
-    introRowTags: {
-      paddingTop: 5,
-      flexDirection: "row",
-      flexWrap: "wrap",
-      alignItems: "center",
-    },
-    modalTitle: {
-      marginLeft: "auto",
-      marginRight: "auto",
-      marginTop: 15,
-      lineHeight: 20,
-    },
-  });
+  const styles = r(d[34]).styles;
 
   // 漫画详情简介区：点赞/评论/浏览/收藏/下载/追更提醒、下载话数选择、收藏引导弹窗、标签简介与相关推荐。
   class AlbumIntro extends React.Component {
@@ -152,14 +101,10 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
     render() {
       const props = this.props;
       const data = props.data;
-      const like = props.like;
       const state = this.state;
       const isModalVisible = state.isModalVisible;
       const currentModal = state.currentModal;
       const bannerData = state.bannerData;
-      const trackingState = state.tracking_state;
-      const isTrackLoading = state.isTrackLoading;
-      const isSeries = state.isSeries;
       return React.createElement(
         ReactNative.View,
         {
@@ -177,185 +122,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
           {
             style: styles.introIconContainer,
           },
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              style: {
-                flex: 1,
-              },
-              onPress: () => {
-                like(
-                  endpoints.API_LIKE_DATA,
-                  {
-                    id: data.id,
-                  },
-                  true
-                );
-              },
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: styles.introIconRow,
-              },
-              React.createElement(Icon, {
-                name: "heart",
-                size: 17,
-                solid: this.state.isLiked,
-                color: "#7f7f7f",
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    styles.introIconText,
-                    uiHelper.getDarkTextStyle(g, colors),
-                  ],
-                },
-                "" + this.fomatFloat(data.likes, 1)
-              )
-            )
-          ),
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              style: {
-                flex: 1,
-              },
-              onPress: () => this.props.goToPage(),
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: styles.introIconRow,
-              },
-              React.createElement(Icon, {
-                name: "comment-dots",
-                size: 17,
-                solid: true,
-                color: "#7f7f7f",
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    styles.introIconText,
-                    uiHelper.getDarkTextStyle(g, colors),
-                  ],
-                },
-                "" + this.fomatFloat(data.comment_total, 1)
-              )
-            )
-          ),
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                flex: 1,
-              },
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: styles.introIconRow,
-              },
-              React.createElement(Icon, {
-                name: "eye",
-                size: 17,
-                solid: true,
-                color: "#7f7f7f",
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    styles.introIconText,
-                    uiHelper.getDarkTextStyle(g, colors),
-                  ],
-                },
-                "" + this.fomatFloat(data.total_views, 1)
-              )
-            )
-          ),
-          React.createElement(ActionButton, {
-            style: {
-              flex: 1,
-            },
-            containerStyle: styles.introIconRow,
-            textStyle: styles.introIconText,
-            iconStyle: {
-              color: "#7f7f7f",
-            },
-            data,
-          }),
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              style: {
-                flex: 1,
-              },
-              onPress: this.handleDownload,
-            },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: styles.introIconRow,
-              },
-              React.createElement(Icon, {
-                name: "download",
-                size: 17,
-                solid: true,
-                color: "#7f7f7f",
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: [
-                    styles.introIconText,
-                    uiHelper.getDarkTextStyle(g, colors),
-                  ],
-                },
-                lang("下載")
-              )
-            )
-          ),
-          isSeries &&
-            React.createElement(
-              ReactNative.TouchableOpacity,
-              {
-                style: {
-                  flex: 1,
-                },
-                disabled: isTrackLoading,
-                onPress: this.handleTracking,
-              },
-              isTrackLoading
-                ? React.createElement(ReactNative.ActivityIndicator, {
-                    size: "small",
-                  })
-                : React.createElement(
-                    ReactNative.View,
-                    {
-                      style: styles.introIconRow,
-                    },
-                    React.createElement(Icon, {
-                      name: "bell",
-                      size: 17,
-                      solid: trackingState,
-                      color: trackingState ? colors.secondary : "#7f7f7f",
-                    }),
-                    React.createElement(
-                      ReactNative.Text,
-                      {
-                        style: [
-                          styles.introIconText,
-                          uiHelper.getDarkTextStyle(g, colors),
-                        ],
-                      },
-                      trackingState ? lang("已追蹤") : lang("連載通知")
-                    )
-                  )
-            ),
+          renderIntroIcons(this, g, styles),
           React.createElement(LoginModal, {
             isModalVisible: this.state.loginModalVisible,
             toggleModal: this.toggleModal,

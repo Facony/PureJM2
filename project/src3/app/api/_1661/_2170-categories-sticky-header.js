@@ -113,6 +113,7 @@ export default function __module_2170__(g, r, i, a, m, e, d) {
               },
             },
             CategoriesState.categoriesList &&
+              CategoriesState.categoriesList.categories &&
               CategoriesState.categoriesList.categories.map((category, index) =>
                 "doujin" === category.slug
                   ? React.createElement(

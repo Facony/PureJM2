@@ -47,7 +47,16 @@ export default function __module_648__(g, r, i, a, m, e, d) {
   };
 
   // 请求失败弹窗：普通错误提供「重試」（自动切换下一条线路），达到最大重试后不再提供。
+  // 用户选择「不再顯示」后持久化，后续接口错误不再弹窗，但 onError 回调仍照常执行。
+  let suppressErrorAlert = false;
+  ReactNative.AsyncStorage.getItem("suppress_api_error_alert").then((value) => {
+    suppressErrorAlert = value === "1";
+  });
+
   const showErrorAlert = (errorKey, message, retryCallback) => {
+    if (suppressErrorAlert) {
+      return;
+    }
     const strayUrl = "https://" + theme.getCnWebHost() + "/stray";
     const homeUrl =
       "https://" + theme.getCnWebHost() + "/?utm_source=app&utm_medium=app";
@@ -73,6 +82,13 @@ export default function __module_648__(g, r, i, a, m, e, d) {
       {
         text: lang.lang("APP更新"),
         onPress: () => ReactNative.Linking.openURL(strayUrl),
+      },
+      {
+        text: lang.lang("不再顯示"),
+        onPress: () => {
+          suppressErrorAlert = true;
+          ReactNative.AsyncStorage.setItem("suppress_api_error_alert", "1");
+        },
       },
       {
         text: lang.lang("取消"),

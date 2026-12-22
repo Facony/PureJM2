@@ -1,6 +1,6 @@
 /*!
  * module 2108
- * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160,2171,2177]
+ * deps: [1,155,156,157,159,162,55,2,810,729,1920,1424,825,410,2109,650,730,805,1620,1621,1628,1600,1599,1629,651,826,827,718,648,2110,807,2158,2160,2171,2177,2189]
  */
 export default function __module_2108__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -74,6 +74,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
     cleanHistory,
     onEndReach,
   } = r(d[34]);
+  const { toggleSortModal, confirmSort } = r(d[35]);
 
   // 搜索页：漫画搜索（含排序/分页）、视频与小电影跳转、搜索历史与热门标签、随机推荐和搜索技巧弹窗。
   class SearchPage extends React.Component {
@@ -112,28 +113,8 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       this.setHistory = (keyword) => setHistory(this, keyword);
       this.delHistory = (keyword) => delHistory(this, keyword);
       this.cleanHistory = () => cleanHistory(this);
-      this.toggleSortModal = () => {
-        this.setState({
-          showSortModal: !this.state.showSortModal,
-        });
-      };
-      this.confirmSort = (sortKey) => {
-        this.setState({
-          sort: sortKey,
-        });
-        const searchText =
-          this.props.route.params && this.props.route.params.searchText;
-        this.props.search(
-          endpoints.API_COMBIC_SEARCH,
-          {
-            search_query: searchText,
-            o: sortKey,
-          },
-          true,
-          false,
-          true
-        );
-      };
+      this.toggleSortModal = () => toggleSortModal(this);
+      this.confirmSort = (sortKey) => confirmSort(this, sortKey);
       this._onEndReach = () => onEndReach(this, pagination);
     }
 

@@ -1,6 +1,6 @@
 /*!
  * module 2144
- * deps: [1,155,156,157,159,162,55,2,729,2048,1629,718,1630,410,2141,650,805,1628,651,1424,829,810,1653,825,1425,2062,2142,655,2158,2185]
+ * deps: [1,155,156,157,159,162,55,2,729,2048,1629,718,1630,410,2141,650,805,1628,651,1424,829,810,1653,825,1425,2062,2142,655,2158,2185,2191,2195]
  */
 export default function __module_2144__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -39,53 +39,8 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
     updateBlogDetail,
   } = r(d[29]);
 
-  const styles = ReactNative.StyleSheet.create({
-    AndroidSafeArea: {
-      flex: 1,
-      backgroundColor: colors.main,
-      paddingTop:
-        ReactNative.Platform.OS === "android"
-          ? ReactNative.StatusBar.currentHeight
-          : 0,
-    },
-    header: {
-      borderWidth: 0.5,
-      flex: 1,
-      flexDirection: "row",
-      justifyContent: "space-around",
-      borderColor: "#ececec",
-    },
-    headerItem: {
-      borderColor: "#ececec",
-      borderWidth: 0.5,
-      padding: 7,
-      flexGrow: 1,
-      textAlign: "center",
-      justifyContent: "center",
-    },
-    headerItemText: {
-      textAlign: "center",
-      color: "#7F7F7F",
-    },
-    introRowTags: {
-      flexDirection: "row",
-      flexWrap: "wrap",
-    },
-    introRowTag: {
-      color: "#7F7F7F",
-      marginTop: 10,
-      marginRight: 7,
-      padding: 5,
-      paddingHorizontal: 10,
-      borderRadius: 5,
-      backgroundColor: "#ececec",
-      fontSize: 13,
-    },
-    active: {
-      backgroundColor: colors.secondary,
-      color: "white",
-    },
-  });
+  const styles = r(d[30]).styles;
+  const { didMount, willUnmount } = r(d[31]);
 
   // 博客文章详情：WebView 正文渲染与高度测量、喜欢/评论数、相关文章/漫画、评论区与广告位。
   class BlogDetailPage extends React.Component {
@@ -112,40 +67,11 @@ export default function __module_2144__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
-      const navigation = this.props.navigation;
-      this.initData();
-      this._unsubscribe = navigation.addListener("focus", () => {
-        this.setState(
-          {
-            reload: true,
-          },
-          () => {
-            setTimeout(() => {
-              this.setState({
-                reload: false,
-                showAd: true,
-              });
-            }, 100);
-          }
-        );
-      });
-      navigation.addListener("blur", () => {
-        this.setState({
-          showAd: false,
-        });
-      });
-      ReactNative.BackHandler.addEventListener(
-        "hardwareBackPress",
-        this.handleBackButtonClick
-      );
+      didMount(this);
     }
 
     componentWillUnmount() {
-      this._unsubscribe();
-      ReactNative.BackHandler.removeEventListener(
-        "hardwareBackPress",
-        this.handleBackButtonClick
-      );
+      willUnmount(this);
     }
 
     render() {

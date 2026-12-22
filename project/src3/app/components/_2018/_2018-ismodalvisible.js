@@ -1,6 +1,6 @@
 /*!
  * module 2018
- * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158,2173,2178,2182]
+ * deps: [1,155,156,157,159,162,55,2,2019,730,1424,729,651,810,827,809,1429,410,731,650,718,1425,807,2158,2173,2178,2182,2188]
  */
 export default function __module_2018__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -17,6 +17,15 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
     sendMoveOutFolder,
   } = r(d[25]);
   const { renderLoadMore, renderItem } = r(d[26]);
+  const {
+    setIsEditState,
+    setModalState,
+    setEditModalFileState,
+    setModalFileState,
+    onPressButton,
+    setItemSelectedList,
+    onEndReached,
+  } = r(d[27]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -30,7 +39,6 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
   const FormComponents = r(d[16]);
   const reactRedux = r(d[17]);
   const favoriteFolderActions = r(d[18]);
-  const endpoints = r(d[19]);
   const Dimensions = interopDefault(r(d[20])).default;
   const favoriteAction = r(d[21]).favorite;
 
@@ -62,86 +70,22 @@ export default function __module_2018__(g, r, i, a, m, e, d) {
         isModalVisible: false,
         isEditModalFileState: false,
       };
-      this.setIsEditState = (isEdit) => {
-        this.setState({
-          isEdit,
-        });
-      };
-      this.setModalState = (visible) => {
-        this.setState({
-          isModalVisible: visible,
-        });
-      };
-      this.setEditModalFileState = (visible) => {
-        this.setState({
-          isEditModalFileState: visible,
-        });
-      };
-      this.setModalFileState = (visible) => {
-        this.setState({
-          isModalFileVisible: visible,
-        });
-      };
-      this._onPressButton = (isEdit) => {
-        if (!isEdit) {
-          this.setState({
-            itemSelectedList: [],
-          });
-        }
-        this.setState({
-          isEdit: !isEdit,
-        });
-      };
+      this.setIsEditState = (isEdit) => setIsEditState(this, isEdit);
+      this.setModalState = (visible) => setModalState(this, visible);
+      this.setEditModalFileState = (visible) =>
+        setEditModalFileState(this, visible);
+      this.setModalFileState = (visible) => setModalFileState(this, visible);
+      this._onPressButton = (isEdit) => onPressButton(this, isEdit);
       this.sendAddFolder = () => sendAddFolder(this);
       this.sendEditFolder = () => sendEditFolder(this);
       this.sendDeleteFolder = () => sendDeleteFolder(this);
       this.sendMoveFolder = () => sendMoveFolder(this);
       this.sendMoveOutFolder = () => sendMoveOutFolder(this);
       this._renderLoadMore = () => renderLoadMore(this, g, styles);
-      this.setItemSelectedList = (action, id) => {
-        const list = this.state.itemSelectedList;
-        if (action === "add") {
-          list.push(id);
-          this.setState({
-            itemSelectedList: list,
-          });
-        } else if (action === "del") {
-          list.splice(list.indexOf(id), 1);
-          this.setState({
-            itemSelectedList: list,
-          });
-        }
-      };
+      this.setItemSelectedList = (action, id) =>
+        setItemSelectedList(this, action, id);
       this._renderItem = ({ item, index }) => renderItem(this, item, index);
-      this.onEndReached = () => {
-        const props = this.props;
-        const Favorite = props.Favorite;
-        const favorite = props.favorite;
-        const total = parseInt(
-          Favorite.favoriteList == null
-            ? undefined
-            : Favorite.favoriteList.total
-        );
-        const listLength =
-          Favorite.favoriteList == null
-            ? undefined
-            : Favorite.favoriteList.list.length;
-        if (listLength >= total) {
-          this.setState({
-            isAllLoaded: true,
-          });
-          return false;
-        }
-        const params = {
-          page: this.state.page + 1,
-          folder_id: this.state.selected,
-          o: this.props.sort,
-        };
-        favorite(endpoints.API_FAVORITE_LIST, params, true, true);
-        this.setState({
-          page: this.state.page + 1,
-        });
-      };
+      this.onEndReached = () => onEndReached(this);
     }
 
     onValueChange(value) {
