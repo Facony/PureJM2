@@ -95,7 +95,8 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
   const findStatusIndex = (ranges, latency) => {
     if (latency < Math.min.apply(null, ranges)) return 0;
     if (latency >= Math.max.apply(null, ranges)) return ranges.length;
-    for (let i = 0, matchedIndex = 0, len = ranges.length; i < len; i++) {
+    let matchedIndex = 0;
+    for (let i = 0, len = ranges.length; i < len; i++) {
       if (ranges[i] > latency) {
         matchedIndex = i;
         break;

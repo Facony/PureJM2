@@ -179,12 +179,14 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
       }
     }, [showAd]);
 
+    const isLogin = Member != null && Member.isLogin;
+
     React.useEffect(() => {
-      if (Member != null && Member.isLogin) {
+      if (isLogin) {
         fetchNotifications(selectedType).then(() => {});
         return () => {};
       }
-    }, [selectedType, Member == null ? undefined : Member.isLogin]);
+    }, [selectedType, isLogin]);
 
     React.useEffect(() => {
       const nextReadMap = {};
@@ -253,10 +255,6 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
           type: selectedType,
           page: page + 1,
         });
-        const newItems =
-          response == null || response.data == null
-            ? undefined
-            : response.data.length;
         if (
           (response == null || response.data == null
             ? undefined

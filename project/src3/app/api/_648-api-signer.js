@@ -3,7 +3,6 @@
  * deps: []
  */
 export default function __module_648__(g, r, i, a, m, e, d) {
-  const interopDefault = r(d[0]);
   Object.defineProperty(e, "__esModule", {
     value: true,
   });

@@ -63,7 +63,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const StackNavigator = nativeStack.createNativeStackNavigator();
   reactNativeScreens.enableScreens();
 
-  const noopErrorHandler = (error) => {};
+  const noopErrorHandler = () => {};
 
   // 应用根组件：初始化全局参数、拉取远程线路配置、设置全局异常处理与导航栈。
   class AppConfig extends React.Component {

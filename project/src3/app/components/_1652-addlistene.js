@@ -45,8 +45,6 @@ export default function __module_1652__(g, r, i, a, m, e, d) {
       };
     }
 
-    componentDidUpdate(prevProps, prevState) {}
-
     componentDidMount() {
       this._isMounted = true;
       const navigation = this.props.navigation;

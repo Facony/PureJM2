@@ -271,6 +271,8 @@ export default function __module_2052__(g, r, i, a, m, e, d) {
           setLoading(false);
         }
       })();
+      // 沿用上游手动依赖：仅筛选条件变化时重新请求，fetchWorks 为每次渲染重建的普通函数。
+      // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [selectedLang, selectedSource]);
 
     const isDarkMode = theme.isDarkMode();

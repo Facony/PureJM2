@@ -88,11 +88,15 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
       );
     };
 
+    const isLogin = Member == null ? undefined : Member.isLogin;
+
     React.useEffect(() => {
-      if (Member && Member.isLogin === true) {
+      if (isLogin === true) {
         loadTracking(1, true);
       }
-    }, [Member == null ? undefined : Member.isLogin]);
+      // 沿用上游逻辑：仅在登录状态变化时刷新，避免 loadTracking 每次渲染重建导致重复请求。
+      // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [isLogin]);
 
     if (!Member.isLogin) {
       return React.createElement(

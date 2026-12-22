@@ -6,7 +6,6 @@ export default function __module_2146__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
-  const interopDefault = r(d[0]);
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const reactRedux = r(d[7]);

@@ -289,6 +289,8 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
           });
         });
       },
+      // 沿用上游手动依赖：workSearchValue 变化由搜索提交触发刷新，不在此处自动重请求。
+      // eslint-disable-next-line react-hooks/exhaustive-deps
       [selectedLang, selectedSource]
     );
 
@@ -304,6 +306,8 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
         }
       };
       loadWorks();
+      // 沿用上游手动依赖：workPage 由翻页逻辑管理，避免初始化 effect 重复触发。
+      // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [selectedSource, fetchWorks]);
     React.useEffect(() => {
       const loadAuthors = async () => {
@@ -317,6 +321,8 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
         }
       };
       loadAuthors();
+      // 沿用上游逻辑：作者列表仅首次挂载时加载，不随 authorPage 变化重复请求。
+      // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     const loadMore = async () => {

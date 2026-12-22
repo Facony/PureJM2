@@ -13,7 +13,6 @@ export default function __module_2036__(g, r, i, a, m, e, d) {
   const verticalListStyle = r(d[8]).comicVerticalListStyle;
   const FastImage = interopDefault(r(d[9])).default;
   const ComicListItem = interopDefault(r(d[10])).default;
-  const utils = interopDefault(r(d[11])).default;
   const colors = r(d[12]).colors;
   const lang = r(d[13]).lang;
   const windowDimensions = interopDefault(r(d[14])).default;

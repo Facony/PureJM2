@@ -866,7 +866,7 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                   parentWidth: LIST_WIDTH,
                   childrenWidth: ITEM_WIDTH,
                   childrenHeight: 130,
-                  onDragStart: (item, index) => {
+                  onDragStart: () => {
                     this.setState(
                       {
                         isDragging: true,
@@ -902,15 +902,15 @@ export default function __module_2026__(g, r, i, a, m, e, d) {
                       }
                     );
                   },
-                  keyExtractor: (item, index) => item.id,
-                  renderItem: (item, index) => this.renderItem(item, index),
+                  keyExtractor: (item) => item.id,
+                  renderItem: (item) => this.renderItem(item),
                 })
               )
             )
       );
     }
 
-    renderItem(item, index) {
+    renderItem(item) {
       const Setting = this.props.Setting;
       return React.createElement(
         React.Fragment,
