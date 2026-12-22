@@ -1,6 +1,6 @@
 /*!
  * module 2135
- * deps: [1,459,55,2,410,729,651,2048,810,730,827,1920,718,719,2008,1640,648,650,731,2136,2137,2014,2015,2138,2164,2167]
+ * deps: [1,459,55,2,410,729,651,2048,810,730,827,1920,718,719,2008,1640,648,650,731,2136,2137,2014,2015,2138,2164,2167,2230,2231]
  */
 export default function __module_2135__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -22,13 +22,16 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
   const Carousel = interopDefault(r(d[13])).default;
   const accordionModule = r(d[14]);
   const Toast = interopDefault(r(d[15])).default;
-  const apiClient = interopDefault(r(d[16])).default;
-  const endpoints = r(d[17]);
   const memberActions = r(d[18]);
 
   const styles = r(d[24]).styles;
 
   const { renderAccordionHeader, renderAccordionBody, renderSlide } = r(d[25]);
+  const { createBoostPackages, createFaqList } = r(d[26]);
+  const {
+    refreshLogin: refreshLoginAction,
+    confirmExchange: confirmExchangeAction,
+  } = r(d[27]);
 
   // 免广告权益兑换页：轮播展示月度/日度无广告套餐，提供规则说明、FAQ 及确认兑换弹窗。
   function BoostExchangeScreen(props) {
@@ -43,174 +46,16 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
     const toggleModal = React.useCallback(() => {
       setExchangeVisible((previous) => !previous);
     }, []);
-    const refreshLogin = () => {
-      ReactNative.AsyncStorage.getItem("loginInfo").then((stored) => {
-        if (stored) {
-          const loginInfo = JSON.parse(stored);
-          login(endpoints.API_MEMBER_LOGIN, loginInfo, true);
-        }
+    const refreshLogin = () => refreshLoginAction(login);
+    const packages = createBoostPackages();
+    const faqList = createFaqList();
+    const confirmExchange = () =>
+      confirmExchangeAction({
+        selectedIndex,
+        toastRef,
+        toggleModal,
+        refreshLogin,
       });
-    };
-    const packages = [
-      {
-        title: lang("全站無廣告\n1J罐/30天"),
-        imgUrl: r(d[19]),
-      },
-      {
-        title: lang("全站無廣告\n3充能/1天"),
-        imgUrl: r(d[20]),
-      },
-    ];
-    const faqList = [
-      {
-        id: 1,
-        title: () =>
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                flexDirection: "row",
-                alignItems: "center",
-              },
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("什麼是J罐")
-            ),
-            React.createElement(FastImage, {
-              source: r(d[21]),
-              style: styles.headJarIcon,
-            }),
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("?什麼是充能")
-            ),
-            React.createElement(FastImage, {
-              source: r(d[22]),
-              style: styles.headChargeIcon,
-            }),
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("?")
-            )
-          ),
-        body: lang(
-          "J罐是一種禁漫天堂專屬的能源道具，只要將J罐充能至滿後使用就能長時間隱蔽站內所有廣告"
-        ),
-      },
-      {
-        id: 2,
-        title: () =>
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                flexDirection: "row",
-                alignItems: "center",
-              },
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("如何賺取J罐")
-            ),
-            React.createElement(FastImage, {
-              source: r(d[21]),
-              style: styles.headJarIcon,
-            }),
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("or充能")
-            ),
-            React.createElement(FastImage, {
-              source: r(d[22]),
-              style: styles.headChargeIcon,
-            }),
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("?")
-            )
-          ),
-        body: lang(
-          "1.觀看漫畫10分鐘\n2.10000 J幣 換1充能 (無限制)\n3.邀請碼 (邀請1人 / +3充能)"
-        ),
-      },
-      {
-        id: 3,
-        title: () =>
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: styles.headText,
-            },
-            lang("未到期再兌換是否累加?")
-          ),
-        body: lang(
-          "未到期的能量都可以進行累加，但一旦到期便作廢，請注意使用期限"
-        ),
-      },
-      {
-        id: 4,
-        title: () =>
-          React.createElement(
-            ReactNative.Text,
-            {
-              style: styles.headText,
-            },
-            lang("APP和網頁是否需要分開兌換?")
-          ),
-        body: lang("APP和網頁可以合併使用喔"),
-      },
-    ];
-    const confirmExchange = () => {
-      const requestBody =
-        selectedIndex === 0
-          ? {
-              type: "month",
-            }
-          : {
-              type: "day",
-            };
-      apiClient.fetchPost(endpoints.API_AD_FREE, requestBody, (response) => {
-        const message = response.data.msg;
-        const toastOptions = {
-          duration: 3000,
-          style: {
-            top: 0,
-            zIndex: 9999,
-          },
-          textStyle: {
-            fontSize: 16,
-          },
-          type: response.data.status === "ok" ? "success" : "danger",
-        };
-        if (response.data.status === "fail") {
-          toastRef.current.show(message, toastOptions);
-        }
-        if (response.data.status === "ok") {
-          g.toastTop.show(message, toastOptions);
-          setTimeout(() => toggleModal(), 500);
-          refreshLogin();
-        }
-      });
-    };
     return React.createElement(
       ReactNative.SafeAreaView,
       {

@@ -1,6 +1,6 @@
 /*!
  * module 2051
- * deps: [1,440,448,58,459,55,2,2048,729,651,648,1920,650,718,410,730,805,1429,655,807,2162]
+ * deps: [1,440,448,58,459,55,2,2048,729,651,648,1920,650,718,410,730,805,1429,655,807,2162,2232,2238,2239]
  */
 export default function __module_2051__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -13,9 +13,6 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
   const AppHeader = interopDefault(r(d[7])).default;
   const colors = r(d[8]).colors;
   const lang = r(d[9]).lang;
-  const apiClient = interopDefault(r(d[10])).default;
-  const SearchBar = r(d[11]).SearchBar;
-  const endpoints = r(d[12]);
   const reactRedux = r(d[14]);
   const FastImage = interopDefault(r(d[15])).default;
   const LoadingSpinner = interopDefault(r(d[16])).default;
@@ -23,6 +20,15 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
   const theme = r(d[18]);
 
   const styles = r(d[20]).styles;
+  const {
+    renderFooter: renderFooterHelper,
+    renderSearchBar: renderSearchBarHelper,
+    renderTabs: renderTabsHelper,
+  } = r(d[21]);
+  const { fetchAuthors: fetchAuthorsAction, fetchWorks: fetchWorksAction } = r(
+    d[22]
+  );
+  const { loadMore: loadMoreAction } = r(d[23]);
 
   // 禁漫书库页：创作者/作品 Tab、关键字搜索、语系与来源筛选、分页加载及详情页跳转。
   function CreatorLibraryScreen(props) {
@@ -51,64 +57,19 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
     if (filters != null && filters.source) {
       sourceOptions = filters.source;
     }
-    const fetchAuthors = (page, searchText) => {
-      setIsLoading(true);
-      const params = {
-        page: page != null ? page : 1,
-      };
-      if (searchText) {
-        params.search_query = searchText;
-      }
-      return new Promise((resolve, reject) => {
-        apiClient.fetchGet(endpoints.API_CREATOR_AUTHOR, params, (response) => {
-          if (response.code === 200) {
-            resolve(response.data.data);
-            setIsLoading(false);
-          } else {
-            reject("Failed to fetch authors data");
-            setIsLoading(false);
-          }
-        });
-      });
-    };
+    const fetchAuthors = (page, searchText) =>
+      fetchAuthorsAction({ page, searchText, setIsLoading });
+
     const fetchWorks = React.useCallback(
-      (page, searchText) => {
-        setIsLoading(true);
-        let params = {
-          page: page != null ? page : 1,
-        };
-        if (workSearchValue) {
-          params.search_value = workSearchValue;
-        }
-        if (searchText) {
-          params.search_value = searchText;
-        }
-        if (searchText === "") {
-          params = {
-            page: page != null ? page : 1,
-          };
-        }
-        if (selectedLang !== "all") {
-          params.lang = selectedLang;
-        }
-        if (selectedSource !== "all") {
-          params.source = selectedSource;
-        }
-        return new Promise((resolve, reject) => {
-          apiClient.fetchGet(endpoints.API_CREATOR_WORK, params, (response) => {
-            if (response.code === 200) {
-              resolve(response.data.data);
-              setIsLoading(false);
-              if (response.data.status === 401) {
-                ReactNative.Alert.alert(lang("提示"), lang("沒有找到相關作品"));
-              }
-            } else {
-              reject("Failed to fetch works data");
-              setIsLoading(false);
-            }
-          });
-        });
-      },
+      (page, searchText) =>
+        fetchWorksAction({
+          page,
+          searchText,
+          workSearchValue,
+          selectedLang,
+          selectedSource,
+          setIsLoading,
+        }),
       // 沿用上游手动依赖：workSearchValue 变化由搜索提交触发刷新，不在此处自动重请求。
       // eslint-disable-next-line react-hooks/exhaustive-deps
       [selectedLang, selectedSource]
@@ -145,70 +106,23 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
       // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
-    const loadMore = async () => {
-      setIsLoadingMore(true);
-      try {
-        const nextPage = tab === 0 ? authorPage + 1 : workPage + 1;
-        const data =
-          tab === 0
-            ? await fetchAuthors(nextPage, authorSearchText)
-            : await fetchWorks(nextPage, workSearchValue);
-        if (data) {
-          if (tab === 0) {
-            setAuthorData((previous) =>
-              Object.assign({}, previous, {
-                content: [].concat(previous.content, data.content),
-              })
-            );
-            setAuthorPage(nextPage);
-          } else {
-            setWorkData((previous) =>
-              Object.assign({}, previous, {
-                content: [].concat(previous.content, data.content),
-              })
-            );
-            setWorkPage(nextPage);
-          }
-        }
-      } catch (error) {
-        console.error("Failed to load more data:", error);
-      } finally {
-        setIsLoadingMore(false);
-      }
-    };
+    const loadMore = () =>
+      loadMoreAction({
+        tab,
+        authorPage,
+        workPage,
+        authorSearchText,
+        workSearchValue,
+        fetchAuthors,
+        fetchWorks,
+        setIsLoadingMore,
+        setAuthorData,
+        setAuthorPage,
+        setWorkData,
+        setWorkPage,
+      });
     const renderFooter = (allLoaded) =>
-      React.createElement(
-        ReactNative.View,
-        {
-          style: styles.footer,
-        },
-        allLoaded
-          ? React.createElement(ReactNative.Text, null, lang("已經到底啦"))
-          : isLoadingMore
-          ? React.createElement(FastImage, {
-              source: r(d[19]),
-              style: {
-                width: 50,
-                height: 50,
-                alignSelf: "center",
-                marginTop: 20,
-              },
-            })
-          : React.createElement(
-              ReactNative.Pressable,
-              {
-                onPress: loadMore,
-                style: styles.loadMoreButton,
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.loadMoreText,
-                },
-                lang("加載更多")
-              )
-            )
-      );
+      renderFooterHelper({ allLoaded, isLoadingMore, loadMore });
     const tabs = [
       {
         label: lang("創作者"),
@@ -219,25 +133,6 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
         index: 1,
       },
     ];
-    const switchButtonStyle = (active) =>
-      Object.assign({}, styles.switchButton, {
-        backgroundColor: active
-          ? theme.isDarkMode()
-            ? colors.backgroundDark
-            : "white"
-          : theme.isDarkMode()
-          ? colors.primaryDark
-          : colors.primary,
-        borderBottomColor: active
-          ? colors.secondary
-          : theme.isDarkMode()
-          ? colors.primaryDark
-          : colors.primary,
-      });
-    const switchTextStyle = (active) =>
-      Object.assign({}, styles.switchText, {
-        color: active ? colors.secondary : colors.tertiary,
-      });
     const platformColors = {
       patreon: "#c53e2c",
       fanbox: "#59bde8",
@@ -272,54 +167,9 @@ export default function __module_2051__(g, r, i, a, m, e, d) {
     }
     const isDarkMode = theme.isDarkMode();
     const renderSearchBar = (searchProps) =>
-      React.createElement(SearchBar, {
-        value: searchProps.value,
-        onChangeText: searchProps.onChangeText,
-        onSubmitEditing: searchProps.onSubmitEditing,
-        onClear: searchProps.onClear,
-        placeholder: searchProps.placeholder,
-        containerStyle: [
-          styles.searchBarContainer,
-          isDarkMode && {
-            backgroundColor: colors.primaryDark,
-          },
-        ],
-        inputContainerStyle: [
-          styles.searchInputContainer,
-          isDarkMode && {
-            backgroundColor: colors.backgroundDark,
-          },
-        ],
-        inputStyle: {
-          fontSize: 14,
-        },
-      });
-    const renderTabs = () =>
-      React.createElement(
-        ReactNative.View,
-        {
-          style: styles.switchButtonsRow,
-        },
-        tabs.map((tabItem) => {
-          const label = tabItem.label;
-          const index = tabItem.index;
-          return React.createElement(
-            ReactNative.Pressable,
-            {
-              key: index,
-              style: switchButtonStyle(tab === index),
-              onPress: () => setTab(index),
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: switchTextStyle(tab === index),
-              },
-              lang(label)
-            )
-          );
-        })
-      );
+      renderSearchBarHelper({ ...searchProps, isDarkMode });
+
+    const renderTabs = () => renderTabsHelper({ tabs, tab, setTab });
     return React.createElement(
       ReactNative.SafeAreaView,
       {
