@@ -1,6 +1,6 @@
 /*!
  * module 2103
- * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158]
+ * deps: [1,155,156,157,159,162,55,2,1425,1422,810,825,410,650,2060,651,827,809,718,2104,729,852,648,1920,655,1639,2105,2158,2166]
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
@@ -10,6 +10,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   });
   const interopDefault = r(d[0]);
   const uiHelper = r(d[27]);
+  const TagList = interopDefault(r(d[28])).default;
   const ReactModule = r(d[6]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[7]);
@@ -76,18 +77,6 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
       flexWrap: "wrap",
       alignItems: "center",
     },
-    introRowTag: {
-      color: "#7F7F7F",
-      borderWidth: 1,
-      borderColor: "#7F7F7F",
-      margin: 5,
-      padding: 5,
-      borderRadius: 5,
-      backgroundColor: "#ececec",
-      fontSize: 12,
-      marginLeft: 0,
-      overflow: "hidden",
-    },
     modalTitle: {
       marginLeft: "auto",
       marginRight: "auto",
@@ -95,84 +84,6 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
       lineHeight: 20,
     },
   });
-
-  // 标签列表：默认最多展示 7 个，可展开全部/收起。
-  class TagList extends React.Component {
-    constructor(props) {
-      super(props);
-      this.state = {
-        showAll: false,
-      };
-      this.handleShowAll = () => {
-        this.setState((state) => ({
-          showAll: !state.showAll,
-        }));
-      };
-    }
-
-    render() {
-      const tags = this.props.tag;
-      const showAll = this.state.showAll;
-      const visibleTags = showAll ? tags : tags.slice(0, 7);
-      return React.createElement(
-        React.Fragment,
-        null,
-        visibleTags.map((tag, index) =>
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              key: index,
-              onPress: () =>
-                navigationActions.navigate("Search", {
-                  searchText: tag,
-                }),
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: [
-                  styles.introRowTag,
-                  g.darkMode === "1"
-                    ? {
-                        color: colors.textPrimaryDark,
-                        backgroundColor: colors.backgroundDark,
-                      }
-                    : {},
-                ],
-              },
-              "#" + tag
-            )
-          )
-        ),
-        tags.length > 7 &&
-          React.createElement(
-            ReactNative.TouchableOpacity,
-            {
-              onPress: this.handleShowAll,
-            },
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: [
-                  styles.introRowTag,
-                  {
-                    color: colors.secondary,
-                    borderColor: colors.secondary,
-                  },
-                  g.darkMode === "1"
-                    ? {
-                        color: colors.textPrimaryDark,
-                        backgroundColor: colors.backgroundDark,
-                      }
-                    : {},
-                ],
-              },
-              showAll ? lang("顯示較少") : lang("顯示全部")
-            )
-          )
-      );
-    }
-  }
 
   // 漫画详情简介区：点赞/评论/浏览/收藏/下载/追更提醒、下载话数选择、收藏引导弹窗、标签简介与相关推荐。
   class AlbumIntro extends React.Component {

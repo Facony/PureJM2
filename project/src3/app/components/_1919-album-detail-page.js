@@ -1,6 +1,6 @@
 /*!
  * module 1919
- * deps: [1,459,155,156,157,159,162,55,2,729,1870,651,730,810,827,1920,825,2008,1640,648,650,2014,2015,1650,2016,2158,2159]
+ * deps: [1,459,155,156,157,159,162,55,2,729,1870,651,730,810,827,1920,825,2008,1640,648,650,2014,2015,1650,2016,2158,2159,2168]
  */
 export default function __module_1919__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -106,122 +106,8 @@ export default function __module_1919__(g, r, i, a, m, e, d) {
     }
 
     render() {
-      const faqList = [
-        {
-          id: 1,
-          title: () =>
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  flexDirection: "row",
-                  alignItems: "center",
-                },
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.headText,
-                },
-                lang("什麼是J罐")
-              ),
-              React.createElement(FastImage, {
-                source: r(d[21]),
-                style: styles.headJarIcon,
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.headText,
-                },
-                lang("?什麼是充能")
-              ),
-              React.createElement(FastImage, {
-                source: r(d[22]),
-                style: styles.headChargeIcon,
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.headText,
-                },
-                lang("?")
-              )
-            ),
-          body: lang(
-            "J罐是一種禁漫天堂專屬的能源道具，只要將J罐充能至滿後使用就能長時間隱蔽站內所有廣告"
-          ),
-        },
-        {
-          id: 2,
-          title: () =>
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  flexDirection: "row",
-                  alignItems: "center",
-                },
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.headText,
-                },
-                lang("如何賺取J罐")
-              ),
-              React.createElement(FastImage, {
-                source: r(d[21]),
-                style: styles.headJarIcon,
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.headText,
-                },
-                lang("or充能")
-              ),
-              React.createElement(FastImage, {
-                source: r(d[22]),
-                style: styles.headChargeIcon,
-              }),
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: styles.headText,
-                },
-                lang("?")
-              )
-            ),
-          body: lang("能量能藉由完成站內任務獲得後進行充能"),
-        },
-        {
-          id: 3,
-          title: () =>
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("未到期再兌換是否累加?")
-            ),
-          body: lang(
-            "未到期的能量都可以進行累加，但一旦到期便作廢，請注意使用期限"
-          ),
-        },
-        {
-          id: 4,
-          title: () =>
-            React.createElement(
-              ReactNative.Text,
-              {
-                style: styles.headText,
-              },
-              lang("APP和網頁是否需要分開兌換?")
-            ),
-          body: lang("APP和網頁可以合併使用喔"),
-        },
-      ];
+      const faqList = r(d[27]).createFaqList();
+
       const props = this.props;
       const Setting = props.Setting;
       const Member = props.Member;

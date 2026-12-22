@@ -7,6 +7,16 @@
 
 ## [Unreleased]
 
+## [1.8.2-r12] - 2026-12-22
+
+### 变更
+
+- **大文件逻辑拆分**：从 3 个页面/组件中抽离可复用逻辑单元为独立模块，并同步
+  `registry.js` 依赖、文件头 `deps` 注释与使用方引用：
+  - `_2103-ismodalvisible.js`：抽离 `TagList` 标签展开组件至 `_2166-tag-list.js`
+  - `_2135-carouselcontainer.js`：抽离轮播/FAQ 渲染 helper 至 `_2167-carousel-renderers.js`
+  - `_1919-album-detail-page.js`：抽离会员 FAQ 静态数据至 `_2168-album-faq-list.js`
+
 ## [1.8.2-r11] - 2026-12-22
 
 ### 变更

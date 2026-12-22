@@ -1,6 +1,6 @@
 /*!
  * module 2135
- * deps: [1,459,55,2,410,729,651,2048,810,730,827,1920,718,719,2008,1640,648,650,731,2136,2137,2014,2015,2138,2164]
+ * deps: [1,459,55,2,410,729,651,2048,810,730,827,1920,718,719,2008,1640,648,650,731,2136,2137,2014,2015,2138,2164,2167]
  */
 export default function __module_2135__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -28,66 +28,7 @@ export default function __module_2135__(g, r, i, a, m, e, d) {
 
   const styles = r(d[24]).styles;
 
-  const renderAccordionHeader = (item, expanded) =>
-    React.createElement(
-      ReactNative.View,
-      {
-        style: styles.headContainer,
-      },
-      item.title(),
-      React.createElement(Icon, {
-        name: expanded ? "angle-up" : "angle-down",
-        size: 16,
-        color: "white",
-      })
-    );
-  const renderAccordionBody = (item) =>
-    React.createElement(
-      ReactNative.View,
-      {
-        style: styles.body,
-      },
-      React.createElement(
-        ReactNative.Text,
-        {
-          style: styles.bodyText,
-        },
-        item.body
-      )
-    );
-  const renderSlide = (renderProps) => {
-    const item = renderProps.item;
-    return React.createElement(
-      ReactNative.View,
-      {
-        style: styles.slide,
-      },
-      React.createElement(
-        ReactNative.View,
-        {
-          style: styles.slideTitleContainer,
-        },
-        React.createElement(
-          ReactNative.Text,
-          {
-            style: styles.slideTitle,
-          },
-          item.title
-        )
-      ),
-      React.createElement(
-        ReactNative.View,
-        {
-          style: styles.slideImageContainer,
-        },
-        React.createElement(ReactNative.ImageBackground, {
-          source: item.imgUrl,
-          imageStyle: styles.imageStyle,
-          style: styles.imageBackground,
-        })
-      )
-    );
-  };
+  const { renderAccordionHeader, renderAccordionBody, renderSlide } = r(d[25]);
 
   // 免广告权益兑换页：轮播展示月度/日度无广告套餐，提供规则说明、FAQ 及确认兑换弹窗。
   function BoostExchangeScreen(props) {
