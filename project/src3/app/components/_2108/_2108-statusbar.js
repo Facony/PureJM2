@@ -38,7 +38,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
   const { toggleSortModal, confirmSort } = r(d[8]);
   const { renderSearchPage, sortOptions } = r(d[9]);
 
-  // 搜索页：漫画搜索（含排序/分页）、视频与小电影跳转、搜索历史与热门标签、随机推荐和搜索技巧弹窗。
+  // 搜索页：漫画搜索（含排序/分页）、搜索历史与热门标签、随机推荐和搜索技巧弹窗。
   class SearchPage extends React.Component {
     constructor(props) {
       super(props);
@@ -54,7 +54,6 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         showSortModal: false,
         sort: "",
         isVisible: false,
-        searchSelection: "comic",
         hotTags: [],
       };
       this.setModal = (visible) => {

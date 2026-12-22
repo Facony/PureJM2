@@ -89,14 +89,6 @@ export default function __module_734__(g, r, i, a, m, e, d) {
             component: CategoriesScreen,
           }),
           React.createElement(TopTabNavigator.Screen, {
-            name: "Video",
-            options: {
-              title: lang("小電影"),
-              icon: "video",
-            },
-            component: () => null,
-          }),
-          React.createElement(TopTabNavigator.Screen, {
             name: "Forum",
             options: {
               title: lang("討論區"),

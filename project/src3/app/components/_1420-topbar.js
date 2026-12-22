@@ -16,7 +16,7 @@ export default function __module_1420__(g, r, i, a, m, e, d) {
   const colors = r(d[6]).colors;
   const topBarStyle = r(d[7]).topBarStyle;
 
-  // 首页快捷入口栏：最新、热门榜、韩漫、单本、游戏、小电影、书库。
+  // 首页快捷入口栏：最新、热门榜、韩漫、单本。
   const HomeQuickBar = () => {
     const quickActions = [
       {
@@ -56,18 +56,6 @@ export default function __module_1420__(g, r, i, a, m, e, d) {
           navigation.navigate("Categories", {
             slug: "single",
           }),
-      },
-      {
-        icon: "video",
-        title: lang("小電影"),
-        color: "#555555",
-        navigator: () => navigation.navigate("Video"),
-      },
-      {
-        icon: "boxes",
-        title: lang("書庫"),
-        color: "brown",
-        navigator: () => navigation.navigate("Creator"),
       },
     ];
     const isDarkMode = g.darkMode === "1";

@@ -11,7 +11,7 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
   const apiUtils = r(d[2]).default;
   const navigation = r(d[3]);
 
-  // 搜索页数据与输入交互：初始化、刷新、分页、提交、跳转及搜索历史。
+  // 搜索页数据与输入交互：初始化、刷新、分页、提交及搜索历史。
   const initData = (ctx, showLoading = false) => {
     const { search, randomRecommend, route } = ctx.props;
     randomRecommend(endpoints.API_COMBIC_RANDOM_RECOMMEND, {}, true);
@@ -87,26 +87,9 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
   };
 
   const searchSubmit = (ctx) => {
-    const state = ctx.state;
-    const searchSelection = state.searchSelection;
-    const text = state.text;
-    if (searchSelection === "comic") {
-      navigation.setParams({
-        searchText: ctx.state.text,
-      });
-    }
-    if (searchSelection === "video") {
-      navigation.navigate("VideoList", {
-        search_query: text,
-        video_type: "video",
-      });
-    }
-    if (searchSelection === "movie") {
-      navigation.navigate("VideoList", {
-        search_query: text,
-        video_type: "movie",
-      });
-    }
+    navigation.setParams({
+      searchText: ctx.state.text,
+    });
   };
 
   const onPressTag = (ctx, tag) => {

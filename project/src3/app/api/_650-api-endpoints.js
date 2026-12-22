@@ -56,8 +56,6 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   e.API_GAMES_LIST = "https://www.cdnxxx-proxy.xyz/games";
   e.API_ALL_GAMES_LIST = "https://www.cdnxxx-proxy.xyz/allgames";
   e.API_GAME_INFO = "https://www.cdnxxx-proxy.xyz/game";
-  e.API_VIDEOS_LIST = "https://www.cdnxxx-proxy.xyz/videos";
-  e.API_VIDEO_INFO = "https://www.cdnxxx-proxy.xyz/video";
 
   // 任务、金币、会员
   e.API_TASKS_LIST = "https://www.cdnxxx-proxy.xyz/tasks";
@@ -77,10 +75,6 @@ export default function __module_650__(g, r, i, a, m, e, d) {
   // 创作者、连载、广告、通知等其它入口
   e.API_ALBUM_DOWNLOAD = "https://www.cdnxxx-proxy.xyz/album_download_2";
   e.API_ADVERTISE = "https://www.cdnxxx-proxy.xyz/advertise";
-  e.API_CREATOR_AUTHOR = "https://www.cdnxxx-proxy.xyz/creator_author";
-  e.API_CREATOR_WORK = "https://www.cdnxxx-proxy.xyz/creator_work";
-  e.API_CREATOR_WORK_DETAIL =
-    "https://www.cdnxxx-proxy.xyz/creator_author_work";
   e.API_CREATOR_WORK_INFO = "https://www.cdnxxx-proxy.xyz/creator_work_info";
   e.API_LATEST_H_ANIME = "https://www.cdnxxx-proxy.xyz/latest_hanime";
   e.API_NOTIFICATIONS = "https://www.cdnxxx-proxy.xyz/notifications";

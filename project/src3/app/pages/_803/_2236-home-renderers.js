@@ -1,6 +1,6 @@
 /*!
  * module 2236
- * deps: [1,55,2,809,1628,1424,1620,651,1420,582,825,730,718,1598,1422,1599,729,810,1629,1651]
+ * deps: [1,55,2,809,1628,1424,1620,651,1420,582,825,730,718,1422,1599,729,810,1629,1651,1598]
  */
 export default function __module_2236__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,13 +20,13 @@ export default function __module_2236__(g, r, i, a, m, e, d) {
   const navigation = r(d[10]);
   const BannerImage = interopDefault(r(d[11])).default;
   const windowDimensions = interopDefault(r(d[12])).default;
-  const LibraryEntry = interopDefault(r(d[13])).default;
-  const NormalEntry = interopDefault(r(d[14])).default;
-  const randomUtils = interopDefault(r(d[15])).default;
-  const colors = r(d[16]).colors;
-  const Icon = interopDefault(r(d[17])).default;
-  const AdBanner = interopDefault(r(d[18])).default;
-  const homeBannerAsset = r(d[19]);
+  const NormalEntry = interopDefault(r(d[13])).default;
+  const LibraryEntry = interopDefault(r(d[19])).default;
+  const randomUtils = interopDefault(r(d[14])).default;
+  const colors = r(d[15]).colors;
+  const Icon = interopDefault(r(d[16])).default;
+  const AdBanner = interopDefault(r(d[17])).default;
+  const homeBannerAsset = r(d[18]);
 
   // 首页渲染 helper：最新上传三列列表、“最新上傳”标题、顶部运营位，以及捐赠/抽签/回顶/随机悬浮按钮。
   const renderIndexPath = (ctx, indexPath) => {

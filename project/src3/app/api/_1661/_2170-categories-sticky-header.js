@@ -126,21 +126,6 @@ export default function __module_2170__(g, r, i, a, m, e, d) {
                         ReactNative.TouchableOpacity,
                         {
                           onPress: () => {
-                            ctx.props.navigation.navigate("Creator");
-                          },
-                        },
-                        React.createElement(
-                          ReactNative.Text,
-                          {
-                            style: styles.filterListItem,
-                          },
-                          lang.lang("禁漫書庫")
-                        )
-                      ),
-                      React.createElement(
-                        ReactNative.TouchableOpacity,
-                        {
-                          onPress: () => {
                             ctx.props.navigation.navigate("Categories", {
                               slug: category.slug,
                             });

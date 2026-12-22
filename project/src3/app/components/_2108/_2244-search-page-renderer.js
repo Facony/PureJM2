@@ -44,13 +44,12 @@ export default function __module_2244__(g, r, i, a, m, e, d) {
     },
   ];
 
-  // 搜索页渲染：搜索栏/Tab、历史与热门标签、漫画结果列表、随机推荐、视频/小电影入口、排序弹窗与广告位。
+  // 搜索页渲染：搜索栏、历史与热门标签、漫画结果列表、随机推荐、排序弹窗与广告位。
   const renderSearchPage = (ctx) => {
     const Search = ctx.props.Search;
     const state = ctx.state;
     const searchHistory = state.searchHistory;
     const isVisible = state.isVisible;
-    const searchSelection = state.searchSelection;
     const hotTags = state.hotTags;
     const searchList = Search.searchList && Search.searchList;
     const randomRecommendList =
@@ -71,20 +70,6 @@ export default function __module_2244__(g, r, i, a, m, e, d) {
     const largeListData = [
       {
         items: dataUtils.modifyData(listData.content),
-      },
-    ];
-    const searchSelections = [
-      {
-        key: lang("成人A漫"),
-        value: "comic",
-      },
-      {
-        key: lang("H動漫"),
-        value: "video",
-      },
-      {
-        key: lang("小電影"),
-        value: "movie",
       },
     ];
     return React.createElement(
@@ -174,68 +159,6 @@ export default function __module_2244__(g, r, i, a, m, e, d) {
               onSubmitEditing: ctx.searchSubmit,
               onClear: ctx.onClear,
             }),
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  flexDirection: "row",
-                  marginLeft: 5,
-                },
-              },
-              searchSelections.map((selection, index) =>
-                React.createElement(
-                  ReactNative.TouchableOpacity,
-                  {
-                    key: index,
-                    onPress: () =>
-                      ctx.setState({
-                        searchSelection: selection.value,
-                      }),
-                    style: {
-                      padding: 3,
-                      marginLeft: 0,
-                      marginRight: 5,
-                      marginVertical: 5,
-                      flexDirection: "row",
-                      alignItems: "center",
-                    },
-                  },
-                  React.createElement(
-                    ReactNative.View,
-                    {
-                      style: {
-                        height: 10,
-                        width: 10,
-                        borderRadius: 10,
-                        backgroundColor: "white",
-                        justifyContent: "center",
-                        alignItems: "center",
-                        marginRight: 8,
-                      },
-                    },
-                    searchSelection === selection.value &&
-                      React.createElement(ReactNative.View, {
-                        style: {
-                          height: 5,
-                          width: 5,
-                          borderRadius: 10,
-                          backgroundColor: "black",
-                        },
-                      })
-                  ),
-                  React.createElement(
-                    ReactNative.Text,
-                    {
-                      style: {
-                        color: "white",
-                        fontSize: 12,
-                      },
-                    },
-                    selection.key
-                  )
-                )
-              )
-            ),
             React.createElement(
               ReactNative.TouchableWithoutFeedback,
               {

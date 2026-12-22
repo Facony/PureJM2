@@ -1,6 +1,6 @@
 /*!
  * module 1598
- * deps: [1,55,2,825,651,729,730,655,410,718]
+ * deps: [1,55,2,825,729,730,655,410,718]
  */
 export default function __module_1598__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -10,12 +10,11 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
   const React = interopDefault(r(d[1])).default;
   const ReactNative = r(d[2]);
   const navigation = r(d[3]);
-  const lang = r(d[4]).lang;
-  const colors = r(d[5]).colors;
-  const FastImage = interopDefault(r(d[6])).default;
-  const theme = r(d[7]);
-  const reactRedux = r(d[8]);
-  const windowDimensions = interopDefault(r(d[9])).default;
+  const colors = r(d[4]).colors;
+  const FastImage = interopDefault(r(d[5])).default;
+  const theme = r(d[6]);
+  const reactRedux = r(d[7]);
+  const windowDimensions = interopDefault(r(d[8])).default;
 
   const styles = ReactNative.StyleSheet.create({
     listBlock: {
@@ -51,15 +50,11 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
     },
   });
 
-  // 创作者作品区块：标题栏“查看更多”跳转创作者列表，横向展示作品卡片。
+  // 首页作品区块：横向展示连载更新、推荐本本、汉化组等作品卡片。
   const CreatorWorksBlock = (props) => {
     const Setting = props.Setting;
     const section = props.item;
     const isGlobalDarkMode = g.darkMode === "1";
-
-    const handleMorePress = () => {
-      navigation.navigate("Creator");
-    };
 
     return React.createElement(
       ReactNative.View,
@@ -93,18 +88,6 @@ export default function __module_1598__(g, r, i, a, m, e, d) {
             ],
           },
           section.title
-        ),
-        React.createElement(
-          ReactNative.Text,
-          {
-            onPress: handleMorePress,
-            style: {
-              marginLeft: "auto",
-              marginRight: 10,
-              color: colors.secondary,
-            },
-          },
-          lang("查看更多")
         )
       ),
       React.createElement(ReactNative.FlatList, {
