@@ -1,6 +1,6 @@
 /*!
  * module 1871
- * deps: [1,55,2,1872,410,731,1425,729,718,1919,2017,2021,2022,2024,2025,2033,2035,2037,2038,2039,1629,805,651,1635,2223,2224,2225,2226]
+ * deps: [1,55,2,1872,410,731,1425,729,1919,2017,2021,2022,2024,2025,2033,2035,2037,2038,2039,805,651,1635,2223,2224,2225,2226]
  */
 export default function __module_1871__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -15,24 +15,22 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
   const memberActions = r(d[5]);
   const favoriteActions = r(d[6]);
   const colors = r(d[7]).colors;
-  const windowDimensions = interopDefault(r(d[8])).default;
-  const MemberHeader = interopDefault(r(d[9])).default;
-  const FavoriteList = interopDefault(r(d[10])).default;
-  const FavoriteTags = interopDefault(r(d[11])).default;
-  const NotificationsScreen = interopDefault(r(d[12])).default;
-  const FollowingSerial = interopDefault(r(d[13])).default;
-  const AchievementsScreen = interopDefault(r(d[14])).default;
-  const SignActivity = interopDefault(r(d[15])).default;
-  const History = interopDefault(r(d[16])).default;
-  const CommentHistory = interopDefault(r(d[17])).default;
-  const UserProfile = interopDefault(r(d[18])).default;
-  const SettingsScreen = interopDefault(r(d[19])).default;
-  const AdBanner = interopDefault(r(d[20])).default;
-  const LoadingSpinner = interopDefault(r(d[21])).default;
-  const lang = r(d[22]).lang;
-  const SignListModal = interopDefault(r(d[23])).default;
+  const MemberHeader = interopDefault(r(d[8])).default;
+  const FavoriteList = interopDefault(r(d[9])).default;
+  const FavoriteTags = interopDefault(r(d[10])).default;
+  const NotificationsScreen = interopDefault(r(d[11])).default;
+  const FollowingSerial = interopDefault(r(d[12])).default;
+  const AchievementsScreen = interopDefault(r(d[13])).default;
+  const SignActivity = interopDefault(r(d[14])).default;
+  const History = interopDefault(r(d[15])).default;
+  const CommentHistory = interopDefault(r(d[16])).default;
+  const UserProfile = interopDefault(r(d[17])).default;
+  const SettingsScreen = interopDefault(r(d[18])).default;
+  const LoadingSpinner = interopDefault(r(d[19])).default;
+  const lang = r(d[20]).lang;
+  const SignListModal = interopDefault(r(d[21])).default;
 
-  const { styles } = r(d[24]);
+  const { styles } = r(d[22]);
   const {
     toggleStatusBar,
     setIsDragging,
@@ -41,9 +39,9 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
     initData,
     onRefresh,
     logoutRefresh,
-  } = r(d[25]);
-  const { renderContent, renderHeader } = r(d[26]);
-  const { didMount, willUnmount, didUpdate } = r(d[27]);
+  } = r(d[23]);
+  const { renderContent, renderHeader } = r(d[24]);
+  const { didMount, willUnmount, didUpdate } = r(d[25]);
 
   // 会员中心页：顶部会员信息视差区 + 收藏/标签/信箱/连载/成就/签到/纪录/资料/设置多个 Tab。
   class MemberCenterScreen extends React.Component {
@@ -276,14 +274,7 @@ export default function __module_1871__(g, r, i, a, m, e, d) {
           React.createElement(SignListModal, {
             isVisible: signListVisible,
             toggleModal: this.toggleModal,
-          }),
-          !isRefreshing &&
-            React.createElement(AdBanner, {
-              width: windowDimensions.window.width,
-              height: (windowDimensions.window.width / 728) * 90,
-              group: "app_member_tab_top",
-              isCanClose: true,
-            })
+          })
         )
       );
     }

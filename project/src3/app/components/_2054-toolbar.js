@@ -69,7 +69,6 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
             dimension.height = 300;
           }
         ),
-        showPopUpBanner: false,
       };
       this.onVolUp = () => {
         if (this.state.readMode === "horizontal") {

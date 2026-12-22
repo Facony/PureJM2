@@ -1,6 +1,6 @@
 /*!
  * module 2235
- * deps: [1,55,2,810,825,1654,1656,1657,730,729,651,807,2233,1658]
+ * deps: [1,55,2,810,825,1654,1657,730,729,651,807,2233,1658]
  */
 export default function __module_2235__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -13,19 +13,17 @@ export default function __module_2235__(g, r, i, a, m, e, d) {
   const Icon = interopDefault(r(d[3])).default;
   const navigation = r(d[4]);
   const ForumPostListItem = interopDefault(r(d[5])).default;
-  const InlinePromo = interopDefault(r(d[6])).default;
-  const CommentFooterInput = interopDefault(r(d[7])).default;
-  const FastImage = interopDefault(r(d[8])).default;
-  const colors = r(d[9]).colors;
-  const lang = r(d[10]).lang;
-  const loadingGif = r(d[11]);
-  const { styles } = r(d[12]);
-  const ReplyInput = interopDefault(r(d[13])).default;
+  const CommentFooterInput = interopDefault(r(d[6])).default;
+  const FastImage = interopDefault(r(d[7])).default;
+  const colors = r(d[8]).colors;
+  const lang = r(d[9]).lang;
+  const loadingGif = r(d[10]);
+  const { styles } = r(d[11]);
+  const ReplyInput = interopDefault(r(d[12])).default;
 
   // 通用评论列表页渲染 helper：帖子/回复条目、评论底部输入框与分页加载更多。
   const renderItem = (ctx, renderProps) => {
     const item = renderProps.item;
-    const index = renderProps.index;
     const props = ctx.props;
     const hideReplyInput = props.hideReplyInput;
     const commentOpenModal = props.commentOpenModal;
@@ -51,11 +49,6 @@ export default function __module_2235__(g, r, i, a, m, e, d) {
             : {},
         ],
       },
-      index > 0 &&
-        index % 7 == 0 &&
-        React.createElement(InlinePromo, {
-          avatarBasePath,
-        }),
       React.createElement(ForumPostListItem, {
         avatarBasePath,
         item,

@@ -44,7 +44,7 @@ export default function __module_2244__(g, r, i, a, m, e, d) {
     },
   ];
 
-  // 搜索页渲染：搜索栏、历史与热门标签、漫画结果列表、随机推荐、排序弹窗与广告位。
+  // 搜索页渲染：搜索栏、历史与热门标签、漫画结果列表、随机推荐、排序弹窗。
   const renderSearchPage = (ctx) => {
     const Search = ctx.props.Search;
     const state = ctx.state;

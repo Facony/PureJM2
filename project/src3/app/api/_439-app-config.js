@@ -1,6 +1,6 @@
 /*!
  * module 439
- * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,2135,825,2146,1640,650,607,2147,1628,2152,2153,2154,2155,648,2156,410,649,651,679,683,2053]
+ * deps: [1,58,55,2,441,536,565,647,734,2047,2049,2050,2054,2101,1871,2108,1661,2111,2112,2113,2114,2125,2126,2135,825,2146,1640,650,607,2147,1628,2153,2154,648,2156,410,649,651,679,683,2053]
  */
 export default function __module_439__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,7 +20,7 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const SerializationListScreen = interopDefault(r(d[10]));
   const WeekScreen = interopDefault(r(d[11]));
   const ChapterScreen = interopDefault(r(d[12]));
-  const CreatorViewScreen = interopDefault(r(d[42])).default;
+  const CreatorViewScreen = interopDefault(r(d[40])).default;
   const DetailScreen = interopDefault(r(d[13]));
   const MemberScreen = interopDefault(r(d[14]));
   const SearchScreen = interopDefault(r(d[15]));
@@ -39,15 +39,13 @@ export default function __module_439__(g, r, i, a, m, e, d) {
   const reactNativeScreens = r(d[28]);
   const nativeStack = r(d[29]);
   const utils = interopDefault(r(d[30]));
-  const GameAdScreen = interopDefault(r(d[31]));
-  const DownloadPageScreen = interopDefault(r(d[32]));
-  const exceptionHandler = r(d[33]);
-  const FullScreenAdScreen = interopDefault(r(d[34]));
-  const apiClient = interopDefault(r(d[35]));
-  const webViewHelper = interopDefault(r(d[36]));
-  const reactRedux = r(d[37]);
-  const appMeta = r(d[38]);
-  const lang_1 = r(d[39]);
+  const DownloadPageScreen = interopDefault(r(d[31]));
+  const exceptionHandler = r(d[32]);
+  const apiClient = interopDefault(r(d[33]));
+  const webViewHelper = interopDefault(r(d[34]));
+  const reactRedux = r(d[35]);
+  const appMeta = r(d[36]);
+  const lang_1 = r(d[37]);
 
   g.localStorage = ReactNative.AsyncStorage;
   // 全局导航栈：应用所有页面都注册在这里。
@@ -66,8 +64,8 @@ export default function __module_439__(g, r, i, a, m, e, d) {
 
       // 启动配置加载：优先读取远程线路列表（多个 CDN 源依次回退），再拉取 setting 接口。
       this.getJson = async () => {
-        const CryptoJS = r(d[40]);
-        const aesHelper = r(d[41]);
+        const CryptoJS = r(d[38]);
+        const aesHelper = r(d[39]);
         const setting = this.props.setting;
         const timeout = 15000;
         const fallbackConfig =
@@ -368,12 +366,6 @@ export default function __module_439__(g, r, i, a, m, e, d) {
               ApiSwitcherScreen.default,
               baseOptions
             ),
-            this.renderScreen(
-              "FullScreenAd",
-              FullScreenAdScreen.default,
-              baseOptions
-            ),
-            this.renderScreen("GameAd", GameAdScreen.default, baseOptions),
             this.renderScreen("Main", MainScreen.default, baseOptions),
             this.renderScreen("MoreList", MoreListScreen.default, baseOptions),
             this.renderScreen(

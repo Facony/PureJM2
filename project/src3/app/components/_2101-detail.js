@@ -1,6 +1,6 @@
 /*!
  * module 2101
- * deps: [1,55,2,1872,410,650,2102,805,2103,2059,1653,2106,718,536,1629,651,729,825,2107]
+ * deps: [1,55,2,1872,410,650,2102,805,2103,2059,1653,2106,718,536,651,729,825,2107]
  */
 export default function __module_2101__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -21,11 +21,10 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
   const ComicDetailBanner = interopDefault(r(d[11])).default;
   const windowDimensions = interopDefault(r(d[12])).default;
   const analytics = interopDefault(r(d[13])).default;
-  const AdBanner = interopDefault(r(d[14])).default;
-  const lang = r(d[15]).lang;
-  const colors = r(d[16]).colors;
-  const navigation = r(d[17]);
-  const CoinBuyModal = interopDefault(r(d[18])).default;
+  const lang = r(d[14]).lang;
+  const colors = r(d[15]).colors;
+  const navigation = r(d[16]);
+  const CoinBuyModal = interopDefault(r(d[17])).default;
 
   const detailParams = {
     id: 0,
@@ -119,20 +118,10 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
           {
             style: styles.container,
           },
-          React.createElement(AdBanner, {
-            width: windowDimensions.window.width,
-            height: (windowDimensions.window.width / 728) * 90,
-            group: "app_detail_tab_bottom",
-          }),
           React.createElement(DetailInfoTabs, {
             goToPage: () => this.parallax.goToPage(2),
             data: detail || [],
             handleModal: this.handleModal,
-          }),
-          React.createElement(AdBanner, {
-            width: windowDimensions.window.width,
-            height: (windowDimensions.window.width / 728) * 90,
-            group: "app_detail_introduction_bottom",
           })
         );
       };
@@ -147,22 +136,12 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
               g.darkMode === "1" ? styles.darkBackground : {},
             ],
           },
-          React.createElement(AdBanner, {
-            width: windowDimensions.window.width,
-            height: (windowDimensions.window.width / 728) * 90,
-            group: "app_detail_tab_bottom",
-          }),
           !reload &&
             React.createElement(EpisodeList, {
               navigation: this.props.navigation,
               data: detail,
               showDefault: true,
-            }),
-          React.createElement(AdBanner, {
-            width: windowDimensions.window.width,
-            height: (windowDimensions.window.width / 728) * 90,
-            group: "app_detail_introduction_bottom",
-          })
+            })
         );
       };
       this.renderComment = () => {
@@ -175,11 +154,6 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
           {
             style: styles.container,
           },
-          React.createElement(AdBanner, {
-            width: windowDimensions.window.width,
-            height: (windowDimensions.window.width / 728) * 90,
-            group: "app_detail_tab_bottom",
-          }),
           React.createElement(
             ReactNative.View,
             {
@@ -213,11 +187,6 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
             aid: detail.id,
             scrollEnabled: false,
             footerInputContainerStyle: styles.footerInputContainerStyle,
-          }),
-          React.createElement(AdBanner, {
-            width: windowDimensions.window.width,
-            height: (windowDimensions.window.width / 728) * 90,
-            group: "app_detail_introduction_bottom",
           })
         );
       };

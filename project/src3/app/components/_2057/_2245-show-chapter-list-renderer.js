@@ -23,7 +23,7 @@ export default function __module_2245__(g, r, i, a, m, e, d) {
   const { renderReaderPanels } = r(d[13]);
   const { renderReaderSourceModal } = r(d[14]);
 
-  // 漫画阅读器底部控制层渲染：进度/翻页滑块、章节列表、评论面板、图源切换、阅读方向、喜欢按钮与广告。
+  // 漫画阅读器底部控制层渲染：进度/翻页滑块、章节列表、评论面板、图源切换、阅读方向与喜欢按钮。
   const renderShowChapterList = (ctx) => {
     const props = ctx.props;
     const data = props.data;

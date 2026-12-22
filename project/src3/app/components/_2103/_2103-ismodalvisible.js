@@ -1,6 +1,6 @@
 /*!
  * module 2103
- * deps: [1,55,2,1425,1422,810,410,651,827,809,718,2104,729,1920,1639,2105,2158,2166,2174,2175,2176,2186,2187,2192]
+ * deps: [1,55,2,1425,1422,810,410,651,827,809,718,2104,729,1920,1639,2105,2158,2166,2176,2186,2187,2192]
  */
 export default function __module_2103__(g, r, i, a, m, e, d) {
   // 本地破解：跳过客户端金币购买校验，允许未购买的去码漫画直接进入下载流程。
@@ -11,11 +11,9 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   const interopDefault = r(d[0]);
   const uiHelper = r(d[16]);
   const TagList = interopDefault(r(d[17])).default;
-  const renderAdvBanner = r(d[18]).renderAdvBanner;
-  const { getAdData, setAdData } = r(d[19]);
-  const { getTrackingState, handleTracking, toggleModal } = r(d[20]);
-  const { fomatFloat, setModalState, handleModal, handleDownload } = r(d[21]);
-  const renderIntroIcons = r(d[22]).renderIntroIcons;
+  const { getTrackingState, handleTracking, toggleModal } = r(d[18]);
+  const { fomatFloat, setModalState, handleModal, handleDownload } = r(d[19]);
+  const renderIntroIcons = r(d[20]).renderIntroIcons;
   const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
@@ -32,7 +30,7 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
   const uiElements = r(d[13]);
   const LoginModal = interopDefault(r(d[14])).default;
 
-  const styles = r(d[23]).styles;
+  const styles = r(d[21]).styles;
 
   // 漫画详情简介区：点赞/评论/浏览/收藏/下载/追更提醒、下载话数选择、收藏引导弹窗、标签简介与相关推荐。
   class AlbumIntro extends React.Component {
@@ -42,7 +40,6 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
       this.state = {
         isModalVisible: false,
         currentModal: 0,
-        bannerData: [],
         isLiked: data.liked,
         tracking_state: false,
         isTrackLoading: false,
@@ -58,18 +55,14 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
       this.getTrackingState = () => getTrackingState(this);
       this.handleTracking = () => handleTracking(this, g);
       this.toggleModal = () => toggleModal(this);
-      this.getAdData = () => getAdData(this, g);
-      this.setAdData = (cacheData) => setAdData(cacheData);
       this.fomatFloat = (value, digits) => fomatFloat(value, digits);
       this.setModalState = (visible) => setModalState(this, visible);
       this.handleModal = () => handleModal(this);
       this.handleDownload = () =>
         handleDownload(this, SKIP_COIN_PURCHASE_CHECK);
-      this.renderAdvBanner = () => renderAdvBanner(this);
     }
 
     componentDidMount() {
-      this.getAdData();
       const isSeries = this.state.isSeries;
       const Member = this.props.Member;
       if (isSeries && Member.isLogin) {
@@ -104,7 +97,6 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
       const state = this.state;
       const isModalVisible = state.isModalVisible;
       const currentModal = state.currentModal;
-      const bannerData = state.bannerData;
       return React.createElement(
         ReactNative.View,
         {
@@ -339,8 +331,6 @@ export default function __module_2103__(g, r, i, a, m, e, d) {
                     },
                     data.description
                   ),
-                (bannerData == null ? undefined : bannerData.length) > 0 &&
-                  this.renderAdvBanner(),
                 data.tags &&
                   React.createElement(
                     ReactNative.View,

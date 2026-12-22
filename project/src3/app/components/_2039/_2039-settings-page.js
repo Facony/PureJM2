@@ -1,6 +1,6 @@
 /*!
  * module 2039
- * deps: [1,55,2,810,827,729,826,2040,647,731,410,1629,651,2205,2206,2207]
+ * deps: [1,55,2,810,729,826,2040,647,731,410,651,2205,2206,2207]
  */
 export default function __module_2039__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -11,17 +11,15 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
   const Icon = interopDefault(r(d[3])).default;
-  const BottomSheetModal = interopDefault(r(d[4])).default;
-  const colors = r(d[5]).colors;
-  const OptionsDialog = interopDefault(r(d[6])).default;
-  const logoutActions = r(d[7]);
-  const apiSettingActions = r(d[8]);
-  const memberActions = r(d[9]);
-  const reactRedux = r(d[10]);
-  const AdBanner = interopDefault(r(d[11])).default;
-  const lang = r(d[12]).lang;
+  const colors = r(d[4]).colors;
+  const OptionsDialog = interopDefault(r(d[5])).default;
+  const logoutActions = r(d[6]);
+  const apiSettingActions = r(d[7]);
+  const memberActions = r(d[8]);
+  const reactRedux = r(d[9]);
+  const lang = r(d[10]).lang;
 
-  const styles = r(d[13]).styles;
+  const styles = r(d[11]).styles;
   const {
     getAdData,
     setAdData,
@@ -33,11 +31,10 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
     confirmDarkMode,
     confirmLogout,
     removeAccount,
-    closePopBanner,
-  } = r(d[14]);
-  const { didMount, willUnmount, didUpdate } = r(d[15]);
+  } = r(d[12]);
+  const { didMount, willUnmount, didUpdate } = r(d[13]);
 
-  // 会员设置页：语言、图源、夜间模式、公告、友情链接、广告入口及退出登录等弹窗与设置项。
+  // 会员设置页：语言、图源、夜间模式、公告、友情链接及退出登录等弹窗与设置项。
   class SettingsScreen extends React.Component {
     constructor(props) {
       super(props);
@@ -48,7 +45,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
         isLogoutVisible: false,
         isBulletinVisible: false,
         isDarkModeVisible: false,
-        isAdShow: false,
         currentShunt: 1,
         currentDarkMode: "0",
         exchange_link: [],
@@ -64,7 +60,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       this.confirmDarkMode = (mode) => confirmDarkMode(this, mode);
       this.confirmLogout = () => confirmLogout(this);
       this.removeAccount = async () => removeAccount();
-      this.closePopBanner = () => closePopBanner(this);
     }
 
     componentDidMount() {
@@ -85,7 +80,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
       const isShuntVisible = state.isShuntVisible;
       const isLogoutVisible = state.isLogoutVisible;
       const isBulletinVisible = state.isBulletinVisible;
-      const isAdShow = state.isAdShow;
       const isDarkModeVisible = state.isDarkModeVisible;
       const exchangeLinks = state.exchange_link;
       const bulletin = state.bulletin;
@@ -271,31 +265,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
           },
         }),
         React.createElement(
-          BottomSheetModal,
-          {
-            isVisible: isAdShow,
-            swipeDirection: ["up", "left", "right", "down"],
-            useNativeDriver: true,
-          },
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                padding: 10,
-                justifyContent: "center",
-                alignItems: "center",
-              },
-            },
-            React.createElement(AdBanner, {
-              width: 300,
-              height: 250,
-              group: "setting-ad",
-              closeCallBack: this.closePopBanner,
-              isCanClose: true,
-            })
-          )
-        ),
-        React.createElement(
           ReactNative.View,
           {
             style: styles.settingRow,
@@ -365,15 +334,6 @@ export default function __module_2039__(g, r, i, a, m, e, d) {
             onPress: () =>
               ReactNative.Linking.openURL("https://jm365.work/dFTN82"),
             content: lang("打賞禁漫"),
-          }),
-          createSettingRow({
-            title: lang(""),
-            onPress: () => {
-              this.setState({
-                isAdShow: true,
-              });
-            },
-            content: lang("觀看廣告"),
           })
         ),
         React.createElement(

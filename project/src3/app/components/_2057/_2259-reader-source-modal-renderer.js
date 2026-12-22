@@ -1,6 +1,6 @@
 /*!
  * module 2259
- * deps: [1,55,2,810,651,1629,2165]
+ * deps: [1,55,2,810,651,2165]
  */
 export default function __module_2259__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -12,10 +12,9 @@ export default function __module_2259__(g, r, i, a, m, e, d) {
   const ReactNative = r(d[2]);
   const Icon = interopDefault(r(d[3])).default;
   const lang = r(d[4]).lang;
-  const AdBanner = interopDefault(r(d[5])).default;
-  const { styles } = r(d[6]);
+  const { styles } = r(d[5]);
 
-  // 漫画阅读器图源切换弹窗渲染：关闭按钮、广告、快速通道与图源列表。
+  // 漫画阅读器图源切换弹窗渲染：关闭按钮、快速通道与图源列表。
   const renderReaderSourceModal = ({
     ctx,
     isVisible,
@@ -89,21 +88,13 @@ export default function __module_2259__(g, r, i, a, m, e, d) {
                 marginVertical: 10,
               },
             },
-            React.createElement(
-              ReactNative.View,
-              {
-                style: {
-                  marginLeft: "auto",
-                  marginRight: "auto",
-                  marginBottom: 20,
-                },
+            React.createElement(ReactNative.View, {
+              style: {
+                marginLeft: "auto",
+                marginRight: "auto",
+                marginBottom: 20,
               },
-              React.createElement(AdBanner, {
-                width: 300,
-                height: 250,
-                group: "app_speed",
-              })
-            ),
+            }),
             React.createElement(
               ReactNative.View,
               {

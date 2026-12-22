@@ -101,14 +101,12 @@ export default function __module_2237__(g, r, i, a, m, e, d) {
         ctx.setState(
           {
             showStatusBar: !ctx.state.showStatusBar,
-            showBanner: false,
           },
           () => {
             setTimeout(() => {
               if (ctx._isMounted) {
                 ctx.setState({
                   showStatusBar: !ctx.state.showStatusBar,
-                  showBanner: true,
                 });
               }
             }, 1);

@@ -1,6 +1,6 @@
 /*!
  * module 2266
- * deps: [55,2,729,651,810,805,1629,718,2158,2160,2255]
+ * deps: [55,2,729,651,810,805,2158,2160,2255]
  */
 export default function __module_2266__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -15,13 +15,11 @@ export default function __module_2266__(g, r, i, a, m, e, d) {
   const lang = r(d[3]).lang;
   const Icon = interopDefault(r(d[4])).default;
   const Loading = interopDefault(r(d[5])).default;
-  const AdBanner = interopDefault(r(d[6])).default;
-  const Dimensions = interopDefault(r(d[7])).default;
-  const uiHelper = r(d[8]);
-  const { styles } = r(d[9]);
-  const { renderSearchRecommendSection } = r(d[10]);
+  const uiHelper = r(d[6]);
+  const { styles } = r(d[7]);
+  const { renderSearchRecommendSection } = r(d[8]);
 
-  // 搜索页空结果区块：加载态、热门成人主题、搜索记录、随机推荐与底部广告。
+  // 搜索页空结果区块：加载态、热门成人主题、搜索记录、与随机推荐。
   const renderSearchResults = ({
     ctx,
     g,
@@ -221,11 +219,6 @@ export default function __module_2266__(g, r, i, a, m, e, d) {
             Search,
             listData,
             randomRecommendList,
-          }),
-          React.createElement(AdBanner, {
-            width: Dimensions.window.width,
-            height: (Dimensions.window.width / 728) * 90,
-            group: "app_search_bottom",
           })
         );
 

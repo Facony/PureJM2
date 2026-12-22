@@ -1,6 +1,6 @@
 /*!
  * module 2153
- * deps: [1,55,2,2048,651,729,410,718,810,650,648,1629,825]
+ * deps: [1,55,2,2048,651,729,410,718,810,650,648,825]
  */
 export default function __module_2153__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -18,8 +18,7 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
   const Icon = interopDefault(r(d[8])).default;
   const endpoints = r(d[9]);
   const apiClient = interopDefault(r(d[10])).default;
-  const AdBanner = interopDefault(r(d[11])).default;
-  const navigation = r(d[12]);
+  const navigation = r(d[11]);
 
   const styles = ReactNative.StyleSheet.create({
     AndroidSafeArea: {
@@ -105,11 +104,6 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
         },
         React.createElement(PageHeaderBar, {
           title: lang("下載頁"),
-        }),
-        React.createElement(AdBanner, {
-          width,
-          height: (width / 300) * 250,
-          group: "download1",
         }),
         React.createElement(
           ReactNative.ScrollView,
@@ -259,37 +253,21 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
                   justifyContent: "space-between",
                 },
               },
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: {
-                    width: 0.4 * width - 5,
-                  },
-                },
-                React.createElement(AdBanner, {
+              React.createElement(ReactNative.View, {
+                style: {
                   width: 0.4 * width - 5,
-                  height: ((0.4 * width - 5) / 300) * 250,
-                  group: "download2",
-                })
-              ),
+                },
+              }),
               React.createElement(ReactNative.View, {
                 style: {
                   width: 10,
                 },
               }),
-              React.createElement(
-                ReactNative.View,
-                {
-                  style: {
-                    width: 0.4 * width - 5,
-                  },
-                },
-                React.createElement(AdBanner, {
+              React.createElement(ReactNative.View, {
+                style: {
                   width: 0.4 * width - 5,
-                  height: ((0.4 * width - 5) / 300) * 250,
-                  group: "download3",
-                })
-              )
+                },
+              })
             ),
             React.createElement(
               ReactNative.Text,

@@ -1,6 +1,6 @@
 /*!
  * module 803
- * deps: [1,55,2,410,804,805,808,809,718,729,1600,1621,1628,1629,1635,2236,2237]
+ * deps: [1,55,2,410,804,805,808,809,718,729,1600,1621,1628,1635,2236,2237]
  */
 export default function __module_803__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -20,9 +20,8 @@ export default function __module_803__(g, r, i, a, m, e, d) {
   const largeList = r(d[10]);
   const listFooterComponents = r(d[11]);
   const listUtils = interopDefault(r(d[12])).default;
-  const AdBanner = interopDefault(r(d[13])).default;
-  const SignListModal = interopDefault(r(d[14])).default;
-  const { renderIndexPath, renderHeader, renderFloatButtons } = r(d[15]);
+  const SignListModal = interopDefault(r(d[13])).default;
+  const { renderIndexPath, renderHeader, renderFloatButtons } = r(d[14]);
   const {
     toggleModal,
     checkIfComponentShown,
@@ -30,7 +29,7 @@ export default function __module_803__(g, r, i, a, m, e, d) {
     onEndReach,
     didMount,
     willUnmount,
-  } = r(d[16]);
+  } = r(d[15]);
 
   const AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
     ReactNative.StatusBar
@@ -47,7 +46,6 @@ export default function __module_803__(g, r, i, a, m, e, d) {
         isNavBarHidden: false,
         showStatusBar: true,
         isAllLoaded: false,
-        showBanner: true,
         visible: true,
         signListVisible: false,
       };
@@ -189,13 +187,6 @@ export default function __module_803__(g, r, i, a, m, e, d) {
             React.createElement(SignListModal, {
               isVisible: signListVisible,
               toggleModal: this.toggleModal,
-            }),
-          this.state.showBanner &&
-            React.createElement(AdBanner, {
-              width: windowDimensions.window.width,
-              height: (windowDimensions.window.width / 728) * 90,
-              group: "app_bottom_bar",
-              isCanClose: true,
             })
         )
       );

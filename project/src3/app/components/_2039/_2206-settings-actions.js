@@ -13,7 +13,7 @@ export default function __module_2206__(g, r, i, a, m, e, d) {
   const appHelpers = r(d[4]);
   const navigation = r(d[5]);
 
-  // 设置页交互：广告数据缓存读取、弹窗切换、语言/图源/夜间模式设置、退出登录。
+  // 设置页交互：友站链接缓存读取、弹窗切换、语言/图源/夜间模式设置、退出登录。
   const getAdData = (ctx, adConfig) => {
     ReactNative.AsyncStorage.getItem(adConfig.group).then((cachedValue) => {
       const cache = cachedValue ? JSON.parse(cachedValue) : [];
@@ -178,12 +178,6 @@ export default function __module_2206__(g, r, i, a, m, e, d) {
     await ReactNative.AsyncStorage.removeItem("loginInfo");
   };
 
-  const closePopBanner = (ctx) => {
-    ctx.setState({
-      isAdShow: false,
-    });
-  };
-
   e.getAdData = getAdData;
   e.setAdData = setAdData;
   e.toggleModal = toggleModal;
@@ -194,5 +188,4 @@ export default function __module_2206__(g, r, i, a, m, e, d) {
   e.confirmDarkMode = confirmDarkMode;
   e.confirmLogout = confirmLogout;
   e.removeAccount = removeAccount;
-  e.closePopBanner = closePopBanner;
 }

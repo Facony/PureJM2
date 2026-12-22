@@ -1,13 +1,13 @@
 /*!
  * module 2113
- * deps: [1,55,2,2048,718,650,410,1655,1639,1629,651,729,2158]
+ * deps: [1,55,2,2048,718,650,410,1655,1639,651,729,2158]
  */
 export default function __module_2113__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[12]);
+  const uiHelper = r(d[11]);
   const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
@@ -17,11 +17,10 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
   const reactRedux = r(d[6]);
   const forumActions = r(d[7]);
   const LoginModal = interopDefault(r(d[8])).default;
-  const AdBanner = interopDefault(r(d[9])).default;
-  const lang = r(d[10]).lang;
-  const colors = r(d[11]).colors;
+  const lang = r(d[9]).lang;
+  const colors = r(d[10]).colors;
 
-  // 开启新话题页：顶部标题栏提交回复、可选“有劇透”、底部广告位。
+  // 开启新话题页：顶部标题栏提交回复、可选“有劇透”。
   class NewTopicComposer extends React.Component {
     constructor(props) {
       super(props);
@@ -148,12 +147,7 @@ export default function __module_2113__(g, r, i, a, m, e, d) {
             placeholder: lang("開啟新話題，說點什麼吧！"),
             placeholderTextColor: isDarkMode ? "white" : "",
           })
-        ),
-        React.createElement(AdBanner, {
-          width: windowDimensions.window.width,
-          height: (windowDimensions.window.width / 728) * 90,
-          group: "app_forum_new_theme_bottom",
-        })
+        )
       );
     }
   }

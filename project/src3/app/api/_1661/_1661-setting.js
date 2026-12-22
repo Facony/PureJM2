@@ -1,6 +1,6 @@
 /*!
  * module 1661
- * deps: [1,55,2,808,729,1868,410,650,1621,1628,1600,805,1629,718,809,1869,2170,2180,2193]
+ * deps: [1,55,2,808,729,1868,410,650,1621,1628,1600,805,718,809,1869,2170,2180,2193]
  */
 export default function __module_1661__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -19,15 +19,14 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
   const utils = interopDefault(r(d[9]));
   const largeList = r(d[10]);
   const LoadingSpinner = interopDefault(r(d[11]));
-  const AdBanner = interopDefault(r(d[12]));
-  const windowDimensions = interopDefault(r(d[13]));
-  const commonStyles = r(d[14]);
-  const mainScrollHandler = r(d[15]);
-  const renderStickeyHeader = r(d[16]).renderStickeyHeader;
-  const { initMyTags, initData, onEndReach } = r(d[17]);
-  const { renderEngSite, renderIndexPath, renderHeader } = r(d[18]);
+  const windowDimensions = interopDefault(r(d[12]));
+  const commonStyles = r(d[13]);
+  const mainScrollHandler = r(d[14]);
+  const renderStickeyHeader = r(d[15]).renderStickeyHeader;
+  const { initMyTags, initData, onEndReach } = r(d[16]);
+  const { renderEngSite, renderIndexPath, renderHeader } = r(d[17]);
 
-  // 分类页：展示分类筛选列表，支持排序、收藏标签管理、分页加载与底部广告位。
+  // 分类页：展示分类筛选列表，支持排序、收藏标签管理、分页加载。
   // 加载指示器配置与当前列表筛选状态（跨实例共享分页参数）。
   const queryState = {
     page: 1,
@@ -41,7 +40,6 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
       this.state = {
         showStatusBar: true,
         isAllLoaded: false,
-        showBanner: true,
         sub_categories: [],
         showList: true,
         headerHeight: 0,
@@ -117,20 +115,18 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
       }
     }
 
-    // 挂载：监听页面 focus 事件切换状态栏/广告位显示，并加载列表与收藏标签。
+    // 挂载：监听页面 focus 事件切换状态栏显示，并加载列表与收藏标签。
     componentDidMount() {
       const Member = this.props.Member;
       this._unsubscribe = this.props.navigation.addListener("focus", () => {
         this.setState(
           {
             showStatusBar: !this.state.showStatusBar,
-            showBanner: false,
           },
           () => {
             setTimeout(() => {
               this.setState({
                 showStatusBar: !this.state.showStatusBar,
-                showBanner: true,
               });
             }, 100);
           }
@@ -259,14 +255,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
               ),
             }),
         CategoriesState.isCategoriesFilterLoading &&
-          React.createElement(LoadingSpinner.default, null),
-        this.state.showBanner &&
-          React.createElement(AdBanner.default, {
-            width: windowDimensions.default.window.width,
-            height: (windowDimensions.default.window.width / 728) * 90,
-            group: "app_categories_bottom",
-            isCanClose: true,
-          })
+          React.createElement(LoadingSpinner.default, null)
       );
     }
   }

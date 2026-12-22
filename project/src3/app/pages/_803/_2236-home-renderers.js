@@ -1,6 +1,6 @@
 /*!
  * module 2236
- * deps: [1,55,2,809,1628,1424,1620,651,1420,582,825,730,718,1422,1599,729,810,1629,1651,1598]
+ * deps: [1,55,2,809,1628,1424,1620,651,1420,582,825,730,718,1422,1599,729,810,1651,1598]
  */
 export default function __module_2236__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
@@ -21,12 +21,11 @@ export default function __module_2236__(g, r, i, a, m, e, d) {
   const BannerImage = interopDefault(r(d[11])).default;
   const windowDimensions = interopDefault(r(d[12])).default;
   const NormalEntry = interopDefault(r(d[13])).default;
-  const LibraryEntry = interopDefault(r(d[19])).default;
+  const LibraryEntry = interopDefault(r(d[18])).default;
   const randomUtils = interopDefault(r(d[14])).default;
   const colors = r(d[15]).colors;
   const Icon = interopDefault(r(d[16])).default;
-  const AdBanner = interopDefault(r(d[17])).default;
-  const homeBannerAsset = r(d[18]);
+  const homeBannerAsset = r(d[17]);
 
   // 首页渲染 helper：最新上传三列列表、“最新上傳”标题、顶部运营位，以及捐赠/抽签/回顶/随机悬浮按钮。
   const renderIndexPath = (ctx, indexPath) => {
@@ -148,7 +147,6 @@ export default function __module_2236__(g, r, i, a, m, e, d) {
         ? undefined
         : randomComic.id
       : 10000;
-    const hasFloatAd = Setting.info.float_ad;
     return React.createElement(
       ReactNative.View,
       {
@@ -158,28 +156,6 @@ export default function __module_2236__(g, r, i, a, m, e, d) {
           bottom: 70,
         },
       },
-      hasFloatAd &&
-        React.createElement(
-          ReactNative.View,
-          {
-            style: [
-              {
-                top: 50,
-                width: 50,
-              },
-              visible
-                ? {}
-                : {
-                    display: "none",
-                  },
-            ],
-          },
-          React.createElement(AdBanner, {
-            width: 50,
-            height: 50,
-            group: "app_home_float",
-          })
-        ),
       React.createElement(
         ReactNative.Animated.View,
         {

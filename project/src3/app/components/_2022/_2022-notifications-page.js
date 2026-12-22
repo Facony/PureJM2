@@ -1,13 +1,13 @@
 /*!
  * module 2022
- * deps: [1,55,2,729,655,651,410,648,650,718,825,732,1629,2023,2158,2204,2208]
+ * deps: [1,55,2,729,655,651,410,648,650,718,825,732,2023,2158,2204,2208]
  */
 export default function __module_2022__(g, r, i, a, m, e, d) {
   Object.defineProperty(e, "__esModule", {
     value: true,
   });
   const interopDefault = r(d[0]);
-  const uiHelper = r(d[14]);
+  const uiHelper = r(d[13]);
   const ReactModule = r(d[1]);
   const React = ReactModule.default || ReactModule;
   const ReactNative = r(d[2]);
@@ -20,7 +20,6 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
   const windowDimensions = interopDefault(r(d[9])).default;
   const navigation = r(d[10]);
   const notificationActions = r(d[11]);
-  const AdBanner = interopDefault(r(d[12])).default;
 
   const filterTypes = [
     {
@@ -37,8 +36,8 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
     },
   ];
 
-  const styles = r(d[15]).styles;
-  const { renderNotification: renderNotificationItem } = r(d[16]);
+  const styles = r(d[14]).styles;
+  const { renderNotification: renderNotificationItem } = r(d[15]);
 
   // 站内通知页：分类筛选与未读角标、通知展开/已读切换、追踪漫画更新列表、HTML 站内公告与分页加载。
   function NotificationsScreen(props) {
@@ -55,8 +54,6 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
     const [isLoadingMore, setLoadingMore] = React.useState(false);
     const [page, setPage] = React.useState(1);
     const [hasMore, setHasMore] = React.useState(true);
-    const [showAd, setShowAd] = React.useState(false);
-    const [canCloseAd, setCanCloseAd] = React.useState(false);
 
     const markImageBroken = (imageUrl) => {
       setBrokenImages((previous) =>
@@ -78,16 +75,6 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         }
       );
     };
-
-    React.useEffect(() => {
-      if (showAd) {
-        setCanCloseAd(false);
-        const timer = setTimeout(() => {
-          setCanCloseAd(true);
-        }, 3000);
-        return () => clearTimeout(timer);
-      }
-    }, [showAd]);
 
     const isLogin = Member != null && Member.isLogin;
 
@@ -113,10 +100,6 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         const nextExpanded = !previous[id];
         if (nextExpanded) {
           markExpanded(id);
-          setShowAd(false);
-          setTimeout(() => {
-            setShowAd(true);
-          }, 0);
         }
         return Object.assign({}, previous, {
           [id]: nextExpanded,
@@ -192,7 +175,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         markImageBroken,
         navigation,
         styles,
-        imageSource: r(d[13]),
+        imageSource: r(d[12]),
       });
 
     const isDarkMode = theme.isDarkMode();
@@ -346,68 +329,7 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
               },
               lang("沒有更多通知了")
             ),
-      }),
-      React.createElement(
-        ReactNative.Modal,
-        {
-          visible: showAd,
-          transparent: true,
-          animationType: "slide",
-        },
-        React.createElement(
-          ReactNative.View,
-          {
-            style: {
-              flex: 1,
-              justifyContent: "center",
-              alignItems: "center",
-              backgroundColor: "rgba(0,0,0,0.5)",
-            },
-          },
-          React.createElement(
-            ReactNative.View,
-            {
-              style: {
-                width: "80%",
-                borderRadius: 10,
-                padding: 20,
-              },
-            },
-            React.createElement(AdBanner, {
-              width: 0.8 * windowDimensions.window.width - 40,
-              height: ((0.8 * windowDimensions.window.width - 40) / 300) * 250,
-              group: "app_user_notice",
-            }),
-            React.createElement(
-              ReactNative.TouchableOpacity,
-              {
-                disabled: !canCloseAd,
-                onPress: () => {
-                  if (canCloseAd) {
-                    setShowAd(false);
-                  }
-                },
-                style: {
-                  marginTop: 20,
-                  backgroundColor: canCloseAd ? colors.secondary : "#ccc",
-                  padding: 10,
-                  borderRadius: 5,
-                  alignSelf: "center",
-                },
-              },
-              React.createElement(
-                ReactNative.Text,
-                {
-                  style: {
-                    color: "white",
-                  },
-                },
-                canCloseAd ? lang("關閉廣告") : lang("請稍候...")
-              )
-            )
-          )
-        )
-      )
+      })
     );
   }
 
