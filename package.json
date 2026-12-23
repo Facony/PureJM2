@@ -1,6 +1,6 @@
 {
   "name": "jiaohua_browser",
-  "version": "1.8.2",
+  "version": "1.8.3",
   "private": true,
   "description": "PureJM2 - reconstructed build of the upstream React Native app (RN 0.63.2 / metro 0.59.0). node_modules ships WITH this package (contains a required metro constant-folding patch); use it as-is, do not run npm install.",
   "scripts": {

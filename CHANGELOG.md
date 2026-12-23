@@ -7,6 +7,15 @@
 
 ## [Unreleased]
 
+## [1.8.3] - 2026-12-23
+
+### 变更
+
+- **业务逻辑与稳定性加固**：修复搜索页加载更多页码与刷新状态、分类/更多漫画/收藏/会员/通知列表的分页与已加载状态残留问题；加固线路选择测速失败、全签礼物空数据、创作者作品详情、验证码下载页、收藏标签页与阅读器 WebView 消息解析，补充组件卸载保护、本地历史缓存损坏回退。
+- **代码质量清理**：移除 `legacy-syntax` allowlist 中最后一个普通函数回调，当前为 0 active / 0 allowlisted；统一列表失败日志为 `console.error`。
+- **首页签到弹窗**：移除每日首次进入自动弹出逻辑，保留首页悬浮日历按钮与会员中心手动入口。
+- **发布配置**：应用版本号更新为 **1.8.3**，同步 `package.json`、`package-lock.json`、appMeta 与 Android 打包配置；重新生成基础 APK 并产出 `PureJM2-1.8.3.apk`。
+
 ## [1.8.2-r9] - 2026-12-22
 
 ### 变更
@@ -73,6 +82,7 @@
 - 修复 `FastImageView` native 启动崩溃（`IllegalArgumentException: Must not be null or empty`）：在 FastImage JS 包装层（模块 730）增加 `_safeUri` 防护，合法 URI 缺失、无有效 scheme 或非法 source 统一替换为 1×1 透明 GIF data-URI，避免 Glide 空 URL 崩溃。
 - 修复首页推荐区块封面被裁切、错位：恢复顶部 50dp 白色占位 `View` 为独立兄弟节点，修正 `LargeList` 对 header 高度的测量与裁剪。
 
+[1.8.3]: #
 [Unreleased]: https://example.invalid/
 [1.8.2-r9]: #
 [1.8.2-r8]: #

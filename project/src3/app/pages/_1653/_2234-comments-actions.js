@@ -85,6 +85,7 @@ export default function __module_2234__(g, r, i, a, m, e, d) {
       () => {
         ctx.initData();
         setTimeout(() => {
+          if (!ctx._isMounted) return;
           return ctx.setState({
             isRefreshing: false,
             page: 1,
@@ -243,21 +244,21 @@ export default function __module_2234__(g, r, i, a, m, e, d) {
       );
     }
     const favOnEnd = ctx.props.favOnEnd;
-    if (favOnEnd && !prevProps.favOnEnd === favOnEnd) {
+    if (!prevProps.favOnEnd && favOnEnd) {
       ctx.setState({
         onEnd: true,
       });
       setTimeout(() => {
-        ctx.onEndReached();
+        if (ctx._isMounted) ctx.onEndReached();
       }, 1000);
     }
     const commentOnEnd = ctx.props.commentOnEnd;
-    if (commentOnEnd && !prevProps.commentOnEnd === commentOnEnd) {
+    if (!prevProps.commentOnEnd && commentOnEnd) {
       ctx.setState({
         commentOnEnd: true,
       });
       setTimeout(() => {
-        ctx.onEndReached();
+        if (ctx._isMounted) ctx.onEndReached();
       }, 1000);
     }
     if (ctx.props.bid && ctx.props.bid !== prevProps.bid) {

@@ -34,6 +34,7 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
   class CommentsScreen extends React.Component {
     constructor(props) {
       super(props);
+      this._isMounted = false;
       this.state = {
         page: 1,
         list: [],
@@ -67,7 +68,12 @@ export default function __module_1653__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
+      this._isMounted = true;
       didMount(this);
+    }
+
+    componentWillUnmount() {
+      this._isMounted = false;
     }
 
     render() {

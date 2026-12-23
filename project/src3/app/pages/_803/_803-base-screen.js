@@ -22,14 +22,7 @@ export default function __module_803__(g, r, i, a, m, e, d) {
   const listUtils = interopDefault(r(d[12])).default;
   const SignListModal = interopDefault(r(d[13])).default;
   const { renderIndexPath, renderHeader, renderFloatButtons } = r(d[14]);
-  const {
-    toggleModal,
-    checkIfComponentShown,
-    initData,
-    onEndReach,
-    didMount,
-    willUnmount,
-  } = r(d[15]);
+  const { toggleModal, initData, onEndReach, didMount, willUnmount } = r(d[15]);
 
   const AnimatedStatusBar = ReactNative.Animated.createAnimatedComponent(
     ReactNative.StatusBar
@@ -50,7 +43,6 @@ export default function __module_803__(g, r, i, a, m, e, d) {
         signListVisible: false,
       };
       this.toggleModal = () => toggleModal(this);
-      this.checkIfComponentShown = async () => checkIfComponentShown(this);
       this.initData = (options) => initData(this, options);
       this.renderIndexPath = (indexPath) => renderIndexPath(this, indexPath);
       this.renderHeader = () => renderHeader(this);

@@ -54,6 +54,14 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
     const [isLoadingMore, setLoadingMore] = React.useState(false);
     const [page, setPage] = React.useState(1);
     const [hasMore, setHasMore] = React.useState(true);
+    const isMountedRef = React.useRef(true);
+    const loadingMoreRef = React.useRef(false);
+
+    React.useEffect(() => {
+      return () => {
+        isMountedRef.current = false;
+      };
+    }, []);
 
     const markImageBroken = (imageUrl) => {
       setBrokenImages((previous) =>
@@ -62,16 +70,25 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
         })
       );
     };
-    const fetchNotifications = async (type) => {
+    const fetchNotifications = (type, isCancelled) => {
       apiClient.fetchGet(
         endpoints.API_NOTIFICATIONS,
         {
           type,
         },
         (response) => {
-          if (response && Array.isArray(response.data)) {
-            setList(response.data);
-          }
+          if (isCancelled && isCancelled()) return;
+          const items =
+            response && Array.isArray(response.data) ? response.data : [];
+          setList(items);
+          setPage(1);
+          setHasMore(items.length > 0);
+        },
+        () => {
+          if (isCancelled && isCancelled()) return;
+          setList([]);
+          setPage(1);
+          setHasMore(false);
         }
       );
     };
@@ -79,10 +96,14 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
     const isLogin = Member != null && Member.isLogin;
 
     React.useEffect(() => {
-      if (isLogin) {
-        fetchNotifications(selectedType).then(() => {});
-        return () => {};
-      }
+      if (!isLogin) return undefined;
+      let cancelled = false;
+      setPage(1);
+      setHasMore(true);
+      fetchNotifications(selectedType, () => cancelled);
+      return () => {
+        cancelled = true;
+      };
     }, [selectedType, isLogin]);
 
     React.useEffect(() => {
@@ -139,15 +160,17 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
       }
     };
     const loadMore = async () => {
-      if (isLoadingMore || !hasMore) {
+      if (loadingMoreRef.current || isLoadingMore || !hasMore) {
         return;
       }
+      loadingMoreRef.current = true;
       setLoadingMore(true);
       try {
         const response = await apiClient.fetchGet(endpoints.API_NOTIFICATIONS, {
           type: selectedType,
           page: page + 1,
         });
+        if (!isMountedRef.current) return;
         if (
           (response == null || response.data == null
             ? undefined
@@ -159,9 +182,14 @@ export default function __module_2022__(g, r, i, a, m, e, d) {
           setHasMore(false);
         }
       } catch (error) {
-        console.error("載入更多通知失敗:", error);
+        if (isMountedRef.current) {
+          console.error("載入更多通知失敗:", error);
+        }
       } finally {
-        setLoadingMore(false);
+        loadingMoreRef.current = false;
+        if (isMountedRef.current) {
+          setLoadingMore(false);
+        }
       }
     };
     const renderNotification = (renderProps) =>

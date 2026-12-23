@@ -24,6 +24,9 @@ export default function __module_2035__(g, r, i, a, m, e, d) {
     constructor(props) {
       super(props);
       this.initData = () => {
+        this.setState({
+          isAllLoaded: false,
+        });
         props.history(
           apiEndpoints.API_HISTORY_LIST,
           {

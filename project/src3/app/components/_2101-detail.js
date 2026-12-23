@@ -319,7 +319,6 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
       const Detail = props.Detail;
       const Member = props.Member;
       const scroll = this.state.scroll;
-      const commentOnEnd = this.state.commentOnEnd;
       const isReady = this.state.isReady;
       const modalVisible = this.state.modalVisible;
       const statusBarThreshold = Math.floor(
@@ -370,9 +369,16 @@ export default function __module_2101__(g, r, i, a, m, e, d) {
                 headerHeight: 0,
                 headerSize: () => {},
                 onEndReached: () => {
-                  return this.setState({
-                    commentOnEnd: !commentOnEnd,
-                  });
+                  return this.setState(
+                    {
+                      commentOnEnd: true,
+                    },
+                    () => {
+                      this.setState({
+                        commentOnEnd: false,
+                      });
+                    }
+                  );
                 },
                 bounces: false,
                 snapToEdge: false,

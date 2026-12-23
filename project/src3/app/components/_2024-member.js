@@ -52,14 +52,24 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
     const [page, setPage] = React.useState(1);
     const [hasMore, setHasMore] = React.useState(true);
 
+    const isMountedRef = React.useRef(true);
+    const loadingMoreRef = React.useRef(false);
+
+    React.useEffect(() => {
+      return () => {
+        isMountedRef.current = false;
+      };
+    }, []);
+
     const loadTracking = (pageNumber, reset) => {
-      if (isLoadingMore) {
+      if (loadingMoreRef.current) {
         return;
       }
       if (reset) {
         setLoading(true);
         setPage(1);
       } else {
+        loadingMoreRef.current = true;
         setLoadingMore(true);
       }
       apiClient.fetchGet(
@@ -68,25 +78,26 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
           page: pageNumber,
         },
         (response) => {
+          loadingMoreRef.current = false;
+          if (!isMountedRef.current) return;
           if (response != null && response.data) {
-            if (response.data.item) {
-              setList(
-                reset
-                  ? response.data.item
-                  : [
-                      ...list,
-                      ...(response.data.item == null ? [] : response.data.item),
-                    ]
-              );
+            const items = Array.isArray(response.data.item)
+              ? response.data.item
+              : [];
+            setList((previousList) =>
+              reset ? items : previousList.concat(items)
+            );
+            if (response.data.totalCnt != null) {
+              setTotal(response.data.totalCnt);
             }
-            setTotal(response.data.totalCnt);
-            const items = response.data.item;
-            setHasMore((items == null ? undefined : items.length) === 20);
+            setHasMore(items.length === 20);
           }
           setLoading(false);
           setLoadingMore(false);
         },
         (error) => {
+          loadingMoreRef.current = false;
+          if (!isMountedRef.current) return;
           console.error("載入追蹤列表失敗:", error);
           setLoading(false);
           setLoadingMore(false);
