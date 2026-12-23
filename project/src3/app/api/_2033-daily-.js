@@ -42,10 +42,12 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
   class DailyGiftScreen extends React.Component {
     constructor(props) {
       super(props);
+      this._isMounted = false;
       this.state = {
         selected: "",
         pickerItem: [],
         giftList: [],
+        loaded: false,
         height: 0,
       };
       this.initData = this.initData.bind(this);
@@ -63,21 +65,57 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
           user_id: Member.memberInfo.uid,
         },
         (response) => {
-          response.data.list = response.data.list.reverse();
-          const giftList = response.data.list;
+          if (!this._isMounted) return;
+          const rawList =
+            response && response.data && Array.isArray(response.data.list)
+              ? response.data.list
+              : [];
+          const giftList = rawList.slice().reverse();
+          if (giftList.length === 0) {
+            this.setState({
+              pickerItem: [],
+              selected: "",
+              giftList: [],
+              loaded: true,
+            });
+            return;
+          }
           apiClient.default.fetchPost(
             apiEndpoints.API_DAILY_LIST_FILTER,
             {
-              data: response.data.list[0].title,
+              data: giftList[0].title,
             },
             (result) => {
+              if (!this._isMounted) return;
               this.setState({
                 pickerItem: giftList,
                 selected: giftList[0].title,
-                giftList: result.data.list,
+                giftList:
+                  result && result.data && Array.isArray(result.data.list)
+                    ? result.data.list
+                    : [],
+                loaded: true,
+              });
+            },
+            () => {
+              if (!this._isMounted) return;
+              this.setState({
+                pickerItem: giftList,
+                selected: giftList[0].title,
+                giftList: [],
+                loaded: true,
               });
             }
           );
+        },
+        () => {
+          if (!this._isMounted) return;
+          this.setState({
+            pickerItem: [],
+            selected: "",
+            giftList: [],
+            loaded: true,
+          });
         }
       );
     }
@@ -181,8 +219,20 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
             data: this.state.selected,
           },
           (result) => {
+            if (!this._isMounted) return;
             this.setState({
-              giftList: result.data.list,
+              giftList:
+                result && result.data && Array.isArray(result.data.list)
+                  ? result.data.list
+                  : [],
+              loaded: true,
+            });
+          },
+          () => {
+            if (!this._isMounted) return;
+            this.setState({
+              giftList: [],
+              loaded: true,
             });
           }
         );
@@ -190,11 +240,16 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
+      this._isMounted = true;
       const cardHeight = 0.6 * (windowDimensions.default.window.width - 40);
       this.setState({
         height: cardHeight,
       });
       if (this.props.Member.isLogin) this.initData();
+    }
+
+    componentWillUnmount() {
+      this._isMounted = false;
     }
 
     onValueChange(value) {
@@ -239,11 +294,37 @@ export default function __module_2033__(g, r, i, a, m, e, d) {
         );
       }
       if (giftList.length === 0) {
-        return React.default.createElement(LoadingSpinner.default, {
-          customStyle: {
-            top: 200,
+        if (!this.state.loaded) {
+          return React.default.createElement(LoadingSpinner.default, {
+            customStyle: {
+              top: 200,
+            },
+          });
+        }
+        return React.default.createElement(
+          ReactNative.View,
+          {
+            style: [
+              {
+                padding: 20,
+                alignItems: "center",
+              },
+              uiHelper.getDarkBackgroundStyle(g, colors),
+            ],
           },
-        });
+          React.default.createElement(
+            ReactNative.Text,
+            {
+              style: [
+                {
+                  fontSize: 16,
+                },
+                uiHelper.getDarkTextStyle(g, colors),
+              ],
+            },
+            lang.lang("暫無資料")
+          )
+        );
       }
       return React.default.createElement(
         ReactNative.View,

@@ -14,10 +14,6 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
   const combicActions = r(d[4]);
   const endpoints = r(d[5]);
 
-  const pagination = {
-    page: 1,
-  };
-
   const {
     renderSearchHeader,
     renderSearchFloatButtons,
@@ -46,6 +42,9 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       this.keyboardDidShowListener = {};
       this.searchBarRef = React.createRef();
       this.FlatListRef = React.createRef();
+      this.pagination = {
+        page: 1,
+      };
       this.onEndReachedCalledDuringMomentum = true;
       this.state = {
         text: "",
@@ -65,7 +64,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
         renderSearchHeader(this, g, sortOptions, subtitle);
       this._renderFloatButtons = () => renderSearchFloatButtons(this);
       this.initData = (showLoading = false) => initData(this, showLoading);
-      this._onRefresh = () => onRefresh(this, pagination);
+      this._onRefresh = () => onRefresh(this, this.pagination);
       this._renderIndexPath = ({ row }) => renderSearchIndexPath(this, row);
       this.onClear = () => onClear(this);
       this.searchSubmit = () => searchSubmit(this);
@@ -76,7 +75,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       this.cleanHistory = () => cleanHistory(this);
       this.toggleSortModal = () => toggleSortModal(this);
       this.confirmSort = (sortKey) => confirmSort(this, sortKey);
-      this._onEndReach = () => onEndReach(this, pagination);
+      this._onEndReach = () => onEndReach(this, this.pagination);
     }
 
     componentDidUpdate(prevProps, prevState) {
@@ -85,7 +84,10 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
       const currentSearchText =
         (this.props.route.params && this.props.route.params.searchText) || "";
       if (prevSearchText !== currentSearchText) {
-        pagination.page = 1;
+        this.pagination.page = 1;
+        this.setState({
+          isAllLoaded: false,
+        });
         const search = this.props.search;
         const route = this.props.route;
         const searchText = route.params && route.params.searchText;
@@ -96,6 +98,7 @@ export default function __module_2108__(g, r, i, a, m, e, d) {
           endpoints.API_COMBIC_SEARCH,
           {
             search_query: searchText != null ? searchText : "",
+            page: 1,
             o: this.state.sort,
           },
           true

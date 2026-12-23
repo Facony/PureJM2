@@ -19,7 +19,6 @@ export default function __module_2182__(g, r, i, a, m, e, d) {
 
   // 收藏列表渲染：底部加载更多区域与收藏卡片项。
   const renderLoadMore = (ctx, g, styles) => {
-    const favOnEnd = ctx.state.favOnEnd;
     return React.createElement(
       ReactNative.View,
       {
@@ -66,9 +65,16 @@ export default function __module_2182__(g, r, i, a, m, e, d) {
               ReactNative.TouchableOpacity,
               {
                 onPress: () => {
-                  ctx.setState({
-                    favOnEnd: !favOnEnd,
-                  });
+                  ctx.setState(
+                    {
+                      favOnEnd: true,
+                    },
+                    () => {
+                      ctx.setState({
+                        favOnEnd: false,
+                      });
+                    }
+                  );
                 },
                 style: styles.loadMoreButton,
               },

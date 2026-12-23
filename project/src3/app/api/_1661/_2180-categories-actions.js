@@ -15,6 +15,7 @@ export default function __module_2180__(g, r, i, a, m, e, d) {
 
   // 分类页数据与分页：收藏标签加载、分类筛选初始化、触底加载更多。
   const initMyTags = (ctx) => {
+    if (ctx._isMounted === false) return;
     ctx.setState({
       isLoading: true,
     });
@@ -22,9 +23,21 @@ export default function __module_2180__(g, r, i, a, m, e, d) {
       apiEndpoints.API_TAGS_FAVORITE,
       "",
       (response) => {
-        const list = response.data.list;
+        if (ctx._isMounted === false) return;
+        const list =
+          response && response.data && Array.isArray(response.data.list)
+            ? response.data.list
+            : [];
         ctx.setState({
           myTags: list,
+          isLoading: false,
+        });
+      },
+      () => {
+        if (ctx._isMounted === false) return;
+        ctx.setState({
+          myTags: [],
+          isLoading: false,
         });
       }
     );
@@ -41,6 +54,9 @@ export default function __module_2180__(g, r, i, a, m, e, d) {
     queryState.c = slug;
     queryState.page = 1;
     queryState.o = order;
+    ctx.setState({
+      isAllLoaded: false,
+    });
     categoriesFilter(apiEndpoints.API_CATEGORIES_FILTER_LIST, queryState, true);
     categories(apiEndpoints.API_CATEGORIES_LIST, {}, true);
   };

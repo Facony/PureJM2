@@ -16,9 +16,11 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
     const { search, randomRecommend, route } = ctx.props;
     randomRecommend(endpoints.API_COMBIC_RANDOM_RECOMMEND, {}, true);
     const searchText = route.params && route.params.searchText;
+    if (ctx.pagination) ctx.pagination.page = 1;
     ctx.setState({
       text: searchText != null ? searchText : "",
       sort: "",
+      isAllLoaded: false,
     });
     search(
       endpoints.API_COMBIC_SEARCH,
@@ -31,7 +33,15 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
       showLoading
     );
     ReactNative.AsyncStorage.getItem("searchHistory").then((raw) => {
-      const searchHistory = raw ? JSON.parse(raw) : [];
+      let searchHistory = [];
+      if (raw) {
+        try {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) searchHistory = parsed;
+        } catch (e) {
+          // 忽略损坏的搜索历史缓存。
+        }
+      }
       ctx.setState(
         {
           searchHistory,
@@ -63,6 +73,7 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
     ctx.setState({
       text: searchText != null ? searchText : "",
       sort: "",
+      isAllLoaded: false,
     });
     pagination.page = 1;
     search(
@@ -111,7 +122,9 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
 
   const setHistory = (ctx, keyword) => {
     if (keyword !== "") {
-      const history = ctx.state.searchHistory;
+      const history = Array.isArray(ctx.state.searchHistory)
+        ? ctx.state.searchHistory.slice()
+        : [];
       if (history.filter((item) => item.title === keyword).length === 0) {
         if (history.length >= 5) {
           history.pop();
@@ -132,7 +145,9 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
 
   const delHistory = (ctx, keyword) => {
     if (keyword !== "") {
-      let history = ctx.state.searchHistory;
+      let history = Array.isArray(ctx.state.searchHistory)
+        ? ctx.state.searchHistory
+        : [];
       history = history.filter((item) => item.title !== keyword);
       ctx.setState({
         searchHistory: history,
@@ -172,7 +187,7 @@ export default function __module_2177__(g, r, i, a, m, e, d) {
         endpoints.API_COMBIC_SEARCH,
         {
           search_query: ctx.state.text,
-          page: 1,
+          page: pagination.page,
           o: ctx.state.sort,
         },
         false,

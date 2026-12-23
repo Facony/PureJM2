@@ -238,26 +238,32 @@ export default function __module_2053__(g, r, i, a, m, e, d) {
             id,
           },
           (response) => {
-            if (response.code === 200) {
+            if (response && response.code === 200 && response.data) {
               resolve(response.data.data);
             } else {
-              reject("Failed to fetch works data");
+              reject(new Error("Failed to fetch works data"));
             }
-          }
+          },
+          (error) => reject(error)
         );
       });
 
     React.useEffect(() => {
+      let cancelled = false;
       (async () => {
         setIsLoading(true);
         try {
           const data = await fetchWorkInfo(workId);
-          setWorkInfo(data);
+          if (!cancelled) setWorkInfo(data);
         } catch (error) {
+          if (!cancelled) setWorkInfo(null);
         } finally {
-          setIsLoading(false);
+          if (!cancelled) setIsLoading(false);
         }
       })();
+      return () => {
+        cancelled = true;
+      };
     }, [workId]);
 
     const query = "id=" + workId;

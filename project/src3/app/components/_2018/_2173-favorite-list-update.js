@@ -112,7 +112,7 @@ export default function __module_2173__(g, r, i, a, m, e, d) {
       g.toastTop.show(moveMessage, moveToastOptions);
     }
     const favOnEnd = ctx.state.favOnEnd;
-    if (!prevState.favOnEnd === favOnEnd) {
+    if (!prevState.favOnEnd && favOnEnd) {
       ctx.onEndReached();
     }
   };

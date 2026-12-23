@@ -55,7 +55,7 @@ export default function __module_804__(g, r, i, a, m, e, d) {
       },
       (error) => {
         dispatch(mainListLoaded([]));
-        console.info("error" + error);
+        console.error("載入列表失敗:", error);
       }
     );
   };
@@ -72,7 +72,7 @@ export default function __module_804__(g, r, i, a, m, e, d) {
         },
         (error) => {
           dispatch(latestListLoaded([]));
-          console.info("error" + error);
+          console.error("載入列表失敗:", error);
         }
       );
     };
@@ -89,7 +89,7 @@ export default function __module_804__(g, r, i, a, m, e, d) {
         },
         (error) => {
           dispatch(moreListLoaded([]));
-          console.info("error" + error);
+          console.error("載入列表失敗:", error);
         }
       );
     };

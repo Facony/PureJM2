@@ -39,20 +39,20 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
     },
   });
 
-  // 宣传/更多漫画列表分页请求的共享状态（isLoading / isLoadMore / isRefreshing 与页码）。
-  let isLoading = true;
-  let isLoadMore = false;
-  let isRefreshing = false;
-  const pageParams = {
-    page: 0,
-  };
-
   // “更多”漫画列表页：每行 3 个卡片，支持无限加载与回到顶部悬浮按钮。
   class MoreComicListScreen extends React.Component {
     constructor(props) {
       super(props);
       this.scroll = new ReactNative.Animated.Value(0);
       this.FlatListRef = React.createRef();
+      this._isMounted = false;
+      this.isLoading = true;
+      this.isLoadMore = false;
+      this.isRefreshing = false;
+      this.pageParams = {
+        id: null,
+        page: 0,
+      };
       this.state = {
         showStatusBar: true,
         isAllLoaded: false,
@@ -60,15 +60,22 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
       this.initData = () => {
         const moreList = this.props.moreList;
         const route = this.props.route;
+        this.isLoading = true;
+        this.isLoadMore = false;
+        this.isRefreshing = false;
+        this.pageParams = {
+          id: route.params.id,
+          page: 0,
+        };
+        this.setState({
+          isAllLoaded: false,
+        });
         moreList(
           endpoints.API_COMBIC_PROMOTE_LIST,
-          {
-            id: route.params.id,
-            page: 0,
-          },
-          isLoading,
-          isLoadMore,
-          isRefreshing
+          this.pageParams,
+          this.isLoading,
+          this.isLoadMore,
+          this.isRefreshing
         );
       };
       this.renderIndexPath = (indexPath) => {
@@ -159,18 +166,19 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
           return false;
         }
         setTimeout(() => {
+          if (!this._isMounted || !this.FlatListRef) return;
           this.FlatListRef.endLoading();
-          isLoadMore = true;
-          isLoading = false;
-          isRefreshing = false;
-          pageParams.page += 1;
-          pageParams.id = route.params.id;
+          this.isLoadMore = true;
+          this.isLoading = false;
+          this.isRefreshing = false;
+          this.pageParams.page += 1;
+          this.pageParams.id = route.params.id;
           this.props.moreList(
             endpoints.API_COMBIC_PROMOTE_LIST,
-            pageParams,
-            isLoading,
-            isLoadMore,
-            isRefreshing
+            this.pageParams,
+            this.isLoading,
+            this.isLoadMore,
+            this.isRefreshing
           );
         }, 1000);
       };
@@ -197,6 +205,20 @@ export default function __module_2047__(g, r, i, a, m, e, d) {
         }
       });
       this.initData();
+    }
+
+    componentDidUpdate(prevProps) {
+      const prevId =
+        prevProps.route && prevProps.route.params
+          ? prevProps.route.params.id
+          : undefined;
+      const currentId =
+        this.props.route && this.props.route.params
+          ? this.props.route.params.id
+          : undefined;
+      if (prevId !== currentId) {
+        this.initData();
+      }
     }
 
     componentWillUnmount() {

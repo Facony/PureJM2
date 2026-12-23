@@ -27,6 +27,7 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
   class FavoriteTagsScreen extends React.Component {
     constructor(props) {
       super(props);
+      this._isMounted = false;
       this.state = {
         isEditing: false,
         selectedItems: [],
@@ -36,16 +37,28 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
     }
 
     initData() {
-      this.setState({
-        isLoading: true,
-      });
+      if (this._isMounted) {
+        this.setState({
+          isLoading: true,
+        });
+      }
       apiClient.default.fetchGet(
         apiEndpoints.API_TAGS_FAVORITE,
         "",
         (response) => {
-          const tagsList = response.data.list;
+          if (!this._isMounted) return;
+          const tagsList =
+            response && response.data && Array.isArray(response.data.list)
+              ? response.data.list
+              : [];
           this.setState({
             tagsList: tagsList,
+            isLoading: false,
+          });
+        },
+        () => {
+          if (!this._isMounted) return;
+          this.setState({
             isLoading: false,
           });
         }
@@ -110,7 +123,12 @@ export default function __module_2021__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
+      this._isMounted = true;
       if (this.props.Member.isLogin) this.initData();
+    }
+
+    componentWillUnmount() {
+      this._isMounted = false;
     }
 
     render() {

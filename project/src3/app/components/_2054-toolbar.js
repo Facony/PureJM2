@@ -198,7 +198,9 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
               );
             }
           }
-        } catch (error) {}
+        } catch (error) {
+          console.error("寫入閱讀歷史失敗:", error);
+        }
       };
       this.renderFooter = () => {
         const Chapter = this.props.Chapter;
@@ -442,8 +444,16 @@ export default function __module_2054__(g, r, i, a, m, e, d) {
                     "User-Agent": g.ua,
                   },
                 },
-                onMessage: (event) =>
-                  this.onMessage(JSON.parse(event.nativeEvent.data)),
+                onMessage: (event) => {
+                  try {
+                    const payload = JSON.parse(
+                      event && event.nativeEvent ? event.nativeEvent.data : ""
+                    );
+                    this.onMessage(payload);
+                  } catch (error) {
+                    console.warn("閱讀器消息解析失敗:", error);
+                  }
+                },
                 injectedJavaScript: this.injectedJavaScript(),
                 scalesPageToFit: true,
                 scrollEnabled: true,

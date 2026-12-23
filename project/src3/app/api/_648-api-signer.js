@@ -106,7 +106,7 @@ export default function __module_648__(g, r, i, a, m, e, d) {
     const results = await Promise.all(
       g.api_data.Server.map(async (server, index) => {
         try {
-          const probeUrl = url.replace(/\/\/([^\/]+)/, "//" + server);
+          const probeUrl = url.replace(/\/\/([^/]+)/, "//" + server);
           const response = await fetch(probeUrl, {
             credentials: "include",
             headers: {

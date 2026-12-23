@@ -85,6 +85,11 @@ export default function __module_2024__(g, r, i, a, m, e, d) {
           }
           setLoading(false);
           setLoadingMore(false);
+        },
+        (error) => {
+          console.error("載入追蹤列表失敗:", error);
+          setLoading(false);
+          setLoadingMore(false);
         }
       );
     };

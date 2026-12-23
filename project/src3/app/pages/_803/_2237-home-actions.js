@@ -10,10 +10,10 @@ export default function __module_2237__(g, r, i, a, m, e, d) {
   const endpoints = r(d[1]);
 
   // 首页列表分页状态：接口分别使用 promote/latest 的 loading、loadMore、refresh 标志。
-  let isPromoteLoading = true;
+  const isPromoteLoading = true;
   let isLatestLoading = true;
   let isLoadMore = false;
-  let isRefreshing = false;
+  const isRefreshing = false;
   let isRefreshRequested = false;
   const listParams = {
     page: 0,
@@ -71,6 +71,10 @@ export default function __module_2237__(g, r, i, a, m, e, d) {
       isRefreshing,
       isRefreshRequested
     );
+    // 刷新标记只在本次请求派发时生效，避免后续普通初始化误带刷新状态。
+    if (options) {
+      isRefreshRequested = false;
+    }
   };
 
   const onEndReach = (ctx) => {

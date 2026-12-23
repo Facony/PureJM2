@@ -50,8 +50,8 @@ export default function __module_2178__(g, r, i, a, m, e, d) {
       uiHelper.showConfirmAlert(
         lang("提示"),
         lang("確定要刪除嗎?"),
-        // 保留原回调的普通函数绑定方式。
-        function () {
+        // 回调未使用 this，统一使用箭头函数。
+        () => {
           return deleteFolder(
             endpoints.API_FAVORITE_FOLDER,
             {

@@ -88,11 +88,19 @@ export default function __module_2106__(g, r, i, a, m, e, d) {
           const historyRaw = await ReactNative.AsyncStorage.getItem(historyKey);
           const latestRaw = await ReactNative.AsyncStorage.getItem(latestKey);
           if (historyRaw) {
-            const parsedHistory = JSON.parse(historyRaw);
-            if (this._isMounted) {
-              this.setState({
-                currentStorage: parsedHistory[0],
-              });
+            try {
+              const parsedHistory = JSON.parse(historyRaw);
+              if (this._isMounted) {
+                this.setState({
+                  currentStorage:
+                    Array.isArray(parsedHistory) &&
+                    Array.isArray(parsedHistory[0])
+                      ? parsedHistory[0]
+                      : [],
+                });
+              }
+            } catch (e) {
+              // 忽略损坏的本地历史缓存。
             }
           }
           if (latestRaw) {

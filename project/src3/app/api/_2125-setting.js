@@ -89,6 +89,8 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
     constructor(props) {
       super(props);
       const servers = (g.api_data == null ? void 0 : g.api_data.Server) || [];
+      this._isMounted = false;
+      this._measuredHostsKey = null;
       this.state = {
         pressStatus: 0,
         loading: new Array(servers.length).fill(true),
@@ -115,7 +117,8 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
       g.api_host = host;
       g.api_line_index = index + 1;
       this.choiceApi();
-      if (Setting.info.length === 0) {
+      const settingInfo = (Setting && Setting.info) || {};
+      if (Object.keys(settingInfo).length === 0) {
         setting(apiEndpoints.API_APP_SETTING, {}, true);
       }
     }
@@ -124,50 +127,74 @@ export default function __module_2125__(g, r, i, a, m, e, d) {
       this.props.navigation.navigate("Main");
     }
 
+    componentDidMount() {
+      this._isMounted = true;
+      this.measureHosts(this.state.API_DATA);
+    }
+
+    componentWillUnmount() {
+      this._isMounted = false;
+    }
+
     componentDidUpdate(prevProps, prevState) {
-      const Setting = this.props.Setting;
-      if (
-        Object.keys(prevProps.Setting.info).length === 0 &&
-        Object.keys(Setting.info).length !== 0
-      ) {
-      }
       const apiData = this.state.API_DATA;
-      if (g.api_data !== undefined && Object.keys(apiData).length === 0) {
+      if (
+        apiData.length === 0 &&
+        g.api_data &&
+        Array.isArray(g.api_data.Server) &&
+        g.api_data.Server.length > 0
+      ) {
+        const servers = g.api_data.Server;
         this.setState({
-          API_DATA: g.api_data.Server,
+          API_DATA: servers,
+          loading: new Array(servers.length).fill(true),
+          result: [],
         });
       }
-      // 线路列表首次填充后并发测速：请求 https://<host> 并记录耗时。
       if (prevState.API_DATA.length === 0 && apiData.length > 0) {
-        const loading = this.state.loading;
-        const hosts = apiData;
-        const results = [];
-        this.setState({
-          result: results,
-        });
-        const measureHost = (host, index) => {
-          let startTime = Date.now();
-          const startRounded = Math.floor(startTime);
-          fetch("https://" + host)
-            .then((response) => response.text())
-            .then(() => {
-              startTime = Date.now();
-              const elapsed = Math.floor(startTime) - startRounded;
-              results[index] = elapsed;
-              loading[index] = false;
-              this.setState({
-                result: results,
-                loading: loading,
-              });
-            })
-            .catch((error) => {
-              throw error;
-            });
-        };
-        hosts.map((host, index) => {
-          measureHost(host, index);
-        });
+        this.measureHosts(apiData);
       }
+    }
+
+    // 并发测速：请求 https://<host> 并记录耗时；失败标记为不可用，避免一直转圈。
+    measureHosts(hosts) {
+      if (!hosts.length) return;
+      const hostsKey = hosts.join("|");
+      if (this._measuredHostsKey === hostsKey) return;
+      this._measuredHostsKey = hostsKey;
+      const measureHost = (host, index) => {
+        const startedAt = Date.now();
+        fetch("https://" + host)
+          .then((response) => response.text())
+          .then(() => {
+            if (!this._isMounted) return;
+            const elapsed = Date.now() - startedAt;
+            this.setState((prevState) => {
+              const result = Array.isArray(prevState.result)
+                ? prevState.result.slice()
+                : [];
+              const loading = prevState.loading.slice();
+              result[index] = elapsed;
+              loading[index] = false;
+              return { result, loading };
+            });
+          })
+          .catch(() => {
+            if (!this._isMounted) return;
+            this.setState((prevState) => {
+              const result = Array.isArray(prevState.result)
+                ? prevState.result.slice()
+                : [];
+              const loading = prevState.loading.slice();
+              result[index] = Infinity;
+              loading[index] = false;
+              return { result, loading };
+            });
+          });
+      };
+      hosts.forEach((host, index) => {
+        measureHost(host, index);
+      });
     }
 
     render() {

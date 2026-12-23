@@ -87,11 +87,18 @@ export default function __module_2104__(g, r, i, a, m, e, d) {
         const storageKey = "series_history_" + data.series_id;
         const storedValue = await ReactNative.AsyncStorage.getItem(storageKey);
         if (storedValue) {
-          const parsed = JSON.parse(storedValue);
-          if (this._isMounted) {
-            this.setState({
-              currentStorage: parsed[0],
-            });
+          try {
+            const parsed = JSON.parse(storedValue);
+            if (this._isMounted) {
+              this.setState({
+                currentStorage:
+                  Array.isArray(parsed) && Array.isArray(parsed[0])
+                    ? parsed[0]
+                    : [],
+              });
+            }
+          } catch (e) {
+            // 忽略损坏的本地历史缓存。
           }
         }
       };

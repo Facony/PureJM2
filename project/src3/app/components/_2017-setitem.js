@@ -28,6 +28,7 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
           {
             folder_id: folderId,
             page: 1,
+            isAllLoaded: false,
           },
           () => {
             this.initData();
@@ -44,6 +45,7 @@ export default function __module_2017__(g, r, i, a, m, e, d) {
               {
                 sort,
                 page: 1,
+                isAllLoaded: false,
               },
               () => {
                 if (Member.isLogin) {

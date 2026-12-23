@@ -36,6 +36,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
   class CategoriesScreen extends React.Component {
     constructor(props) {
       super(props);
+      this._isMounted = false;
       this.scroll = new ReactNative.Animated.Value(0);
       this.state = {
         showStatusBar: true,
@@ -87,6 +88,9 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
             ? this.props.route.params.order
             : "";
         if (prevSlug !== slug || prevOrder !== order) {
+          this.setState({
+            isAllLoaded: false,
+          });
           const categoriesFilter = this.props.categoriesFilter;
           categoriesFilter("", {}, true, false);
           queryState.c = slug;
@@ -117,6 +121,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
 
     // 挂载：监听页面 focus 事件切换状态栏显示，并加载列表与收藏标签。
     componentDidMount() {
+      this._isMounted = true;
       const Member = this.props.Member;
       this._unsubscribe = this.props.navigation.addListener("focus", () => {
         this.setState(
@@ -139,6 +144,7 @@ export default function __module_1661__(g, r, i, a, m, e, d) {
     }
 
     componentWillUnmount() {
+      this._isMounted = false;
       this._unsubscribe();
     }
 

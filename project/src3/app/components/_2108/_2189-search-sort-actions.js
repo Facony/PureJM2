@@ -16,8 +16,10 @@ export default function __module_2189__(g, r, i, a, m, e, d) {
   };
 
   const confirmSort = (ctx, sortKey) => {
+    if (ctx.pagination) ctx.pagination.page = 1;
     ctx.setState({
       sort: sortKey,
+      isAllLoaded: false,
     });
     const searchText =
       ctx.props.route.params && ctx.props.route.params.searchText;
@@ -25,6 +27,7 @@ export default function __module_2189__(g, r, i, a, m, e, d) {
       endpoints.API_COMBIC_SEARCH,
       {
         search_query: searchText,
+        page: 1,
         o: sortKey,
       },
       true,

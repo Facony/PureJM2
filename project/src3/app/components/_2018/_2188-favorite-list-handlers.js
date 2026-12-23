@@ -45,14 +45,17 @@ export default function __module_2188__(g, r, i, a, m, e, d) {
   };
 
   const setItemSelectedList = (ctx, action, id) => {
-    const list = ctx.state.itemSelectedList;
+    const list = Array.isArray(ctx.state.itemSelectedList)
+      ? ctx.state.itemSelectedList.slice()
+      : [];
     if (action === "add") {
-      list.push(id);
+      if (!list.includes(id)) list.push(id);
       ctx.setState({
         itemSelectedList: list,
       });
     } else if (action === "del") {
-      list.splice(list.indexOf(id), 1);
+      const index = list.indexOf(id);
+      if (index >= 0) list.splice(index, 1);
       ctx.setState({
         itemSelectedList: list,
       });
@@ -60,6 +63,7 @@ export default function __module_2188__(g, r, i, a, m, e, d) {
   };
 
   const onEndReached = (ctx) => {
+    if (ctx.props.Favorite && ctx.props.Favorite.isLoading) return false;
     const props = ctx.props;
     const Favorite = props.Favorite;
     const favorite = props.favorite;

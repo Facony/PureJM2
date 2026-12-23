@@ -35,18 +35,22 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
   class CaptchaDownloadScreen extends React.Component {
     constructor(props) {
       super(props);
+      this._isMounted = false;
       this.state = {
         textInputHolder: 0,
         sumHolder: 0,
         randomNumberOne: 0,
         randomNumberTwo: 0,
+        dataList: null,
       };
       this.initData = () => {
         apiClient.fetchGet(
           endpoints.API_ALBUM_DOWNLOAD + "/" + this.props.route.params.id,
           {},
           (response) => {
-            const downloadInfo = response.data;
+            if (!this._isMounted) return;
+            const downloadInfo = response && response.data;
+            if (!downloadInfo) return;
             this.setState({
               dataList: downloadInfo,
             });
@@ -60,6 +64,11 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
                 },
               ]);
             }
+          },
+          (error) => {
+            if (!this._isMounted) return;
+            console.error("載入下載資訊失敗:", error);
+            ReactNative.Alert.alert(lang("下載資訊取得失敗"));
           }
         );
       };
@@ -69,8 +78,6 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
         this.setState({
           randomNumberOne: first,
           randomNumberTwo: second,
-        });
-        this.setState({
           sumHolder: first + second,
         });
       };
@@ -78,10 +85,12 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
         const expectedSum =
           this.state.randomNumberOne + this.state.randomNumberTwo;
         const downloadInfo = this.state.dataList;
+        if (!downloadInfo) {
+          ReactNative.Alert.alert(lang("下載資訊尚未載入"));
+          return;
+        }
         if (this.state.textInputHolder == expectedSum) {
-          ReactNative.Linking.openURL(
-            downloadInfo == null ? undefined : downloadInfo.download_url
-          );
+          ReactNative.Linking.openURL(downloadInfo.download_url);
         } else {
           ReactNative.Alert.alert(lang("驗證碼錯誤"));
         }
@@ -90,8 +99,13 @@ export default function __module_2153__(g, r, i, a, m, e, d) {
     }
 
     componentDidMount() {
+      this._isMounted = true;
       this.generateCaptcha();
       this.initData();
+    }
+
+    componentWillUnmount() {
+      this._isMounted = false;
     }
 
     render() {
